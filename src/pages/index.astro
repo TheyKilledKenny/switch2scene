@@ -6,12 +6,12 @@ import {news,projects,url,articleUrl,formatDate,categoryName,scene} from '../lib
 const featured=news.find(a=>a.frontmatter.featured)??news[0];
 ---
 <Base>
-  <section class="intro"><span class="eyebrow"><span class="live-dot"></span> PORTALE INDIPENDENTE · ARCHIVIO INIZIALE</span><p class="muted">Tutto sulla scena Nintendo Switch 2, in un solo posto.</p></section>
+  <section class="intro"><span class="eyebrow"><span class="live-dot"></span> PORTALE INDIPENDENTE</span><p class="muted">Notizie, approfondimenti e progetti dalla scena Nintendo Switch 2.</p></section>
   {featured && <section class="hero" aria-label="In primo piano">
     <div class="hero-art"><img src={url('hero.svg')} alt="Illustrazione stilizzata di una console portatile, con luci rosse e blu" width="1200" height="630" /></div>
     <div class="hero-copy"><div class="eyebrow"><span class="tag">In primo piano</span><time datetime={featured.frontmatter.date}>{formatDate(featured.frontmatter.date)}</time></div><h1><a href={articleUrl(featured)}>{featured.frontmatter.title}</a></h1><p>{featured.frontmatter.description}</p><a class="primary" href={articleUrl(featured)}>Leggi l'approfondimento →</a></div>
   </section>}
-  <section class="quick-grid" aria-label="Informazioni permanenti"><a class="quick" href={url('stato')}><span class="quick-icon">◎</span><span><span class="eyebrow">JAILBREAK</span><strong>Stato della scena</strong><small>Firmware, exploit e compatibilità · {formatDate(scene.checkedAt)}</small></span><b>→</b></a><a class="quick" href={url('progetti')}><span class="quick-icon">▦</span><span><span class="eyebrow">DATABASE</span><strong>Catalogo homebrew</strong><small>{projects.length} schede iniziali con fonti e download</small></span><b>→</b></a></section>
-  <section class="section"><div class="section-head"><h2>Ultime notizie</h2><a href={url('news')}>Tutto l'archivio →</a></div><div class="cards">{news.slice(0,6).map(article=><NewsCard article={article}/>)}</div></section>
+  <section class="quick-grid" aria-label="Esplora la scena"><a class="quick" href={url('stato')}><span class="quick-icon">◎</span><span><span class="eyebrow">JAILBREAK</span><strong>Stato della scena</strong><small>Firmware, exploit e compatibilità · {formatDate(scene.checkedAt)}</small></span><b>→</b></a><a class="quick" href={url('progetti')}><span class="quick-icon">▦</span><span><span class="eyebrow">DATABASE</span><strong>Catalogo homebrew</strong><small>{projects.length} progetti da scoprire, con funzionalità e download</small></span><b>→</b></a></section>
+  <section class="section"><div class="section-head"><h2>Ultime notizie</h2><a href={url('news')}>Tutte le notizie →</a></div><div class="cards">{news.slice(0,6).map(article=><NewsCard article={article}/>)}</div></section>
   <section class="section"><div class="section-head"><h2>Progetti da seguire</h2><a href={url('progetti')}>Vai al catalogo →</a></div><div class="cards">{projects.slice(0,6).map(project=><ProjectCard project={project}/>)}</div></section>
 </Base>

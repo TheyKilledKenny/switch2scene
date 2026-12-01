@@ -16,5 +16,3 @@ Il porting di melonDS 1.1 è stato distribuito in beta il 27 novembre. Offre JIT
 ## 🕹️ Toronja Link
 
 Toronja, basato su Dekopon e Azahar, permette di utilizzare una seconda console come schermo e dispositivo di input attraverso Toronja Link. È la stessa istanza dell'emulatore, non un multiplayer. Le prestazioni a 4× riferite dall'autore non sono una garanzia per tutti i giochi.
-
-* Sintesi d'archivio dell'articolo del 30 novembre 2026.*

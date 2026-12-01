@@ -18,5 +18,3 @@ Olmectron ha pubblicato nx2-layered: anziché adattare ogni gioco a un runtime h
 ## ⚠️ Compatibilità e salvataggi
 
 Il gioco può dipendere dalle risorse e dai permessi del titolo ospitante. I launcher sperimentali possono scambiare i salvataggi del donor: una copia indipendente è indispensabile. Non si tratta di un nuovo exploit o di un CFW permanente, e la compatibilità universale non è dimostrata.
-
-* Sintesi d'archivio dell'articolo del 30 novembre 2026.*

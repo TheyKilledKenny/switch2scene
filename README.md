@@ -1,21 +1,31 @@
 # Switch 2 Scene
 
-Portale editoriale indipendente in italiano, dedicato a homebrew, ricerca, modding ed emulazione Nintendo Switch 2.
+Portale editoriale indipendente in italiano dedicato a homebrew, ricerca, modding ed emulazione Nintendo Switch 2.
+
+Sito: https://theykilledkenny.github.io/switch2scene/
 
 ## Sviluppo
-Node.js 22+, npm. `npm install`, `npm run dev`. Per verificare e generare il sito: `npm run check`, `npm run build`, `npm run preview`.
-Il sito usa Astro e Pagefind e non richiede un server. Il primo install genera il lockfile: conservarlo nel repository dopo aver verificato la build.
+Node.js 22+, npm. `npm install` per installare le dipendenze, `npm run dev` per lo sviluppo locale.
+- `npm run check`: valida contenuti e logica della navigazione.
+- `npm run build`: genera il sito Astro, l'indice Pagefind e verifica la navigazione nelle pagine HTML generate.
+- `npm run preview`: serve il risultato della build.
+
+Astro e Pagefind generano un sito statico senza server applicativo.
 
 ## Pubblicazione
-Settings → Pages → Build and deployment → Source: GitHub Actions. Avvia il workflow Pages dalla scheda Actions, oppure pubblica un nuovo commit sul ramo main. URL previsto: https://theykilledkenny.github.io/switch2scene/
+Settings → Pages → Build and deployment → Source: GitHub Actions. Il workflow `.github/workflows/pages.yml` usa Node.js 22 per la build e Actions compatibili con Node.js 24. Un commit su main avvia validazione, compilazione e deploy; è disponibile anche l'avvio manuale dalla scheda Actions.
 
-## Contenuti
+## Contenuti e interfaccia
 - `src/content/news/*.md`: articoli con slug, title, description, date (ISO), category, featured (facoltativo), projects (slug), sources (URL), draft (facoltativo).
-- `src/data/projects.json`: schede pubbliche permanenti. Versione e checkedAt significano ultima verifica, NON ultima versione in assoluto.
-- `src/data/scene.json`: fotografia tecnica della scena, con data e fonti.
+- `src/data/projects.json`: schede pubbliche permanenti con funzionalità, requisiti, versioni rilevate, checkedAt e fonti.
+- `src/data/scene.json`: situazione tecnica della scena, con data e fonti.
 - `src/lib/site.ts`: categorie, collegamenti e selezione contenuti.
+- `src/lib/navigation.mjs`: selezione della sezione corrente, gestita anche per sottopagine e deployment con base path.
 - `src/styles/global.css`: design system dark responsive.
 
-La prima versione contiene sintesi di archivio, non tutti gli articoli storici. Non contiene il registro privato del monitoraggio. Nessuna pubblicazione automatica da fonti non approvate. Gli articoli restano storici; i dati aggiornabili appartengono alle schede progetto. Consultare AGENTS.md prima di modificare.
+La homepage presenta news e progetti; la navigazione evidenzia la sezione corrente e la rende visibile anche su schermi stretti. Gli articoli riportano la data di pubblicazione; le schede progetto riportano la data dei dati rilevati. I testi pubblici sono rivolti ai lettori.
+
+## Redazione
+Consultare AGENTS.md per le regole attuali di sviluppo e pubblicazione. Il registro del monitoraggio resta privato. Pubblicare esclusivamente contenuti approvati e fonti pubbliche, senza bozze riservate o credenziali. Mantenere la documentazione coerente con lo stato effettivo del progetto, senza annotazioni storiche.
 
 Progetto indipendente, non affiliato a Nintendo. Solo link a fonti originali e software legittimo; non ospita giochi, chiavi o firmware.

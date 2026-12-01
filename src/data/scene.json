@@ -3,15 +3,15 @@
   "items": [
     {
       "name": "Ambiente homebrew",
-      "state": "kaiHEN 20261128.1: LayeredFS e librerie dinamiche, all'ultima verifica."
+      "state": "kaiHEN 20261128.1 integra LayeredFS e supporta le librerie dinamiche."
     },
     {
       "name": "Firmware",
-      "state": "I percorsi documentati per kaiHEN dipendono dal firmware e dall'entrypoint. Numerosi test sono su 23.0.1. Nessun bypass FS per 23.5.0 confermato nelle fonti esaminate alla data indicata."
+      "state": "La compatibilità di kaiHEN dipende dal firmware e dall'exploit utilizzato. Diversi progetti documentano test su 23.0.1. Non risulta confermato un bypass FS per 23.5.0."
     },
     {
       "name": "Kernel e CFW",
-      "state": "Nessun nuovo exploit kernel pubblico o CFW permanente paragonabile ad Atmosphère verificato alla data indicata."
+      "state": "Non risulta confermato un nuovo exploit kernel pubblico né un CFW permanente paragonabile ad Atmosphère."
     },
     {
       "name": "Modding e loader",

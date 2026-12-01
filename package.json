@@ -8,9 +8,9 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build && pagefind --site dist && node scripts/check-rendered.mjs",
     "preview": "astro preview",
-    "check": "node scripts/check-content.mjs"
+    "check": "node scripts/check-content.mjs && node scripts/check-navigation.mjs"
   },
   "dependencies": {
     "astro": "5.16.0",
