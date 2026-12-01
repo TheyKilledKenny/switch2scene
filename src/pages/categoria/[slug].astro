@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import {categories,news,projects,url} from '../../lib/site';
+export function getStaticPaths(){return categories.map(category=>({params:{slug:category.slug},props:{category}}));}
+const {category:c}=Astro.props;
+const articles=news.filter(a=>a.frontmatter.category===c.slug);
+const entries=projects.filter(p=>p.category===c.slug);
+---
+<Base title={c.name} description={c.description}><section class="page-intro"><span class="eyebrow">CATEGORIA</span><h1>{c.name}</h1><p>{c.description}</p>{c.slug==='jailbreak'&&<a class="primary" href={url('stato')}>Stato della scena →</a>}</section><section class="section"><h2>Articoli</h2>{articles.length?<div class="cards">{articles.map(article=><NewsCard article={article}/>)}</div>:<p class="muted">Nessun articolo in questa categoria al momento.</p>}</section>{entries.length>0&&<section class="section"><h2>Progetti</h2><div class="cards">{entries.map(project=><ProjectCard project={project}/>)}</div></section>}</Base>

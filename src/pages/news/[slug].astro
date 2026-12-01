@@ -1,0 +1,11 @@
+---
+import Base from '../../layouts/Base.astro';
+import {news,projects,url,projectUrl,categoryName,formatDate} from '../../lib/site';
+export function getStaticPaths(){return news.map(article=>({params:{slug:article.frontmatter.slug},props:{article}}));}
+const {article}=Astro.props;
+const {frontmatter:f,Content}=article;
+const linked=projects.filter(p=>f.projects?.includes(p.slug));
+---
+<Base title={f.title} description={f.description}>
+  <article class="article" data-pagefind-body><a class="back" href={url('news')}>← Archivio news</a><div class="eyebrow"><span class="tag">{categoryName(f.category)}</span><time datetime={f.date}>{formatDate(f.date)}</time></div><h1>{f.title}</h1><p class="dek">{f.description}</p><div class="archive-note">Articolo storico · le versioni citate si riferiscono alla data di pubblicazione.</div><div class="prose"><Content /></div><section class="sources"><h2>Fonti originali</h2>{f.sources.map(s=><p><a href={s} rel="noopener noreferrer">{s}</a></p>)}</section>{linked.length>0&&<section class="sources"><h2>Schede progetto</h2>{linked.map(p=><p><a href={projectUrl(p.slug)}>{p.name} →</a></p>)}</section>}</article>
+</Base>

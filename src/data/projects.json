@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "kaihen",
+    "name": "kaiHEN",
+    "category": "jailbreak",
+    "author": "ouncebrew",
+    "version": "20261128.1",
+    "checkedAt": "2026-11-30",
+    "status": "Sperimentale",
+    "description": "Ambiente homebrew con librerie dinamiche e LayeredFS.",
+    "requirements": "Console compatibile con un entrypoint già funzionante.",
+    "details": "Avvio di homebrew, JIT, librerie condivise e sostituzione di risorse e codice dei giochi attraverso LayeredFS.",
+    "limits": "Non è un CFW permanente. Accesso alla NAND: rischio brick; verificare firmware e componenti compatibili.",
+    "repository": "https://github.com/ouncebrew/kaihen",
+    "releases": "https://github.com/ouncebrew/kaihen/releases",
+    "history": [
+      {
+        "date": "2026-11-28",
+        "text": "LayeredFS integrato; supporto anche ai giochi Switch 1."
+      }
+    ]
+  },
+  {
+    "slug": "nx2-flow",
+    "name": "nx2-flow",
+    "category": "loaders",
+    "author": "Olmectron",
+    "version": "0.3.2",
+    "checkedAt": "2026-11-30",
+    "status": "Sperimentale",
+    "description": "Libreria grafica e avvio dei propri dump tramite LayeredFS o loader NUP.",
+    "requirements": "kaiHEN 20261128.1+ per LayeredFS; titolo ospitante compatibile.",
+    "details": "Copertine, salvataggi, gestione del donor e modalità di avvio selezionabile.",
+    "limits": "LayeredFS può scambiare i salvataggi del donor; compatibilità non universale.",
+    "repository": "https://github.com/Olmectron/nx2-flow",
+    "releases": "https://github.com/Olmectron/nx2-flow/releases",
+    "history": [
+      {
+        "date": "2026-11-29",
+        "text": "LayeredFS predefinito; gestione del titolo host e dei salvataggi."
+      },
+      {
+        "date": "2026-11-27",
+        "text": "Integrazione di venti PR dedicate al runtime e alla compatibilità."
+      }
+    ]
+  },
+  {
+    "slug": "hpak",
+    "name": "HPAK",
+    "category": "homebrew",
+    "author": "ouncebrew",
+    "version": "1.0.0",
+    "checkedAt": "2026-11-30",
+    "status": "Prima release",
+    "description": "Gestore pacchetti per Horizon OS con repository e dipendenze.",
+    "requirements": "Ambiente homebrew compatibile e connessione Internet.",
+    "details": "Installazione, aggiornamento, rimozione dei pacchetti e repository Core/Community.",
+    "limits": "Le protezioni in fase di installazione non rendono automaticamente sicuri tutti i pacchetti.",
+    "repository": "https://github.com/ouncebrew/hpak",
+    "releases": "https://github.com/ouncebrew/hpak/releases",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "Prima release pubblica 1.0.0."
+      }
+    ]
+  },
+  {
+    "slug": "kaivesper",
+    "name": "KaiVesper",
+    "category": "loaders",
+    "author": "Sank-kab",
+    "version": "0.4.1-beta",
+    "checkedAt": "2026-11-30",
+    "status": "Beta",
+    "description": "Gestione di profili di gioco, mod e titoli ospitanti.",
+    "requirements": "kaiHEN compatibile; alcune funzioni avanzate richiedono un fork non ufficiale.",
+    "details": "Profili, mod IPS/IPS32, controllo dei requisiti dell'host e salvataggi separati.",
+    "limits": "Backup indipendente dei salvataggi; verificare requisiti della specifica build.",
+    "repository": "https://github.com/Sank-kab/KaiVesper",
+    "releases": "https://github.com/Sank-kab/KaiVesper/releases",
+    "history": [
+      {
+        "date": "2026-11-29",
+        "text": "Correzione dello stato dei profili e riconoscimento del fork kaiHEN."
+      },
+      {
+        "date": "2026-11-28",
+        "text": "Integrazione del nuovo LayeredFS."
+      }
+    ]
+  },
+  {
+    "slug": "hbmenu-grid",
+    "name": "hbmenu grid",
+    "category": "homebrew",
+    "author": "theOcarinaGuy",
+    "version": "1.0.0",
+    "checkedAt": "2026-11-30",
+    "status": "Prima release",
+    "description": "Homebrew menu con griglia da 15 applicazioni e temi.",
+    "requirements": "Switch 2 con kaiHEN e hbloader compatibile.",
+    "details": "Griglia 5×3, anteprima, touchscreen, controller e temi Night, Shelf, Sunset.",
+    "limits": "Sostituisce il menu homebrew; conservare una copia dell'originale.",
+    "repository": "https://github.com/theOcarinaGuy/hbmenu-grid",
+    "releases": "https://github.com/theOcarinaGuy/hbmenu-grid/releases",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "Prima release: griglia, scorrimento e temi."
+      }
+    ]
+  },
+  {
+    "slug": "melonds-nx2",
+    "name": "melonDS NX2",
+    "category": "emulatori",
+    "author": "Clutch0011",
+    "version": "1.0-beta",
+    "checkedAt": "2026-11-30",
+    "status": "Beta",
+    "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
+    "requirements": "kaiHEN; dump dei propri giochi.",
+    "details": "JIT, rendering fino a 4×, touchscreen, FreeBIOS e save state compatibili con PC.",
+    "limits": "DSi sperimentale; multiplayer wireless, microfono reale e slot GBA non supportati.",
+    "repository": "https://github.com/Clutch0011/melonDS-NX2",
+    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "text": "Prima beta pubblica con test dichiarati su hardware reale."
+      }
+    ]
+  },
+  {
+    "slug": "nx2-layered",
+    "name": "nx2-layered",
+    "category": "loaders",
+    "author": "Olmectron",
+    "version": "0.1.4",
+    "checkedAt": "2026-11-30",
+    "status": "Sperimentale",
+    "description": "Avvio dei propri giochi tramite LayeredFS senza relinking del codice.",
+    "requirements": "kaiHEN 20261128.1+, microSD exFAT, donor compatibile.",
+    "details": "Sostituzione dei contenuti del titolo ospitante; supporto a diversi tipi di titolo.",
+    "limits": "Scambio dei salvataggi del donor; nessuna compatibilità universale.",
+    "repository": "https://github.com/Olmectron/nx2-layered",
+    "releases": "https://github.com/Olmectron/nx2-layered/releases",
+    "history": [
+      {
+        "date": "2026-11-29",
+        "text": "Controlli sui servizi richiesti e selezione del donor."
+      }
+    ]
+  },
+  {
+    "slug": "n-launcher",
+    "name": "N Launcher",
+    "category": "loaders",
+    "author": "davidkalil10",
+    "version": "0.0.24",
+    "checkedAt": "2026-11-30",
+    "status": "Sperimentale",
+    "description": "Launcher per dump NUP e giochi Switch 1 compatibili via LayeredFS.",
+    "requirements": "kaiHEN compatibile; LayeredFS 20261128.1+ per la modalità Switch 1.",
+    "details": "Libreria, profili memoria, aggiornamenti associati e diagnostica host.",
+    "limits": "Test limitati; prestare attenzione al ripristino dei salvataggi.",
+    "repository": "https://github.com/davidkalil10/n-launcher",
+    "releases": "https://github.com/davidkalil10/n-launcher/releases",
+    "history": [
+      {
+        "date": "2026-11-29",
+        "text": "Supporto sperimentale a NSP/XCI/NSZ e gestione degli aggiornamenti."
+      }
+    ]
+  },
+  {
+    "slug": "nx2-brerun",
+    "name": "NX2 BreRun",
+    "category": "loaders",
+    "author": "byizmysh",
+    "version": "0.8.14",
+    "checkedAt": "2026-11-30",
+    "status": "Sperimentale",
+    "description": "Launcher per i propri dump, utilizzabile con IZ2S e kaiHEN.",
+    "requirements": "Ambiente homebrew compatibile.",
+    "details": "Libreria grafica, NUP, supporto ai giochi Switch 1 compatibili via LayeredFS.",
+    "limits": "I risultati dipendono da titolo e configurazione.",
+    "repository": "https://github.com/byizmysh/nx2-brerun",
+    "releases": "https://github.com/byizmysh/nx2-brerun/releases",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "Supporto LayeredFS Switch 1, import di archivi e aggiornamenti."
+      }
+    ]
+  },
+  {
+    "slug": "toronja",
+    "name": "Toronja",
+    "category": "emulatori",
+    "author": "Olmectron",
+    "version": "0.9.37",
+    "checkedAt": "2026-11-30",
+    "status": "Sperimentale",
+    "description": "Emulatore Nintendo 3DS derivato da Dekopon e Azahar.",
+    "requirements": "Switch o Switch 2 compatibile con homebrew.",
+    "details": "Toronja Link permette di utilizzare una seconda console come schermo e input.",
+    "limits": "Prestazioni dichiarate dall'autore su un insieme limitato; alcune configurazioni wireless non validate.",
+    "repository": "https://github.com/Olmectron/toronja",
+    "releases": "https://github.com/Olmectron/toronja/releases",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "text": "Miglioramento dei tempi di compilazione degli shader sulla prima Switch."
+      }
+    ]
+  },
+  {
+    "slug": "switchboard",
+    "name": "Switchboard",
+    "category": "homebrew",
+    "author": "ygecesefa",
+    "version": "3.2.1",
+    "checkedAt": "2026-11-30",
+    "status": "Prima release",
+    "description": "App Android che emula una tastiera e un controller USB.",
+    "requirements": "Android con root e USB Gadget HID; non richiede kaiHEN.",
+    "details": "Inserimento automatico di testo e gestione della modalità Nintendo.",
+    "limits": "Compatibilità Android dipendente da kernel e dispositivo.",
+    "repository": "https://github.com/ygecesefa/Switchboard",
+    "releases": "https://github.com/ygecesefa/Switchboard/releases",
+    "history": [
+      {
+        "date": "2026-11-28",
+        "text": "Prima release e modalità Switch/PC."
+      }
+    ]
+  },
+  {
+    "slug": "hozon",
+    "name": "Hozon",
+    "category": "homebrew",
+    "author": "theOcarinaGuy",
+    "version": "0.2.1",
+    "checkedAt": "2026-11-30",
+    "status": "Sperimentale",
+    "description": "Sincronizzazione bidirezionale dei salvataggi tra console e PC.",
+    "requirements": "Switch 2 con kaiHEN e computer sulla stessa rete.",
+    "details": "Risoluzione dei conflitti, interfaccia grafica e supporto RetroArch.",
+    "limits": "Possibili perdite di salvataggi: mantenere backup indipendenti.",
+    "repository": "https://github.com/theOcarinaGuy/hozon-switch2",
+    "releases": "https://github.com/theOcarinaGuy/hozon-switch2/releases",
+    "history": [
+      {
+        "date": "2026-11-29",
+        "text": "Interfaccia grafica e stato della sincronizzazione per titolo."
+      }
+    ]
+  }
+]

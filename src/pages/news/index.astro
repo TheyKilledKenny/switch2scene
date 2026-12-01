@@ -1,0 +1,6 @@
+---
+import Base from '../../layouts/Base.astro';
+import NewsCard from '../../components/NewsCard.astro';
+import {news} from '../../lib/site';
+---
+<Base title="Archivio news" description="Articoli sulla scena Nintendo Switch 2, in ordine cronologico."><section class="page-intro"><span class="eyebrow">ARCHIVIO</span><h1>Ultime notizie</h1><p>Articoli datati: per le informazioni aggiornabili, consulta le schede progetto.</p></section><div class="cards">{news.map(article=><NewsCard article={article}/>)}</div></Base>

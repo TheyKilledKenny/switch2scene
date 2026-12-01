@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import {url,news,projects,articleUrl,projectUrl} from '../lib/site';
+---
+<Base title="Cerca"><section class="page-intro"><span class="eyebrow">RICERCA</span><h1>Cerca nel portale</h1><p>Cerca tra articoli e schede progetto.</p></section><div id="search" data-assets={url('pagefind/pagefind-ui.js')}><label for="quick-search">Filtra titoli</label><input id="quick-search" class="search-input" type="search" placeholder="Cerca un progetto o una notizia…"/><div id="quick-results">{news.map(a=><p><a href={articleUrl(a)}>{a.frontmatter.title}</a></p>)}{projects.map(p=><p><a href={projectUrl(p.slug)}>{p.name}</a></p>)}</div></div><link rel="stylesheet" href={url('pagefind/pagefind-ui.css')}/><script is:inline>
+(function(){const root=document.getElementById('search');const input=document.getElementById('quick-search');input?.addEventListener('input',()=>{for(const p of document.querySelectorAll('#quick-results p'))p.hidden=!p.textContent.toLowerCase().includes(input.value.toLowerCase());});const script=document.createElement('script');script.src=root.dataset.assets;script.onload=()=>{if(window.PagefindUI){root.replaceChildren();new window.PagefindUI({element:'#search',showSubResults:true,showImages:false,translations:{placeholder:'Cerca…'}});}};document.head.appendChild(script);})();
+</script></Base>

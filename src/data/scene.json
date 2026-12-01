@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-11-30",
+  "items": [
+    {
+      "name": "Ambiente homebrew",
+      "state": "kaiHEN 20261128.1: LayeredFS e librerie dinamiche, all'ultima verifica."
+    },
+    {
+      "name": "Firmware",
+      "state": "I percorsi documentati per kaiHEN dipendono dal firmware e dall'entrypoint. Numerosi test sono su 23.0.1. Nessun bypass FS per 23.5.0 confermato nelle fonti esaminate alla data indicata."
+    },
+    {
+      "name": "Kernel e CFW",
+      "state": "Nessun nuovo exploit kernel pubblico o CFW permanente paragonabile ad Atmosphère verificato alla data indicata."
+    },
+    {
+      "name": "Modding e loader",
+      "state": "LayeredFS permette mod e nuovi metodi di avvio dei propri dump; compatibilità e salvataggi restano sperimentali."
+    },
+    {
+      "name": "Backup NAND",
+      "state": "cheeky-nands può acquisire partizioni; un ripristino software completo dopo brick non è dimostrato."
+    }
+  ],
+  "sources": [
+    "https://github.com/ouncebrew/kaihen/releases/tag/20261128.1",
+    "https://github.com/Olmectron/nx2-layered",
+    "https://github.com/s8n/cheeky-nands"
+  ]
+}

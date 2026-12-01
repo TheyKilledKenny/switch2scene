@@ -1,0 +1,19 @@
+{
+  "name": "switch2scene",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && pagefind --site dist",
+    "preview": "astro preview",
+    "check": "node scripts/check-content.mjs"
+  },
+  "dependencies": {
+    "astro": "5.16.0",
+    "pagefind": "1.4.0"
+  }
+}
