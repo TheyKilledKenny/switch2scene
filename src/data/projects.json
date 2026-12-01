@@ -4,16 +4,20 @@
     "name": "kaiHEN",
     "category": "jailbreak",
     "author": "ouncebrew",
-    "version": "20261128.1",
-    "checkedAt": "2026-11-30",
+    "version": "20261201.1",
+    "checkedAt": "2026-12-01",
     "status": "Sperimentale",
-    "description": "Ambiente homebrew con librerie dinamiche e LayeredFS.",
-    "requirements": "Console compatibile con un entrypoint già funzionante.",
-    "details": "Avvio di homebrew, JIT, librerie condivise e sostituzione di risorse e codice dei giochi attraverso LayeredFS.",
-    "limits": "Non è un CFW permanente. Accesso alla NAND: rischio brick; verificare firmware e componenti compatibili.",
+    "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
+    "requirements": "Console compatibile e percorso di attivazione già funzionante.",
+    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili.",
+    "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
     "history": [
+      {
+        "date": "2026-12-01",
+        "text": "20261201/20261201.1: API plugin e memoria, LayeredFS esteso, hbmenu dai giochi Switch 1 e configurazione INI."
+      },
       {
         "date": "2026-11-28",
         "text": "LayeredFS integrato; supporto anche ai giochi Switch 1."
@@ -25,16 +29,24 @@
     "name": "nx2-flow",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.3.2",
-    "checkedAt": "2026-11-30",
+    "version": "0.5.0",
+    "checkedAt": "2026-12-01",
     "status": "Sperimentale",
-    "description": "Libreria grafica e avvio dei propri dump tramite LayeredFS o loader NUP.",
-    "requirements": "kaiHEN 20261128.1+ per LayeredFS; titolo ospitante compatibile.",
-    "details": "Copertine, salvataggi, gestione del donor e modalità di avvio selezionabile.",
-    "limits": "LayeredFS può scambiare i salvataggi del donor; compatibilità non universale.",
+    "description": "Frontend per giochi e homebrew con loader NUP e modalità LayeredFS.",
+    "requirements": "kaiHEN compatibile; per l’avvio LayeredFS senza spostamento file serve il fork HEN esattamente abbinato alla base prevista.",
+    "details": "Interfaccia GPU, 24 stili, cartelle, homebrew, backup cartucce, NUP LZ4B, gestione mod multiple e compatibilità migliorata dei titoli ospitanti.",
+    "limits": "Test dichiarati su una console e pochi giochi; build fork ufficiale-base non testata su console. Salvataggi del donor a rischio. Compatibilità non universale.",
     "repository": "https://github.com/Olmectron/nx2-flow",
     "releases": "https://github.com/Olmectron/nx2-flow/releases",
     "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.5.0: compatibilità LayeredFS ampliata, NUP LZ4B e selezione multipla delle mod."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "0.4.0: frontend GPU, stili, cartelle, homebrew e backup cartucce."
+      },
       {
         "date": "2026-11-29",
         "text": "LayeredFS predefinito; gestione del titolo host e dei salvataggi."
@@ -71,16 +83,20 @@
     "name": "KaiVesper",
     "category": "loaders",
     "author": "Sank-kab",
-    "version": "0.4.1-beta",
-    "checkedAt": "2026-11-30",
+    "version": "0.5.0-beta",
+    "checkedAt": "2026-12-01",
     "status": "Beta",
     "description": "Gestione di profili di gioco, mod e titoli ospitanti.",
-    "requirements": "kaiHEN compatibile; alcune funzioni avanzate richiedono un fork non ufficiale.",
-    "details": "Profili, mod IPS/IPS32, controllo dei requisiti dell'host e salvataggi separati.",
-    "limits": "Backup indipendente dei salvataggi; verificare requisiti della specifica build.",
+    "requirements": "kaiHEN 20261201.1+ per nuove funzioni; alcune funzioni avanzate richiedono il fork preparato dal progetto.",
+    "details": "Profili, mod IPS/IPS32, requisiti host, gestione configurazione kaiHEN, sostituzione RomFS integrale e ripristino dei salvataggi.",
+    "limits": "Supporto RomFS suddivisa FAT32 non testato su microSD fisica. Backup indipendenti dei salvataggi e verifica dei requisiti della specifica build.",
     "repository": "https://github.com/Sank-kab/KaiVesper",
     "releases": "https://github.com/Sank-kab/KaiVesper/releases",
     "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.5.0 beta: configurazione kaiHEN integrata, romfs.replace e interfaccia ripristino salvataggi."
+      },
       {
         "date": "2026-11-29",
         "text": "Correzione dello stato dei profili e riconoscimento del fork kaiHEN."
@@ -96,16 +112,20 @@
     "name": "hbmenu grid",
     "category": "homebrew",
     "author": "theOcarinaGuy",
-    "version": "1.0.0",
-    "checkedAt": "2026-11-30",
-    "status": "Prima release",
+    "version": "1.0.1",
+    "checkedAt": "2026-12-01",
+    "status": "Release pubblica",
     "description": "Homebrew menu con griglia da 15 applicazioni e temi.",
     "requirements": "Switch 2 con kaiHEN e hbloader compatibile.",
     "details": "Griglia 5×3, anteprima, touchscreen, controller e temi Night, Shelf, Sunset.",
-    "limits": "Sostituisce il menu homebrew; conservare una copia dell'originale.",
+    "limits": "Sostituisce il menu homebrew; conservare una copia dell’originale.",
     "repository": "https://github.com/theOcarinaGuy/hbmenu-grid",
     "releases": "https://github.com/theOcarinaGuy/hbmenu-grid/releases",
     "history": [
+      {
+        "date": "2026-12-01",
+        "text": "1.0.1: troncamento corretto dei nomi lunghi nei temi a cartuccia."
+      },
       {
         "date": "2026-11-30",
         "text": "Prima release: griglia, scorrimento e temi."
@@ -138,16 +158,20 @@
     "name": "nx2-layered",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.1.4",
-    "checkedAt": "2026-11-30",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-01",
     "status": "Sperimentale",
     "description": "Avvio dei propri giochi tramite LayeredFS senza relinking del codice.",
-    "requirements": "kaiHEN 20261128.1+, microSD exFAT, donor compatibile.",
-    "details": "Sostituzione dei contenuti del titolo ospitante; supporto a diversi tipi di titolo.",
-    "limits": "Scambio dei salvataggi del donor; nessuna compatibilità universale.",
+    "requirements": "kaiHEN 20261201 o successivo; per le nuove funzioni senza spostamento file, fork HEN previsto e microSD exFAT.",
+    "details": "Gestione mod, ripristino prudente, memoria e architettura del gioco adattate, servizi sostitutivi parziali e lettura dei file nella posizione originale.",
+    "limits": "Compatibilità limitata; fork HEN non ufficiali, test dichiarati su una console. Salvataggi del donor a rischio. Dimensione dei salvataggi e DLC dipendono ancora dall’ospitante.",
     "repository": "https://github.com/Olmectron/nx2-layered",
     "releases": "https://github.com/Olmectron/nx2-layered/releases",
     "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.2.0: compatibilità dei donor migliorata e nuova gestione dei file; 0.1.5: mod manager e ripristino più prudente."
+      },
       {
         "date": "2026-11-29",
         "text": "Controlli sui servizi richiesti e selezione del donor."
@@ -159,16 +183,20 @@
     "name": "N Launcher",
     "category": "loaders",
     "author": "davidkalil10",
-    "version": "0.0.24",
-    "checkedAt": "2026-11-30",
+    "version": "0.0.28",
+    "checkedAt": "2026-12-01",
     "status": "Sperimentale",
     "description": "Launcher per dump NUP e giochi Switch 1 compatibili via LayeredFS.",
     "requirements": "kaiHEN compatibile; LayeredFS 20261128.1+ per la modalità Switch 1.",
-    "details": "Libreria, profili memoria, aggiornamenti associati e diagnostica host.",
-    "limits": "Test limitati; prestare attenzione al ripristino dei salvataggi.",
+    "details": "Libreria, lingua indipendente dal sistema nei giochi Switch 2 NUP, memoria libera dinamica, profili e ripristino dei salvataggi più prudente.",
+    "limits": "Lingua vincolata alle risorse del gioco; test limitati. Backup indipendenti prima di usare LayeredFS.",
     "repository": "https://github.com/davidkalil10/n-launcher",
     "releases": "https://github.com/davidkalil10/n-launcher/releases",
     "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.0.28: lingua dei giochi NUP configurabile, incluso italiano; 0.0.27: memoria libera dinamica e ripristino migliorato."
+      },
       {
         "date": "2026-11-29",
         "text": "Supporto sperimentale a NSP/XCI/NSZ e gestione degli aggiornamenti."
@@ -180,16 +208,20 @@
     "name": "NX2 BreRun",
     "category": "loaders",
     "author": "byizmysh",
-    "version": "0.8.14",
-    "checkedAt": "2026-11-30",
+    "version": "0.8.18",
+    "checkedAt": "2026-12-01",
     "status": "Sperimentale",
-    "description": "Launcher per i propri dump, utilizzabile con IZ2S e kaiHEN.",
-    "requirements": "Ambiente homebrew compatibile.",
-    "details": "Libreria grafica, NUP, supporto ai giochi Switch 1 compatibili via LayeredFS.",
-    "limits": "I risultati dipendono da titolo e configurazione.",
+    "description": "Launcher per i propri dump utilizzabile con IZ2S e kaiHEN.",
+    "requirements": "kaiHEN 20261128.1+ oppure IZ2S 0.4.0+ per LayeredFS Switch 1.",
+    "details": "NUP, Switch 1 compatibili a 64 bit, recupero donor con controllo dei conflitti, progressi ed esportazione dei log.",
+    "limits": "Compatibilità dipendente da titolo e configurazione; conservare backup indipendenti e completare recupero prima di aggiornare.",
     "repository": "https://github.com/byizmysh/nx2-brerun",
     "releases": "https://github.com/byizmysh/nx2-brerun/releases",
     "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.8.18: recupero salvataggi dopo la verifica dei file, rilevazione conflitti e diagnostica esportabile."
+      },
       {
         "date": "2026-11-30",
         "text": "Supporto LayeredFS Switch 1, import di archivi e aggiornamenti."
@@ -243,20 +275,254 @@
     "name": "Hozon",
     "category": "homebrew",
     "author": "theOcarinaGuy",
-    "version": "0.2.1",
-    "checkedAt": "2026-11-30",
+    "version": "0.2.3",
+    "checkedAt": "2026-12-01",
     "status": "Sperimentale",
-    "description": "Sincronizzazione bidirezionale dei salvataggi tra console e PC.",
+    "description": "Sincronizzazione bidirezionale dei salvataggi e server FTP integrato.",
     "requirements": "Switch 2 con kaiHEN e computer sulla stessa rete.",
-    "details": "Risoluzione dei conflitti, interfaccia grafica e supporto RetroArch.",
-    "limits": "Possibili perdite di salvataggi: mantenere backup indipendenti.",
+    "details": "Risoluzione dei conflitti, supporto RetroArch, FTP per trasferimento e gestione dei file microSD.",
+    "limits": "Possibili perdite di salvataggi. FTP non cifrato: utilizzare reti fidate; mantenere backup indipendenti.",
     "repository": "https://github.com/theOcarinaGuy/hozon-switch2",
     "releases": "https://github.com/theOcarinaGuy/hozon-switch2/releases",
     "history": [
+      {
+        "date": "2026-11-30",
+        "text": "0.2.3: server FTP integrato, con trasferimento e confronto del file dichiarati verificati su console."
+      },
       {
         "date": "2026-11-29",
         "text": "Interfaccia grafica e stato della sincronizzazione per titolo."
       }
     ]
+  },
+  {
+    "slug": "drako3d",
+    "version": "0.5.1",
+    "checkedAt": "2026-12-01",
+    "status": "In sviluppo",
+    "description": "API grafica nativa di basso livello per la GPU di Switch 2.",
+    "requirements": "devkitPro, drakotools, libounce per Switch 2.",
+    "details": "Derivata da deko3d; code GPU, gestione risorse, compute, tessellation, MSAA e compressione.",
+    "limits": "Non è un clone di NVN2. Richiede integrazione nel software; nessun vantaggio prestazionale universale dimostrato.",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "0.5.1: correzione metadati HPAK, codice invariato."
+      },
+      {
+        "date": "2026-11-24",
+        "text": "0.5.0: prima release pubblica."
+      }
+    ],
+    "name": "Drako3D",
+    "category": "homebrew",
+    "author": "PalindromicBreadLoaf / ouncebrew",
+    "repository": "https://github.com/ouncebrew/drako3d",
+    "releases": "https://github.com/ouncebrew/drako3d/releases"
+  },
+  {
+    "slug": "exlaunch-ounce",
+    "version": "",
+    "checkedAt": "2026-12-01",
+    "status": "Sorgenti / WIP",
+    "description": "Framework C/C++ per mod e hook del codice nei giochi Switch 2.",
+    "requirements": "kaiHEN 20261201+ e toolchain Switch 2.",
+    "details": "Adattamento di exlaunch a LayeredFS e alle API di patch di kaiHEN.",
+    "limits": "Progetto per sviluppatori; nessuna release taggata verificata. Non è un cheat manager pronto all’uso.",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "Repository pubblico creato; supporto ai moduli di codice su Switch 2."
+      }
+    ],
+    "name": "exlaunch-ounce",
+    "category": "modding",
+    "author": "ouncebrew",
+    "repository": "https://github.com/ouncebrew/exlaunch-ounce",
+    "releases": "https://github.com/ouncebrew/exlaunch-ounce"
+  },
+  {
+    "slug": "memkeeper",
+    "version": "0.0.1",
+    "checkedAt": "2026-12-01",
+    "status": "Prima release",
+    "description": "Plugin kaiHEN per conservare le tracce diagnostiche dei crash.",
+    "requirements": "kaiHEN con supporto plugin e applicazione predisposta.",
+    "details": "Mantiene blocchi di memoria condivisa e salva una traccia su SD quando una sessione termina senza rilascio.",
+    "limits": "Non recupera salvataggi e non corregge automaticamente i crash; destinato agli sviluppatori.",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "0.0.1: prima release del plugin e applicazione di prova."
+      }
+    ],
+    "name": "Memkeeper",
+    "category": "homebrew",
+    "author": "asuasu",
+    "repository": "https://github.com/asuasu/kaihen-memkeeper",
+    "releases": "https://github.com/asuasu/kaihen-memkeeper/releases"
+  },
+  {
+    "slug": "sw2ps2",
+    "version": "1.7.0-experimental.4",
+    "checkedAt": "2026-12-01",
+    "status": "Sperimentale",
+    "description": "Frontend per emulazione PlayStation 2 basato su OunceSX2.",
+    "requirements": "kaiHEN compatibile e copie personali di giochi e BIOS.",
+    "details": "Gestione grafica memory card e save state, ISO suddivise FAT32/OPL, ottimizzazioni VU0 e memoria, shader CRT.",
+    "limits": "Test limitati; immagini suddivise e shader CRT 2×/4× ancora da verificare su hardware reale. I risultati FPS non valgono per tutti i giochi.",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "Experimental 4: Tekken Tag Tournament a 60 FPS a 1× nei test dell’autore."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "Experimental 3: lettura immagini disco suddivise."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "Experimental 1: gestione memory card, BIOS e anteprime save state."
+      }
+    ],
+    "name": "SW2PS2",
+    "category": "emulatori",
+    "author": "Rodpad",
+    "repository": "https://github.com/Rodpad/SW2PS2",
+    "releases": "https://github.com/Rodpad/SW2PS2/releases"
+  },
+  {
+    "slug": "slay-the-spire-2",
+    "version": "0.0.2",
+    "checkedAt": "2026-12-01",
+    "status": "Sperimentale",
+    "description": "Porting nativo del gioco PC/macOS con Godot e .NET CoreCLR.",
+    "requirements": "kaiHEN; file Steam macOS 0.111.1 di una copia posseduta.",
+    "details": "Contenuti single-player, precompilazione JIT, ottimizzazioni garbage collection e diagnostica opzionale Memkeeper.",
+    "limits": "Tempi di caricamento; multiplayer, Steam online e mod non supportati.",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "0.0.2: correzione crash e pause, diagnostica Memkeeper."
+      },
+      {
+        "date": "2026-11-28",
+        "text": "0.0.1: prima release."
+      }
+    ],
+    "name": "Slay the Spire 2 – porting",
+    "category": "emulatori",
+    "author": "asuasu",
+    "repository": "https://github.com/asuasu/ounce-the-spire-2",
+    "releases": "https://github.com/asuasu/ounce-the-spire-2/releases"
+  },
+  {
+    "slug": "civ-autoloader",
+    "version": "1.5",
+    "checkedAt": "2026-12-01",
+    "status": "Sperimentale",
+    "description": "Strumento per riattivare kaiHEN attraverso Civilization VII dopo la preparazione iniziale.",
+    "requirements": "Configurazione iniziale compatibile; kaiHEN 20261127.1+ secondo la release.",
+    "details": "Versione 1.5 con distribuzione kaiHEN separata; fork consigliato 20261201.2 con fix R-launch e log su SD.",
+    "limits": "Non è un nuovo exploit. Il fork raccomandato non è ufficiale; la PR #47 upstream è aperta. Verificare firmware e componenti.",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "1.5: pacchetto autoloader separato da kaiHEN; fork con correzioni e log opzionale."
+      }
+    ],
+    "name": "Civ-Autoloader",
+    "category": "jailbreak",
+    "author": "SeanHeuc",
+    "repository": "https://github.com/SeanHeuc/civ-autoloader",
+    "releases": "https://github.com/SeanHeuc/civ-autoloader/releases"
+  },
+  {
+    "slug": "kaicards",
+    "version": "1.2.1",
+    "checkedAt": "2026-12-01",
+    "status": "Release pubblica",
+    "description": "Flashcard compatibili con mazzi Anki per Switch 2.",
+    "requirements": "kaiHEN; server Anki personale opzionale per la sincronizzazione.",
+    "details": "FSRS/SM-2, immagini e audio, statistiche e sincronizzazione bidirezionale con server self-hosted.",
+    "limits": "Non supporta AnkiWeb; aggiornare a 1.2.1 per la correzione WebP.",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "1.2.1: correzione sicurezza WebP CVE-2023-4863."
+      },
+      {
+        "date": "2026-12-01",
+        "text": "1.1.0/1.2.0: sincronizzazione personale e statistiche."
+      }
+    ],
+    "name": "KaiCards",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "repository": "https://github.com/mizuiroame/kaicards",
+    "releases": "https://github.com/mizuiroame/kaicards/releases"
+  },
+  {
+    "slug": "switch2-pro-steam",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-01",
+    "status": "Prima release",
+    "description": "Bridge Windows per Pro Controller Switch 2 via Bluetooth LE e Steam.",
+    "requirements": "Windows 10/11 64 bit, Bluetooth LE, Steam e driver usbip-win2.",
+    "details": "Controller USB virtuale con pulsanti, dati giroscopio e riconnessione automatica dichiarati.",
+    "limits": "Non richiede jailbreak. Driver a livello di sistema; compatibilità e latenza non validate indipendentemente.",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "1.0.0: prima release portatile pubblica."
+      }
+    ],
+    "name": "Switch2 Pro Steam",
+    "category": "homebrew",
+    "author": "fank84518",
+    "repository": "https://github.com/fank84518/switch2-pro-steam",
+    "releases": "https://github.com/fank84518/switch2-pro-steam/releases"
+  },
+  {
+    "slug": "iz2s",
+    "version": "0.4.0",
+    "checkedAt": "2026-12-01",
+    "status": "Sperimentale",
+    "description": "Ambiente homebrew con launcher e pannello di gestione PC.",
+    "requirements": "Percorso Civ VII/IZ2S compatibile.",
+    "details": "LayeredFS basato su kaiHEN 20261128.1, app library, FTP, PC Link; include BreRun 0.8.15.",
+    "limits": "Il runtime integrato ha proprie versioni: non confondere con gli aggiornamenti autonomi di BreRun e kaiHEN.",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "0.4.0: LayeredFS integrato e BreRun 0.8.15 incluso."
+      }
+    ],
+    "name": "IZ2S Platform",
+    "category": "homebrew",
+    "author": "byizmysh",
+    "repository": "https://github.com/byizmysh/IZ2S-Platform",
+    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases"
+  },
+  {
+    "slug": "remanga-nxkit",
+    "version": "",
+    "checkedAt": "2026-12-01",
+    "status": "Sorgenti / WIP",
+    "description": "Porting C++ di ReManga tramite NXKit, con target Switch 2.",
+    "requirements": "Toolchain ounce-devkit, NXKit e archivi Skia/Vulkan per la build.",
+    "details": "Target Switch 2 documentato; interfaccia portabile basata su NXKit.",
+    "limits": "Nessuna release taggata o prova hardware verificata; non presentato come app già pronta da scaricare.",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "Target Switch 2 e procedura di compilazione documentati."
+      }
+    ],
+    "name": "ReManga-NXKit",
+    "category": "homebrew",
+    "author": "XITRIX",
+    "repository": "https://github.com/XITRIX/ReManga-NXKit",
+    "releases": "https://github.com/XITRIX/ReManga-NXKit"
   }
 ]

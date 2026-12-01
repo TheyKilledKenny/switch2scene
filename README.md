@@ -26,6 +26,6 @@ Settings → Pages → Build and deployment → Source: GitHub Actions. Il workf
 La homepage presenta news e progetti; la navigazione evidenzia la sezione corrente e la rende visibile anche su schermi stretti. Gli articoli riportano la data di pubblicazione; le schede progetto riportano la data dei dati rilevati. I testi pubblici sono rivolti ai lettori.
 
 ## Redazione
-Consultare AGENTS.md per le regole attuali di sviluppo e pubblicazione. Il registro del monitoraggio resta privato. Pubblicare esclusivamente contenuti approvati e fonti pubbliche, senza bozze riservate o credenziali. Mantenere la documentazione coerente con lo stato effettivo del progetto, senza annotazioni storiche.
+Consultare AGENTS.md per le regole attuali di sviluppo e pubblicazione. Il registro del monitoraggio resta privato. Preparare news e aggiornamenti delle schede per revisione. Pubblicare esclusivamente i contenuti esplicitamente approvati e le fonti pubbliche, senza bozze riservate o credenziali. Verificare il deploy e i collegamenti alle news prima di preparare il riepilogo Telegram. Mantenere la documentazione coerente con lo stato effettivo del progetto, senza annotazioni storiche.
 
 Progetto indipendente, non affiliato a Nintendo. Solo link a fonti originali e software legittimo; non ospita giochi, chiavi o firmware.

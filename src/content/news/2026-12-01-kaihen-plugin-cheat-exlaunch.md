@@ -1,0 +1,34 @@
+---
+slug: "kaihen-plugin-cheat-exlaunch"
+title: "kaiHEN apre ai cheat engine: plugin, mod del codice e homebrew dai giochi Switch 1"
+description: "Le release del 1° dicembre ampliano le API di kaiHEN. Arrivano exlaunch-ounce e il supporto ufficiale all’apertura di hbmenu dai titoli Switch 1."
+date: "2026-12-01"
+category: modding
+featured: true
+projects: ["kaihen", "exlaunch-ounce", "civ-autoloader"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201", "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1", "https://github.com/ouncebrew/kaihen/pull/36", "https://github.com/ouncebrew/kaihen/pull/44", "https://github.com/ouncebrew/exlaunch-ounce", "https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5", "https://github.com/ouncebrew/kaihen/pull/47"]
+---
+
+La scena modding di Switch 2 sta sbloccando un nuovo livello. Dopo LayeredFS, ouncebrew ha pubblicato due aggiornamenti di kaiHEN che mettono a disposizione degli sviluppatori strumenti decisamente più potenti.
+
+## 🎮 Verso i cheat engine
+
+Le nuove API permettono ai plugin di leggere e modificare memoria e codice dei giochi in esecuzione. La funzione di collegamento automatico ai giochi nativi Switch 2 è disattivata per impostazione predefinita. Con 20261201.1 arriva inoltre l'accesso al processo del filesystem da parte dei plugin: gli sviluppatori possono realizzare estensioni senza dover integrare ogni modifica nella distribuzione principale di kaiHEN.
+
+Non è ancora un cheat manager pronto all'uso: è l'infrastruttura che può rendere possibili debugger, strumenti di ricerca e mod più evolute. L'uso di modifiche nei giochi online può comportare sanzioni e compromettere l'esperienza degli altri giocatori.
+
+## 🧩 LayeredFS e homebrew menu
+
+La versione 20261201 introduce la sostituzione integrale di RomFS, il supporto alle immagini suddivise per FAT32 e il caricamento di moduli di codice aggiuntivi. È possibile cambiare alcune caratteristiche non firmate dei metadati del processo, mantenendo inalterati i permessi firmati del titolo. Le mappature JIT disponibili salgono a 4096.
+
+Arriva anche un file di configurazione in stile Atmosphère: si può disattivare LayeredFS e scegliere il pulsante che apre hbmenu. La PR #36 è stata integrata: tenendo premuto il pulsante previsto si può aprire l'homebrew menu anche da titoli Switch 1 compatibili a 64 bit, dopo aver già attivato kaiHEN.
+
+## ⚡ exlaunch-ounce: le mod diventano codice
+
+Il 1° dicembre è nato exlaunch-ounce, un adattamento del framework exlaunch per sviluppare mod C/C++ nei giochi Switch 2. Il progetto sfrutta le nuove capacità di kaiHEN per applicare patch e hook al codice. È un progetto per sviluppatori, ancora in lavorazione, senza una release pubblica taggata al momento della verifica.
+
+## 🔓 Civ-Autoloader 1.5
+
+Anche Civ-Autoloader passa alla versione 1.5, separando la distribuzione di kaiHEN dal pacchetto autoloader. Lo sviluppatore raccomanda il proprio fork 20261201.2, che aggiunge correzioni all'apertura di hbmenu da Switch 1/Switch 2 Edition e log su SD. Non va confuso con le release ufficiali ouncebrew: la correzione upstream corrispondente (PR #47) è ancora aperta.
+
+Nessuna di queste novità costituisce un nuovo exploit kernel o un bypass confermato per il firmware 23.5.0. kaiHEN rimane sperimentale, con accesso alla memoria interna e rischi concreti per la console. L'autore raccomanda un riavvio prima di cambiare build.

@@ -1,13 +1,13 @@
 {
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-01",
   "items": [
     {
       "name": "Ambiente homebrew",
-      "state": "kaiHEN 20261128.1 integra LayeredFS e supporta le librerie dinamiche."
+      "state": "kaiHEN 20261201.1: LayeredFS, librerie dinamiche, API per la memoria dei giochi e accesso al processo FS per plugin. Apertura hbmenu da giochi Switch 1 compatibili."
     },
     {
       "name": "Firmware",
-      "state": "La compatibilità di kaiHEN dipende dal firmware e dall'exploit utilizzato. Diversi progetti documentano test su 23.0.1. Non risulta confermato un bypass FS per 23.5.0."
+      "state": "La compatibilità dipende dal firmware e dal percorso di attivazione. I test noti includono 23.0.1. Non risulta confermato un nuovo bypass FS per 23.5.0."
     },
     {
       "name": "Kernel e CFW",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Modding e loader",
-      "state": "LayeredFS permette mod e nuovi metodi di avvio dei propri dump; compatibilità e salvataggi restano sperimentali."
+      "state": "LayeredFS supporta mod avanzate e nuove modalità di avvio dei propri giochi. Le build modificate dei loader hanno requisiti specifici; compatibilità e gestione salvataggi restano sperimentali."
     },
     {
       "name": "Backup NAND",
@@ -23,8 +23,9 @@
     }
   ],
   "sources": [
-    "https://github.com/ouncebrew/kaihen/releases/tag/20261128.1",
-    "https://github.com/Olmectron/nx2-layered",
+    "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1",
+    "https://github.com/ouncebrew/kaihen/releases/tag/20261201",
+    "https://github.com/Olmectron/nx2-layered/releases/tag/v0.2.0",
     "https://github.com/s8n/cheeky-nands"
   ]
 }

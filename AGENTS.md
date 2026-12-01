@@ -14,7 +14,7 @@
 - Articoli datati, immutabili salvo correzioni esplicite; schede progetto aggiornate con checkedAt e changelog essenziale. Non inventare compatibilità, firmware, date, misure o disponibilità.
 - Non confondere userland, FS, kernel, CFW; mantenere chiari rischi per NAND, salvataggi e account. Niente distribuzione di giochi/chiavi/firmware, link a download pirata o credenziali.
 - I dati del registro privato delle attività di monitoraggio non vanno copiati nel repo pubblico. Pubblicare soltanto notizie approvate e metadati pubblici. Non modificare automazioni esistenti senza consenso.
-- Per nuovi contenuti preferire branch e PR per revisione. Mantenere draft fuori dal repository pubblico: draft:true esclude dalla build ma non nasconde il sorgente. Nessun token, dati personali o bozze riservate in Git.
+- Preparare le bozze per revisione senza pubblicarle; integrare in main soltanto i contenuti esplicitamente approvati. Per nuovi contenuti preferire branch e PR per revisione quando opportuno. Mantenere draft fuori dal repository pubblico: draft:true esclude dalla build ma non nasconde il sorgente. Nessun token, dati personali o bozze riservate in Git.
 - Non inviare messaggi Telegram automaticamente. Generare testo breve e link solo dopo verifica URL pubblico e approvazione.
 
 ## Documentazione
