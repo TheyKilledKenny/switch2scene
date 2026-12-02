@@ -649,5 +649,219 @@
         "text": "Repository pubblico con documentazione del loader e test hardware dichiarati dall'autore."
       }
     ]
+  },
+  {
+    "slug": "hamidashi-semi-untethered",
+    "name": "Hamidashi Semi-Untethered",
+    "category": "jailbreak",
+    "author": "leanne-purple",
+    "version": "1.0.1",
+    "checkedAt": "2026-12-02",
+    "status": "Sperimentale",
+    "description": "Percorso di attivazione semi-untethered di kaiHEN attraverso Hamidashi Creative Demo.",
+    "requirements": "Demo compatibile di Hamidashi Creative e ambiente Artemis predisposto; controllare i requisiti nelle fonti originali.",
+    "details": "Porting Lua della catena fsp-srv e kaiHEN: dopo la preparazione iniziale del salvataggio, l'autore dichiara che la riattivazione avviene sulla console senza PC o Wi-Fi.",
+    "limits": "Non è un coldboot o un exploit kernel. Compatibilità con il gioco completo e firmware 23.5.0 non dimostrata; rischi per dati e console. Verifiche hardware dichiarate dall'autore, non indipendenti.",
+    "repository": "https://github.com/leanne-purple/hamidashi-semi-untethered",
+    "releases": "https://github.com/leanne-purple/hamidashi-semi-untethered/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "v1.0.1: aggiornamento della visualizzazione dei progressi durante l'avvio di kaiHEN; archivio sorgente del tag disponibile."
+      }
+    ]
+  },
+  {
+    "slug": "s2-loader",
+    "name": "S2 Loader",
+    "category": "loaders",
+    "author": "flex36ty",
+    "version": "0.1",
+    "checkedAt": "2026-12-02",
+    "status": "Sperimentale",
+    "description": "Loader per i propri dump con esecuzione del codice ARM64 sulla console e due backend grafici selezionabili.",
+    "requirements": "Switch 2 con ambiente homebrew compatibile; copie legalmente ottenute.",
+    "details": "Derivato da nx2-relink, supporta NUP, NSP e XCI, libreria Game Vault, impostazioni, salvataggi e diagnostica per gioco; backend Eden o Native su OpenGL/Vulkan.",
+    "limits": "Non è un loader universale. Nei titoli provati l'autore riporta problemi grafici, prestazioni ridotte o crash. Nessuna garanzia di compatibilità.",
+    "repository": "https://github.com/flex36ty/S2-Loader",
+    "releases": "https://github.com/flex36ty/S2-Loader/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "v0.1: prima release pubblica con s2loader.nro."
+      }
+    ]
+  },
+  {
+    "slug": "skyline-ounce",
+    "name": "Skyline-Ounce",
+    "category": "modding",
+    "author": "kurumuz",
+    "version": "",
+    "checkedAt": "2026-12-02",
+    "status": "Sorgenti / WIP",
+    "description": "Adattamento di Skyline per il caricamento di plugin e la modifica del codice dei giochi su Switch 2.",
+    "requirements": "kaiHEN, libounce e libkaihen per lo sviluppo.",
+    "details": "Hook di funzioni, inline hook e patch del codice attraverso le capacità offerte da kaiHEN; l'autore dichiara test positivi con Ocarina of Time.",
+    "limits": "Sorgenti disponibili, nessuna release taggata verificata; compatibilità e plugin dipendono dal gioco. Rischi di crash e sanzioni online.",
+    "repository": "https://github.com/kurumuz/skyline-ounce",
+    "releases": "https://github.com/kurumuz/skyline-ounce",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Documentazione del porting e tre modalità di modifica del codice provate secondo l'autore."
+      }
+    ]
+  },
+  {
+    "slug": "reset-launch-version",
+    "name": "Reset Launch Version",
+    "category": "homebrew",
+    "author": "Pyro1992",
+    "version": "",
+    "checkedAt": "2026-12-02",
+    "status": "Sorgenti / WIP",
+    "description": "Utility per azzerare il requisito della versione minima di avvio di un titolo.",
+    "requirements": "Switch 2 con kaiHEN; titolo presente nel menu HOME.",
+    "details": "Visualizza le versioni minime registrate e permette di reimpostare il valore per consentire l'avvio di una versione precedente disponibile sulla cartuccia.",
+    "limits": "Non modifica il firmware, non installa o rimuove aggiornamenti e non permette di scegliere versioni arbitrarie. Verifiche hardware e binari non confermati; prudenza con i salvataggi di versioni più recenti.",
+    "repository": "https://github.com/Pyro1992/reset-launch-version",
+    "releases": "https://github.com/Pyro1992/reset-launch-version",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Porting homebrew Switch 2 documentato; istruzioni di compilazione NRO disponibili."
+      }
+    ]
+  },
+  {
+    "slug": "switch2mobile",
+    "name": "Switch2Mobile",
+    "category": "emulatori",
+    "author": "omarcosdecastro",
+    "version": "0.1.0-preview.1",
+    "checkedAt": "2026-12-02",
+    "status": "Anteprima",
+    "description": "Progetto di emulazione di homebrew Switch su Android ARM64 e iOS, derivato da Eglantine.",
+    "requirements": "Android 13+ ARM64; per iOS build di sviluppo e firma, secondo la documentazione.",
+    "details": "APK Android di anteprima, catalogo di homebrew, importazione NRO, rendering Vulkan su Android; frontend iOS sperimentale.",
+    "limits": "Test dichiarati su emulatore Android e simulatore iOS; compatibilità con giochi commerciali e prestazioni su dispositivi fisici non dimostrate.",
+    "repository": "https://github.com/omarcosdecastro/Switch2Mobile",
+    "releases": "https://github.com/omarcosdecastro/Switch2Mobile/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Prima anteprima con APK Android firmato di debug e checksum."
+      }
+    ]
+  },
+  {
+    "slug": "kaiphotos",
+    "name": "KaiPhotos",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-02",
+    "status": "Release pubblica",
+    "description": "Galleria fotografica per Switch 2 con album, cartelle e catture della console.",
+    "requirements": "kaiHEN e immagini sulla microSD.",
+    "details": "JPEG, PNG, WebP e primo fotogramma GIF fino a 200 megapixel; timeline, album, preferiti, zoom e dati EXIF. Interfaccia anche in italiano; lettura senza modificare le foto.",
+    "limits": "GIF non animate; limiti di decodifica e memoria dipendenti dal formato; nessuna verifica indipendente.",
+    "repository": "https://github.com/mizuiroame/KaiPhotos",
+    "releases": "https://github.com/mizuiroame/KaiPhotos/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "v0.2.0 pubblicata con file NRO."
+      }
+    ]
+  },
+  {
+    "slug": "kaicanvas",
+    "name": "KaiCanvas",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-02",
+    "status": "Release pubblica",
+    "description": "Quaderni digitali per disegnare e prendere appunti sulla console.",
+    "requirements": "kaiHEN e microSD.",
+    "details": "Pagine multiple, penna, evidenziatore, gomma, zoom fino a 16×, annulla/ripeti e salvataggio automatico con backup dei quaderni.",
+    "limits": "Mouse Joy-Con 2 sperimentale; esportazione PDF non documentata come disponibile. Conservare backup indipendenti.",
+    "repository": "https://github.com/mizuiroame/KaiCanvas",
+    "releases": "https://github.com/mizuiroame/KaiCanvas/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "v0.2.0 pubblicata con file NRO."
+      }
+    ]
+  },
+  {
+    "slug": "kaijam",
+    "name": "KaiJam",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-02",
+    "status": "Release pubblica",
+    "description": "Metronomo, generatore di note e accordatore musicale per Switch 2.",
+    "requirements": "kaiHEN; microfono della console per l'accordatore.",
+    "details": "Metronomo da 20 a 300 BPM, accenti, suddivisioni, note di riferimento da C1 a C8 e accordature personalizzabili.",
+    "limits": "Accordatore per strumenti a corde pizzicate ancora in sviluppo; filtri audio possono influire sulle misure.",
+    "repository": "https://github.com/mizuiroame/KaiJam",
+    "releases": "https://github.com/mizuiroame/KaiJam/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "v0.2.0 pubblicata con file NRO."
+      }
+    ]
+  },
+  {
+    "slug": "kaijisho",
+    "name": "KaiJisho",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "version": "0.3.0",
+    "checkedAt": "2026-12-02",
+    "status": "Release pubblica",
+    "description": "Dizionario giapponese offline con ricerca di parole e kanji.",
+    "requirements": "kaiHEN; pacchetto dati compatibile sulla microSD.",
+    "details": "Oltre 219.000 voci, ricerca per kanji/kana/romaji e significato inglese, forme verbali, scrittura dei kanji, animazione dei tratti ed esportazione dei preferiti per Anki; interfaccia in nove lingue.",
+    "limits": "Livelli JLPT stimati; traduzioni degli esempi in italiano non sempre disponibili. Nessuna verifica indipendente.",
+    "repository": "https://github.com/mizuiroame/KaiJisho",
+    "releases": "https://github.com/mizuiroame/KaiJisho/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "v0.3.0 pubblicata con NRO e pacchetti dati."
+      }
+    ]
+  },
+  {
+    "slug": "ounceshell",
+    "name": "OunceShell",
+    "category": "homebrew",
+    "author": "kurumuz / contributori VitaShell",
+    "version": "",
+    "checkedAt": "2026-12-02",
+    "status": "Sorgenti / WIP",
+    "description": "Porting dello storico file manager VitaShell verso Nintendo Switch 2.",
+    "requirements": "Ambiente homebrew e toolchain ounce-devkit.",
+    "details": "File manager con FTP, editor di testo ed esadecimale, visualizzatore di immagini, lettore musicale e consultazione degli archivi, secondo il README del port.",
+    "limits": "Il porting originale risale a novembre. Non confondere le funzioni del README storico di VitaShell con quelle validate su Switch 2; binario e test indipendenti non confermati.",
+    "repository": "https://github.com/kurumuz/ounceshell",
+    "releases": "https://github.com/kurumuz/ounceshell",
+    "history": [
+      {
+        "date": "2026-11-13",
+        "text": "Creazione del repository originale del porting."
+      },
+      {
+        "date": "2026-11-30",
+        "text": "Fork di emiyl; nessuna nuova funzionalità specifica accertata."
+      }
+    ]
   }
 ]

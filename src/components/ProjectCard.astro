@@ -2,4 +2,4 @@
 import {projectUrl,categoryName,formatDate} from '../lib/site';
 const {project:p}=Astro.props;
 ---
-<article class="project-card"><div class="eyebrow"><span class="tag">{categoryName(p.category)}</span><span>{p.status}</span></div><h3><a href={projectUrl(p.slug)}>{p.name}</a></h3><p>{p.description}</p><div class="project-meta"><strong>{p.version || 'Versione non indicata'}</strong><span>Aggiornato al {formatDate(p.checkedAt)}</span></div><a class="read" href={projectUrl(p.slug)}>Scheda progetto →</a></article>
+<article class="project-card"><div class="eyebrow"><span class="tag">{categoryName(p.category)}</span><span>{p.status}</span></div><h3><a href={projectUrl(p.slug)}>{p.name}</a></h3><p>{p.description}</p><div class="project-meta"><strong>{p.version || 'Sorgenti'}</strong><span>Aggiornato al {formatDate(p.checkedAt)}</span></div><a class="read" href={projectUrl(p.slug)}>Scheda progetto →</a></article>

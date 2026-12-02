@@ -3,7 +3,7 @@
   "items": [
     {
       "name": "Ambiente homebrew",
-      "state": "kaiHEN 20261201.1: LayeredFS, librerie dinamiche, API per la memoria dei giochi e accesso al processo FS per plugin. Apertura hbmenu da giochi Switch 1 compatibili."
+      "state": "kaiHEN 20261201.1 offre LayeredFS, librerie dinamiche e API per plugin. Hamidashi Creative Demo è un ulteriore percorso semi-untethered documentato, con compatibilità da verificare; non è un CFW permanente."
     },
     {
       "name": "Firmware",
@@ -28,6 +28,7 @@
     "https://github.com/Olmectron/nx2-layered/releases/tag/v0.2.0",
     "https://github.com/s8n/cheeky-nands",
     "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4",
-    "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3"
+    "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3",
+    "https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1"
   ]
 }

@@ -17,7 +17,7 @@ Settings → Pages → Build and deployment → Source: GitHub Actions. Il workf
 
 ## Contenuti e interfaccia
 - `src/content/news/*.md`: articoli con slug, title, description, date (ISO), category, featured (facoltativo), projects (slug), sources (URL), draft (facoltativo).
-- `src/data/projects.json`: schede pubbliche permanenti con funzionalità, requisiti, versioni rilevate, checkedAt e fonti. Per progetti ancora privi di release, la versione è vuota e il collegamento porta ai sorgenti.
+- `src/data/projects.json`: schede pubbliche permanenti con funzionalità, requisiti, versioni rilevate, checkedAt e fonti. Per progetti ancora privi di release, la versione è vuota e il collegamento «Repository e sorgenti» porta al repository, non a una pagina di download.
 - `src/data/scene.json`: situazione tecnica della scena, con data e fonti.
 - `src/lib/site.ts`: categorie, collegamenti e selezione contenuti.
 - `src/lib/navigation.mjs`: selezione della sezione corrente, gestita anche per sottopagine e deployment con base path.
