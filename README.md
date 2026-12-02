@@ -23,7 +23,7 @@ Settings → Pages → Build and deployment → Source: GitHub Actions. Il workf
 - `src/lib/navigation.mjs`: selezione della sezione corrente, gestita anche per sottopagine e deployment con base path.
 - `src/styles/global.css`: design system dark responsive.
 
-La homepage presenta news e progetti; la navigazione evidenzia la sezione corrente e la rende visibile anche su schermi stretti. Gli articoli riportano la data di pubblicazione; le schede progetto riportano la data dei dati rilevati. I testi pubblici sono rivolti ai lettori.
+La homepage presenta news e progetti; la navigazione evidenzia la sezione corrente e la rende visibile anche su schermi stretti. Gli articoli riportano la data di pubblicazione; le schede progetto riportano la data dei dati rilevati. I testi pubblici sono rivolti ai lettori. Le notizie e schede relative agli entrypoint riportano il firmware di riferimento e distinguono le versioni documentate da quelle non verificate.
 
 ## Redazione
 Consultare AGENTS.md per le regole attuali di sviluppo e pubblicazione. Il registro del monitoraggio resta privato. Preparare news e aggiornamenti delle schede per revisione. Pubblicare esclusivamente i contenuti esplicitamente approvati e le fonti pubbliche, senza bozze riservate o credenziali. Verificare il deploy e i collegamenti alle news prima di preparare il riepilogo Telegram. Mantenere la documentazione coerente con lo stato effettivo del progetto, senza annotazioni storiche.

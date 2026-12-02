@@ -3,7 +3,7 @@
   "items": [
     {
       "name": "Ambiente homebrew",
-      "state": "kaiHEN 20261201.1 offre LayeredFS, librerie dinamiche e API per plugin. Hamidashi Creative Demo è un ulteriore percorso semi-untethered documentato, con compatibilità da verificare; non è un CFW permanente."
+      "state": "kaiHEN 20261201.1 offre LayeredFS, librerie dinamiche e API per plugin. Hamidashi Creative Demo è un ulteriore percorso semi-untethered, con avvio riuscito riportato su firmware 23.0.1; non è un CFW permanente."
     },
     {
       "name": "Firmware",
@@ -29,6 +29,8 @@
     "https://github.com/s8n/cheeky-nands",
     "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4",
     "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3",
-    "https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1"
+    "https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1",
+    "https://github.com/alula/switch-artemis-launcher",
+    "https://www.tekqart.com/thread-493076-1-1.html"
   ]
 }

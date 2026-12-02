@@ -659,9 +659,9 @@
     "checkedAt": "2026-12-02",
     "status": "Sperimentale",
     "description": "Percorso di attivazione semi-untethered di kaiHEN attraverso Hamidashi Creative Demo.",
-    "requirements": "Demo compatibile di Hamidashi Creative e ambiente Artemis predisposto; controllare i requisiti nelle fonti originali.",
-    "details": "Porting Lua della catena fsp-srv e kaiHEN: dopo la preparazione iniziale del salvataggio, l'autore dichiara che la riattivazione avviene sulla console senza PC o Wi-Fi.",
-    "limits": "Non è un coldboot o un exploit kernel. Compatibilità con il gioco completo e firmware 23.5.0 non dimostrata; rischi per dati e console. Verifiche hardware dichiarate dall'autore, non indipendenti.",
+    "requirements": "Firmware 23.0.1 (avvio riuscito riportato su Tekqart), demo di Hamidashi Creative e launcher Artemis già predisposto nel salvataggio.",
+    "details": "Porting Lua della catena fsp-srv e kaiHEN: dopo la preparazione iniziale del salvataggio, l'autore dichiara che la riattivazione avviene sulla console senza PC o Wi-Fi. Una testimonianza su Tekqart del 1° dicembre riporta un avvio riuscito con firmware 23.0.1.",
+    "limits": "Non è un coldboot o un exploit kernel. Firmware precedenti, 23.5.0 e gioco completo non confermati per questa catena; rischi per dati e console. Test riportati dall'autore e da una testimonianza della community, senza matrice completa di compatibilità.",
     "repository": "https://github.com/leanne-purple/hamidashi-semi-untethered",
     "releases": "https://github.com/leanne-purple/hamidashi-semi-untethered/releases",
     "history": [

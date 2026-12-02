@@ -6,7 +6,7 @@ date: "2026-12-02"
 category: jailbreak
 featured: true
 projects: ["hamidashi-semi-untethered","kaihen"]
-sources: ["https://github.com/leanne-purple/hamidashi-semi-untethered","https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1","https://gbatemp.net/threads/hamidashi-creative-fs-entry.687162/"]
+sources: ["https://github.com/leanne-purple/hamidashi-semi-untethered","https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1","https://gbatemp.net/threads/hamidashi-creative-fs-entry.687162/","https://github.com/alula/switch-artemis-launcher","https://www.tekqart.com/thread-493076-1-1.html"]
 ---
 
 Un nuovo progetto amplia le possibilità di riattivazione di kaiHEN. Lo sviluppatore leanne-purple ha pubblicato una variante semi-untethered dedicata alla demo di Hamidashi Creative, basata sull'ambiente Lua dell'engine Artemis.
@@ -19,6 +19,12 @@ La release v1.0.1 del 2 dicembre corregge un problema nella visualizzazione dei 
 
 ## Compatibilità e sicurezza
 
-La demo è il titolo documentato dal progetto. La compatibilità con la versione completa, compresa quella su cartuccia, non è confermata. Non è stato dimostrato un bypass del firmware 23.5.0.
+**Firmware di riferimento: 23.0.1.** Una testimonianza pubblicata il 1° dicembre su Tekqart riferisce un avvio riuscito di kaiHEN su una Switch 2 giapponese con questo firmware. Il README del progetto non specifica una matrice completa di compatibilità.
+
+- **23.0.1:** funzionamento riportato dalla testimonianza citata.
+- **Firmware precedenti:** compatibilità con questa catena non verificata.
+- **23.5.0:** nessun bypass FS confermato.
+
+Serve la demo di Hamidashi Creative con il launcher Artemis già predisposto nel salvataggio. La compatibilità con la versione completa, compresa quella su cartuccia, non è confermata.
 
 Il termine semi-untethered non significa jailbreak permanente: dopo uno spegnimento o riavvio è necessario riattivare l'ambiente. Il progetto rimane sperimentale e l'accesso a componenti di sistema può comportare perdita di dati o danni alla console. Consultate sempre i requisiti originali prima di valutare qualsiasi modifica.
