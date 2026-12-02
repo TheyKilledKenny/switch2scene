@@ -3,7 +3,7 @@ slug: "slay-the-spire-memkeeper"
 title: "Slay the Spire 2 diventa più fluido e Memkeeper aiuta a capire i crash"
 description: "Il porting Godot/.NET riduce le pause e nasce un plugin diagnostico riutilizzabile dagli sviluppatori homebrew."
 date: "2026-12-01"
-category: homebrew
+category: porting
 featured: false
 projects: ["slay-the-spire-2", "memkeeper"]
 sources: ["https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2", "https://github.com/asuasu/kaihen-memkeeper", "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1"]

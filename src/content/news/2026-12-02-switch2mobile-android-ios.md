@@ -3,7 +3,7 @@ slug: "switch2mobile-android-ios"
 title: "Switch2Mobile: homebrew Switch su Android e iOS"
 description: "Prima anteprima APK per un progetto derivato da Eglantine, con emulazione e catalogo di homebrew."
 date: "2026-12-02"
-category: emulatori
+category: pc-accessori
 featured: false
 projects: ["switch2mobile"]
 sources: ["https://github.com/omarcosdecastro/Switch2Mobile","https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.1"]

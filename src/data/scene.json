@@ -19,7 +19,7 @@
     },
     {
       "name": "Backup NAND",
-      "state": "cheeky-nands può acquisire partizioni; un ripristino software completo dopo brick non è dimostrato."
+      "state": "cheeky-nands 0.2 permette anche l'esportazione dei file di PRODINFOF mediante filesystem montato. Non equivale a un dump raw della partizione; un ripristino software completo dopo brick non è dimostrato."
     }
   ],
   "sources": [
@@ -31,6 +31,7 @@
     "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3",
     "https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1",
     "https://github.com/alula/switch-artemis-launcher",
-    "https://www.tekqart.com/thread-493076-1-1.html"
+    "https://www.tekqart.com/thread-493076-1-1.html",
+    "https://github.com/s8n/cheeky-nands/releases/tag/v0.2"
   ]
 }

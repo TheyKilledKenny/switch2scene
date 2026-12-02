@@ -38,7 +38,7 @@
     "status": "Sperimentale",
     "description": "Frontend grafico per homebrew e giochi propri, con modalità NUP e LayeredFS e salvataggi su microSD.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile.",
-    "details": "UI GPU, stili, cartelle, NUP LZ4B, mod multiple e salvataggi per account direttamente sulla microSD nei titoli compatibili a 64 bit, inclusi quelli nativi Switch 2. Ripristino del titolo ospitante con controlli aggiuntivi.",
+    "details": "UI GPU, stili, cartelle, NUP LZ4B, mod multiple e salvataggi per account direttamente sulla microSD nei titoli compatibili a 64 bit, inclusi quelli nativi Switch 2. Ripristino del titolo ospitante con controlli aggiuntivi. Il repository nx2-flow-styles permette alla community di condividere stili, consultabili tramite l'app companion su PC.",
     "limits": "Sperimentale. Salvataggi su SD legati al modulo service stand-in; non disponibili per giochi a 32 bit. Se disattivati, torna lo scambio dei salvataggi del donor. Non tutti i tipi di salvataggio sono separati; mantenere backup indipendenti.",
     "repository": "https://github.com/Olmectron/nx2-flow",
     "releases": "https://github.com/Olmectron/nx2-flow/releases",
@@ -339,13 +339,17 @@
   {
     "slug": "exlaunch-ounce",
     "version": "",
-    "checkedAt": "2026-12-01",
+    "checkedAt": "2026-12-02",
     "status": "Sorgenti / WIP",
     "description": "Framework C/C++ per mod e hook del codice nei giochi Switch 2.",
     "requirements": "kaiHEN 20261201+ e toolchain Switch 2.",
-    "details": "Adattamento di exlaunch a LayeredFS e alle API di patch di kaiHEN.",
+    "details": "Adattamento di exlaunch a LayeredFS e alle API di patch di kaiHEN. L'autore documenta test di modifica del codice e hooking, con avvio di un gioco Switch 2 fino alla schermata del titolo; non è una verifica indipendente.",
     "limits": "Progetto per sviluppatori; nessuna release taggata verificata. Non è un cheat manager pronto all’uso.",
     "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Documentati test di hooking e patch del codice, con avvio fino alla schermata del titolo."
+      },
       {
         "date": "2026-12-01",
         "text": "Repository pubblico creato; supporto ai moduli di codice su Switch 2."
@@ -431,7 +435,7 @@
       }
     ],
     "name": "Slay the Spire 2 – porting",
-    "category": "emulatori",
+    "category": "porting",
     "author": "asuasu",
     "repository": "https://github.com/asuasu/ounce-the-spire-2",
     "releases": "https://github.com/asuasu/ounce-the-spire-2/releases"
@@ -498,7 +502,7 @@
       }
     ],
     "name": "Switch2 Pro Steam",
-    "category": "homebrew",
+    "category": "pc-accessori",
     "author": "fank84518",
     "repository": "https://github.com/fank84518/switch2-pro-steam",
     "releases": "https://github.com/fank84518/switch2-pro-steam/releases"
@@ -632,7 +636,7 @@
   {
     "slug": "rpynx2",
     "name": "rpynx2",
-    "category": "emulatori",
+    "category": "homebrew",
     "author": "bloodrelatedgirlfriend",
     "version": "",
     "checkedAt": "2026-12-02",
@@ -737,7 +741,7 @@
   {
     "slug": "switch2mobile",
     "name": "Switch2Mobile",
-    "category": "emulatori",
+    "category": "pc-accessori",
     "author": "omarcosdecastro",
     "version": "0.1.0-preview.1",
     "checkedAt": "2026-12-02",
@@ -861,6 +865,94 @@
       {
         "date": "2026-11-30",
         "text": "Fork di emiyl; nessuna nuova funzionalità specifica accertata."
+      }
+    ]
+  },
+  {
+    "slug": "sonic-riders-rebuilt",
+    "name": "Sonic Riders Rebuilt",
+    "category": "porting",
+    "author": "teclilla18",
+    "version": "0.12.0",
+    "checkedAt": "2026-12-02",
+    "status": "Switch 2: alpha sperimentale",
+    "description": "Ricompilazione nativa di Sonic Riders per GameCube, con multiplayer multipiattaforma.",
+    "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
+    "details": "Release con pacchetto di setup Switch 2; corse online fino a quattro partecipanti, cross-play con PC, Switch, Android e Linux/Steam Deck; lobby e chat migliorate.",
+    "limits": "Non è emulazione GameCube. Il pacchetto non contiene i dati originali del gioco. Online Switch 2 ancora sperimentale; i test a quattro dispositivi citati si riferiscono anche a una build precedente.",
+    "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.12.0: gestione delle lobby, chat e ritorno in gruppo tra gare; pacchetto Switch 2 dedicato."
+      }
+    ]
+  },
+  {
+    "slug": "cheeky-nands",
+    "name": "cheeky-nands",
+    "category": "homebrew",
+    "author": "s8n",
+    "version": "0.2",
+    "checkedAt": "2026-12-02",
+    "status": "Sperimentale",
+    "description": "Utility homebrew per leggere partizioni della memoria interna e salvare copie su SD o PC.",
+    "requirements": "Switch 2 con kaiHEN compatibile; spazio sufficiente e alimentazione stabile.",
+    "details": "La 0.2 aggiunge l'esportazione dei file di PRODINFOF attraverso il filesystem montato, con verifiche di integrità SHA-256 e gestione delle copie incomplete.",
+    "limits": "Non è un dump raw di PRODINFOF né una soluzione di ripristino da brick verificata. I dati possono includere informazioni e certificati unici della console: custodire privatamente, non condividere. Non tutte le partizioni sono accessibili.",
+    "repository": "https://github.com/s8n/cheeky-nands",
+    "releases": "https://github.com/s8n/cheeky-nands/releases",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.2: NRO pubblico con supporto all'esportazione dei file PRODINFOF."
+      },
+      {
+        "date": "2026-11-24",
+        "text": "0.1: prima release con dump di partizioni su SD o rete."
+      }
+    ]
+  },
+  {
+    "slug": "switch2probridge",
+    "name": "Switch2ProBridge",
+    "category": "pc-accessori",
+    "author": "FirstRunY",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-02",
+    "status": "Release pubblica",
+    "description": "Bridge Windows per utilizzare il Pro Controller di Switch 2 come controller XInput via USB o Bluetooth LE.",
+    "requirements": "Windows x64, controller Pro Switch 2, Bluetooth LE o cavo dati USB; driver ViGEmBus incluso.",
+    "details": "Presenta ai giochi un controller virtuale Xbox 360. Pacchetti inglese e cinese, driver ViGEmBus 1.22.0 firmato e runtime inclusi, checksum pubblicati.",
+    "limits": "Non richiede jailbreak, non modifica la console. L'emulazione XInput non implica supporto a tutte le funzioni proprietarie del controller; possibile doppia rilevazione USB con Steam. Compatibilità e latenza non validate indipendentemente.",
+    "repository": "https://github.com/FirstRunY/Switch2ProBridge",
+    "releases": "https://github.com/FirstRunY/Switch2ProBridge/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.2.0: distribuzione Windows x64 nelle edizioni inglese e cinese con driver e runtime."
+      }
+    ]
+  },
+  {
+    "slug": "nx2-flow-styles",
+    "name": "nx2-flow styles",
+    "category": "loaders",
+    "author": "Olmectron e community",
+    "version": "",
+    "checkedAt": "2026-12-02",
+    "status": "Repository di contenuti",
+    "description": "Catalogo di stili grafici condivisi per personalizzare il menu nx2-flow.",
+    "requirements": "nx2-flow compatibile e applicazione companion su PC.",
+    "details": "Il companion mostra gli stili condivisi con anteprime e li trasferisce alla microSD; la console non necessita di connessione. Gli stili possono includere layout, immagini e suoni.",
+    "limits": "Non è un nuovo loader o una release NRO autonoma. Usare risorse di cui si possiedono i diritti e temi attendibili; i layout JavaScript sono codice.",
+    "repository": "https://github.com/Olmectron/nx2-flow-styles",
+    "releases": "https://github.com/Olmectron/nx2-flow-styles",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Catalogo community e modalità di condivisione documentati."
       }
     ]
   }

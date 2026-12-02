@@ -2,8 +2,9 @@
 import Base from '../layouts/Base.astro';
 import NewsCard from '../components/NewsCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import {news,projects,url,articleUrl,formatDate,categoryName,scene} from '../lib/site';
-const featured=news.find(a=>a.frontmatter.featured)??news[0];
+import {news,projects,url,articleUrl,formatDate,categoryName,scene,sceneNews,secondaryCategories,categories} from '../lib/site';
+const featured=sceneNews.find(a=>a.frontmatter.featured)??sceneNews[0];
+const secondary=categories.filter(c=>secondaryCategories.has(c.slug)).map(c=>({...c,articles:news.filter(a=>a.frontmatter.category===c.slug)}));
 ---
 <Base>
   <section class="intro"><span class="eyebrow"><span class="live-dot"></span> PORTALE INDIPENDENTE</span><p class="muted">Notizie, approfondimenti e progetti dalla scena Nintendo Switch 2.</p></section>
@@ -11,7 +12,8 @@ const featured=news.find(a=>a.frontmatter.featured)??news[0];
     <div class="hero-art"><img src={url('hero.svg')} alt="Illustrazione stilizzata di una console portatile, con luci rosse e blu" width="1200" height="630" /></div>
     <div class="hero-copy"><div class="eyebrow"><span class="tag">In primo piano</span><time datetime={featured.frontmatter.date}>{formatDate(featured.frontmatter.date)}</time></div><h1><a href={articleUrl(featured)}>{featured.frontmatter.title}</a></h1><p>{featured.frontmatter.description}</p><a class="primary" href={articleUrl(featured)}>Leggi l'approfondimento →</a></div>
   </section>}
-  <section class="quick-grid" aria-label="Esplora la scena"><a class="quick" href={url('stato')}><span class="quick-icon">◎</span><span><span class="eyebrow">JAILBREAK</span><strong>Stato della scena</strong><small>Firmware, exploit e compatibilità · {formatDate(scene.checkedAt)}</small></span><b>→</b></a><a class="quick" href={url('progetti')}><span class="quick-icon">▦</span><span><span class="eyebrow">DATABASE</span><strong>Catalogo homebrew</strong><small>{projects.length} progetti da scoprire, con funzionalità e download</small></span><b>→</b></a></section>
-  <section class="section"><div class="section-head"><h2>Ultime notizie</h2><a href={url('news')}>Tutte le notizie →</a></div><div class="cards">{news.slice(0,6).map(article=><NewsCard article={article}/>)}</div></section>
-  <section class="section"><div class="section-head"><h2>Progetti da seguire</h2><a href={url('progetti')}>Vai al catalogo →</a></div><div class="cards">{projects.slice(0,6).map(project=><ProjectCard project={project}/>)}</div></section>
+  <section class="quick-grid" aria-label="Esplora la scena"><a class="quick" href={url('stato')}><span class="quick-icon">◎</span><span><span class="eyebrow">JAILBREAK</span><strong>Stato della scena</strong><small>Firmware, exploit e compatibilità · {formatDate(scene.checkedAt)}</small></span><b>→</b></a><a class="quick" href={url('progetti')}><span class="quick-icon">▦</span><span><span class="eyebrow">DATABASE</span><strong>Catalogo progetti</strong><small>{projects.length} progetti da scoprire, con funzionalità e download</small></span><b>→</b></a></section>
+  <section class="section"><div class="section-head"><h2>Ultime dalla scena</h2><a href={url('news')}>Tutte le notizie →</a></div><div class="cards">{sceneNews.slice(0,6).map(article=><NewsCard article={article}/>)}</div></section>
+  <section class="section"><div class="section-head"><h2>Progetti da seguire</h2><a href={url('progetti')}>Vai al catalogo →</a></div><div class="cards">{projects.filter(p=>!secondaryCategories.has(p.category)).slice(0,6).map(project=><ProjectCard project={project}/>)}</div></section>
+  {secondary.filter(c=>c.articles.length).map(c=><section class="section"><div class="section-head"><h2>{c.name}</h2><a href={url('categoria/'+c.slug)}>Tutte →</a></div><p class="muted">{c.description}</p><div class="cards">{c.articles.slice(0,3).map(article=><NewsCard article={article}/>)}</div></section>)}
 </Base>

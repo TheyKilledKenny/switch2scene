@@ -3,7 +3,7 @@ slug: "rpynx2-renpy-switch2"
 title: "rpynx2: le visual novel Ren’Py puntano a Nintendo Switch 2"
 description: "Un nuovo loader sperimentale mira a eseguire i giochi Ren’Py DRM-free con runtime nativo e controlli rimappabili."
 date: "2026-12-02"
-category: emulatori
+category: homebrew
 featured: false
 projects: ["rpynx2"]
 sources: ["https://github.com/bloodrelatedgirlfriend/rpynx2"]

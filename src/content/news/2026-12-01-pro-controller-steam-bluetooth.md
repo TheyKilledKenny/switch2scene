@@ -3,7 +3,7 @@ slug: "pro-controller-steam-bluetooth"
 title: "Switch 2 Pro Controller su Steam via Bluetooth: arriva un nuovo bridge Windows"
 description: "Un progetto indipendente rende disponibile a Steam il controller attraverso una periferica USB virtuale."
 date: "2026-12-01"
-category: homebrew
+category: pc-accessori
 featured: false
 projects: ["switch2-pro-steam"]
 sources: ["https://github.com/fank84518/switch2-pro-steam", "https://github.com/fank84518/switch2-pro-steam/releases/tag/v1.0.0"]
