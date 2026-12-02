@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-01",
+    "checkedAt": "2026-12-02",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -14,6 +14,10 @@
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
     "history": [
+      {
+        "date": "2026-12-02",
+        "text": "PR #47 aggiornata: correzioni proposte per apertura hbmenu da Switch 2 Edition, riuso di oggetti CodeFS e cattura della policy Switch 1; non ancora integrata nella release ufficiale."
+      },
       {
         "date": "2026-12-01",
         "text": "20261201/20261201.1: API plugin e memoria, LayeredFS esteso, hbmenu dai giochi Switch 1 e configurazione INI."
@@ -29,16 +33,20 @@
     "name": "nx2-flow",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.5.0",
-    "checkedAt": "2026-12-01",
+    "version": "0.6.4",
+    "checkedAt": "2026-12-02",
     "status": "Sperimentale",
-    "description": "Frontend per giochi e homebrew con loader NUP e modalità LayeredFS.",
-    "requirements": "kaiHEN compatibile; per l’avvio LayeredFS senza spostamento file serve il fork HEN esattamente abbinato alla base prevista.",
-    "details": "Interfaccia GPU, 24 stili, cartelle, homebrew, backup cartucce, NUP LZ4B, gestione mod multiple e compatibilità migliorata dei titoli ospitanti.",
-    "limits": "Test dichiarati su una console e pochi giochi; build fork ufficiale-base non testata su console. Salvataggi del donor a rischio. Compatibilità non universale.",
+    "description": "Frontend grafico per homebrew e giochi propri, con modalità NUP e LayeredFS e salvataggi su microSD.",
+    "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile.",
+    "details": "UI GPU, stili, cartelle, NUP LZ4B, mod multiple e salvataggi per account direttamente sulla microSD nei titoli compatibili a 64 bit, inclusi quelli nativi Switch 2. Ripristino del titolo ospitante con controlli aggiuntivi.",
+    "limits": "Sperimentale. Salvataggi su SD legati al modulo service stand-in; non disponibili per giochi a 32 bit. Se disattivati, torna lo scambio dei salvataggi del donor. Non tutti i tipi di salvataggio sono separati; mantenere backup indipendenti.",
     "repository": "https://github.com/Olmectron/nx2-flow",
     "releases": "https://github.com/Olmectron/nx2-flow/releases",
     "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.6.4: salvataggi su SD e service stand-in predefiniti anche per titoli nativi Switch 2 e Switch 2 Edition; correzioni dell'avvio e recupero dei titoli rimasti in posizione."
+      },
       {
         "date": "2026-12-01",
         "text": "0.5.0: compatibilità LayeredFS ampliata, NUP LZ4B e selezione multipla delle mod."
@@ -83,16 +91,20 @@
     "name": "KaiVesper",
     "category": "loaders",
     "author": "Sank-kab",
-    "version": "0.5.0-beta",
-    "checkedAt": "2026-12-01",
+    "version": "0.5.1-beta",
+    "checkedAt": "2026-12-02",
     "status": "Beta",
     "description": "Gestione di profili di gioco, mod e titoli ospitanti.",
     "requirements": "kaiHEN 20261201.1+ per nuove funzioni; alcune funzioni avanzate richiedono il fork preparato dal progetto.",
     "details": "Profili, mod IPS/IPS32, requisiti host, gestione configurazione kaiHEN, sostituzione RomFS integrale e ripristino dei salvataggi.",
-    "limits": "Supporto RomFS suddivisa FAT32 non testato su microSD fisica. Backup indipendenti dei salvataggi e verifica dei requisiti della specifica build.",
+    "limits": "Beta. Corretto un errore I/O durante il ripristino di salvataggi grandi e multifile; verificare i requisiti della build e conservare backup indipendenti. Alcune funzioni avanzate richiedono un fork kaiHEN.",
     "repository": "https://github.com/Sank-kab/KaiVesper",
     "releases": "https://github.com/Sank-kab/KaiVesper/releases",
     "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.5.1 beta: correzione del journal dei salvataggi grandi e del ritorno a Stock con Auto Save-Swap disattivato."
+      },
       {
         "date": "2026-12-01",
         "text": "0.5.0 beta: configurazione kaiHEN integrata, romfs.replace e interfaccia ripristino salvataggi."
@@ -158,16 +170,20 @@
     "name": "nx2-layered",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.2.0",
-    "checkedAt": "2026-12-01",
+    "version": "0.3.3",
+    "checkedAt": "2026-12-02",
     "status": "Sperimentale",
-    "description": "Avvio dei propri giochi tramite LayeredFS senza relinking del codice.",
-    "requirements": "kaiHEN 20261201 o successivo; per le nuove funzioni senza spostamento file, fork HEN previsto e microSD exFAT.",
-    "details": "Gestione mod, ripristino prudente, memoria e architettura del gioco adattate, servizi sostitutivi parziali e lettura dei file nella posizione originale.",
-    "limits": "Compatibilità limitata; fork HEN non ufficiali, test dichiarati su una console. Salvataggi del donor a rischio. Dimensione dei salvataggi e DLC dipendono ancora dall’ospitante.",
+    "description": "Avvio dei propri giochi tramite LayeredFS, con risorse e salvataggi per account sulla microSD.",
+    "requirements": "kaiHEN 20261201 o successivo, build HEN modificata compatibile per le funzioni avanzate, microSD exFAT e donor compatibile.",
+    "details": "Mod selezionabili, risorse lette dalla loro posizione, salvataggi per account separati su SD nei titoli compatibili a 64 bit, inclusi giochi nativi Switch 2.",
+    "limits": "Il modulo è sperimentale; non funziona con giochi a 32 bit. Salvataggi di dispositivo, cache e dati scaricati restano del donor. La microSD non offre il journaling dei salvataggi di sistema; conservare copie di sicurezza.",
     "repository": "https://github.com/Olmectron/nx2-layered",
     "releases": "https://github.com/Olmectron/nx2-layered/releases",
     "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.3.3: salvataggi su SD attivi di default anche per Switch 2; 0.3.2 corregge il modulo che impediva l'avvio di alcuni titoli nativi."
+      },
       {
         "date": "2026-12-01",
         "text": "0.2.0: compatibilità dei donor migliorata e nuova gestione dei file; 0.1.5: mod manager e ripristino più prudente."
@@ -364,14 +380,18 @@
   },
   {
     "slug": "sw2ps2",
-    "version": "1.7.0-experimental.4",
-    "checkedAt": "2026-12-01",
-    "status": "Sperimentale",
+    "version": "1.7.0",
+    "checkedAt": "2026-12-02",
+    "status": "Release pubblica",
     "description": "Frontend per emulazione PlayStation 2 basato su OunceSX2.",
     "requirements": "kaiHEN compatibile e copie personali di giochi e BIOS.",
-    "details": "Gestione grafica memory card e save state, ISO suddivise FAT32/OPL, ottimizzazioni VU0 e memoria, shader CRT.",
-    "limits": "Test limitati; immagini suddivise e shader CRT 2×/4× ancora da verificare su hardware reale. I risultati FPS non valgono per tutti i giochi.",
+    "details": "Emulazione PS2, memory card in RAM durante il gioco con scrittura dei salvataggi, gestione memory card e save state, ISO suddivise FAT32, risoluzione 3×, SMAA, modalità HD, progressive scan e aggiornamenti dall'app.",
+    "limits": "Compatibilità e prestazioni dipendono dal gioco. Fast VU0 può richiedere Accurate per alcuni titoli; non sono garantiti 60 FPS o risoluzioni elevate in tutti i giochi.",
     "history": [
+      {
+        "date": "2026-12-02",
+        "text": "1.7.0: release stabile con modalità HD, SMAA, risoluzione 3×, aggiornamento dall'app e funzionalità delle build sperimentali."
+      },
       {
         "date": "2026-12-01",
         "text": "Experimental 4: Tekken Tag Tournament a 60 FPS a 1× nei test dell’autore."
@@ -524,5 +544,110 @@
     "author": "XITRIX",
     "repository": "https://github.com/XITRIX/ReManga-NXKit",
     "releases": "https://github.com/XITRIX/ReManga-NXKit"
+  },
+  {
+    "slug": "ounce-mtp",
+    "name": "ounce-mtp",
+    "category": "homebrew",
+    "author": "asuasu",
+    "version": "0.0.1",
+    "checkedAt": "2026-12-02",
+    "status": "Prima release",
+    "description": "Server MTP USB per accedere ai file della microSD da computer.",
+    "requirements": "Switch 2 con kaiHEN, cavo dati USB; exFAT per file di almeno 4 GiB.",
+    "details": "Trasferimento, lettura parziale, gestione file e cartelle. L'autore misura con macOS/libmtp 105–116 MiB/s in download e 100–103 MiB/s in upload su USB 3; la cartella Nintendo è protetta.",
+    "limits": "Windows e Linux non ancora provati dall'autore; nomi non ASCII rifiutati, un trasferimento per volta, prestazioni dipendenti da scheda e client.",
+    "repository": "https://github.com/asuasu/ounce-mtp",
+    "releases": "https://github.com/asuasu/ounce-mtp/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Prima release NRO; trasferimenti superiori a 4 GiB testati con confronto dei file."
+      }
+    ]
+  },
+  {
+    "slug": "exfatte2",
+    "name": "exFATTE2",
+    "category": "homebrew",
+    "author": "Th3D0cto2",
+    "version": "0.3.0",
+    "checkedAt": "2026-12-02",
+    "status": "Sperimentale",
+    "description": "Utility Windows per predisporre l'installazione offline del driver exFAT su Switch 2 23.0.1 già dotata di kaiHEN.",
+    "requirements": "Windows con WebView2, microSD, scheda ESP32-S3 o Pico 2 W compatibile; materiali richiesti dalla documentazione originale ottenuti legalmente.",
+    "details": "Riunisce in un'interfaccia le operazioni locali del processo di installazione, senza richiedere una Switch 1 secondo l'autore.",
+    "limits": "Interviene su componenti di sistema. Non è un exploit nuovo, né un aggiornamento universale; nessuna verifica indipendente della sicurezza o della riuscita. Non condividere chiavi o firmware.",
+    "repository": "https://github.com/Th3D0cto2/exFATTE2",
+    "releases": "https://github.com/Th3D0cto2/exFATTE2/releases",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Prima release pubblica v0.3.0 per firmware 23.0.1."
+      }
+    ]
+  },
+  {
+    "slug": "ubuntu-ounce",
+    "name": "Ubuntu-Ounce",
+    "category": "homebrew",
+    "author": "Simonko-912",
+    "version": "0.1.0",
+    "checkedAt": "2026-12-02",
+    "status": "Sperimentale",
+    "description": "Ambiente userspace Ubuntu ARM64 all'interno di Horizon OS, senza avviare un kernel Linux.",
+    "requirements": "Switch 2 con kaiHEN e componenti compatibili; build e immagine rootfs del progetto.",
+    "details": "Prima release con loader NRO, probe e rootfs Ubuntu 26.04 LTS. L'autore dichiara shell, coreutils e apt nel pacchetto.",
+    "limits": "Il README indica test del loader su PC e build console compilate, non una conferma di funzionamento su Switch 2. Documentazione in parte ereditata dall'ambiente Arch; niente desktop o compatibilità generale garantiti.",
+    "repository": "https://github.com/Simonko-912/Ubuntu-Ounce",
+    "releases": "https://github.com/Simonko-912/Ubuntu-Ounce/releases",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "Release 0.1.0 con NRO, probe e immagine rootfs Ubuntu."
+      }
+    ]
+  },
+  {
+    "slug": "firefox-ounce",
+    "name": "Firefox-Ounce",
+    "category": "homebrew",
+    "author": "shodowlo",
+    "version": "",
+    "checkedAt": "2026-12-02",
+    "status": "Sorgenti / WIP",
+    "description": "Progetto sperimentale per portare Firefox su Switch 2 come homebrew tramite un ambiente Linux in Horizon OS.",
+    "requirements": "Ambiente di sviluppo; requisiti per una distribuzione utilizzabile non documentati.",
+    "details": "Il repository descrive l'obiettivo di eseguire Firefox come homebrew.",
+    "limits": "Nessuna release taggata o prova hardware verificata; non presentato come browser pronto da installare.",
+    "repository": "https://github.com/shodowlo/firefox-ounce",
+    "releases": "https://github.com/shodowlo/firefox-ounce",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "Commit dedicato a Firefox per Switch 2; progetto ancora senza release."
+      }
+    ]
+  },
+  {
+    "slug": "rpynx2",
+    "name": "rpynx2",
+    "category": "emulatori",
+    "author": "bloodrelatedgirlfriend",
+    "version": "",
+    "checkedAt": "2026-12-02",
+    "status": "Sorgenti / WIP",
+    "description": "Loader nativo sperimentale per visual novel e giochi DRM-free Ren’Py su Switch 2.",
+    "requirements": "Switch 2 con kaiHEN, runtime Ren’Py compatibile e giochi legalmente ottenuti.",
+    "details": "Ren’Py 8.5.3, libreria con copertine, controlli rimappabili, audio e salvataggi; l'autore dichiara prove hardware, anche in dock e dopo sospensione.",
+    "limits": "Non risultano release taggate disponibili alla verifica, nonostante i link al download nel README; compatibilità non universale, mouse Joy-Con non ancora supportato.",
+    "repository": "https://github.com/bloodrelatedgirlfriend/rpynx2",
+    "releases": "https://github.com/bloodrelatedgirlfriend/rpynx2",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Repository pubblico con documentazione del loader e test hardware dichiarati dall'autore."
+      }
+    ]
   }
 ]

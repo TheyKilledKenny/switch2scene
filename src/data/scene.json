@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "items": [
     {
       "name": "Ambiente homebrew",
@@ -15,7 +15,7 @@
     },
     {
       "name": "Modding e loader",
-      "state": "LayeredFS supporta mod avanzate e nuove modalità di avvio dei propri giochi. Le build modificate dei loader hanno requisiti specifici; compatibilità e gestione salvataggi restano sperimentali."
+      "state": "LayeredFS supporta mod avanzate. nx2-flow 0.6.4 e nx2-layered 0.3.3 consentono salvataggi per account sulla microSD nei titoli compatibili a 64 bit. Requisiti delle build HEN, limiti e rischi dei salvataggi restano importanti."
     },
     {
       "name": "Backup NAND",
@@ -26,6 +26,8 @@
     "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1",
     "https://github.com/ouncebrew/kaihen/releases/tag/20261201",
     "https://github.com/Olmectron/nx2-layered/releases/tag/v0.2.0",
-    "https://github.com/s8n/cheeky-nands"
+    "https://github.com/s8n/cheeky-nands",
+    "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4",
+    "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3"
   ]
 }
