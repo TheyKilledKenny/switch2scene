@@ -1562,5 +1562,131 @@
         "text": "0.1.4: Client di streaming per CivHomebrew."
       }
     ]
+  },
+  {
+    "slug": "civhomebrew",
+    "name": "CivHomebrew",
+    "author": "XITRIX",
+    "category": "homebrew",
+    "version": "v1.3.8",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Launcher di applicazioni civapp per CivSwitch.",
+    "requirements": "CivSwitch funzionante; Civilization VII Switch 1 su cartuccia 1.0.0. Firmware esatto non verificato per questa release.",
+    "details": "Renderer nativo condiviso, installazione e aggiornamento dei pacchetti civapp.",
+    "limits": "Non esegue NRO; compatibilità dipendente dall'entrypoint.",
+    "repository": "https://github.com/xitrix/civhomebrew",
+    "releases": "https://github.com/xitrix/civhomebrew/releases/tag/v1.3.8",
+    "history": [
+      {
+        "date": "2026-11-16",
+        "text": "v1.3.8: Launcher di applicazioni civapp per CivSwitch."
+      }
+    ]
+  },
+  {
+    "slug": "kaidrop",
+    "name": "KaiDrop",
+    "author": "mizuiroame",
+    "category": "pc-accessori",
+    "version": "v1.4.1",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Client FTP per trasferire file tra PC e console.",
+    "requirements": "Server FTP sulla console; binario Windows, sorgenti macOS/Linux.",
+    "details": "Conversione nomi non ASCII, playlist e ripresa trasferimenti dichiarata.",
+    "limits": "Verificare integrità dei file trasferiti.",
+    "repository": "https://github.com/mizuiroame/kaidrop",
+    "releases": "https://github.com/mizuiroame/kaidrop/releases/tag/v1.4.1",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "text": "v1.4.1: Client FTP per trasferire file tra PC e console."
+      }
+    ]
+  },
+  {
+    "slug": "switch2now",
+    "name": "Switch2NOW",
+    "author": "davidkalil10",
+    "category": "homebrew",
+    "version": "v1.3.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Client non ufficiale GeForce NOW per Switch 2.",
+    "requirements": "Ambiente homebrew compatibile, rete e account valido.",
+    "details": "Decodifica H.264 hardware con fallback software.",
+    "limits": "Compatibilità e prestazioni non verificate indipendentemente.",
+    "repository": "https://github.com/davidkalil10/switch2now",
+    "releases": "https://github.com/davidkalil10/switch2now/releases/tag/v1.3.0",
+    "history": [
+      {
+        "date": "2026-11-17",
+        "text": "v1.3.0: Client non ufficiale GeForce NOW per Switch 2."
+      }
+    ]
+  },
+  {
+    "slug": "kaihen-installer",
+    "name": "kaiHEN Installer",
+    "author": "yyoossk",
+    "category": "pc-accessori",
+    "version": "20261203-0811",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Strumento esterno per installare kaiHEN.",
+    "requirements": "Windows o Android; firmware 23.0.1 e kaiHEN 20261201.1 indicati.",
+    "details": "Distribuzione con build stock kaiHEN.",
+    "limits": "Avvio Android non verificato; rischio brick. Non dimostra compatibilità con altri firmware.",
+    "repository": "https://github.com/yyoossk/kaihen-installer",
+    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261203-0811",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "20261203-0811: Strumento esterno per installare kaiHEN."
+      }
+    ]
+  },
+  {
+    "slug": "sw2store",
+    "name": "SW2 Store",
+    "author": "TheeTeempire",
+    "category": "homebrew",
+    "version": "v2.6",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Store homebrew in formato NRO.",
+    "requirements": "Ambiente homebrew compatibile e connessione Internet.",
+    "details": "Cataloghi suggeriti, sincronizzazione oraria e verifica SHA-256.",
+    "limits": "Nessun test indipendente verificato; controllare la provenienza dei pacchetti.",
+    "repository": "https://github.com/theeteempire/sw2store",
+    "releases": "https://github.com/theeteempire/sw2store/releases/tag/v2.6",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "v2.6: Store homebrew in formato NRO."
+      }
+    ]
+  },
+  {
+    "slug": "oot-sw2se",
+    "name": "OOT SW2SE",
+    "author": "Traiver",
+    "category": "pc-accessori",
+    "version": "v1.1.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Editor di salvataggi per PC e browser.",
+    "requirements": "Linux, macOS o Windows; copia del salvataggio.",
+    "details": "Checklist e gestione copie dei salvataggi.",
+    "limits": "Conservare sempre un backup originale.",
+    "repository": "https://github.com/traiver/oot-sw2se",
+    "releases": "https://github.com/traiver/oot-sw2se/releases/tag/v1.1.0",
+    "history": [
+      {
+        "date": "2026-11-28",
+        "text": "v1.1.0: Editor di salvataggi per PC e browser."
+      }
+    ]
   }
 ]
