@@ -16,3 +16,5 @@ N Launcher 0.0.30 integra il backend 0.6.4 di nx2-flow, con aggiornamento del mo
 ## Sviluppi non ancora integrati
 
 Le PR #81 e #96 di nx2-flow propongono rispettivamente backup datati dei salvataggi e validazioni delle strutture NUP. La PR #37 di nx2-relink propone una gestione alternativa delle allocazioni. Sono contributi in sviluppo, non garanzie di disponibilità nelle release. Conservate backup indipendenti.
+
+**Aggiornamento del 4 dicembre:** la successiva prerelease 0.7.0 introduce la lettura da USB e PC con un fork kaiHEN aggiornato. Il limite USB descritto sopra riguarda la 0.6.6. Fonte: [release 0.7.0](https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.0).
