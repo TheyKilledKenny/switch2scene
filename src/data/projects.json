@@ -529,24 +529,28 @@
   },
   {
     "slug": "iz2s",
-    "version": "0.4.0",
-    "checkedAt": "2026-12-01",
+    "version": "0.5.0",
+    "checkedAt": "2026-12-04",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con launcher e pannello di gestione PC.",
-    "requirements": "Percorso Civ VII/IZ2S compatibile.",
-    "details": "LayeredFS basato su kaiHEN 20261128.1, app library, FTP, PC Link; include BreRun 0.8.15.",
+    "requirements": "Percorso Civ VII/IZ2S compatibile. Firmware di riferimento 23.0.1; combinazione DualBoot verificata dall'autore con kaiHEN 20261201.1, protocollo 14.",
+    "details": "LayeredFS, app library, FTP, PC Link; include BreRun 0.9.0. Modalità IZ2S, kaiHEN o DualBoot; titoli Switch 1 e Switch 2 compatibili sulla Switch 2, avvio e rendering ottimizzati.",
     "limits": "Il runtime integrato ha proprie versioni: non confondere con gli aggiornamenti autonomi di BreRun e kaiHEN.",
     "history": [
       {
         "date": "2026-11-30",
         "text": "0.4.0: LayeredFS integrato e BreRun 0.8.15 incluso."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "0.5.0: DualBoot con kaiHEN, avvio tramite titoli Switch 1 compatibili e BreRun 0.9.0."
       }
     ],
     "name": "IZ2S Platform",
     "category": "homebrew",
     "author": "byizmysh",
     "repository": "https://github.com/byizmysh/IZ2S-Platform",
-    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases"
+    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0"
   },
   {
     "slug": "remanga-nxkit",
