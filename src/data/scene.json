@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-04",
   "items": [
     {
       "name": "Ambiente homebrew",
-      "state": "kaiHEN 20261201.1 offre LayeredFS, librerie dinamiche e API per plugin. Hamidashi Creative Demo è un ulteriore percorso semi-untethered, con avvio riuscito riportato su firmware 23.0.1; non è un CFW permanente."
+      "state": "kaiHEN 20261201.1 rimane il riferimento ufficiale documentato; il fork sysprog di Ben216k estende LayeredFS ai programmi di sistema in modo sperimentale. Nessuna conferma di nuovo exploit kernel o CFW permanente."
     },
     {
       "name": "Firmware",
@@ -32,6 +32,8 @@
     "https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1",
     "https://github.com/alula/switch-artemis-launcher",
     "https://www.tekqart.com/thread-493076-1-1.html",
-    "https://github.com/s8n/cheeky-nands/releases/tag/v0.2"
+    "https://github.com/s8n/cheeky-nands/releases/tag/v0.2",
+    "https://github.com/Ben216k/kaihen/releases/tag/20261201.1.sysprog",
+    "https://github.com/shodowlo/firefox-ounce/releases/tag/v0.1.0"
   ]
 }

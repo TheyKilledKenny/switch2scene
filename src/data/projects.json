@@ -33,15 +33,15 @@
     "name": "nx2-flow",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.6.4",
-    "checkedAt": "2026-12-02",
-    "status": "Sperimentale",
-    "description": "Frontend grafico per homebrew e giochi propri, con modalità NUP e LayeredFS e salvataggi su microSD.",
+    "version": "0.6.6",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Prerelease con memoria GPU configurabile e strumenti per file suddivisi.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile.",
-    "details": "UI GPU, stili, cartelle, NUP LZ4B, mod multiple e salvataggi per account direttamente sulla microSD nei titoli compatibili a 64 bit, inclusi quelli nativi Switch 2. Ripristino del titolo ospitante con controlli aggiuntivi. Il repository nx2-flow-styles permette alla community di condividere stili, consultabili tramite l'app companion su PC.",
-    "limits": "Sperimentale. Salvataggi su SD legati al modulo service stand-in; non disponibili per giochi a 32 bit. Se disattivati, torna lo scambio dei salvataggi del donor. Non tutti i tipi di salvataggio sono separati; mantenere backup indipendenti.",
+    "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura.",
+    "limits": "Test FAT32 reale non confermato; USB non permette ancora di avviare giochi. HEN modificato e rischi per i dati.",
     "repository": "https://github.com/Olmectron/nx2-flow",
-    "releases": "https://github.com/Olmectron/nx2-flow/releases",
+    "releases": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.6",
     "history": [
       {
         "date": "2026-12-02",
@@ -62,6 +62,10 @@
       {
         "date": "2026-11-27",
         "text": "Integrazione di venti PR dedicate al runtime e alla compatibilità."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "0.6.6: Prerelease con memoria GPU configurabile e strumenti per file suddivisi."
       }
     ]
   },
@@ -199,15 +203,15 @@
     "name": "N Launcher",
     "category": "loaders",
     "author": "davidkalil10",
-    "version": "0.0.28",
-    "checkedAt": "2026-12-01",
-    "status": "Sperimentale",
-    "description": "Launcher per dump NUP e giochi Switch 1 compatibili via LayeredFS.",
+    "version": "0.0.30",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Backend nx2-flow 0.6.4 e gestione salvataggi SD.",
     "requirements": "kaiHEN compatibile; LayeredFS 20261128.1+ per la modalità Switch 1.",
-    "details": "Libreria, lingua indipendente dal sistema nei giochi Switch 2 NUP, memoria libera dinamica, profili e ripristino dei salvataggi più prudente.",
-    "limits": "Lingua vincolata alle risorse del gioco; test limitati. Backup indipendenti prima di usare LayeredFS.",
+    "details": "Aggiorna standin per contenuto, opzioni per gioco e recupero file orfani.",
+    "limits": "Restano vincoli LayeredFS e rischi salvataggi.",
     "repository": "https://github.com/davidkalil10/n-launcher",
-    "releases": "https://github.com/davidkalil10/n-launcher/releases",
+    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30",
     "history": [
       {
         "date": "2026-12-01",
@@ -216,6 +220,10 @@
       {
         "date": "2026-11-29",
         "text": "Supporto sperimentale a NSP/XCI/NSZ e gestione degli aggiornamenti."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "0.0.30: Backend nx2-flow 0.6.4 e gestione salvataggi SD."
       }
     ]
   },
@@ -224,15 +232,15 @@
     "name": "NX2 BreRun",
     "category": "loaders",
     "author": "byizmysh",
-    "version": "0.8.18",
-    "checkedAt": "2026-12-01",
-    "status": "Sperimentale",
-    "description": "Launcher per i propri dump utilizzabile con IZ2S e kaiHEN.",
+    "version": "0.9.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Salvataggi account su microSD per giochi compatibili LayeredFS.",
     "requirements": "kaiHEN 20261128.1+ oppure IZ2S 0.4.0+ per LayeredFS Switch 1.",
-    "details": "NUP, Switch 1 compatibili a 64 bit, recupero donor con controllo dei conflitti, progressi ed esportazione dei log.",
-    "limits": "Compatibilità dipendente da titolo e configurazione; conservare backup indipendenti e completare recupero prima di aggiornare.",
+    "details": "Profili e slot separati, backup prima dell'avvio, confronto dei salvataggi del donor al ritorno.",
+    "limits": "Modulo SD diretto e loader sperimentale solo a 64 bit; device saves/cache possono raggiungere donor. Richiede kaiHEN 20261201.1 o IZ2S 0.5 dichiarato.",
     "repository": "https://github.com/byizmysh/nx2-brerun",
-    "releases": "https://github.com/byizmysh/nx2-brerun/releases",
+    "releases": "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0",
     "history": [
       {
         "date": "2026-12-01",
@@ -241,6 +249,10 @@
       {
         "date": "2026-11-30",
         "text": "Supporto LayeredFS Switch 1, import di archivi e aggiornamenti."
+      },
+      {
+        "date": "2026-12-02",
+        "text": "0.9.0: Salvataggi account su microSD per giochi compatibili LayeredFS."
       }
     ]
   },
@@ -291,15 +303,15 @@
     "name": "Hozon",
     "category": "homebrew",
     "author": "theOcarinaGuy",
-    "version": "0.2.3",
-    "checkedAt": "2026-12-01",
-    "status": "Sperimentale",
-    "description": "Sincronizzazione bidirezionale dei salvataggi e server FTP integrato.",
+    "version": "0.2.4",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Sincronizzazione salvataggi e server FTP con correzioni dei percorsi.",
     "requirements": "Switch 2 con kaiHEN e computer sulla stessa rete.",
-    "details": "Risoluzione dei conflitti, supporto RetroArch, FTP per trasferimento e gestione dei file microSD.",
-    "limits": "Possibili perdite di salvataggi. FTP non cifrato: utilizzare reti fidate; mantenere backup indipendenti.",
+    "details": "Correzioni CWD/CDUP/LIST e opzioni LIST/NLST, motore sync invariato.",
+    "limits": "Conservare backup indipendenti; test autore, non indipendenti.",
     "repository": "https://github.com/theOcarinaGuy/hozon-switch2",
-    "releases": "https://github.com/theOcarinaGuy/hozon-switch2/releases",
+    "releases": "https://github.com/theOcarinaGuy/hozon-switch2/releases/tag/v0.2.4",
     "history": [
       {
         "date": "2026-11-30",
@@ -308,6 +320,10 @@
       {
         "date": "2026-11-29",
         "text": "Interfaccia grafica e stato della sincronizzazione per titolo."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "0.2.4: Sincronizzazione salvataggi e server FTP con correzioni dei percorsi."
       }
     ]
   },
@@ -384,13 +400,13 @@
   },
   {
     "slug": "sw2ps2",
-    "version": "1.7.0",
-    "checkedAt": "2026-12-02",
-    "status": "Release pubblica",
-    "description": "Frontend per emulazione PlayStation 2 basato su OunceSX2.",
+    "version": "1.8.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Emulatore PS2 con filtro Sharp 2D, supersampling e renderer Vulkan.",
     "requirements": "kaiHEN compatibile e copie personali di giochi e BIOS.",
-    "details": "Emulazione PS2, memory card in RAM durante il gioco con scrittura dei salvataggi, gestione memory card e save state, ISO suddivise FAT32, risoluzione 3×, SMAA, modalità HD, progressive scan e aggiornamenti dall'app.",
-    "limits": "Compatibilità e prestazioni dipendono dal gioco. Fast VU0 può richiedere Accurate per alcuni titoli; non sono garantiti 60 FPS o risoluzioni elevate in tutti i giochi.",
+    "details": "Filtro 2D opzionale per HUD/testo, supersampling 3x/4x, quick resume e autoload, gestione save state; rimossi renderer OpenGL e software.",
+    "limits": "Compatibilità e prestazioni dipendono dal gioco; backup dei salvataggi prima di cancellazioni.",
     "history": [
       {
         "date": "2026-12-02",
@@ -407,13 +423,17 @@
       {
         "date": "2026-11-30",
         "text": "Experimental 1: gestione memory card, BIOS e anteprime save state."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "1.8.0: Emulatore PS2 con filtro Sharp 2D, supersampling e renderer Vulkan."
       }
     ],
     "name": "SW2PS2",
     "category": "emulatori",
     "author": "Rodpad",
     "repository": "https://github.com/Rodpad/SW2PS2",
-    "releases": "https://github.com/Rodpad/SW2PS2/releases"
+    "releases": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.0"
   },
   {
     "slug": "slay-the-spire-2",
@@ -555,7 +575,7 @@
     "category": "homebrew",
     "author": "asuasu",
     "version": "0.0.1",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-04",
     "status": "Prima release",
     "description": "Server MTP USB per accedere ai file della microSD da computer.",
     "requirements": "Switch 2 con kaiHEN, cavo dati USB; exFAT per file di almeno 4 GiB.",
@@ -567,6 +587,10 @@
       {
         "date": "2026-12-02",
         "text": "Prima release NRO; trasferimenti superiori a 4 GiB testati con confronto dei file."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "Correzione descrittori USB, self-test macOS dichiarato; versione binaria successiva non verificata."
       }
     ]
   },
@@ -617,19 +641,23 @@
     "name": "Firefox-Ounce",
     "category": "homebrew",
     "author": "shodowlo",
-    "version": "",
-    "checkedAt": "2026-12-02",
-    "status": "Sorgenti / WIP",
-    "description": "Progetto sperimentale per portare Firefox su Switch 2 come homebrew tramite un ambiente Linux in Horizon OS.",
+    "version": "0.1.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Prima release di Firefox ESR per Switch 2, con NRO e immagine Linux.",
     "requirements": "Ambiente di sviluppo; requisiti per una distribuzione utilizzabile non documentati.",
-    "details": "Il repository descrive l'obiettivo di eseguire Firefox come homebrew.",
-    "limits": "Nessuna release taggata o prova hardware verificata; non presentato come browser pronto da installare.",
+    "details": "Linux LKL integrato in userspace, esecuzione ARM64, Wayland/Zink, profilo persistente, WebGL, audio/video, estensioni, touch e mouse Joy-Con 2.",
+    "limits": "Nessun Widevine/DRM; WebAssembly in sviluppo, requisiti memoria del titolo host. Test dell'autore; firmware preciso non verificato, nessun bypass 23.5.0.",
     "repository": "https://github.com/shodowlo/firefox-ounce",
-    "releases": "https://github.com/shodowlo/firefox-ounce",
+    "releases": "https://github.com/shodowlo/firefox-ounce/releases/tag/v0.1.0",
     "history": [
       {
         "date": "2026-12-01",
         "text": "Commit dedicato a Firefox per Switch 2; progetto ancora senza release."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "0.1.0: Prima release di Firefox ESR per Switch 2, con NRO e immagine Linux."
       }
     ]
   },
@@ -743,19 +771,23 @@
     "name": "Switch2Mobile",
     "category": "pc-accessori",
     "author": "omarcosdecastro",
-    "version": "0.1.0-preview.1",
-    "checkedAt": "2026-12-02",
-    "status": "Anteprima",
-    "description": "Progetto di emulazione di homebrew Switch su Android ARM64 e iOS, derivato da Eglantine.",
+    "version": "0.1.0-preview.4",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Anteprima Android con catalogo homebrew e APK legacy.",
     "requirements": "Android 13+ ARM64; per iOS build di sviluppo e firma, secondo la documentazione.",
-    "details": "APK Android di anteprima, catalogo di homebrew, importazione NRO, rendering Vulkan su Android; frontend iOS sperimentale.",
-    "limits": "Test dichiarati su emulatore Android e simulatore iOS; compatibilità con giochi commerciali e prestazioni su dispositivi fisici non dimostrate.",
+    "details": "Importazione NRO da ZIP selezionati, checksum; frontend iOS sperimentale.",
+    "limits": "Non dimostra l'emulazione di giochi commerciali.",
     "repository": "https://github.com/omarcosdecastro/Switch2Mobile",
-    "releases": "https://github.com/omarcosdecastro/Switch2Mobile/releases",
+    "releases": "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.4",
     "history": [
       {
         "date": "2026-12-02",
         "text": "Prima anteprima con APK Android firmato di debug e checksum."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "0.1.0-preview.4: Anteprima Android con catalogo homebrew e APK legacy."
       }
     ]
   },
@@ -873,19 +905,23 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.12.0",
-    "checkedAt": "2026-12-02",
-    "status": "Switch 2: alpha sperimentale",
-    "description": "Ricompilazione nativa di Sonic Riders per GameCube, con multiplayer multipiattaforma.",
+    "version": "0.12.1",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Aggiornamento chat e crossplay.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
-    "details": "Release con pacchetto di setup Switch 2; corse online fino a quattro partecipanti, cross-play con PC, Switch, Android e Linux/Steam Deck; lobby e chat migliorate.",
-    "limits": "Non è emulazione GameCube. Il pacchetto non contiene i dati originali del gioco. Online Switch 2 ancora sperimentale; i test a quattro dispositivi citati si riferiscono anche a una build precedente.",
+    "details": "Tutti i dispositivi devono utilizzare 0.12.1; test precedente con pausa lettura Switch 2 di circa 4 secondi.",
+    "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1",
     "history": [
       {
         "date": "2026-12-02",
         "text": "0.12.0: gestione delle lobby, chat e ritorno in gruppo tra gare; pacchetto Switch 2 dedicato."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "0.12.1: Aggiornamento chat e crossplay."
       }
     ]
   },
@@ -953,6 +989,573 @@
       {
         "date": "2026-12-02",
         "text": "Catalogo community e modalità di condivisione documentati."
+      }
+    ]
+  },
+  {
+    "slug": "lastlight",
+    "name": "Lastlight",
+    "author": "Ben216k",
+    "category": "modding",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Report di crash non cifrati per gli sviluppatori.",
+    "requirements": "Fork kaiHEN 20261201.1.sysprog; riattivazione dell'ambiente.",
+    "details": "Sostituisce creport e conserva registri CPU, backtrace, moduli e mappe memoria.",
+    "limits": "Modifica programmi di sistema, non intercetta tutti i crash; rischio console e account.",
+    "repository": "https://github.com/Ben216k/Lastlight",
+    "releases": "https://github.com/Ben216k/Lastlight/releases/tag/v1.0.0",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "1.0.0: Report di crash non cifrati per gli sviluppatori."
+      }
+    ]
+  },
+  {
+    "slug": "kaihen-sysprog",
+    "name": "kaiHEN sysprog",
+    "author": "Ben216k",
+    "category": "modding",
+    "version": "20261201.1.sysprog",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Fork sperimentale con LayeredFS esteso ai programmi di sistema.",
+    "requirements": "Ambiente kaiHEN compatibile; firmware esatto non verificato per questa build.",
+    "details": "Permette di sostituire programmi di sistema e applet per ricerca e debugging.",
+    "limits": "Non è la release ufficiale kaiHEN né un nuovo exploit; rischio elevato di instabilità.",
+    "repository": "https://github.com/Ben216k/kaihen",
+    "releases": "https://github.com/Ben216k/kaihen/releases/tag/20261201.1.sysprog",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "20261201.1.sysprog: Fork sperimentale con LayeredFS esteso ai programmi di sistema."
+      }
+    ]
+  },
+  {
+    "slug": "ouncedvr",
+    "name": "OunceDVR",
+    "author": "calbeeb",
+    "category": "homebrew",
+    "version": "0.5.1",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Acquisizione e streaming video dei giochi Switch 2 verso PC.",
+    "requirements": "Firmware 23.0.1, kaiHEN 20261201.1, mod specifica per titolo.",
+    "details": "Plugin e client TCP, H.264 1080p60 dichiarati, stereo 48 kHz, bitrate configurabile.",
+    "limits": "Solo giochi Switch 2 supportati dal progetto, niente menu HOME; latenza non misurata; rischio crash.",
+    "repository": "https://github.com/calbeeb/OunceDVR",
+    "releases": "https://github.com/calbeeb/OunceDVR/releases/tag/v0.5.1",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.5.1: Acquisizione e streaming video dei giochi Switch 2 verso PC."
+      }
+    ]
+  },
+  {
+    "slug": "libounce",
+    "name": "libounce",
+    "author": "ouncebrew",
+    "category": "modding",
+    "version": "",
+    "checkedAt": "2026-12-04",
+    "status": "Sorgenti / WIP",
+    "description": "SDK per homebrew Switch 2 e accesso ai servizi della console.",
+    "requirements": "Toolchain ounce-devkit, ambiente compatibile.",
+    "details": "PR #21 propone encoder H.264 hardware, con test 720p dichiarati.",
+    "limits": "PR aperta alla verifica: non è una release ufficiale o un'applicazione pronta.",
+    "repository": "https://github.com/ouncebrew/libounce",
+    "releases": "https://github.com/ouncebrew/libounce",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "SDK per homebrew Switch 2 e accesso ai servizi della console."
+      }
+    ]
+  },
+  {
+    "slug": "ffmpeg-ounce",
+    "name": "FFmpeg Ounce",
+    "author": "ouncebrew",
+    "category": "modding",
+    "version": "",
+    "checkedAt": "2026-12-04",
+    "status": "Sorgenti / WIP",
+    "description": "Adattamento di FFmpeg con decoder hardware T239.",
+    "requirements": "Toolchain e librerie compatibili con Ounce.",
+    "details": "Build statiche e dinamiche, TLS e decodifica H.264, VP8, VP9, AV1.",
+    "limits": "Sorgenti; benchmark su console non verificati.",
+    "repository": "https://github.com/ouncebrew/FFmpeg",
+    "releases": "https://github.com/ouncebrew/FFmpeg",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "Adattamento di FFmpeg con decoder hardware T239."
+      }
+    ]
+  },
+  {
+    "slug": "retroarch-s2",
+    "name": "RetroArch Switch 2",
+    "author": "NerdsMcGee",
+    "category": "emulatori",
+    "version": "0.5.4",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Frontend multi-emulatore RetroArch 1.22.2 adattato a Switch 2.",
+    "requirements": "kaiHEN, libounce e OunceVK; dump propri.",
+    "details": "Vulkan, correzioni PCSX ReARMed e anteprima melonDS con JIT ARM64.",
+    "limits": "melonDS ancora WIP, test limitati; non tutti i core o giochi sono compatibili.",
+    "repository": "https://github.com/NerdsMcGee/retroarch-s2",
+    "releases": "https://github.com/NerdsMcGee/retroarch-s2/releases/tag/switch2-v0.5.4",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "text": "0.5.4: Frontend multi-emulatore RetroArch 1.22.2 adattato a Switch 2."
+      }
+    ]
+  },
+  {
+    "slug": "dolphin-nx2",
+    "name": "Dolphin-NX2",
+    "author": "MegaCadeDev",
+    "category": "emulatori",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Prima build di test Dolphin per GameCube/Wii su Switch 2.",
+    "requirements": "kaiHEN e dump propri.",
+    "details": "Port non ufficiale dolphin-nx, Vulkan/NVK e JIT tramite kaiHEN.",
+    "limits": "Build iniziale, prestazioni e compatibilità non generalizzabili.",
+    "repository": "https://github.com/MegaCadeDev/dolphin-nx2",
+    "releases": "https://github.com/MegaCadeDev/dolphin-nx2/releases/tag/v1.0.0",
+    "history": [
+      {
+        "date": "2026-11-15",
+        "text": "1.0.0: Prima build di test Dolphin per GameCube/Wii su Switch 2."
+      }
+    ]
+  },
+  {
+    "slug": "ppsspp-nx2",
+    "name": "PPSSPP-NX2",
+    "author": "XITRIX",
+    "category": "emulatori",
+    "version": "0.1.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Emulatore PSP con GameShare sperimentale.",
+    "requirements": "kaiHEN, copie proprie.",
+    "details": "Port PPSSPP, condivisione locale sperimentale.",
+    "limits": "Compatibilità GameShare e giochi non verificata indipendentemente.",
+    "repository": "https://github.com/XITRIX/ppsspp-nx2",
+    "releases": "https://github.com/XITRIX/ppsspp-nx2/releases/tag/v0.1.0",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "text": "0.1.0: Emulatore PSP con GameShare sperimentale."
+      }
+    ]
+  },
+  {
+    "slug": "ppsspp-nx",
+    "name": "PPSSPP-nx",
+    "author": "NaGaa95",
+    "category": "emulatori",
+    "version": "1.1.2",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Port PPSSPP distinto con supporto Switch 2.",
+    "requirements": "kaiHEN e dump propri.",
+    "details": "Drako3D/NVK/OpenGL/Zink, generazione frame 120 Hz, mouse Joy-Con.",
+    "limits": "Nessuna garanzia di 120 fps reali o compatibilità generale.",
+    "repository": "https://github.com/NaGaa95/ppsspp-nx",
+    "releases": "https://github.com/NaGaa95/ppsspp-nx/releases/tag/1.1.2",
+    "history": [
+      {
+        "date": "2026-11-20",
+        "text": "1.1.2: Port PPSSPP distinto con supporto Switch 2."
+      }
+    ]
+  },
+  {
+    "slug": "nx2-relink",
+    "name": "nx2-relink",
+    "author": "Olmectron",
+    "category": "loaders",
+    "version": "0.1.16",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Runtime per eseguire propri dump con relinking.",
+    "requirements": "Ambiente homebrew compatibile; requisiti dipendono dal gioco.",
+    "details": "PR #37 propone gestione alternativa di allocazioni virtuali; modifica ancora non integrata alla verifica.",
+    "limits": "Non è un loader universale. La PR non dimostra compatibilità generale.",
+    "repository": "https://github.com/Olmectron/nx2-relink",
+    "releases": "https://github.com/Olmectron/nx2-relink/releases/tag/v0.1.16",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.1.16: Runtime per eseguire propri dump con relinking."
+      }
+    ]
+  },
+  {
+    "slug": "hbmenu-home",
+    "name": "Switch2-HBmenu-Home",
+    "author": "NoelleTGS",
+    "category": "homebrew",
+    "version": "",
+    "checkedAt": "2026-12-04",
+    "status": "Sorgenti / WIP",
+    "description": "Frontend homebrew ispirato al menu HOME ufficiale.",
+    "requirements": "kaiHEN e OunceVK.",
+    "details": "Carosello, griglia, gruppi virtuali, temi, musica e touch; scorciatoie HPAK e OunceShell.",
+    "limits": "Sorgenti del ramo osservato, nessuna release in quel repository; prestazioni 60 fps dichiarate.",
+    "repository": "https://github.com/NoelleTGS/Switch2-HBmenu-Home",
+    "releases": "https://github.com/NoelleTGS/Switch2-HBmenu-Home",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "text": "Frontend homebrew ispirato al menu HOME ufficiale."
+      }
+    ]
+  },
+  {
+    "slug": "sphaira",
+    "name": "Sphaira",
+    "author": "NaGaa95",
+    "category": "homebrew",
+    "version": "1.1.2",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Homebrew menu con gestione titoli e file.",
+    "requirements": "kaiHEN; usare solo copie proprie.",
+    "details": "Mouse Joy-Con, USB export, FTP/MTP, integrazione catalogo Brewstore.",
+    "limits": "Titoli con ticket personalizzato non esportabili; accesso partizioni delicato.",
+    "repository": "https://github.com/NaGaa95/sphaira",
+    "releases": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.2",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "1.1.2: Homebrew menu con gestione titoli e file."
+      }
+    ]
+  },
+  {
+    "slug": "brewstore",
+    "name": "Brewstore",
+    "author": "HerXayah",
+    "category": "homebrew",
+    "version": "1.4.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Catalogo e gestore software homebrew.",
+    "requirements": "kaiHEN, connessione Internet.",
+    "details": "Gestione dipendenze NRO/librerie e aggiornamenti componenti; checksum.",
+    "limits": "Funzioni descritte dal README; non tutte attribuibili alla sola release 1.4.0.",
+    "repository": "https://github.com/HerXayah/brewstore",
+    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.4.0",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "1.4.0: Catalogo e gestore software homebrew."
+      }
+    ]
+  },
+  {
+    "slug": "iz2s-cheese",
+    "name": "IZ2S Cheese",
+    "author": "byizmysh",
+    "category": "homebrew",
+    "version": "0.9.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Hub per cataloghi homebrew IZ2S e kaiHEN.",
+    "requirements": "Runtime IZ2S aggiornato o hbmenu/kaiHEN.",
+    "details": "ZIP con risorse, catalogo IZSTORE4, rilevamento rebuild, cache e verifica SHA.",
+    "limits": "Limite 512 MiB per file; verificare sorgente dei pacchetti.",
+    "repository": "https://github.com/byizmysh/iz2s-cheese",
+    "releases": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "text": "0.9.0: Hub per cataloghi homebrew IZ2S e kaiHEN."
+      }
+    ]
+  },
+  {
+    "slug": "screentester-ounce",
+    "name": "ScreenTester-Ounce",
+    "author": "syboxez",
+    "category": "homebrew",
+    "version": "0.0.1",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Test dei pixel del display tramite schermate a colori.",
+    "requirements": "kaiHEN.",
+    "details": "Colori pieni e ciclo rapido, integrato nel catalogo HPAK il 3 dicembre.",
+    "limits": "Non dimostra riparazione di pixel difettosi.",
+    "repository": "https://github.com/syboxez/ScreenTester-Ounce",
+    "releases": "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1",
+    "history": [
+      {
+        "date": "2026-11-14",
+        "text": "0.0.1: Test dei pixel del display tramite schermate a colori."
+      }
+    ]
+  },
+  {
+    "slug": "checkpoint",
+    "name": "Checkpoint Switch 2",
+    "author": "wowilookgood",
+    "category": "homebrew",
+    "version": "5.3.0-switch2-2",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Port non ufficiale del gestore salvataggi Checkpoint.",
+    "requirements": "kaiHEN.",
+    "details": "Backup e ripristino di directory profonde, inclusi salvataggi Seedsow.",
+    "limits": "Ripristino sostituisce completamente il salvataggio; backup indipendente essenziale.",
+    "repository": "https://github.com/wowilookgood/Checkpoint",
+    "releases": "https://github.com/wowilookgood/Checkpoint/releases/tag/v5.3.0-switch2-2",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "5.3.0-switch2-2: Port non ufficiale del gestore salvataggi Checkpoint."
+      }
+    ]
+  },
+  {
+    "slug": "usb-tool",
+    "name": "USB Tool",
+    "author": "ignotusbucius",
+    "category": "homebrew",
+    "version": "5.4.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Trasferimento file tra microSD e unità USB senza rete.",
+    "requirements": "kaiHEN, hbmenu e unità FAT32/exFAT.",
+    "details": "Copia, spostamento, rinomina e cartelle, verifica SHA-256 prima della cancellazione sorgente.",
+    "limits": "Non avvia giochi da USB, supporto limitato delle unità; rischi sui dati.",
+    "repository": "https://github.com/ignotusbucius/usbtool-ns2",
+    "releases": "https://github.com/ignotusbucius/usbtool-ns2/releases/tag/v5.4.0",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "5.4.0: Trasferimento file tra microSD e unità USB senza rete."
+      }
+    ]
+  },
+  {
+    "slug": "bunkatsu",
+    "name": "Bunkatsu",
+    "author": "theOcarinaGuy",
+    "category": "pc-accessori",
+    "version": "",
+    "checkedAt": "2026-12-04",
+    "status": "Sorgenti / WIP",
+    "description": "Utility PC per dividere file grandi per FAT32.",
+    "requirements": "Windows/macOS/Linux; nx2-flow opzionale.",
+    "details": "Verifica SHA-256, archive bit, rilevamento spazio, copertine nx2-flow.",
+    "limits": "Sorgenti; release non verificata, non avvia giochi.",
+    "repository": "https://github.com/theOcarinaGuy/bunkatsu",
+    "releases": "https://github.com/theOcarinaGuy/bunkatsu",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "text": "0.3.0 (commit): Utility PC per dividere file grandi per FAT32."
+      }
+    ]
+  },
+  {
+    "slug": "terraria2nx2",
+    "name": "Terraria2NX2",
+    "author": "o-synapse",
+    "category": "porting",
+    "version": "",
+    "checkedAt": "2026-12-04",
+    "status": "Sorgenti / WIP",
+    "description": "Pipeline di porting nativo Terraria Linux per Switch 2.",
+    "requirements": "FW 23.0.1, kaiHEN, Terraria Linux 1.4.5.8 originale, Linux/WSL2.",
+    "details": "Mono AOT/FNA, Zink/OunceVK, tastiera di sistema.",
+    "limits": "Nessun NRO distribuito; 60 FPS dichiarati con cali persistenti a 15; multiplayer incerto.",
+    "repository": "https://github.com/o-synapse/terrabuilder-nx2",
+    "releases": "https://github.com/o-synapse/terrabuilder-nx2",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "Pipeline di porting nativo Terraria Linux per Switch 2."
+      }
+    ]
+  },
+  {
+    "slug": "emerald-nx",
+    "name": "Emerald NX",
+    "author": "WolfThatMoos",
+    "category": "porting",
+    "version": "0.5.0-switch2",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Port nativo del progetto Emerald NX con mondo voxel.",
+    "requirements": "FW 23.0.1, kaiHEN e ROM propria.",
+    "details": "Battaglie HD, mondo voxel, ciclo giorno/notte, Zink.",
+    "limits": "59,8 FPS dichiarati dall'autore; non indipendenti.",
+    "repository": "https://github.com/WolfThatMoos/emerald-nx",
+    "releases": "https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.5.0-switch2: Port nativo del progetto Emerald NX con mondo voxel."
+      }
+    ]
+  },
+  {
+    "slug": "kaikart",
+    "name": "KaiKart",
+    "author": "6rimson",
+    "category": "porting",
+    "version": "0.5.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Ricompilazione statica di Mario Kart Wii per Switch 2.",
+    "requirements": "Disco PAL originale, kaiHEN, spazio SD.",
+    "details": "Launcher gioco e Retro Rewind, output fino a 4K e split screen.",
+    "limits": "Prestazioni dichiarate, risoluzioni/clock elevati richiedono risorse; non emulatore generico.",
+    "repository": "https://github.com/6rimson/KaiKart",
+    "releases": "https://github.com/6rimson/KaiKart/releases/tag/v0.5.0",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "text": "0.5.0: Ricompilazione statica di Mario Kart Wii per Switch 2."
+      }
+    ]
+  },
+  {
+    "slug": "izdoom",
+    "name": "IZDOOM",
+    "author": "byizmysh",
+    "category": "porting",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Port nativo DOOM in formato NRO e IZA.",
+    "requirements": "Ambiente kaiHEN o IZ2S compatibile.",
+    "details": "AArch64, nove mappe, audio OPL, analogici e salvataggi.",
+    "limits": "Nessun test indipendente verificato.",
+    "repository": "https://github.com/byizmysh/IZDOOM",
+    "releases": "https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "0.2.0: Port nativo DOOM in formato NRO e IZA."
+      }
+    ]
+  },
+  {
+    "slug": "psp2i-switch2",
+    "name": "Phantasy Star Portable 2 Infinity",
+    "author": "Prlxd",
+    "category": "porting",
+    "version": "0.9.92",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Port nativo da ricompilazione del gioco PSP.",
+    "requirements": "kaiHEN, ISO propria; versione giapponese o patch inglese compatibile.",
+    "details": "Modalità Multi in solitaria, opzioni camera e controlli, supporto versione giapponese.",
+    "limits": "Solo offline; prestazioni variabili e compatibilità non indipendente.",
+    "repository": "https://github.com/Prlxd/psp2i-switch2-port",
+    "releases": "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "text": "0.9.92: Port nativo da ricompilazione del gioco PSP."
+      }
+    ]
+  },
+  {
+    "slug": "eglantine",
+    "name": "Eglantine",
+    "author": "Eglantine-Community",
+    "category": "pc-accessori",
+    "version": "daily-20261203",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Emulatore sperimentale su PC e Android.",
+    "requirements": "Dispositivo compatibile; dump propri.",
+    "details": "Build nx2-experimental con Ampere nativo, ottimizzazioni NVN/Vulkan e APK ARM64.",
+    "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
+    "repository": "https://github.com/Eglantine-Community/Eglantine",
+    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261203",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "daily-20261203: Emulatore sperimentale su PC e Android."
+      }
+    ]
+  },
+  {
+    "slug": "local-update-tool",
+    "name": "Local Update Tool",
+    "author": "Kupie",
+    "category": "homebrew",
+    "version": "1.1.1",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Fork sperimentale per ricevere aggiornamenti locali dei titoli.",
+    "requirements": "kaiHEN, console sorgente con aggiornamento, gioco posseduto.",
+    "details": "Selezione cartuccia inserita e gestione metadati; test autore precedente con Pokopia.",
+    "limits": "Scrittura metadati di sistema; non è bypass universale di firmware; altre Game-Key Card non testate.",
+    "repository": "https://github.com/Kupie/local-update-tool",
+    "releases": "https://github.com/Kupie/local-update-tool/releases/tag/1.1.1",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "1.1.1: Fork sperimentale per ricevere aggiornamenti locali dei titoli."
+      }
+    ]
+  },
+  {
+    "slug": "kaiplayer",
+    "name": "KaiPlayer",
+    "author": "mizuiroame",
+    "category": "homebrew",
+    "version": "1.8.0",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Lettore musicale con fonti locali e di rete, audiolibri e Internet Archive.",
+    "requirements": "kaiHEN, microSD o rete.",
+    "details": "Navidrome, cartella di rete, audiolibri con ripresa, streaming di contenuti liberi.",
+    "limits": "Connessione necessaria per streaming; compatibilità e prestazioni non indipendenti.",
+    "repository": "https://github.com/mizuiroame/kaiplayer",
+    "releases": "https://github.com/mizuiroame/kaiplayer/releases/tag/v1.8.0",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "text": "1.8.0: Lettore musicale con fonti locali e di rete, audiolibri e Internet Archive."
+      }
+    ]
+  },
+  {
+    "slug": "moonlight-civswitch",
+    "name": "Moonlight-CivSwitch",
+    "author": "XITRIX",
+    "category": "homebrew",
+    "version": "0.1.4",
+    "checkedAt": "2026-12-04",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Client di streaming per CivHomebrew.",
+    "requirements": "CivHomebrew compatibile e host di streaming.",
+    "details": "Pacchetto civapp e aggiornamento tramite menu X.",
+    "limits": "Non è un port NRO universale; compatibilità host e rete da verificare.",
+    "repository": "https://github.com/XITRIX/Moonlight-CivSwitch",
+    "releases": "https://github.com/XITRIX/Moonlight-CivSwitch/releases/tag/v0.1.4",
+    "history": [
+      {
+        "date": "2026-11-15",
+        "text": "0.1.4: Client di streaming per CivHomebrew."
       }
     ]
   }

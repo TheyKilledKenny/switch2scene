@@ -1,0 +1,20 @@
+---
+slug: "porting-terraria-emerald-kaikart-doom"
+title: "Terraria, Mario Kart Wii, DOOM e altri porting nativi"
+description: "Nuovi progetti e release per giocare su Switch 2 usando le proprie copie originali."
+date: "2026-12-04"
+category: porting
+featured: false
+projects: ["terraria2nx2","emerald-nx","kaikart","izdoom","psp2i-switch2","sonic-riders-rebuilt"]
+sources: ["https://github.com/o-synapse/terrabuilder-nx2","https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2","https://github.com/6rimson/KaiKart/releases/tag/v0.5.0","https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0","https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1"]
+---
+
+## 🎮 Terraria2NX2
+
+La pipeline pubblicata il 3 dicembre usa Mono AOT e FNA per adattare Terraria Linux 1.4.5.8 a Switch 2, con firmware 23.0.1 e kaiHEN. L'autore dichiara 60 FPS normalmente, ma cali persistenti a 15 dopo alcune operazioni. Nessun NRO pronto distribuito; il multiplayer non è chiarito.
+
+Emerald NX 0.5.0-switch2 (2 dicembre) propone un mondo voxel e battaglie HD. KaiKart 0.5.0 (26 novembre) è invece una ricompilazione di Mario Kart Wii, con supporto Retro Rewind e disco PAL originale. I risultati prestazionali dichiarati non sono verifiche indipendenti.
+
+IZDOOM 0.2.0 passa a un NRO ARM64 autonomo, con nove mappe e audio OPL. Phantasy Star Portable 2 Infinity 0.9.92 (4 dicembre) aggiunge il supporto alla versione giapponese, oltre alla variante inglese e alla modalità Multi in solitaria introdotta nelle versioni precedenti.
+
+Sonic Riders Rebuilt 0.12.1 aggiorna chat e crossplay; tutti i dispositivi devono usare la stessa versione. I progetti non distribuiscono attraverso questo sito giochi o asset originali.
