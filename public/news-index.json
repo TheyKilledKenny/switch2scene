@@ -1,0 +1,1906 @@
+{
+  "schema": 1,
+  "articles": [
+    {
+      "file": "src/content/news/2026-12-02-cheeky-nands-02-prodinfof.md",
+      "slug": "cheeky-nands-02-prodinfof",
+      "title": "cheeky-nands 0.2 amplia il backup della memoria interna di Switch 2",
+      "description": "La nuova release aggiunge l'esportazione dei file di PRODINFOF, senza dimostrare un ripristino completo da brick.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "cheeky-nands",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/s8n/cheeky-nands/releases/tag/v0.2",
+        "https://github.com/s8n/cheeky-nands/commit/f98da50654ed0716a8b27fff6f817d3b3443adbe",
+        "https://github.com/s8n/cheeky-nands"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/s8n/cheeky-nands"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/s8n/cheeky-nands",
+          "type": "release",
+          "identifier": "v0.2",
+          "url": "https://github.com/s8n/cheeky-nands/releases/tag/v0.2"
+        },
+        {
+          "repository": "https://github.com/s8n/cheeky-nands",
+          "type": "commit",
+          "identifier": "f98da50654ed0716a8b27fff6f817d3b3443adbe",
+          "url": "https://github.com/s8n/cheeky-nands/commit/f98da50654ed0716a8b27fff6f817d3b3443adbe"
+        }
+      ],
+      "versions": [
+        "v0.2"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-drako3d-api-grafica-switch2.md",
+      "slug": "drako3d-api-grafica-switch2",
+      "title": "Drako3D: l’API grafica open source pensata per la GPU di Nintendo Switch 2",
+      "description": "Una libreria di basso livello nata da deko3d che può aprire nuove possibilità a emulatori, porting e homebrew.",
+      "date": "2026-12-01",
+      "category": "homebrew",
+      "projects": [
+        "drako3d"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/drako3d",
+        "https://github.com/ouncebrew/drako3d/releases/tag/0.5.0",
+        "https://github.com/ouncebrew/drako3d/releases/tag/0.5.1",
+        "https://github.com/ouncebrew/drakotools",
+        "https://github.com/ouncebrew/uam2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/drako3d",
+        "https://github.com/ouncebrew/drakotools",
+        "https://github.com/ouncebrew/uam2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/drako3d",
+          "type": "release",
+          "identifier": "0.5.0",
+          "url": "https://github.com/ouncebrew/drako3d/releases/tag/0.5.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/drako3d",
+          "type": "release",
+          "identifier": "0.5.1",
+          "url": "https://github.com/ouncebrew/drako3d/releases/tag/0.5.1"
+        }
+      ],
+      "versions": [
+        "0.5.0",
+        "0.5.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-eglantine-switch2mobile-android.md",
+      "slug": "eglantine-switch2mobile-android",
+      "title": "Eglantine e Switch2Mobile: nuove anteprime per Android",
+      "description": "Le build sperimentali del 2 e 3 dicembre ampliano il lavoro su emulazione e homebrew mobile.",
+      "date": "2026-12-04",
+      "category": "pc-accessori",
+      "projects": [
+        "eglantine",
+        "switch2mobile"
+      ],
+      "sources": [
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261202",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261203",
+        "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/eglantine-community/eglantine",
+        "https://github.com/omarcosdecastro/switch2mobile"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261202",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261202"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261203",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261203"
+        },
+        {
+          "repository": "https://github.com/omarcosdecastro/switch2mobile",
+          "type": "release",
+          "identifier": "v0.1.0-preview.4",
+          "url": "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.4"
+        }
+      ],
+      "versions": [
+        "daily-20261202",
+        "daily-20261203",
+        "v0.1.0-preview.4"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-exfatte2-exfat-offline.md",
+      "slug": "exfatte2-exfat-offline",
+      "title": "exFATTE2: un nuovo strumento per installare il driver exFAT offline",
+      "description": "Il progetto propone una procedura locale per Switch 2 23.0.1 già compatibili con kaiHEN, senza una Switch 1.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "exfatte2"
+      ],
+      "sources": [
+        "https://github.com/Th3D0cto2/exFATTE2",
+        "https://github.com/Th3D0cto2/exFATTE2/releases/tag/v0.3.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/th3d0cto2/exfatte2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/th3d0cto2/exfatte2",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/Th3D0cto2/exFATTE2/releases/tag/v0.3.0"
+        }
+      ],
+      "versions": [
+        "v0.3.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-firefox-ounce-prima-release.md",
+      "slug": "firefox-ounce-prima-release",
+      "title": "Firefox su Switch 2: arriva la prima release pubblica",
+      "description": "Firefox-Ounce 0.1.0 distribuisce un NRO e un'immagine ext4 per usare il browser sulla console.",
+      "date": "2026-12-04",
+      "category": "homebrew",
+      "projects": [
+        "firefox-ounce",
+        "ubuntu-ounce"
+      ],
+      "sources": [
+        "https://github.com/shodowlo/firefox-ounce/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/shodowlo/firefox-ounce",
+        "https://github.com/simonko-912/ubuntu-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/shodowlo/firefox-ounce",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/shodowlo/firefox-ounce/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-hamidashi-creative-semi-untethered.md",
+      "slug": "hamidashi-creative-semi-untethered",
+      "title": "Hamidashi Creative: un nuovo percorso semi-untethered per kaiHEN",
+      "description": "La demo della visual novel diventa un altro possibile punto di ingresso per l'ambiente homebrew di Switch 2.",
+      "date": "2026-12-02",
+      "category": "jailbreak",
+      "projects": [
+        "hamidashi-semi-untethered",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/leanne-purple/hamidashi-semi-untethered",
+        "https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1",
+        "https://gbatemp.net/threads/hamidashi-creative-fs-entry.687162/",
+        "https://github.com/alula/switch-artemis-launcher",
+        "https://www.tekqart.com/thread-493076-1-1.html"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/alula/switch-artemis-launcher",
+        "https://github.com/leanne-purple/hamidashi-semi-untethered",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/leanne-purple/hamidashi-semi-untethered",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/leanne-purple/hamidashi-semi-untethered/releases/tag/v1.0.1"
+        }
+      ],
+      "versions": [
+        "v1.0.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-homebrew-menu-cataloghi-sphaira.md",
+      "slug": "homebrew-menu-cataloghi-sphaira",
+      "title": "Homebrew menu e cataloghi: Sphaira, HOME, Cheese e Brewstore",
+      "description": "Nuove interfacce e distribuzione dei pacchetti: dal mouse Joy-Con ai gruppi virtuali.",
+      "date": "2026-12-04",
+      "category": "homebrew",
+      "projects": [
+        "hbmenu-home",
+        "sphaira",
+        "brewstore",
+        "iz2s-cheese",
+        "hpak",
+        "screentester-ounce"
+      ],
+      "sources": [
+        "https://github.com/NoelleTGS/Switch2-HBmenu-Home",
+        "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0",
+        "https://github.com/NaGaa95/sphaira/releases/tag/1.1.2",
+        "https://github.com/HerXayah/brewstore/releases/tag/1.4.0",
+        "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0",
+        "https://github.com/ouncebrew/hpak-repo/pull/3",
+        "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/iz2s-cheese",
+        "https://github.com/herxayah/brewstore",
+        "https://github.com/imdella/switch2-hbmenu-home",
+        "https://github.com/nagaa95/sphaira",
+        "https://github.com/noelletgs/switch2-hbmenu-home",
+        "https://github.com/ouncebrew/hpak",
+        "https://github.com/ouncebrew/hpak-repo",
+        "https://github.com/syboxez/screentester-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "release",
+          "identifier": "v2.1.0",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0"
+        },
+        {
+          "repository": "https://github.com/nagaa95/sphaira",
+          "type": "release",
+          "identifier": "1.1.2",
+          "url": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.2"
+        },
+        {
+          "repository": "https://github.com/herxayah/brewstore",
+          "type": "release",
+          "identifier": "1.4.0",
+          "url": "https://github.com/HerXayah/brewstore/releases/tag/1.4.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-cheese",
+          "type": "release",
+          "identifier": "v0.9.0",
+          "url": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak-repo",
+          "type": "pull",
+          "identifier": "3",
+          "url": "https://github.com/ouncebrew/hpak-repo/pull/3"
+        },
+        {
+          "repository": "https://github.com/syboxez/screentester-ounce",
+          "type": "release",
+          "identifier": "0.0.1",
+          "url": "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1"
+        }
+      ],
+      "versions": [
+        "0.0.1",
+        "1.1.2",
+        "1.4.0",
+        "v0.9.0",
+        "v2.1.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-hozon-ftp-kaicards-sync.md",
+      "slug": "hozon-ftp-kaicards-sync",
+      "title": "Hozon aggiunge FTP, KaiCards sincronizza le flashcard e corregge una falla di sicurezza",
+      "description": "Nuove funzioni per la gestione dei file e la sincronizzazione, con un aggiornamento di sicurezza importante per chi importa mazzi Anki.",
+      "date": "2026-12-01",
+      "category": "homebrew",
+      "projects": [
+        "hozon",
+        "kaicards"
+      ],
+      "sources": [
+        "https://github.com/theOcarinaGuy/hozon-switch2/releases/tag/v0.2.3",
+        "https://github.com/mizuiroame/kaicards/releases/tag/v1.1.0",
+        "https://github.com/mizuiroame/kaicards/releases/tag/v1.2.1",
+        "https://nvd.nist.gov/vuln/detail/CVE-2023-4863"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mizuiroame/kaicards",
+        "https://github.com/theocarinaguy/hozon-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/theocarinaguy/hozon-switch2",
+          "type": "release",
+          "identifier": "v0.2.3",
+          "url": "https://github.com/theOcarinaGuy/hozon-switch2/releases/tag/v0.2.3"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaicards",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/mizuiroame/kaicards/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaicards",
+          "type": "release",
+          "identifier": "v1.2.1",
+          "url": "https://github.com/mizuiroame/kaicards/releases/tag/v1.2.1"
+        }
+      ],
+      "versions": [
+        "v0.2.3",
+        "v1.1.0",
+        "v1.2.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-11-30-hozon.md",
+      "slug": "hozon-salvataggi",
+      "title": "Hozon: i salvataggi seguono il giocatore",
+      "description": "Sincronizzazione bidirezionale tra Nintendo Switch 2 e PC, con gestione dei conflitti.",
+      "date": "2026-11-30",
+      "category": "homebrew",
+      "projects": [
+        "hozon"
+      ],
+      "sources": [
+        "https://github.com/theOcarinaGuy/hozon-switch2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/theocarinaguy/hozon-switch2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-11-30-hpak.md",
+      "slug": "hpak-e-nuovi-homebrew",
+      "title": "HPAK, KaiVesper, hbmenu grid e Switchboard",
+      "description": "Un package manager, nuovi strumenti di modding, un homebrew menu a griglia e una tastiera USB Android.",
+      "date": "2026-11-30",
+      "category": "homebrew",
+      "projects": [
+        "hpak",
+        "kaivesper",
+        "hbmenu-grid",
+        "switchboard"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/hpak/releases/tag/1.0.0",
+        "https://github.com/ouncebrew/hpak-repo",
+        "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.4.1-beta",
+        "https://github.com/Sank-kab/KaiVesper-Prep",
+        "https://github.com/theOcarinaGuy/hbmenu-grid/releases/tag/v1.0.0",
+        "https://github.com/ygecesefa/Switchboard/releases/tag/v3.2.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/hpak",
+        "https://github.com/ouncebrew/hpak-repo",
+        "https://github.com/sank-kab/kaivesper",
+        "https://github.com/sank-kab/kaivesper-prep",
+        "https://github.com/theocarinaguy/hbmenu-grid",
+        "https://github.com/ygecesefa/switchboard"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/hpak",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/ouncebrew/hpak/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper",
+          "type": "release",
+          "identifier": "v0.4.1-beta",
+          "url": "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.4.1-beta"
+        },
+        {
+          "repository": "https://github.com/theocarinaguy/hbmenu-grid",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/theOcarinaGuy/hbmenu-grid/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/ygecesefa/switchboard",
+          "type": "release",
+          "identifier": "v3.2.1",
+          "url": "https://github.com/ygecesefa/Switchboard/releases/tag/v3.2.1"
+        }
+      ],
+      "versions": [
+        "1.0.0",
+        "v0.4.1-beta",
+        "v1.0.0",
+        "v3.2.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-iz2s-dualboot-kaihen.md",
+      "slug": "iz2s-dualboot-kaihen",
+      "title": "IZ2S 0.5.0: due ambienti homebrew sulla stessa Switch 2",
+      "description": "DualBoot con kaiHEN, menu più rapido e supporto ai titoli Switch 1 compatibili.",
+      "date": "2026-12-04",
+      "category": "homebrew",
+      "projects": [
+        "iz2s",
+        "kaihen",
+        "nx2-brerun"
+      ],
+      "sources": [
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/iz2s-platform",
+        "https://github.com/byizmysh/nx2-brerun",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/byizmysh/iz2s-platform",
+          "type": "release",
+          "identifier": "v0.5.0",
+          "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0"
+        }
+      ],
+      "versions": [
+        "v0.5.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-kaihen-plugin-cheat-exlaunch.md",
+      "slug": "kaihen-plugin-cheat-exlaunch",
+      "title": "kaiHEN apre ai cheat engine: plugin, mod del codice e homebrew dai giochi Switch 1",
+      "description": "Le release del 1° dicembre ampliano le API di kaiHEN. Arrivano exlaunch-ounce e il supporto ufficiale all’apertura di hbmenu dai titoli Switch 1.",
+      "date": "2026-12-01",
+      "category": "modding",
+      "projects": [
+        "kaihen",
+        "exlaunch-ounce",
+        "civ-autoloader"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/kaihen/releases/tag/20261201",
+        "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1",
+        "https://github.com/ouncebrew/kaihen/pull/36",
+        "https://github.com/ouncebrew/kaihen/pull/44",
+        "https://github.com/ouncebrew/exlaunch-ounce",
+        "https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5",
+        "https://github.com/ouncebrew/kaihen/pull/47"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/exlaunch-ounce",
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/seanheuc/civ-autoloader"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "20261201",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/20261201"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "20261201.1",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "36",
+          "url": "https://github.com/ouncebrew/kaihen/pull/36"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "44",
+          "url": "https://github.com/ouncebrew/kaihen/pull/44"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "release",
+          "identifier": "v1.5",
+          "url": "https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "47",
+          "url": "https://github.com/ouncebrew/kaihen/pull/47"
+        }
+      ],
+      "versions": [
+        "20261201",
+        "20261201.1",
+        "v1.5"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-kaiplayer-moonlight-media.md",
+      "slug": "kaiplayer-moonlight-media",
+      "title": "Musica, audiolibri e streaming: KaiPlayer e Moonlight-CivSwitch",
+      "description": "Due applicazioni della scena disponibili già da novembre.",
+      "date": "2026-12-04",
+      "category": "homebrew",
+      "projects": [
+        "kaiplayer",
+        "moonlight-civswitch"
+      ],
+      "sources": [
+        "https://github.com/mizuiroame/kaiplayer/releases/tag/v1.8.0",
+        "https://github.com/XITRIX/Moonlight-CivSwitch/releases/tag/v0.1.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mizuiroame/kaiplayer",
+        "https://github.com/xitrix/moonlight-civswitch"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mizuiroame/kaiplayer",
+          "type": "release",
+          "identifier": "v1.8.0",
+          "url": "https://github.com/mizuiroame/kaiplayer/releases/tag/v1.8.0"
+        },
+        {
+          "repository": "https://github.com/xitrix/moonlight-civswitch",
+          "type": "release",
+          "identifier": "v0.1.4",
+          "url": "https://github.com/XITRIX/Moonlight-CivSwitch/releases/tag/v0.1.4"
+        }
+      ],
+      "versions": [
+        "v0.1.4",
+        "v1.8.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-lastlight-debugging-sysprog.md",
+      "slug": "lastlight-debugging-sysprog",
+      "title": "Lastlight e kaiHEN sysprog: debugging dei programmi di sistema",
+      "description": "Ben216k propone report di crash leggibili e un fork di kaiHEN che estende LayeredFS.",
+      "date": "2026-12-04",
+      "category": "modding",
+      "projects": [
+        "lastlight",
+        "kaihen-sysprog",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/Ben216k/Lastlight/releases/tag/v1.0.0",
+        "https://github.com/Ben216k/kaihen/releases/tag/20261201.1.sysprog"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ben216k/kaihen",
+        "https://github.com/ben216k/lastlight",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ben216k/lastlight",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Ben216k/Lastlight/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/ben216k/kaihen",
+          "type": "release",
+          "identifier": "20261201.1.sysprog",
+          "url": "https://github.com/Ben216k/kaihen/releases/tag/20261201.1.sysprog"
+        }
+      ],
+      "versions": [
+        "20261201.1.sysprog",
+        "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-launcher-lingua-mod-salvataggi.md",
+      "slug": "launcher-lingua-mod-salvataggi",
+      "title": "N Launcher in italiano, KaiVesper configura kaiHEN e BreRun protegge i salvataggi",
+      "description": "Tre game manager introducono novità concrete: lingua dei giochi, configurazione integrata e recupero più prudente dei salvataggi.",
+      "date": "2026-12-01",
+      "category": "loaders",
+      "projects": [
+        "n-launcher",
+        "kaivesper",
+        "nx2-brerun",
+        "iz2s"
+      ],
+      "sources": [
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.27",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.28",
+        "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.5.0-beta",
+        "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.8.18",
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.4.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/iz2s-platform",
+        "https://github.com/byizmysh/nx2-brerun",
+        "https://github.com/davidkalil10/n-launcher",
+        "https://github.com/sank-kab/kaivesper"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.27",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.27"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.28",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.28"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper",
+          "type": "release",
+          "identifier": "v0.5.0-beta",
+          "url": "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.5.0-beta"
+        },
+        {
+          "repository": "https://github.com/byizmysh/nx2-brerun",
+          "type": "release",
+          "identifier": "v0.8.18",
+          "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.8.18"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-platform",
+          "type": "release",
+          "identifier": "v0.4.0",
+          "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.4.0"
+        }
+      ],
+      "versions": [
+        "v0.0.27",
+        "v0.0.28",
+        "v0.4.0",
+        "v0.5.0-beta",
+        "v0.8.18"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-11-30-layeredfs.md",
+      "slug": "layeredfs-kaihen",
+      "title": "LayeredFS: una nuova era per il modding",
+      "description": "kaiHEN integra LayeredFS, mentre i game loader sperimentano un nuovo approccio per i giochi Switch 1 e Switch 2.",
+      "date": "2026-11-30",
+      "category": "modding",
+      "projects": [
+        "kaihen",
+        "nx2-layered",
+        "nx2-flow",
+        "n-launcher",
+        "nx2-brerun"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/kaihen/releases/tag/20261128.1",
+        "https://github.com/Olmectron/nx2-layered",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.3.2",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.24",
+        "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.8.14"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/nx2-brerun",
+        "https://github.com/davidkalil10/n-launcher",
+        "https://github.com/olmectron/nx2-flow",
+        "https://github.com/olmectron/nx2-layered",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "20261128.1",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/20261128.1"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.3.2",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.3.2"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.24",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.24"
+        },
+        {
+          "repository": "https://github.com/byizmysh/nx2-brerun",
+          "type": "release",
+          "identifier": "v0.8.14",
+          "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.8.14"
+        }
+      ],
+      "versions": [
+        "20261128.1",
+        "v0.0.24",
+        "v0.3.2",
+        "v0.8.14"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-loader-donor-main-npdm.md",
+      "slug": "loader-donor-main-npdm",
+      "title": "Perché i game loader non avviano tutti i giochi? Il ruolo del donor e di main.npdm",
+      "description": "Le due ricerche di Olmectron spiegano i vincoli dell'esecuzione tramite LayeredFS e le nuove possibilità dei salvataggi su SD.",
+      "date": "2026-12-02",
+      "category": "modding",
+      "projects": [
+        "nx2-flow",
+        "nx2-layered",
+        "kaihen",
+        "s2-loader"
+      ],
+      "sources": [
+        "https://gbatemp.net/threads/study-running-a-game-in-another-titles-place-on-switch-2-what-the-host-titles-main-npdm-decides-and-how-much-of-it-can-be-moved.687082/",
+        "https://gbatemp.net/threads/running-a-game-in-another-titles-place-on-switch-2-part-2-the-header-you-can-change-the-services-you-can-fake-and-saves-that-never-leave-the-card.687151/",
+        "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/flex36ty/s2-loader",
+        "https://github.com/olmectron/nx2-flow",
+        "https://github.com/olmectron/nx2-layered",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-layered",
+          "type": "release",
+          "identifier": "v0.3.3",
+          "url": "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.6.4",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4"
+        }
+      ],
+      "versions": [
+        "v0.3.3",
+        "v0.6.4"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-loader-file-suddivisi-memoria-gpu.md",
+      "slug": "loader-file-suddivisi-memoria-gpu",
+      "title": "nx2-flow 0.6.6, N Launcher e BreRun: più controllo su memoria e salvataggi",
+      "description": "Novità per i file suddivisi, la memoria grafica e le copie dei salvataggi.",
+      "date": "2026-12-04",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow",
+        "n-launcher",
+        "nx2-brerun",
+        "nx2-relink"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.5",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.6",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30",
+        "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0",
+        "https://github.com/Olmectron/nx2-flow/pull/81",
+        "https://github.com/Olmectron/nx2-flow/pull/96",
+        "https://github.com/Olmectron/nx2-relink/pull/37"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/nx2-brerun",
+        "https://github.com/davidkalil10/n-launcher",
+        "https://github.com/olmectron/nx2-flow",
+        "https://github.com/olmectron/nx2-relink"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.6.5",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.5"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.6.6",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.6"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.30",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30"
+        },
+        {
+          "repository": "https://github.com/byizmysh/nx2-brerun",
+          "type": "release",
+          "identifier": "v0.9.0",
+          "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "81",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/81"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "96",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/96"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-relink",
+          "type": "pull",
+          "identifier": "37",
+          "url": "https://github.com/Olmectron/nx2-relink/pull/37"
+        }
+      ],
+      "versions": [
+        "v0.0.30",
+        "v0.6.5",
+        "v0.6.6",
+        "v0.9.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-local-update-tool-cartucce.md",
+      "slug": "local-update-tool-cartucce",
+      "title": "Local Update Tool: aggiornamenti locali e cartucce",
+      "description": "Una prerelease sperimentale estende la selezione del titolo alla cartuccia inserita.",
+      "date": "2026-12-04",
+      "category": "homebrew",
+      "projects": [
+        "local-update-tool"
+      ],
+      "sources": [
+        "https://github.com/Kupie/local-update-tool/releases/tag/1.1.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kupie/local-update-tool"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kupie/local-update-tool",
+          "type": "release",
+          "identifier": "1.1.1",
+          "url": "https://github.com/Kupie/local-update-tool/releases/tag/1.1.1"
+        }
+      ],
+      "versions": [
+        "1.1.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-11-30-emulatori.md",
+      "slug": "nuovi-emulatori-ds-3ds",
+      "title": "Nintendo DS e 3DS: melonDS e Toronja",
+      "description": "Emulazione DS nativa e un modo originale per ricreare i due schermi del 3DS.",
+      "date": "2026-11-30",
+      "category": "emulatori",
+      "projects": [
+        "melonds-nx2",
+        "toronja"
+      ],
+      "sources": [
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.0-beta",
+        "https://github.com/Olmectron/toronja"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/clutch0011/melonds-nx2",
+        "https://github.com/olmectron/toronja"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "release",
+          "identifier": "v1.0-beta",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.0-beta"
+        }
+      ],
+      "versions": [
+        "v1.0-beta"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-nx2-flow-050-compatibilita.md",
+      "slug": "nx2-flow-050-compatibilita",
+      "title": "nx2-flow e nx2-layered cambiano marcia: più compatibilità, mod e backup compressi",
+      "description": "Nuovo frontend GPU, compressione LZ4B e importanti progressi sui vincoli dei titoli ospitanti nelle release 0.5.0 e 0.2.0.",
+      "date": "2026-12-01",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow",
+        "nx2-layered",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.4.0",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.5.0",
+        "https://github.com/Olmectron/nx2-layered/releases/tag/v0.1.5",
+        "https://github.com/Olmectron/nx2-layered/releases/tag/v0.2.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/nx2-flow",
+        "https://github.com/olmectron/nx2-layered",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.4.0",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.4.0"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.5.0",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.5.0"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-layered",
+          "type": "release",
+          "identifier": "v0.1.5",
+          "url": "https://github.com/Olmectron/nx2-layered/releases/tag/v0.1.5"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-layered",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/Olmectron/nx2-layered/releases/tag/v0.2.0"
+        }
+      ],
+      "versions": [
+        "v0.1.5",
+        "v0.2.0",
+        "v0.4.0",
+        "v0.5.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-nx2-flow-salvataggi-microsd.md",
+      "slug": "nx2-flow-salvataggi-microsd",
+      "title": "nx2-flow e nx2-layered: i salvataggi arrivano direttamente sulla microSD",
+      "description": "I nuovi aggiornamenti riducono la necessità di scambiare i salvataggi dei giochi ospitanti, anche per titoli nativi Switch 2.",
+      "date": "2026-12-02",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow",
+        "nx2-layered",
+        "kaivesper",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4",
+        "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.0",
+        "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3",
+        "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.5.1-beta",
+        "https://github.com/ouncebrew/kaihen/pull/47"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/nx2-flow",
+        "https://github.com/olmectron/nx2-layered",
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/sank-kab/kaivesper"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.6.4",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.4"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-layered",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-layered",
+          "type": "release",
+          "identifier": "v0.3.3",
+          "url": "https://github.com/Olmectron/nx2-layered/releases/tag/v0.3.3"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper",
+          "type": "release",
+          "identifier": "v0.5.1-beta",
+          "url": "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.5.1-beta"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "47",
+          "url": "https://github.com/ouncebrew/kaihen/pull/47"
+        }
+      ],
+      "versions": [
+        "v0.3.0",
+        "v0.3.3",
+        "v0.5.1-beta",
+        "v0.6.4"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-nx2-flow-usb-pc-070.md",
+      "slug": "nx2-flow-usb-pc-070",
+      "title": "nx2-flow 0.7.0: i giochi arrivano da USB e PC, senza copiarli interamente sulla microSD",
+      "description": "La prerelease introduce la lettura dei dati di gioco da unità USB e rete locale: ecco cosa funziona davvero e quali sono i limiti.",
+      "date": "2026-12-04",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.0",
+        "https://github.com/Olmectron/nx2-flow-companion/releases/tag/v0.6.0",
+        "https://github.com/Olmectron/kaihen"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/kaihen",
+        "https://github.com/olmectron/nx2-flow",
+        "https://github.com/olmectron/nx2-flow-companion"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.7.0",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.0"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow-companion",
+          "type": "release",
+          "identifier": "v0.6.0",
+          "url": "https://github.com/Olmectron/nx2-flow-companion/releases/tag/v0.6.0"
+        }
+      ],
+      "versions": [
+        "v0.6.0",
+        "v0.7.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-ounce-mtp-usb3.md",
+      "slug": "ounce-mtp-usb3",
+      "title": "ounce-mtp: trasferimenti USB oltre 100 MiB/s su Switch 2",
+      "description": "Una nuova applicazione MTP permette di gestire la microSD da computer senza rimuoverla dalla console.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "ounce-mtp"
+      ],
+      "sources": [
+        "https://github.com/asuasu/ounce-mtp",
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/asuasu/ounce-mtp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/asuasu/ounce-mtp",
+          "type": "release",
+          "identifier": "0.0.1",
+          "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1"
+        }
+      ],
+      "versions": [
+        "0.0.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-ouncedvr-video-encoder-ffmpeg.md",
+      "slug": "ouncedvr-video-encoder-ffmpeg",
+      "title": "Streaming dalla Switch 2: OunceDVR, encoder H.264 e FFmpeg",
+      "description": "Una release di streaming e due sviluppi delle librerie multimediali aprono nuove possibilità.",
+      "date": "2026-12-04",
+      "category": "homebrew",
+      "projects": [
+        "ouncedvr",
+        "libounce",
+        "ffmpeg-ounce"
+      ],
+      "sources": [
+        "https://github.com/calbeeb/OunceDVR/releases/tag/v0.5.1",
+        "https://github.com/ouncebrew/libounce/pull/21",
+        "https://github.com/ouncebrew/FFmpeg/commit/d598c6d553b32cf0d7825951c35ce3fb285eebc4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/calbeeb/ouncedvr",
+        "https://github.com/ouncebrew/ffmpeg",
+        "https://github.com/ouncebrew/libounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/calbeeb/ouncedvr",
+          "type": "release",
+          "identifier": "v0.5.1",
+          "url": "https://github.com/calbeeb/OunceDVR/releases/tag/v0.5.1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/libounce",
+          "type": "pull",
+          "identifier": "21",
+          "url": "https://github.com/ouncebrew/libounce/pull/21"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/ffmpeg",
+          "type": "commit",
+          "identifier": "d598c6d553b32cf0d7825951c35ce3fb285eebc4",
+          "url": "https://github.com/ouncebrew/FFmpeg/commit/d598c6d553b32cf0d7825951c35ce3fb285eebc4"
+        }
+      ],
+      "versions": [
+        "v0.5.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-ounceshell-vitashell-switch2.md",
+      "slug": "ounceshell-vitashell-switch2",
+      "title": "OunceShell: il progetto che porta VitaShell su Nintendo Switch 2",
+      "description": "Uno sguardo al porting del file manager nato su PlayStation Vita, con FTP, editor e strumenti multimediali.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "ounceshell"
+      ],
+      "sources": [
+        "https://github.com/kurumuz/ounceshell",
+        "https://github.com/emiyl/ounceshell"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/emiyl/ounceshell",
+        "https://github.com/kurumuz/ounceshell"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-04-porting-terraria-emerald-kaikart-doom.md",
+      "slug": "porting-terraria-emerald-kaikart-doom",
+      "title": "Terraria, Mario Kart Wii, DOOM e altri porting nativi",
+      "description": "Nuovi progetti e release per giocare su Switch 2 usando le proprie copie originali.",
+      "date": "2026-12-04",
+      "category": "porting",
+      "projects": [
+        "terraria2nx2",
+        "emerald-nx",
+        "kaikart",
+        "izdoom",
+        "psp2i-switch2",
+        "sonic-riders-rebuilt"
+      ],
+      "sources": [
+        "https://github.com/o-synapse/terrabuilder-nx2",
+        "https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2",
+        "https://github.com/6rimson/KaiKart/releases/tag/v0.5.0",
+        "https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0",
+        "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/6rimson/kaikart",
+        "https://github.com/byizmysh/izdoom",
+        "https://github.com/o-synapse/terrabuilder-nx2",
+        "https://github.com/prlxd/psp2i-switch2-port",
+        "https://github.com/teclilla18/sonic-riders-recomp",
+        "https://github.com/wolfthatmoos/emerald-nx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/wolfthatmoos/emerald-nx",
+          "type": "release",
+          "identifier": "v0.5.0-switch2",
+          "url": "https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2"
+        },
+        {
+          "repository": "https://github.com/6rimson/kaikart",
+          "type": "release",
+          "identifier": "v0.5.0",
+          "url": "https://github.com/6rimson/KaiKart/releases/tag/v0.5.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/izdoom",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/prlxd/psp2i-switch2-port",
+          "type": "release",
+          "identifier": "v0.9.92",
+          "url": "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.12.1",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1"
+        }
+      ],
+      "versions": [
+        "v0.12.1",
+        "v0.2.0",
+        "v0.5.0",
+        "v0.5.0-switch2",
+        "v0.9.92"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-11-28-loaders.md",
+      "slug": "primi-game-loader",
+      "title": "Dai singoli porting ai game loader",
+      "description": "nx2-flow, N Launcher e NX2 BreRun introducono librerie grafiche per i propri dump.",
+      "date": "2026-11-28",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow",
+        "n-launcher",
+        "nx2-brerun"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.2.6",
+        "https://github.com/davidkalil10/n-launcher",
+        "https://github.com/byizmysh/nx2-brerun"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/nx2-brerun",
+        "https://github.com/davidkalil10/n-launcher",
+        "https://github.com/olmectron/nx2-flow"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.2.6",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.2.6"
+        }
+      ],
+      "versions": [
+        "v0.2.6"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-pro-controller-steam-bluetooth.md",
+      "slug": "pro-controller-steam-bluetooth",
+      "title": "Switch 2 Pro Controller su Steam via Bluetooth: arriva un nuovo bridge Windows",
+      "description": "Un progetto indipendente rende disponibile a Steam il controller attraverso una periferica USB virtuale.",
+      "date": "2026-12-01",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-pro-steam"
+      ],
+      "sources": [
+        "https://github.com/fank84518/switch2-pro-steam",
+        "https://github.com/fank84518/switch2-pro-steam/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fank84518/switch2-pro-steam"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/fank84518/switch2-pro-steam",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/fank84518/switch2-pro-steam/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-quattro-homebrew-kaiphotos-kaicanvas-kaijam-kaijisho.md",
+      "slug": "quattro-homebrew-kaiphotos-kaicanvas-kaijam-kaijisho",
+      "title": "Quattro nuovi homebrew: foto, disegno, musica e giapponese su Switch 2",
+      "description": "Mizuiroame amplia la famiglia Kai con KaiPhotos, KaiCanvas, KaiJam e KaiJisho. Tutte le applicazioni hanno release NRO.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "kaiphotos",
+        "kaicanvas",
+        "kaijam",
+        "kaijisho"
+      ],
+      "sources": [
+        "https://github.com/mizuiroame/KaiPhotos/releases/tag/v0.2.0",
+        "https://github.com/mizuiroame/KaiCanvas/releases/tag/v0.2.0",
+        "https://github.com/mizuiroame/KaiJam/releases/tag/v0.2.0",
+        "https://github.com/mizuiroame/KaiJisho/releases/tag/v0.3.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mizuiroame/kaicanvas",
+        "https://github.com/mizuiroame/kaijam",
+        "https://github.com/mizuiroame/kaijisho",
+        "https://github.com/mizuiroame/kaiphotos"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mizuiroame/kaiphotos",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/mizuiroame/KaiPhotos/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaicanvas",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/mizuiroame/KaiCanvas/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaijam",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/mizuiroame/KaiJam/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaijisho",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/mizuiroame/KaiJisho/releases/tag/v0.3.0"
+        }
+      ],
+      "versions": [
+        "v0.2.0",
+        "v0.3.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-reset-launch-version.md",
+      "slug": "reset-launch-version",
+      "title": "Reset Launch Version: tornare alla versione originale di un gioco",
+      "description": "Una nuova utility homebrew prova a rimuovere il requisito minimo di avvio registrato per un titolo.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "reset-launch-version"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/reset-launch-version"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/reset-launch-version"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-04-retroarch-sw2ps2-dolphin-ppsspp.md",
+      "slug": "retroarch-sw2ps2-dolphin-ppsspp",
+      "title": "Emulazione su Switch 2: RetroArch 0.5.4 e SW2PS2 1.8.0",
+      "description": "Aggiornamenti PS1, DS e PS2, più i porting Dolphin e PPSSPP già disponibili.",
+      "date": "2026-12-04",
+      "category": "emulatori",
+      "projects": [
+        "sw2ps2",
+        "retroarch-s2",
+        "dolphin-nx2",
+        "ppsspp-nx2",
+        "ppsspp-nx"
+      ],
+      "sources": [
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.0",
+        "https://github.com/NerdsMcGee/retroarch-s2/releases/tag/switch2-v0.5.4",
+        "https://github.com/NerdsMcGee/retroarch-s2/releases/tag/switch2-v0.5.2",
+        "https://github.com/MegaCadeDev/dolphin-nx2/releases/tag/v1.0.0",
+        "https://github.com/XITRIX/ppsspp-nx2/releases/tag/v0.1.0",
+        "https://github.com/NaGaa95/ppsspp-nx/releases/tag/1.1.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/megacadedev/dolphin-nx2",
+        "https://github.com/nagaa95/ppsspp-nx",
+        "https://github.com/nerdsmcgee/retroarch-s2",
+        "https://github.com/rodpad/sw2ps2",
+        "https://github.com/xitrix/ppsspp-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.8.0",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.0"
+        },
+        {
+          "repository": "https://github.com/nerdsmcgee/retroarch-s2",
+          "type": "release",
+          "identifier": "switch2-v0.5.4",
+          "url": "https://github.com/NerdsMcGee/retroarch-s2/releases/tag/switch2-v0.5.4"
+        },
+        {
+          "repository": "https://github.com/nerdsmcgee/retroarch-s2",
+          "type": "release",
+          "identifier": "switch2-v0.5.2",
+          "url": "https://github.com/NerdsMcGee/retroarch-s2/releases/tag/switch2-v0.5.2"
+        },
+        {
+          "repository": "https://github.com/megacadedev/dolphin-nx2",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/MegaCadeDev/dolphin-nx2/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/xitrix/ppsspp-nx2",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/XITRIX/ppsspp-nx2/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/nagaa95/ppsspp-nx",
+          "type": "release",
+          "identifier": "1.1.2",
+          "url": "https://github.com/NaGaa95/ppsspp-nx/releases/tag/1.1.2"
+        }
+      ],
+      "versions": [
+        "1.1.2",
+        "switch2-v0.5.2",
+        "switch2-v0.5.4",
+        "v0.1.0",
+        "v1.0.0",
+        "v1.8.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-rpynx2-renpy-switch2.md",
+      "slug": "rpynx2-renpy-switch2",
+      "title": "rpynx2: le visual novel Ren’Py puntano a Nintendo Switch 2",
+      "description": "Un nuovo loader sperimentale mira a eseguire i giochi Ren’Py DRM-free con runtime nativo e controlli rimappabili.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "rpynx2"
+      ],
+      "sources": [
+        "https://github.com/bloodrelatedgirlfriend/rpynx2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bloodrelatedgirlfriend/rpynx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-02-s2-loader-eden-native.md",
+      "slug": "s2-loader-eden-native",
+      "title": "S2 Loader: un nuovo game loader con due motori grafici",
+      "description": "Il progetto di flex36ty combina l'esecuzione nativa del codice ARM64 con backend Eden e Native selezionabili per gioco.",
+      "date": "2026-12-02",
+      "category": "loaders",
+      "projects": [
+        "s2-loader"
+      ],
+      "sources": [
+        "https://github.com/flex36ty/S2-Loader",
+        "https://github.com/flex36ty/S2-Loader/releases/tag/v0.1",
+        "https://github.com/Olmectron/nx2-relink"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/flex36ty/s2-loader",
+        "https://github.com/olmectron/nx2-relink"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/flex36ty/s2-loader",
+          "type": "release",
+          "identifier": "v0.1",
+          "url": "https://github.com/flex36ty/S2-Loader/releases/tag/v0.1"
+        }
+      ],
+      "versions": [
+        "v0.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-skyline-ounce-modding.md",
+      "slug": "skyline-ounce-modding",
+      "title": "Skyline-Ounce: un altro passo verso le mod avanzate su Switch 2",
+      "description": "Kurumuz adatta il noto framework di hooking e plugin all'ambiente kaiHEN.",
+      "date": "2026-12-02",
+      "category": "modding",
+      "projects": [
+        "skyline-ounce",
+        "exlaunch-ounce",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/kurumuz/skyline-ounce",
+        "https://github.com/ouncebrew/exlaunch-ounce",
+        "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kurumuz/skyline-ounce",
+        "https://github.com/ouncebrew/exlaunch-ounce",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "20261201.1",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1"
+        }
+      ],
+      "versions": [
+        "20261201.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-slay-the-spire-memkeeper.md",
+      "slug": "slay-the-spire-memkeeper",
+      "title": "Slay the Spire 2 diventa più fluido e Memkeeper aiuta a capire i crash",
+      "description": "Il porting Godot/.NET riduce le pause e nasce un plugin diagnostico riutilizzabile dagli sviluppatori homebrew.",
+      "date": "2026-12-01",
+      "category": "porting",
+      "projects": [
+        "slay-the-spire-2",
+        "memkeeper"
+      ],
+      "sources": [
+        "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2",
+        "https://github.com/asuasu/kaihen-memkeeper",
+        "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/asuasu/kaihen-memkeeper",
+        "https://github.com/asuasu/ounce-the-spire-2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/asuasu/ounce-the-spire-2",
+          "type": "release",
+          "identifier": "0.0.2",
+          "url": "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2"
+        },
+        {
+          "repository": "https://github.com/asuasu/kaihen-memkeeper",
+          "type": "release",
+          "identifier": "0.0.1",
+          "url": "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1"
+        }
+      ],
+      "versions": [
+        "0.0.1",
+        "0.0.2"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-sonic-riders-rebuilt-crossplay.md",
+      "slug": "sonic-riders-rebuilt-crossplay",
+      "title": "Sonic Riders Rebuilt: corse native e cross-play anche su Switch 2",
+      "description": "La ricompilazione del gioco GameCube raggiunge la versione 0.12.0 con nuove funzioni online. Il target Switch 2 rimane sperimentale.",
+      "date": "2026-12-02",
+      "category": "porting",
+      "projects": [
+        "sonic-riders-rebuilt"
+      ],
+      "sources": [
+        "https://github.com/teclilla18/sonic-riders-recomp",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.0",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.11.0",
+        "https://teclilla18.github.io/sonic-riders-recomp/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/teclilla18/sonic-riders-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.12.0",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.0"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.11.0",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.11.0"
+        }
+      ],
+      "versions": [
+        "v0.11.0",
+        "v0.12.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-sw2ps2-170-release.md",
+      "slug": "sw2ps2-170-release",
+      "title": "SW2PS2 1.7.0: release stabile con modalità HD, SMAA e aggiornamenti dall'emulatore",
+      "description": "Rodpad riunisce le novità sperimentali e aggiunge opzioni grafiche per i giochi PlayStation 2.",
+      "date": "2026-12-02",
+      "category": "emulatori",
+      "projects": [
+        "sw2ps2"
+      ],
+      "sources": [
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0",
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/rodpad/sw2ps2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.7.0",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.7.0-experimental.5",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.5"
+        }
+      ],
+      "versions": [
+        "v1.7.0",
+        "v1.7.0-experimental.5"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-01-sw2ps2-fat32-tekken.md",
+      "slug": "sw2ps2-fat32-tekken",
+      "title": "SW2PS2: Tekken Tag a 60 FPS e immagini PS2 oltre il limite FAT32",
+      "description": "La serie 1.7.0 sperimentale introduce memory card grafiche, ISO suddivise e ottimizzazioni che riducono i rallentamenti.",
+      "date": "2026-12-01",
+      "category": "emulatori",
+      "projects": [
+        "sw2ps2"
+      ],
+      "sources": [
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.1",
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.2",
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.3",
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/rodpad/sw2ps2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.7.0-experimental.1",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.1"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.7.0-experimental.2",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.2"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.7.0-experimental.3",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.3"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.7.0-experimental.4",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.7.0-experimental.4"
+        }
+      ],
+      "versions": [
+        "v1.7.0-experimental.1",
+        "v1.7.0-experimental.2",
+        "v1.7.0-experimental.3",
+        "v1.7.0-experimental.4"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-switch2mobile-android-ios.md",
+      "slug": "switch2mobile-android-ios",
+      "title": "Switch2Mobile: homebrew Switch su Android e iOS",
+      "description": "Prima anteprima APK per un progetto derivato da Eglantine, con emulazione e catalogo di homebrew.",
+      "date": "2026-12-02",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2mobile"
+      ],
+      "sources": [
+        "https://github.com/omarcosdecastro/Switch2Mobile",
+        "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/omarcosdecastro/switch2mobile"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/omarcosdecastro/switch2mobile",
+          "type": "release",
+          "identifier": "v0.1.0-preview.1",
+          "url": "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.1"
+        }
+      ],
+      "versions": [
+        "v0.1.0-preview.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-switch2probridge-xinput.md",
+      "slug": "switch2probridge-xinput",
+      "title": "Switch2ProBridge: il Pro Controller di Switch 2 anche nei giochi Windows",
+      "description": "Un bridge XInput via Bluetooth LE o USB, con pacchetti Windows x64 e driver incluso.",
+      "date": "2026-12-02",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2probridge",
+        "switch2-pro-steam"
+      ],
+      "sources": [
+        "https://github.com/FirstRunY/Switch2ProBridge",
+        "https://github.com/FirstRunY/Switch2ProBridge/releases/tag/v0.2.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fank84518/switch2-pro-steam",
+        "https://github.com/firstruny/switch2probridge"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/firstruny/switch2probridge",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/FirstRunY/Switch2ProBridge/releases/tag/v0.2.0"
+        }
+      ],
+      "versions": [
+        "v0.2.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-02-ubuntu-firefox-homebrew.md",
+      "slug": "ubuntu-firefox-homebrew",
+      "title": "Ubuntu e Firefox su Switch 2? La ricerca Linux in userspace prende forma",
+      "description": "Ubuntu-Ounce ha pubblicato un loader e una rootfs; Firefox-Ounce resta un progetto sperimentale senza release.",
+      "date": "2026-12-02",
+      "category": "homebrew",
+      "projects": [
+        "ubuntu-ounce",
+        "firefox-ounce"
+      ],
+      "sources": [
+        "https://github.com/Simonko-912/Ubuntu-Ounce",
+        "https://github.com/Simonko-912/Ubuntu-Ounce/releases/tag/0.1.0",
+        "https://github.com/shodowlo/firefox-ounce"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/shodowlo/firefox-ounce",
+        "https://github.com/simonko-912/ubuntu-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/simonko-912/ubuntu-ounce",
+          "type": "release",
+          "identifier": "0.1.0",
+          "url": "https://github.com/Simonko-912/Ubuntu-Ounce/releases/tag/0.1.0"
+        }
+      ],
+      "versions": [
+        "0.1.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-04-usb-tool-checkpoint-hozon-bunkatsu.md",
+      "slug": "usb-tool-checkpoint-hozon-bunkatsu",
+      "title": "File e salvataggi: USB Tool, Checkpoint, Hozon e Bunkatsu",
+      "description": "Dalla copia USB senza rete alla gestione dei salvataggi e dei file FAT32.",
+      "date": "2026-12-04",
+      "category": "homebrew",
+      "projects": [
+        "usb-tool",
+        "checkpoint",
+        "hozon",
+        "ounce-mtp",
+        "bunkatsu"
+      ],
+      "sources": [
+        "https://github.com/ignotusbucius/usbtool-ns2/releases/tag/v5.4.0",
+        "https://github.com/wowilookgood/Checkpoint/releases/tag/v5.3.0-switch2-2",
+        "https://github.com/theOcarinaGuy/hozon-switch2/releases/tag/v0.2.4",
+        "https://github.com/theOcarinaGuy/bunkatsu",
+        "https://github.com/asuasu/ounce-mtp/commit/a191f0f402a2965d985de505e451e7ddd86d4e6c"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/asuasu/ounce-mtp",
+        "https://github.com/ignotusbucius/usbtool-ns2",
+        "https://github.com/theocarinaguy/bunkatsu",
+        "https://github.com/theocarinaguy/hozon-switch2",
+        "https://github.com/wowilookgood/checkpoint"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ignotusbucius/usbtool-ns2",
+          "type": "release",
+          "identifier": "v5.4.0",
+          "url": "https://github.com/ignotusbucius/usbtool-ns2/releases/tag/v5.4.0"
+        },
+        {
+          "repository": "https://github.com/wowilookgood/checkpoint",
+          "type": "release",
+          "identifier": "v5.3.0-switch2-2",
+          "url": "https://github.com/wowilookgood/Checkpoint/releases/tag/v5.3.0-switch2-2"
+        },
+        {
+          "repository": "https://github.com/theocarinaguy/hozon-switch2",
+          "type": "release",
+          "identifier": "v0.2.4",
+          "url": "https://github.com/theOcarinaGuy/hozon-switch2/releases/tag/v0.2.4"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-mtp",
+          "type": "commit",
+          "identifier": "a191f0f402a2965d985de505e451e7ddd86d4e6c",
+          "url": "https://github.com/asuasu/ounce-mtp/commit/a191f0f402a2965d985de505e451e7ddd86d4e6c"
+        }
+      ],
+      "versions": [
+        "v0.2.4",
+        "v5.3.0-switch2-2",
+        "v5.4.0"
+      ]
+    }
+  ]
+}
