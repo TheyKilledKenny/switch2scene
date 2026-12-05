@@ -1,6 +1,6 @@
 ---
-import {articleUrl,categoryName,formatDate} from '../lib/site';
+import {articleUrl,categoryName,formatDate,url} from '../lib/site';
 const {article}=Astro.props;
 const f=article.frontmatter;
 ---
-<article class="news-card"><div class="eyebrow"><span class="tag">{categoryName(f.category)}</span><time datetime={f.date}>{formatDate(f.date)}</time></div><h3><a href={articleUrl(article)}>{f.title}</a></h3><p>{f.description}</p><a class="read" href={articleUrl(article)}>Leggi l'articolo <span aria-hidden="true">→</span></a></article>
+<article class="news-card">{f.cover && <img class="card-cover" src={url(f.cover)} alt="" width="1200" height="675" loading="lazy" decoding="async" />}<div class="eyebrow"><span class="tag">{categoryName(f.category)}</span><time datetime={f.date}>{formatDate(f.date)}</time></div><h3><a href={articleUrl(article)}>{f.title}</a></h3><p>{f.description}</p><a class="read" href={articleUrl(article)}>Leggi l'articolo <span aria-hidden="true">→</span></a></article>

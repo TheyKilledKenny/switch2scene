@@ -8,12 +8,13 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist && node scripts/check-rendered.mjs",
+    "build": "astro build && node scripts/build-cover-previews.mjs && pagefind --site dist && node scripts/check-rendered.mjs",
     "preview": "astro preview",
-    "check": "node scripts/check-content.mjs && node scripts/check-navigation.mjs"
+    "check": "node scripts/check-content.mjs && node scripts/check-navigation.mjs && node scripts/check-covers.mjs"
   },
   "dependencies": {
     "astro": "5.16.0",
-    "pagefind": "1.4.0"
+    "pagefind": "1.4.0",
+    "sharp": "0.34.5"
   }
 }

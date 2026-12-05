@@ -22,3 +22,21 @@ assert(fs.existsSync('dist/news/sonic-riders-rebuilt-crossplay/index.html'));
 assert(fs.existsSync('dist/news/cheeky-nands-02-prodinfof/index.html'));
 assert(fs.existsSync('dist/news/switch2probridge-xinput/index.html'));
 console.log('Rendered navigation and new content checks OK.');
+
+import {loadCoverRecords,socialPath} from './cover-utils.mjs';
+assert(fs.existsSync('dist/hero.svg.og.png'),'Missing generic social PNG');
+for(const record of loadCoverRecords()){
+  if(record.draft)continue;
+  const route=record.kind==='projects'?'progetti':'news';
+  const page=fs.readFileSync('dist/'+route+'/'+record.slug+'/index.html','utf8');
+  const cover=record.cover;
+  const social=base+socialPath(cover||'hero.svg');
+  assert(page.includes('property="og:image" content="https://theykilledkenny.github.io'+social+'"'),'Wrong social cover: '+record.slug);
+  if(cover){
+    assert(page.includes('src="'+base+cover+'"'),'Missing detail cover: '+record.slug);
+    assert(fs.existsSync('dist/'+cover)&&fs.existsSync('dist/'+socialPath(cover)),'Missing cover assets: '+record.slug);
+    const index=fs.readFileSync('dist/'+route+'/index.html','utf8');
+    assert(index.includes('src="'+base+cover+'"'),'Missing card cover: '+record.slug);
+  }else assert(!page.includes('class="detail-cover"'),'Legacy page has empty cover: '+record.slug);
+}
+console.log('Rendered cover and social metadata checks OK.');

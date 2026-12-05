@@ -11,7 +11,8 @@ export const categories = [
   {slug:'guide', name:'Guide', description:'Approfondimenti e consigli di sicurezza.'}
 ];
 export type Category = typeof categories[number];
-export const projects = projectsData;
+export type Cover = {cover?:string;coverAlt?:string;coverSource?:string;coverCredit?:string};
+export const projects = projectsData as (typeof projectsData[number] & Cover)[];
 export { scene };
 export function url(path='') {
   return import.meta.env.BASE_URL.replace(/\/$/,'') + '/' + path.replace(/^\//,'').replace(/\/$/,'') + (path && !path.includes('.') ? '/' : '');
@@ -20,7 +21,7 @@ export function formatDate(date:string) {
   return new Intl.DateTimeFormat('it-IT',{dateStyle:'long',timeZone:'UTC'}).format(new Date(date+'T12:00:00Z'));
 }
 export function categoryName(slug:string) { return categories.find(c=>c.slug===slug)?.name ?? slug; }
-export type Article = { frontmatter:{slug:string;title:string;description:string;date:string;category:string;projects?:string[];sources:string[];featured?:boolean;draft?:boolean}; Content:any };
+export type Article = { frontmatter:{slug:string;title:string;description:string;date:string;category:string;projects?:string[];sources:string[];featured?:boolean;draft?:boolean} & Cover; Content:any };
 const modules = import.meta.glob('../content/news/*.md',{eager:true}) as Record<string,Article>;
 export const news = Object.values(modules).filter(a=>!a.frontmatter.draft).sort((a,b)=>b.frontmatter.date.localeCompare(a.frontmatter.date)||a.frontmatter.slug.localeCompare(b.frontmatter.slug));
 export const secondaryCategories = new Set(['porting','pc-accessori']);

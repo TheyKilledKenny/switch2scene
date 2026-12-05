@@ -2,7 +2,8 @@
 import '../styles/global.css';
 import {categories,url} from '../lib/site';
 import {activeSection} from '../lib/navigation.mjs';
-const {title='Switch 2 Scene', description='News, homebrew, modding ed emulazione Nintendo Switch 2.', image='hero.svg'}=Astro.props;
+const {title='Switch 2 Scene', description='News, homebrew, modding ed emulazione Nintendo Switch 2.', image='hero.svg', imageAlt='Switch 2 Scene', ogType='website'}=Astro.props;
+const socialImage=new URL(url(image+'.og.png'),Astro.site);
 const fullTitle=title==='Switch 2 Scene'?title:title+' | Switch 2 Scene';
 const canonical=new URL(Astro.url.pathname,Astro.site);
 const active=activeSection(Astro.url.pathname,url());
@@ -26,11 +27,15 @@ const currentLink=(key,href)=>active===key
   <meta name="theme-color" content="#15171d" />
   <link rel="canonical" href={canonical} />
   <link rel="icon" type="image/svg+xml" href={url('icon.svg')} />
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={ogType} />
   <meta property="og:title" content={fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
-  <meta property="og:image" content={new URL(url(image),Astro.site)} />
+  <meta property="og:image" content={socialImage} />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content={imageAlt} />
+  <meta name="twitter:image" content={socialImage} />
+  <meta name="twitter:image:alt" content={imageAlt} />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="alternate" type="application/rss+xml" title="Switch 2 Scene — RSS" href={url('rss.xml')} />
 </head>
