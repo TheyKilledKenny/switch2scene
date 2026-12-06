@@ -33,15 +33,15 @@
     "name": "nx2-flow",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.7.0",
-    "checkedAt": "2026-12-04",
+    "version": "0.7.3",
+    "checkedAt": "2026-12-06",
     "status": "Release pubblica (sperimentale)",
-    "description": "Prerelease con lettura dei dati dei giochi da USB o PC sulla rete locale.",
+    "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato).",
-    "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura. La 0.7.0 legge i dati da USB FAT32/exFAT o PC con companion 0.6.0; il codice resta sulla microSD.",
-    "limits": "Prerelease: test su una console, pochi giochi; Wi-Fi non testato, titoli Switch 2 possono bloccarsi per throughput insufficiente. Firmware esatto non indicato. Rischi per dati e account; 0.6.6 consigliata per uso solo SD.",
+    "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura. La 0.7.0 legge i dati da USB FAT32/exFAT o PC con companion 0.6.0; il codice resta sulla microSD. La 0.7.1 corregge compatibilità e controllo NUP, la 0.7.2 semplifica il menu e la 0.7.3 introduce log versionati (loader 0.1.11).",
+    "limits": "Prerelease: test su una console, pochi giochi; Wi-Fi non testato, titoli Switch 2 possono bloccarsi per throughput insufficiente. Firmware esatto non indicato. Rischi per dati e account; 0.6.6 consigliata per uso solo SD. La 0.7.3 non è stata testata su console dall’autore; USB/PC invariati rispetto alla 0.7.0.",
     "repository": "https://github.com/Olmectron/nx2-flow",
-    "releases": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.0",
+    "releases": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.3",
     "history": [
       {
         "date": "2026-12-02",
@@ -70,8 +70,14 @@
       {
         "date": "2026-12-04",
         "text": "0.7.0: lettura dei dati da USB e PC, fork HEN+RO richiesto; test limitati."
+      },
+      {
+        "date": "2026-12-05",
+        "text": "0.7.1–0.7.3: correzioni del loader, menu semplificato, versioni nei log. USB/PC invariati; 0.6.6 stabile."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/nx2-flow.svg",
+    "coverAlt": "nx2-flow — Game manager per Switch 2"
   },
   {
     "slug": "hpak",
