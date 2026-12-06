@@ -2298,6 +2298,38 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-sw2-nro-forwarder-111-menu-home.md",
+      "slug": "sw2-nro-forwarder-111-menu-home",
+      "title": "SW2 NRO Forwarder 1.1.1: homebrew direttamente dal menu HOME",
+      "description": "Collegamenti nativi per le app NRO, creati sulla console o da PC; installazione sperimentale con rischi per la memoria interna.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "sw2-nro-forwarder"
+      ],
+      "sources": [
+        "https://github.com/ImDella/sw2-nro-forwarder/releases/tag/v1.1.1",
+        "https://github.com/ImDella/sw2-nro-forwarder",
+        "https://github.com/Hinoaaaaaf212/SeedSwap"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hinoaaaaaf212/seedswap",
+        "https://github.com/imdella/sw2-nro-forwarder"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/imdella/sw2-nro-forwarder",
+          "type": "release",
+          "identifier": "v1.1.1",
+          "url": "https://github.com/ImDella/sw2-nro-forwarder/releases/tag/v1.1.1"
+        }
+      ],
+      "versions": [
+        "v1.1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-sw2ps2-170-release.md",
       "slug": "sw2ps2-170-release",
       "title": "SW2PS2 1.7.0: release stabile con modalità HD, SMAA e aggiornamenti dall'emulatore",

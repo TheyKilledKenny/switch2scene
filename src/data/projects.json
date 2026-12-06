@@ -2005,5 +2005,28 @@
     ],
     "cover": "images/covers/projects/versionforge.svg",
     "coverAlt": "VersionForge — Backup degli aggiornamenti"
+  },
+  {
+    "slug": "sw2-nro-forwarder",
+    "name": "SW2 NRO Forwarder",
+    "category": "homebrew",
+    "author": "ImDella",
+    "version": "1.1.1",
+    "checkedAt": "2026-12-06",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Crea collegamenti HOME nativi per applicazioni NRO direttamente su Switch 2 o da PC.",
+    "requirements": "Firmware 23.0.1, kaiHEN 20261201.1 o successivo, SeedSwap 1.5.0+ e titolo host Switch 2 compatibile.",
+    "details": "Generazione e verifica dei pacchetti forwarder su console; strumenti desktop Windows, Linux e macOS. Le applicazioni restano sulla SD.",
+    "limits": "Test dichiarato su memoria interna; microSD Express non testata. Installazione di titoli non firmati con rischio di brick, perdita dati e ban. Nessuna persistenza di kaiHEN.",
+    "repository": "https://github.com/ImDella/sw2-nro-forwarder",
+    "releases": "https://github.com/ImDella/sw2-nro-forwarder/releases/tag/v1.1.1",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "1.1.1: distribuzione NRO con loader integrato e loader separato per PC."
+      }
+    ],
+    "cover": "images/covers/projects/sw2-nro-forwarder.svg",
+    "coverAlt": "SW2 NRO Forwarder — Collegamenti nativi alle app"
   }
 ]
