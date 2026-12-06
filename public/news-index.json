@@ -887,7 +887,8 @@
         "local-update-tool"
       ],
       "sources": [
-        "https://github.com/Kupie/local-update-tool/releases/tag/1.1.1"
+        "https://github.com/Kupie/local-update-tool/releases/tag/1.1.1",
+        "https://github.com/Kupie/local-update-tool/commit/57eb0d94dfd0685374b4d73385a3a4885756495a"
       ],
       "eventIds": [],
       "repositories": [
@@ -899,6 +900,12 @@
           "type": "release",
           "identifier": "1.1.1",
           "url": "https://github.com/Kupie/local-update-tool/releases/tag/1.1.1"
+        },
+        {
+          "repository": "https://github.com/kupie/local-update-tool",
+          "type": "commit",
+          "identifier": "57eb0d94dfd0685374b4d73385a3a4885756495a",
+          "url": "https://github.com/Kupie/local-update-tool/commit/57eb0d94dfd0685374b4d73385a3a4885756495a"
         }
       ],
       "versions": [
@@ -992,6 +999,44 @@
         "v0.2.0",
         "v0.4.0",
         "v0.5.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-nx2-flow-plk-switch2-edition.md",
+      "slug": "nx2-flow-plk-switch2-edition",
+      "title": "nx2-flow PLK: nuove possibilità per le Switch 2 Edition",
+      "description": "Un fork sperimentale migliora salvataggi e gestione delle edizioni potenziate con kaiHEN ufficiale.",
+      "date": "2026-12-06",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/issues/93",
+        "https://github.com/itsPLK/nx2-flow/releases/tag/v0.7.0-plk.1",
+        "https://github.com/itsPLK/nx2-flow/blob/v0.7.0-plk.1/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsplk/nx2-flow",
+        "https://github.com/olmectron/nx2-flow"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "issue",
+          "identifier": "93",
+          "url": "https://github.com/Olmectron/nx2-flow/issues/93"
+        },
+        {
+          "repository": "https://github.com/itsplk/nx2-flow",
+          "type": "release",
+          "identifier": "v0.7.0-plk.1",
+          "url": "https://github.com/itsPLK/nx2-flow/releases/tag/v0.7.0-plk.1"
+        }
+      ],
+      "versions": [
+        "v0.7.0-plk.1"
       ]
     },
     {
