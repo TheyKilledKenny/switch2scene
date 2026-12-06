@@ -1884,7 +1884,8 @@
     ],
     "checkedAt": "2026-12-06",
     "cover": "images/covers/projects/okaihen.svg",
-    "coverAlt": "okaihen — Fork sperimentale"
+    "coverAlt": "okaihen — Fork sperimentale",
+    "releases": "https://github.com/HerXayah/okaihen"
   },
   {
     "slug": "kaitube",
