@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-06",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -25,6 +25,10 @@
       {
         "date": "2026-11-28",
         "text": "LayeredFS integrato; supporto anche ai giochi Switch 1."
+      },
+      {
+        "date": "2026-12-05",
+        "text": "PR #54: moduli globali con test dichiarati su 23.0.1; PR #61: ricerca aggiornamenti 23.0.0; entrambe aperte, nessuna nuova release."
       }
     ]
   },
@@ -864,21 +868,27 @@
     "name": "KaiJam",
     "category": "homebrew",
     "author": "mizuiroame",
-    "version": "0.2.0",
-    "checkedAt": "2026-12-02",
+    "version": "1.1.0",
+    "checkedAt": "2026-12-06",
     "status": "Release pubblica",
-    "description": "Metronomo, generatore di note e accordatore musicale per Switch 2.",
+    "description": "Metronomo, accordatore, lettore MIDI, tastiera e pad per musicisti.",
     "requirements": "kaiHEN; microfono della console per l'accordatore.",
-    "details": "Metronomo da 20 a 300 BPM, accenti, suddivisioni, note di riferimento da C1 a C8 e accordature personalizzabili.",
-    "limits": "Accordatore per strumenti a corde pizzicate ancora in sviluppo; filtri audio possono influire sulle misure.",
+    "details": "1.0: esercizi ritmici, poliritmi, configurazioni e drone. 1.1: lettore MIDI, tastiera touch, drum pad e opzioni di latenza.",
+    "limits": "Accordatore sperimentale: il trattamento del microfono può attenuare le note ripetute. Nessun nuovo supporto firmware dimostrato.",
     "repository": "https://github.com/mizuiroame/KaiJam",
-    "releases": "https://github.com/mizuiroame/KaiJam/releases",
+    "releases": "https://github.com/mizuiroame/kaijam/releases/tag/v1.1.0",
     "history": [
       {
         "date": "2026-12-02",
         "text": "v0.2.0 pubblicata con file NRO."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "1.0–1.1: strumenti di pratica, MIDI, tastiera e pad."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/kaijam.svg",
+    "coverAlt": "KaiJam — Strumenti musicali"
   },
   {
     "slug": "kaijisho",
@@ -1087,11 +1097,11 @@
     "author": "ouncebrew",
     "category": "modding",
     "version": "",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-06",
     "status": "Sorgenti / WIP",
     "description": "SDK per homebrew Switch 2 e accesso ai servizi della console.",
     "requirements": "Toolchain ounce-devkit, ambiente compatibile.",
-    "details": "PR #21 propone encoder H.264 hardware, con test 720p dichiarati.",
+    "details": "PR #21 propone encoder H.264 hardware, con test 720p dichiarati. Il 4 dicembre sono state integrate correzioni per percorsi lunghi e codici lingua, oltre a un helper PadPointer.",
     "limits": "PR aperta alla verifica: non è una release ufficiale o un'applicazione pronta.",
     "repository": "https://github.com/ouncebrew/libounce",
     "releases": "https://github.com/ouncebrew/libounce",
@@ -1099,8 +1109,14 @@
       {
         "date": "2026-12-03",
         "text": "SDK per homebrew Switch 2 e accesso ai servizi della console."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "PR #19, #22 e #8 integrate: percorsi troppo lunghi rifiutati, confronto codici lingua corretto, helper giroscopio PadPointer."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/libounce.svg",
+    "coverAlt": "libounce — Libreria per homebrew"
   },
   {
     "slug": "ffmpeg-ounce",
@@ -1841,5 +1857,123 @@
     ],
     "cover": "images/covers/projects/chromium-nx.svg",
     "coverAlt": "Chromium NX — Browser web"
+  },
+  {
+    "slug": "okaihen",
+    "name": "okaihen",
+    "author": "HerXayah",
+    "category": "jailbreak",
+    "version": "",
+    "status": "Sorgenti (sperimentale)",
+    "description": "Fork sperimentale di kaiHEN con architettura per ricaricare il payload di un plugin.",
+    "requirements": "Ambiente Switch 2 compatibile con kaiHEN e devkit per compilazione; firmware aggiuntivi non verificati.",
+    "details": "Host permanente e payload sostituibile; impostazioni HEN e notifiche di sistema; correzioni al loader e all'avvio.",
+    "limits": "Nessuna release pubblica taggata o prova indipendente delle nuove funzioni; non è il kaiHEN ufficiale.",
+    "repository": "https://github.com/HerXayah/okaihen",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "text": "Correzioni a regressioni, loader e runtime plugin."
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "cover": "images/covers/projects/okaihen.svg",
+    "coverAlt": "okaihen — Fork sperimentale"
+  },
+  {
+    "slug": "kaitube",
+    "name": "KaiTube",
+    "author": "Sank-kab",
+    "category": "homebrew",
+    "version": "1.0.0",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Client YouTube nativo non ufficiale per Switch 2.",
+    "requirements": "kaiHEN compatibile; build con libkaihen 20261201.1, rete Internet.",
+    "details": "Login QR/codice, player rinnovato, decodifica hardware H.264/VP9/AV1 con fallback software, qualità fino a 4K.",
+    "limits": "Prestazioni e compatibilità dipendono da video, decoder e servizio YouTube; nessun nuovo firmware confermato; prudenza con account e sessioni.",
+    "repository": "https://github.com/Sank-kab/KaiTube",
+    "releases": "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "1.0.0: login QR, player e toolchain aggiornati."
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "cover": "images/covers/projects/kaitube.svg",
+    "coverAlt": "KaiTube — Client video nativo"
+  },
+  {
+    "slug": "ns2xusbdirect",
+    "name": "NS2xUSBDirect",
+    "author": "blueshockz47",
+    "category": "homebrew",
+    "version": "0.5.0-RC1",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Trasferimento file MTP da PC alla microSD mediante USB-C.",
+    "requirements": "kaiHEN compatibile, computer MTP e cavo dati; porta USB-C inferiore non in dock per il test SuperSpeed.",
+    "details": "RC1 usa blocchi USB/SD più ampi e riconnessione automatica. Test autore su E5: 107,2 MiB/s medi su 76,37 GiB.",
+    "limits": "Release candidate; velocità non garantita, copie interrotte non riprendono, nessuna scrittura NAND.",
+    "repository": "https://github.com/blueshockz47/NS2xUSBDirect",
+    "releases": "https://github.com/blueshockz47/NS2xUSBDirect/releases/tag/v0.5.0-RC1",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "text": "0.5.0-RC1: prestazioni USB 3 e recupero connessione."
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "cover": "images/covers/projects/ns2xusbdirect.svg",
+    "coverAlt": "NS2xUSBDirect — Trasferimenti MTP su USB"
+  },
+  {
+    "slug": "kokiri-save-manager",
+    "name": "Kokiri Save Manager",
+    "author": "xVotexX",
+    "category": "pc-accessori",
+    "version": "1.1.0",
+    "status": "Release pubblica",
+    "description": "Gestione desktop dei salvataggi di Ocarina of Time Remake per emulatori e ricompilazioni.",
+    "requirements": "Windows, Linux o macOS con runtime .NET 10 e salvataggi propri nel formato previsto.",
+    "details": "Confronto slot, copie, checksum, ripristino, monitoraggio cartelle e backup automatici.",
+    "limits": "Non gira sulla console; non estrae dati NAND e non è compatibile con i salvataggi del gioco N64.",
+    "repository": "https://github.com/xVotexX/Kokiri-Save-Manager",
+    "releases": "https://github.com/xVotexX/Kokiri-Save-Manager/releases/tag/v1.1.0",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Prima release 1.0.0."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "1.1.0: monitoraggio salvataggi e backup automatici."
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "cover": "images/covers/projects/kokiri-save-manager.svg",
+    "coverAlt": "Kokiri Save Manager — Gestore desktop dei salvataggi"
+  },
+  {
+    "slug": "switch2-wake",
+    "name": "Switch2Wake",
+    "author": "Fruitsmart",
+    "category": "pc-accessori",
+    "version": "1.4.0",
+    "status": "Release pubblica",
+    "description": "Accessorio ESP32-S3 per risvegliare Switch 2 dallo standby.",
+    "requirements": "LilyGO T-Display-S3 AMOLED 1,91 pollici provato dall'autore, alimentazione USB; Wi-Fi e broker MQTT per Home Assistant.",
+    "details": "Emulazione controller, pulsante locale, web, MQTT e integrazione Home Assistant, disconnessione dopo wake.",
+    "limits": "Solo standby, non spegnimento completo; non richiede kaiHEN e non è un exploit.",
+    "repository": "https://github.com/Fruitsmart/switch2-wake",
+    "releases": "https://github.com/Fruitsmart/switch2-wake/releases/tag/v1.4.0",
+    "history": [
+      {
+        "date": "2026-11-30",
+        "text": "Firmware pubblico 1.4.0."
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "cover": "images/covers/projects/switch2-wake.svg",
+    "coverAlt": "Switch2Wake — Risveglio console e domotica"
   }
 ]

@@ -1,0 +1,30 @@
+---
+slug: "libounce-gestione-file-lingua-giroscopio"
+title: "libounce migliora le fondamenta dell'homebrew: file, lingue e giroscopio"
+description: "Tre modifiche integrate il 4 dicembre riducono problemi nella gestione dei percorsi e delle lingue e aggiungono un helper PadPointer."
+date: "2026-12-06"
+category: homebrew
+featured: false
+projects: ["libounce"]
+sources: ["https://github.com/ouncebrew/libounce/pull/19","https://github.com/ouncebrew/libounce/pull/22","https://github.com/ouncebrew/libounce/pull/8","https://github.com/ouncebrew/libounce"]
+cover: "images/covers/news/libounce-gestione-file-lingua-giroscopio.svg"
+coverAlt: "libounce — File, lingue e giroscopio"
+---
+
+Non tutti gli aggiornamenti importanti della scena Switch 2 arrivano sotto forma di un nuovo programma. Il 4 dicembre sono state integrate tre modifiche nella libreria **libounce**, una delle basi su cui gli sviluppatori costruiscono gli homebrew.
+
+## File: evitare operazioni sul percorso sbagliato
+
+La PR #19 corregge un problema nella conversione dei percorsi troppo lunghi. Prima, una stringa superiore alla lunghezza gestita dal servizio filesystem poteva essere troncata silenziosamente: in certi casi un'operazione finiva per interessare un file diverso da quello richiesto.
+
+La correzione restituisce invece un errore esplicito, ENAMETOOLONG. L'autore ha riprodotto il problema e verificato il comportamento corretto su Switch 2 con kaiHEN 20261201, usando un salvataggio di prova. È un miglioramento concreto per file manager, strumenti di backup e programmi che costruiscono percorsi lunghi.
+
+## Lingue e metadati dei giochi
+
+La PR #22 modifica il confronto dei codici lingua, ignorando i byte che seguono il terminatore della stringa. Il problema era emerso su una console tedesca con firmware **23.0.1** e kaiHEN 20261128.1: Checkpoint poteva mostrare gli identificativi dei giochi al posto dei nomi e delle icone. La correzione è stata provata anche con test isolati su computer.
+
+## PadPointer
+
+La PR #8 integra un helper che usa il giroscopio per individuare l'uso di PadPointer. È uno strumento per gli sviluppatori, non una nuova interfaccia disponibile automaticamente in tutti gli homebrew.
+
+Le tre PR risultano integrate nel repository. Questo non significa che le applicazioni già installate includano le correzioni: occorre attendere le build che adottano la libreria aggiornata.

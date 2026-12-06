@@ -573,6 +573,136 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-kaihen-plugin-globali-aggiornamenti.md",
+      "slug": "kaihen-plugin-globali-aggiornamenti",
+      "title": "kaiHEN: moduli globali, gestione dei plugin e ricerca sugli aggiornamenti",
+      "description": "Le proposte di dicembre puntano a semplificare le mod e a studiare gli avvisi di aggiornamento; non sono ancora una nuova release.",
+      "date": "2026-12-06",
+      "category": "jailbreak",
+      "projects": [
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1",
+        "https://github.com/ouncebrew/kaihen/pull/54",
+        "https://github.com/ouncebrew/kaihen/pull/61",
+        "https://github.com/ouncebrew/kaihen/pull/60",
+        "https://github.com/ouncebrew/kaihen/issues/53",
+        "https://github.com/ouncebrew/kaihen/issues/39",
+        "https://github.com/ouncebrew/kaihen/issues/59",
+        "https://github.com/ouncebrew/kaihen/issues/57",
+        "https://github.com/ouncebrew/kaihen/issues/45",
+        "https://github.com/ouncebrew/kaihen/issues/56"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "20261201.1",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "54",
+          "url": "https://github.com/ouncebrew/kaihen/pull/54"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "61",
+          "url": "https://github.com/ouncebrew/kaihen/pull/61"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "60",
+          "url": "https://github.com/ouncebrew/kaihen/pull/60"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "53",
+          "url": "https://github.com/ouncebrew/kaihen/issues/53"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "39",
+          "url": "https://github.com/ouncebrew/kaihen/issues/39"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "59",
+          "url": "https://github.com/ouncebrew/kaihen/issues/59"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "57",
+          "url": "https://github.com/ouncebrew/kaihen/issues/57"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "45",
+          "url": "https://github.com/ouncebrew/kaihen/issues/45"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "56",
+          "url": "https://github.com/ouncebrew/kaihen/issues/56"
+        }
+      ],
+      "versions": [
+        "20261201.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-kaijam-110-midi-piano-batteria.md",
+      "slug": "kaijam-110-midi-piano-batteria",
+      "title": "KaiJam 1.1 trasforma Switch 2 in un piccolo studio musicale",
+      "description": "Dopo la 1.0, il metronomo per musicisti aggiunge MIDI, tastiera virtuale e pad per batteria.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "kaijam"
+      ],
+      "sources": [
+        "https://github.com/mizuiroame/kaijam/releases/tag/v1.0.0",
+        "https://github.com/mizuiroame/kaijam/releases/tag/v1.1.0",
+        "https://github.com/mizuiroame/kaijam"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mizuiroame/kaijam"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mizuiroame/kaijam",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/mizuiroame/kaijam/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaijam",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/mizuiroame/kaijam/releases/tag/v1.1.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0",
+        "v1.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-kaiphotos-110-condivisione-rete.md",
       "slug": "kaiphotos-110-condivisione-rete",
       "title": "KaiPhotos 1.1: le catture della Switch 2 arrivano anche sul telefono",
@@ -649,6 +779,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-kaitube-100-youtube-video-hardware.md",
+      "slug": "kaitube-100-youtube-video-hardware",
+      "title": "KaiTube 1.0: YouTube su Switch 2 con login QR e video hardware fino a 4K",
+      "description": "Il client homebrew di Sank-kab rinnova accesso all'account, player, decodifica hardware e navigazione.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "kaitube"
+      ],
+      "sources": [
+        "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0",
+        "https://github.com/Sank-kab/KaiTube"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/sank-kab/kaitube"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/sank-kab/kaitube",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-kaivesper-060-salvataggi-switch2-edition.md",
       "slug": "kaivesper-060-salvataggi-switch2-edition",
       "title": "KaiVesper 0.6.0 beta: salvataggi diretti su SD e Switch 2 Edition",
@@ -722,6 +882,44 @@
       "versions": [
         "v0.1.0",
         "v0.1.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-kokiri-save-manager-110-backup.md",
+      "slug": "kokiri-save-manager-110-backup",
+      "title": "Kokiri Save Manager 1.1: backup automatici e salvataggi tra emulatori e porting",
+      "description": "Un'app desktop dedicata ai salvataggi di Ocarina of Time Remake aggiunge rilevamento dei cambiamenti e copie automatiche.",
+      "date": "2026-12-06",
+      "category": "pc-accessori",
+      "projects": [
+        "kokiri-save-manager"
+      ],
+      "sources": [
+        "https://github.com/xVotexX/Kokiri-Save-Manager/releases/tag/v1.0.0",
+        "https://github.com/xVotexX/Kokiri-Save-Manager/releases/tag/v1.1.0",
+        "https://github.com/xVotexX/Kokiri-Save-Manager"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/xvotexx/kokiri-save-manager"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/xvotexx/kokiri-save-manager",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/xVotexX/Kokiri-Save-Manager/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/xvotexx/kokiri-save-manager",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/xVotexX/Kokiri-Save-Manager/releases/tag/v1.1.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0",
+        "v1.1.0"
       ]
     },
     {
@@ -895,6 +1093,48 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-libounce-gestione-file-lingua-giroscopio.md",
+      "slug": "libounce-gestione-file-lingua-giroscopio",
+      "title": "libounce migliora le fondamenta dell'homebrew: file, lingue e giroscopio",
+      "description": "Tre modifiche integrate il 4 dicembre riducono problemi nella gestione dei percorsi e delle lingue e aggiungono un helper PadPointer.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "libounce"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/libounce/pull/19",
+        "https://github.com/ouncebrew/libounce/pull/22",
+        "https://github.com/ouncebrew/libounce/pull/8",
+        "https://github.com/ouncebrew/libounce"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/libounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/libounce",
+          "type": "pull",
+          "identifier": "19",
+          "url": "https://github.com/ouncebrew/libounce/pull/19"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/libounce",
+          "type": "pull",
+          "identifier": "22",
+          "url": "https://github.com/ouncebrew/libounce/pull/22"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/libounce",
+          "type": "pull",
+          "identifier": "8",
+          "url": "https://github.com/ouncebrew/libounce/pull/8"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-loader-donor-main-npdm.md",
       "slug": "loader-donor-main-npdm",
       "title": "Perché i game loader non avviano tutti i giochi? Il ruolo del donor e di main.npdm",
@@ -1053,6 +1293,44 @@
       ],
       "versions": [
         "1.1.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-ns2xusbdirect-050-trasferimenti-usb.md",
+      "slug": "ns2xusbdirect-050-trasferimenti-usb",
+      "title": "NS2xUSBDirect: trasferimenti USB 3 oltre 100 MiB/s nei test dell'autore",
+      "description": "La release candidate 0.5.0-RC1 migliora la copia diretta dei file e il recupero della connessione MTP.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "ns2xusbdirect"
+      ],
+      "sources": [
+        "https://github.com/blueshockz47/NS2xUSBDirect/releases/tag/v0.5.0-RC1",
+        "https://github.com/blueshockz47/NS2xUSBDirect/releases/tag/v0.4.0-rc14",
+        "https://github.com/blueshockz47/NS2xUSBDirect"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blueshockz47/ns2xusbdirect"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blueshockz47/ns2xusbdirect",
+          "type": "release",
+          "identifier": "v0.5.0-RC1",
+          "url": "https://github.com/blueshockz47/NS2xUSBDirect/releases/tag/v0.5.0-RC1"
+        },
+        {
+          "repository": "https://github.com/blueshockz47/ns2xusbdirect",
+          "type": "release",
+          "identifier": "v0.4.0-rc14",
+          "url": "https://github.com/blueshockz47/NS2xUSBDirect/releases/tag/v0.4.0-rc14"
+        }
+      ],
+      "versions": [
+        "v0.4.0-rc14",
+        "v0.5.0-RC1"
       ]
     },
     {
@@ -1341,6 +1619,42 @@
         "v0.7.2",
         "v0.7.3"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-okaihen-plugin-hot-reload.md",
+      "slug": "okaihen-plugin-hot-reload",
+      "title": "okaihen: il fork che sperimenta plugin aggiornabili senza riavvio",
+      "description": "HerXayah sviluppa un host permanente con payload sostituibili, oltre a impostazioni e notifiche di sistema sperimentali.",
+      "date": "2026-12-06",
+      "category": "jailbreak",
+      "projects": [
+        "okaihen"
+      ],
+      "sources": [
+        "https://github.com/HerXayah/okaihen",
+        "https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08",
+        "https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5",
+        "https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/herxayah/okaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/herxayah/okaihen",
+          "type": "commit",
+          "identifier": "4d062cf938bda62f8dbb6312d8f6a5a122a78c08",
+          "url": "https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08"
+        },
+        {
+          "repository": "https://github.com/herxayah/okaihen",
+          "type": "commit",
+          "identifier": "da4e3b0ae3b5144873f79804c78bb2d25551cec5",
+          "url": "https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-ounce-mtp-usb3.md",
@@ -2104,6 +2418,36 @@
       ],
       "versions": [
         "v0.2.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-switch2wake-esp32-home-assistant.md",
+      "slug": "switch2wake-esp32-home-assistant",
+      "title": "Switch2Wake: risvegliare Switch 2 con ESP32 e Home Assistant",
+      "description": "Un accessorio open source simula un controller per riattivare la console dallo standby e integrarla nella domotica.",
+      "date": "2026-12-06",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-wake"
+      ],
+      "sources": [
+        "https://github.com/Fruitsmart/switch2-wake",
+        "https://github.com/Fruitsmart/switch2-wake/releases/tag/v1.4.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fruitsmart/switch2-wake"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/fruitsmart/switch2-wake",
+          "type": "release",
+          "identifier": "v1.4.0",
+          "url": "https://github.com/Fruitsmart/switch2-wake/releases/tag/v1.4.0"
+        }
+      ],
+      "versions": [
+        "v1.4.0"
       ]
     },
     {
