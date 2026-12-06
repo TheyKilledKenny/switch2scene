@@ -2572,6 +2572,36 @@
         "v5.3.0-switch2-2",
         "v5.4.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-versionforge-210-backup-aggiornamenti.md",
+      "slug": "versionforge-210-backup-aggiornamenti",
+      "title": "VersionForge 2.1.0: torna alla versione originale dei giochi",
+      "description": "Backup degli aggiornamenti su microSD e ripristino successivo per giochi Switch e Switch 2.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "versionforge"
+      ],
+      "sources": [
+        "https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0",
+        "https://github.com/MaxLiebe/VersionForge"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/maxliebe/versionforge"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/maxliebe/versionforge",
+          "type": "release",
+          "identifier": "v2.1.0",
+          "url": "https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0"
+        }
+      ],
+      "versions": [
+        "v2.1.0"
+      ]
     }
   ]
 }

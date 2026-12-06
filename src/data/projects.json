@@ -1982,5 +1982,28 @@
     "checkedAt": "2026-12-06",
     "cover": "images/covers/projects/switch2-wake.svg",
     "coverAlt": "Switch2Wake — Risveglio console e domotica"
+  },
+  {
+    "slug": "versionforge",
+    "name": "VersionForge",
+    "category": "homebrew",
+    "author": "Amalox (MaxLiebe)",
+    "version": "2.1.0",
+    "checkedAt": "2026-12-06",
+    "status": "Release",
+    "description": "Gestione reversibile degli aggiornamenti installati dei giochi Switch e Switch 2.",
+    "requirements": "Switch 2 con kaiHEN e spazio libero su microSD; firmware specifico non dichiarato.",
+    "details": "Salva contenuti e metadati degli aggiornamenti, permette il ritorno alla versione base e il ripristino del backup.",
+    "limits": "Salvataggi recenti potenzialmente incompatibili con la versione base; restrizioni Nintendo non sempre rimovibili; il titolo host in uso non è modificabile.",
+    "repository": "https://github.com/MaxLiebe/VersionForge",
+    "releases": "https://github.com/MaxLiebe/VersionForge/releases",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "2.1.0: nuova cartella dati e migrazione automatica dei backup 2.0.x senza sovrascrittura."
+      }
+    ],
+    "cover": "images/covers/projects/versionforge.svg",
+    "coverAlt": "VersionForge — Backup degli aggiornamenti"
   }
 ]
