@@ -41,6 +41,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-chromium-nx-switch2-browser.md",
+      "slug": "chromium-nx-switch2-browser",
+      "title": "Chromium NX porta il browser completo su Switch 2",
+      "description": "La release 0.2.0 esegue Chromium ARM64 tramite Linux come libreria, con mouse Joy-Con 2 e video hardware.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "chromium-nx"
+      ],
+      "sources": [
+        "https://github.com/shodowlo/chromium-nx/releases/tag/v0.2.0",
+        "https://github.com/shodowlo/chromium-nx"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/shodowlo/chromium-nx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/shodowlo/chromium-nx",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/shodowlo/chromium-nx/releases/tag/v0.2.0"
+        }
+      ],
+      "versions": [
+        "v0.2.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-01-drako3d-api-grafica-switch2.md",
       "slug": "drako3d-api-grafica-switch2",
       "title": "Drako3D: l’API grafica open source pensata per la GPU di Nintendo Switch 2",

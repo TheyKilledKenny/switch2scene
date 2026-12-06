@@ -1818,5 +1818,28 @@
     ],
     "cover": "images/covers/projects/ns2xzilla.svg",
     "coverAlt": "NS2xZilla — File manager e USBDirect"
+  },
+  {
+    "slug": "chromium-nx",
+    "name": "Chromium NX",
+    "author": "shodowlo",
+    "category": "homebrew",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-06",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Browser Chromium ARM64 eseguito tramite Linux come libreria.",
+    "requirements": "Switch 2 con kaiHEN; test dichiarato su firmware 23.0.1 e kaiHEN 20261117.1.",
+    "details": "Zink su OunceVK, Joy-Con 2 come mouse, tastiera USB, profilo persistente e video H.264 hardware.",
+    "limits": "JavaScript senza JIT su Switch 2; altri firmware non verificati. Software sperimentale.",
+    "repository": "https://github.com/shodowlo/chromium-nx",
+    "releases": "https://github.com/shodowlo/chromium-nx/releases/tag/v0.2.0",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "text": "0.2.0: prima release con supporto Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/chromium-nx.svg",
+    "coverAlt": "Chromium NX — Browser web"
   }
 ]
