@@ -1296,6 +1296,35 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-melonds-nx2-11-online-microfono.md",
+      "slug": "melonds-nx2-11-online-microfono",
+      "title": "melonDS NX2 1.1: online e microfono per i giochi Nintendo DS",
+      "description": "Il porting aggiunge server WFC alternativi, microfono anche in dock e ROM ZIP; multiplayer locale ancora assente.",
+      "date": "2026-12-06",
+      "category": "emulatori",
+      "projects": [
+        "melonds-nx2"
+      ],
+      "sources": [
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/clutch0011/melonds-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "release",
+          "identifier": "v1.1",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1"
+        }
+      ],
+      "versions": [
+        "v1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-ns2xusbdirect-050-trasferimenti-usb.md",
       "slug": "ns2xusbdirect-050-trasferimenti-usb",
       "title": "NS2xUSBDirect: trasferimenti USB 3 oltre 100 MiB/s nei test dell'autore",

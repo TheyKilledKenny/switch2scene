@@ -1,0 +1,26 @@
+---
+slug: "melonds-nx2-11-online-microfono"
+title: "melonDS NX2 1.1: online e microfono per i giochi Nintendo DS"
+description: "Il porting aggiunge server WFC alternativi, microfono anche in dock e ROM ZIP; multiplayer locale ancora assente."
+date: "2026-12-06"
+category: emulatori
+featured: true
+projects: ["melonds-nx2"]
+sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1"]
+cover: "images/covers/news/melonds-nx2-11-online-microfono.svg"
+coverAlt: "melonDS NX2 1.1 — Online WFC, microfono e ZIP"
+---
+
+Il 4 dicembre Clutch0011 ha pubblicato melonDS NX2 1.1, un aggiornamento del porting nativo per Switch 2 che amplia le funzioni del Nintendo DS emulato.
+
+## Online e microfono
+
+I giochi possono collegarsi ai server sostitutivi Nintendo WFC attraverso la connessione Internet della console. Non è il ritorno del servizio ufficiale Nintendo e non introduce il multiplayer locale: il gioco via LAN resta in programma. In modalità DSi la connessione potrebbe non funzionare.
+
+Il microfono della console ora viene utilizzato dai giochi anche in dock. Per simulare un soffio prolungato, che il filtro del microfono potrebbe attenuare, è disponibile il click dello stick sinistro.
+
+## Libreria e compatibilità
+
+Le ROM ZIP vengono riconosciute direttamente, anche con più giochi nello stesso archivio. La release corregge inoltre la persistenza delle impostazioni firmware e WFC e modifica il comportamento dei pulsanti quando si ruotano gli schermi.
+
+Serve un ambiente kaiHEN funzionante. La build usa libkaihen 20261117.1; il firmware 23.0.1 è il riferimento documentato per la beta precedente, non una nuova matrice di compatibilità. La modalità DSi resta sperimentale e richiede i relativi dump; lo slot GBA non è supportato. Conservate copie dei salvataggi prima di aggiornare.
