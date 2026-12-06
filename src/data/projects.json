@@ -5,11 +5,11 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-07",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
-    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili.",
+    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria).",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
@@ -29,6 +29,10 @@
       {
         "date": "2026-12-05",
         "text": "PR #54: moduli globali con test dichiarati su 23.0.1; PR #61: ricerca aggiornamenti 23.0.0; entrambe aperte, nessuna nuova release."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "PR #63 integrata: avvio, arresto e riavvio dei plugin; test su console dichiarati dall'autore, nessun nuovo firmware confermato."
       }
     ]
   },
@@ -426,12 +430,12 @@
   },
   {
     "slug": "sw2ps2",
-    "version": "1.8.0",
-    "checkedAt": "2026-12-04",
+    "version": "1.8.1",
+    "checkedAt": "2026-12-07",
     "status": "Release pubblica (sperimentale)",
     "description": "Emulatore PS2 con filtro Sharp 2D, supersampling e renderer Vulkan.",
     "requirements": "kaiHEN compatibile e copie personali di giochi e BIOS.",
-    "details": "Filtro 2D opzionale per HUD/testo, supersampling 3x/4x, quick resume e autoload, gestione save state; rimossi renderer OpenGL e software.",
+    "details": "Filtro 2D opzionale per HUD/testo, supersampling 3x/4x, quick resume e autoload, gestione save state; rimossi renderer OpenGL e software. La 1.8.1 aggiunge BFI e generazione di fotogrammi a 120 Hz.",
     "limits": "Compatibilità e prestazioni dipendono dal gioco; backup dei salvataggi prima di cancellazioni.",
     "history": [
       {
@@ -453,13 +457,17 @@
       {
         "date": "2026-12-03",
         "text": "1.8.0: Emulatore PS2 con filtro Sharp 2D, supersampling e renderer Vulkan."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "1.8.1: BFI, due modalità di frame generation, correzioni input e flash."
       }
     ],
     "name": "SW2PS2",
     "category": "emulatori",
     "author": "Rodpad",
     "repository": "https://github.com/Rodpad/SW2PS2",
-    "releases": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.0"
+    "releases": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.1"
   },
   {
     "slug": "slay-the-spire-2",

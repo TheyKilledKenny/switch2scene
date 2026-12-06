@@ -160,6 +160,60 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-emulatori-rodpad-120hz.md",
+      "slug": "emulatori-rodpad-120hz",
+      "title": "SW2PS2, SW2SNES e SW2NES: emulazione più fluida a 120 Hz",
+      "description": "Tre emulatori di Rodpad introducono tecniche per migliorare la percezione del movimento sui display compatibili.",
+      "date": "2026-12-07",
+      "category": "emulatori",
+      "projects": [
+        "sw2ps2"
+      ],
+      "sources": [
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.1",
+        "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.1",
+        "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1-experimental.8",
+        "https://github.com/Rodpad/SW2NES/commit/b6083c950edbb3d0752d3214b989b61eacb3e4e9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/rodpad/sw2nes",
+        "https://github.com/rodpad/sw2ps2",
+        "https://github.com/rodpad/sw2snes"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.8.1",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.1"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2snes",
+          "type": "release",
+          "identifier": "v1.6.1",
+          "url": "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.1"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2nes",
+          "type": "release",
+          "identifier": "v2.18.1-experimental.8",
+          "url": "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1-experimental.8"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2nes",
+          "type": "commit",
+          "identifier": "b6083c950edbb3d0752d3214b989b61eacb3e4e9",
+          "url": "https://github.com/Rodpad/SW2NES/commit/b6083c950edbb3d0752d3214b989b61eacb3e4e9"
+        }
+      ],
+      "versions": [
+        "v1.6.1",
+        "v1.8.1",
+        "v2.18.1-experimental.8"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-exfatte2-exfat-offline.md",
       "slug": "exfatte2-exfat-offline",
       "title": "exFATTE2: un nuovo strumento per installare il driver exFAT offline",
@@ -616,11 +670,15 @@
         "https://github.com/ouncebrew/kaihen/issues/59",
         "https://github.com/ouncebrew/kaihen/issues/57",
         "https://github.com/ouncebrew/kaihen/issues/45",
-        "https://github.com/ouncebrew/kaihen/issues/56"
+        "https://github.com/ouncebrew/kaihen/issues/56",
+        "https://github.com/ouncebrew/kaihen/pull/63",
+        "https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163",
+        "https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/ouncebrew/kaihen"
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/ouncebrew/kaihen-plugin-manager"
       ],
       "events": [
         {
@@ -682,6 +740,24 @@
           "type": "issue",
           "identifier": "56",
           "url": "https://github.com/ouncebrew/kaihen/issues/56"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "63",
+          "url": "https://github.com/ouncebrew/kaihen/pull/63"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "28e3044f486eec4c405e2794c98c2888b500e163",
+          "url": "https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen-plugin-manager",
+          "type": "commit",
+          "identifier": "7e849cbbbbab4ab15b95a104debcbd862816b871",
+          "url": "https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871"
         }
       ],
       "versions": [

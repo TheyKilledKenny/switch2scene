@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/54","https://github.com/ouncebrew/kaihen/pull/61","https://github.com/ouncebrew/kaihen/pull/60","https://github.com/ouncebrew/kaihen/issues/53","https://github.com/ouncebrew/kaihen/issues/39","https://github.com/ouncebrew/kaihen/issues/59","https://github.com/ouncebrew/kaihen/issues/57","https://github.com/ouncebrew/kaihen/issues/45","https://github.com/ouncebrew/kaihen/issues/56"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/54","https://github.com/ouncebrew/kaihen/pull/61","https://github.com/ouncebrew/kaihen/pull/60","https://github.com/ouncebrew/kaihen/issues/53","https://github.com/ouncebrew/kaihen/issues/39","https://github.com/ouncebrew/kaihen/issues/59","https://github.com/ouncebrew/kaihen/issues/57","https://github.com/ouncebrew/kaihen/issues/45","https://github.com/ouncebrew/kaihen/issues/56","https://github.com/ouncebrew/kaihen/pull/63","https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163","https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871"]
 cover: "images/covers/news/kaihen-plugin-globali-aggiornamenti.svg"
 coverAlt: "kaiHEN — Nuove proposte per mod e plugin"
 ---
@@ -21,7 +21,7 @@ L'autore riferisce test unitari riusciti e prove su hardware con firmware **23.0
 
 ## Plugin e aggiornamenti
 
-La richiesta #53 nasce dall'esperienza di SW2Transfer: aggiornare un plugin in background oggi può richiedere il riavvio della console. Si discute quindi la possibilità di sostituirlo senza riavviare l'intero ambiente. È una richiesta, non una funzione disponibile.
+La richiesta #53 nasce dall'esperienza di SW2Transfer: aggiornare un plugin in background oggi può richiedere il riavvio della console. Si discute quindi la possibilità di sostituirlo senza riavviare l'intero ambiente. Era una richiesta ancora aperta al momento delle prime discussioni; il codice è stato integrato il 6 dicembre, come descritto nell'aggiornamento qui sotto.
 
 Il 5 dicembre la PR #61 ha inoltre proposto un plugin sperimentale per lo studio dello stato degli aggiornamenti di sistema sul firmware **23.0.0**. Il precedente strumento di ricerca FS Remote (#60) risulta chiuso. L'autore documenta misure sul firmware indicato, ma non un metodo universale né un aggiornamento di kaiHEN. Intervenire sui dati di sistema comporta rischi importanti.
 
@@ -30,3 +30,11 @@ Il 5 dicembre la PR #61 ha inoltre proposto un plugin sperimentale per lo studio
 Le discussioni riguardano anche la riattivazione del netloader, la compatibilità con API di modding di Atmosphère, i problemi con la rimozione della microSD e il backup dei dati di calibrazione. La segnalazione sulle latenze di lettura di grandi immagini RomFS è stata chiusa senza una correzione verificata; non va interpretata come un bug risolto. Anche il backup automatico di PRODINFO rimane una proposta, non un sistema di ripristino dimostrato.
 
 Per ora non emerge alcun nuovo supporto confermato al firmware 23.5.0. Le modifiche dei singoli fork vanno considerate separatamente dalla distribuzione ufficiale. kaiHEN resta sperimentale e un homebrew non affidabile può danneggiare la memoria interna.
+
+## Aggiornamento del 7 dicembre: i plugin si riavviano senza riavviare la console
+
+La PR #63 di Malev0 è stata integrata nel ramo principale il 6 dicembre alle 20:29 UTC. Le nuove API permettono di avviare, fermare e riavviare i plugin durante la sessione. Prima di sostituire un plugin, kaiHEN controlla che il nuovo file sia completo; i plugin predisposti possono chiudere ordinatamente le proprie attività. Se dopo cinque secondi non hanno terminato, l'applicazione può attendere o chiedere la chiusura forzata. Quest'ultima non garantisce il ripristino delle modifiche già effettuate dal plugin.
+
+L'autore riferisce prove su Switch 2 con ftpd, SeedSwap e plugin-echo, comprese chiusure ordinate e forzate. Non ha verificato specificamente l'avvio simultaneo di un gioco o un plugin che si blocca durante l'avvio. Alcuni plugin privi di servizio possono inoltre non essere identificabili dopo la chiusura di altri processi.
+
+Il nuovo repository ufficiale kaihen-plugin-manager contiene già il sorgente di un'interfaccia che elenca i plugin, ne mostra lo stato e rileva modifiche ai file. Non va confuso con il meccanismo sperimentale di sostituzione del payload del fork okaihen. Non è confermata una release binaria con le nuove API; il firmware preciso dei test non è indicato e non si tratta di un nuovo exploit.
