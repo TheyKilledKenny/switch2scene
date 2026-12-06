@@ -2028,5 +2028,28 @@
     ],
     "cover": "images/covers/projects/sw2-nro-forwarder.svg",
     "coverAlt": "SW2 NRO Forwarder — Collegamenti nativi alle app"
+  },
+  {
+    "slug": "infamous2-switch2",
+    "name": "inFAMOUS 2",
+    "author": "Bryce4643",
+    "category": "porting",
+    "version": "Sorgenti",
+    "checkedAt": "2026-12-06",
+    "status": "In sviluppo (sorgenti)",
+    "description": "Ricompilazione nativa del gioco PS3 per Switch 2.",
+    "requirements": "kaiHEN, copia PS3 USA PSN propria, PC con Docker e circa 20 GB liberi su microSD. Firmware numerico non dichiarato.",
+    "details": "Traduzione PowerPC in C e ARM64, Vulkan/OunceVK, menu impostazioni e ottimizzazione PGO.",
+    "limits": "23–30 FPS dichiarati in portatile; dock non testato, nessun binario pronto o verifica indipendente.",
+    "repository": "https://github.com/Bryce4643/infamous2-port-NX",
+    "releases": "https://github.com/Bryce4643/infamous2-port-NX",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "text": "Repository del port Switch 2 pubblicato; sorgenti e istruzioni di compilazione."
+      }
+    ],
+    "cover": "images/covers/projects/infamous2-switch2.svg",
+    "coverAlt": "inFAMOUS 2 — Port nativo da PS3"
   }
 ]

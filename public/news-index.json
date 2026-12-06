@@ -469,6 +469,30 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-infamous2-ricompilazione-switch2.md",
+      "slug": "infamous2-ricompilazione-switch2",
+      "title": "inFAMOUS 2 su Switch 2: ricompilazione nativa dalla PS3",
+      "description": "Il port sperimentale traduce il codice PowerPC in ARM64 e usa Vulkan, con 23–30 FPS dichiarati in portatile.",
+      "date": "2026-12-06",
+      "category": "porting",
+      "projects": [
+        "infamous2-switch2"
+      ],
+      "sources": [
+        "https://github.com/Bryce4643/infamous2-port-NX",
+        "https://github.com/4evry1/infamous2-port-NX",
+        "https://github.com/SamiEnazi/infamous2-port"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/4evry1/infamous2-port-nx",
+        "https://github.com/bryce4643/infamous2-port-nx",
+        "https://github.com/samienazi/infamous2-port"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-04-iz2s-dualboot-kaihen.md",
       "slug": "iz2s-dualboot-kaihen",
       "title": "IZ2S 0.5.0: due ambienti homebrew sulla stessa Switch 2",
