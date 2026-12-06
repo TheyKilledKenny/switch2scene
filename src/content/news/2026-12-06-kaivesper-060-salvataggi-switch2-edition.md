@@ -1,0 +1,26 @@
+---
+slug: "kaivesper-060-salvataggi-switch2-edition"
+title: "KaiVesper 0.6.0 beta: salvataggi diretti su SD e Switch 2 Edition"
+description: "La nuova beta integra lo stand-in e separa le edizioni potenziate; KaiVesper-Prep debutta in un pacchetto Windows."
+date: "2026-12-06"
+category: loaders
+featured: true
+projects: ["kaivesper","kaivesper-prep"]
+sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta"]
+cover: "images/covers/news/kaivesper-060-salvataggi-switch2-edition.svg"
+coverAlt: "KaiVesper 0.6.0 — Salvataggi su SD e Switch 2 Edition"
+---
+
+Il 6 dicembre Sank-kab ha pubblicato KaiVesper 0.6.0-beta insieme alla prima release impacchettata di KaiVesper-Prep. L'obiettivo è ridurre la dipendenza dai salvataggi del titolo ospitante e gestire meglio le edizioni potenziate.
+
+## Salvataggi senza scambio sulla NAND
+
+Un piccolo modulo stand-in integrato intercetta le richieste dei profili a 64 bit e indirizza i salvataggi dell'account, del dispositivo, temporanei e della cache verso la microSD. L'autore descrive anche la migrazione automatica dei vecchi salvataggi e il ripristino dell'eventuale salvataggio stock precedentemente scambiato. Non è una garanzia che ogni titolo o salvataggio sia compatibile: prima di migrare, conservate un backup indipendente.
+
+## Switch 2 Edition e pacchetti aggiuntivi
+
+La beta introduce un terzo slot host dedicato alle Switch 2 Edition, oltre a quelli Switch 1 e Switch 2. La libreria distingue le tre categorie e supporta la gestione virtuale dei pacchetti aggiuntivi AOC, compresi gli upgrade pack. Il companion Windows amplia la preparazione dei metadati e le correzioni per servizi di sistema e trasferimenti OunceMTP.
+
+## Requisiti
+
+Il riferimento è kaiHEN 20261201.1; alcune funzioni avanzate richiedono le modifiche previste dal progetto. Il pacchetto Windows necessita di Node.js e, per determinate operazioni, Python; Docker e WSL2 riguardano funzioni specifiche. Si tratta di prerelease: non dimostra un nuovo jailbreak o la compatibilità con il firmware 23.5.0.

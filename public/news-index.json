@@ -543,6 +543,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-06-kaiphotos-110-condivisione-rete.md",
+      "slug": "kaiphotos-110-condivisione-rete",
+      "title": "KaiPhotos 1.1: le catture della Switch 2 arrivano anche sul telefono",
+      "description": "La galleria homebrew aggiunge memoria interna, album di rete e condivisione temporanea tramite QR code.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "kaiphotos"
+      ],
+      "sources": [
+        "https://github.com/mizuiroame/kaiphotos/releases/tag/v1.0.0",
+        "https://github.com/mizuiroame/kaiphotos/releases/tag/v1.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mizuiroame/kaiphotos"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mizuiroame/kaiphotos",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/mizuiroame/kaiphotos/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaiphotos",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/mizuiroame/kaiphotos/releases/tag/v1.1.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0",
+        "v1.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-kaiplayer-moonlight-media.md",
       "slug": "kaiplayer-moonlight-media",
       "title": "Musica, audiolibri e streaming: KaiPlayer e Moonlight-CivSwitch",
@@ -579,6 +616,82 @@
       "versions": [
         "v0.1.4",
         "v1.8.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-kaivesper-060-salvataggi-switch2-edition.md",
+      "slug": "kaivesper-060-salvataggi-switch2-edition",
+      "title": "KaiVesper 0.6.0 beta: salvataggi diretti su SD e Switch 2 Edition",
+      "description": "La nuova beta integra lo stand-in e separa le edizioni potenziate; KaiVesper-Prep debutta in un pacchetto Windows.",
+      "date": "2026-12-06",
+      "category": "loaders",
+      "projects": [
+        "kaivesper",
+        "kaivesper-prep"
+      ],
+      "sources": [
+        "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta",
+        "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/sank-kab/kaivesper",
+        "https://github.com/sank-kab/kaivesper-prep"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/sank-kab/kaivesper",
+          "type": "release",
+          "identifier": "v0.6.0-beta",
+          "url": "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper-prep",
+          "type": "release",
+          "identifier": "v0.6.0-beta",
+          "url": "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta"
+        }
+      ],
+      "versions": [
+        "v0.6.0-beta"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-kanso-launcher-cover-flow-usb.md",
+      "slug": "kanso-launcher-cover-flow-usb",
+      "title": "Kanso: un nuovo launcher 3D per Switch 2, con companion USB",
+      "description": "La prima release del launcher Rust porta Cover Flow, mod LayeredFS e trasferimento MTP; la 0.1.1 corregge i file oltre 4 GiB.",
+      "date": "2026-12-06",
+      "category": "loaders",
+      "projects": [
+        "kanso"
+      ],
+      "sources": [
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.1.0",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.1.1",
+        "https://github.com/v0lumehi/kanso"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/v0lumehi/kanso"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.1.1",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.1.1"
+        }
+      ],
+      "versions": [
+        "v0.1.0",
+        "v0.1.1"
       ]
     },
     {
@@ -910,6 +1023,36 @@
       ],
       "versions": [
         "1.1.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-ns2xzilla-102-usbdirect.md",
+      "slug": "ns2xzilla-102-usbdirect",
+      "title": "NS2xZilla 1.0.2: file manager con USBDirect e una nuova interfaccia",
+      "description": "La nuova release aggiunge il trasferimento USB verso Windows, progressi in tempo reale e interfaccia Liquid Glass.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "ns2xzilla"
+      ],
+      "sources": [
+        "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable",
+        "https://github.com/blueshockz47/NS2xZilla"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blueshockz47/ns2xzilla"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blueshockz47/ns2xzilla",
+          "type": "release",
+          "identifier": "v1.0.2-Stable",
+          "url": "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable"
+        }
+      ],
+      "versions": [
+        "v1.0.2-Stable"
       ]
     },
     {
@@ -1723,6 +1866,62 @@
       "versions": [
         "v0.11.0",
         "v0.12.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-06-store-homebrew-brewstore-sw2store.md",
+      "slug": "store-homebrew-brewstore-sw2store",
+      "title": "Store homebrew: Brewstore accelera i download e SW2 Store migliora gli aggiornamenti",
+      "description": "Brewstore 1.4.1 e SW2 Store 2.15 rendono più pratiche l'installazione e la gestione delle app.",
+      "date": "2026-12-06",
+      "category": "homebrew",
+      "projects": [
+        "brewstore",
+        "sw2store"
+      ],
+      "sources": [
+        "https://github.com/HerXayah/brewstore/releases/tag/1.4.1",
+        "https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1",
+        "https://github.com/theeteempire/sw2store/releases/tag/v2.9",
+        "https://github.com/theeteempire/sw2store/releases/tag/v2.13",
+        "https://github.com/theeteempire/sw2store/releases/tag/v2.15"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/herxayah/brewstore",
+        "https://github.com/theeteempire/sw2store"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/herxayah/brewstore",
+          "type": "release",
+          "identifier": "1.4.1",
+          "url": "https://github.com/HerXayah/brewstore/releases/tag/1.4.1"
+        },
+        {
+          "repository": "https://github.com/theeteempire/sw2store",
+          "type": "release",
+          "identifier": "v2.9",
+          "url": "https://github.com/theeteempire/sw2store/releases/tag/v2.9"
+        },
+        {
+          "repository": "https://github.com/theeteempire/sw2store",
+          "type": "release",
+          "identifier": "v2.13",
+          "url": "https://github.com/theeteempire/sw2store/releases/tag/v2.13"
+        },
+        {
+          "repository": "https://github.com/theeteempire/sw2store",
+          "type": "release",
+          "identifier": "v2.15",
+          "url": "https://github.com/theeteempire/sw2store/releases/tag/v2.15"
+        }
+      ],
+      "versions": [
+        "1.4.1",
+        "v2.13",
+        "v2.15",
+        "v2.9"
       ]
     },
     {

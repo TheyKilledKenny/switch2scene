@@ -1,0 +1,24 @@
+---
+slug: "store-homebrew-brewstore-sw2store"
+title: "Store homebrew: Brewstore accelera i download e SW2 Store migliora gli aggiornamenti"
+description: "Brewstore 1.4.1 e SW2 Store 2.15 rendono più pratiche l'installazione e la gestione delle app."
+date: "2026-12-06"
+category: homebrew
+featured: false
+projects: ["brewstore","sw2store"]
+sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15"]
+cover: "images/covers/news/store-homebrew-brewstore-sw2store.svg"
+coverAlt: "Homebrew store — Download e aggiornamenti"
+---
+
+Due store homebrew indipendenti hanno ricevuto aggiornamenti importanti tra il 5 e il 6 dicembre.
+
+## Brewstore 1.4.1
+
+Il changelog del progetto HerXayah mostra lo spostamento del download e dell'estrazione in un thread dedicato, oltre all'introduzione dei download paralleli. L'obiettivo è rendere il catalogo più reattivo quando si installano programmi. La release contiene il NRO e un file con i checksum; non sono stati pubblicati benchmark che quantifichino il guadagno.
+
+## SW2 Store 2.15
+
+La serie 2.9–2.15 ha introdotto l'avvio con catalogo in cache, aggiornamenti cumulativi, correzioni nella cancellazione delle applicazioni e una gestione più coerente dei percorsi visibili a hbmenu. La 2.15 aggiunge il controllo manuale della versione dello store nelle impostazioni e migliora la lettura del suo file di stato.
+
+Sono strumenti per un ambiente homebrew funzionante, non exploit. Utilizzate cataloghi affidabili e verificate la provenienza delle app: installazione e aggiornamento di software homebrew possono modificare file della microSD.

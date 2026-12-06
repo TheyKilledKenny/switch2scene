@@ -105,15 +105,15 @@
     "name": "KaiVesper",
     "category": "loaders",
     "author": "Sank-kab",
-    "version": "0.5.1-beta",
-    "checkedAt": "2026-12-02",
+    "version": "0.6.0-beta",
+    "checkedAt": "2026-12-06",
     "status": "Beta",
-    "description": "Gestione di profili di gioco, mod e titoli ospitanti.",
-    "requirements": "kaiHEN 20261201.1+ per nuove funzioni; alcune funzioni avanzate richiedono il fork preparato dal progetto.",
-    "details": "Profili, mod IPS/IPS32, requisiti host, gestione configurazione kaiHEN, sostituzione RomFS integrale e ripristino dei salvataggi.",
-    "limits": "Beta. Corretto un errore I/O durante il ripristino di salvataggi grandi e multifile; verificare i requisiti della build e conservare backup indipendenti. Alcune funzioni avanzate richiedono un fork kaiHEN.",
+    "description": "Gestione di profili LayeredFS, host, mod e salvataggi diretti su microSD.",
+    "requirements": "kaiHEN 20261201.1+; per alcune funzioni avanzate utilizzare la build compatibile indicata dal progetto.",
+    "details": "Stand-in integrato per profili a 64 bit, salvataggi Account/Device/Temporary/Cache sulla microSD, migrazione dei vecchi salvataggi, gestione dedicata delle Switch 2 Edition e Upgrade Pack. Companion KaiVesper-Prep per Windows.",
+    "limits": "Beta: migrazione e recupero dei salvataggi dichiarati dall'autore, non prova indipendente; conservare backup. Firmware 23.5.0 non verificato.",
     "repository": "https://github.com/Sank-kab/KaiVesper",
-    "releases": "https://github.com/Sank-kab/KaiVesper/releases",
+    "releases": "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta",
     "history": [
       {
         "date": "2026-12-02",
@@ -130,8 +130,14 @@
       {
         "date": "2026-11-28",
         "text": "Integrazione del nuovo LayeredFS."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "0.6.0 beta: stand-in integrato, SD Direct Saves, gestione Switch 2 Edition e AOC."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/kaivesper.svg",
+    "coverAlt": "KaiVesper — Profili, mod e salvataggi"
   },
   {
     "slug": "hbmenu-grid",
@@ -810,21 +816,27 @@
     "name": "KaiPhotos",
     "category": "homebrew",
     "author": "mizuiroame",
-    "version": "0.2.0",
-    "checkedAt": "2026-12-02",
+    "version": "1.1.0",
+    "checkedAt": "2026-12-06",
     "status": "Release pubblica",
-    "description": "Galleria fotografica per Switch 2 con album, cartelle e catture della console.",
-    "requirements": "kaiHEN e immagini sulla microSD.",
-    "details": "JPEG, PNG, WebP e primo fotogramma GIF fino a 200 megapixel; timeline, album, preferiti, zoom e dati EXIF. Interfaccia anche in italiano; lettura senza modificare le foto.",
-    "limits": "GIF non animate; limiti di decodifica e memoria dipendenti dal formato; nessuna verifica indipendente.",
+    "description": "Galleria fotografica con catture di sistema, album di rete e condivisione locale.",
+    "requirements": "kaiHEN; rete locale per SMB/WebDAV e condivisione tramite QR.",
+    "details": "Album e timeline, preferiti, EXIF, catture dalla memoria interna, cartelle SMB/WebDAV, copie su microSD o rete e condivisione temporanea su Wi-Fi.",
+    "limits": "GIF non animate; compatibilità e prestazioni dipendono dal formato. Usare reti fidate; nessun test indipendente verificato.",
     "repository": "https://github.com/mizuiroame/KaiPhotos",
-    "releases": "https://github.com/mizuiroame/KaiPhotos/releases",
+    "releases": "https://github.com/mizuiroame/kaiphotos/releases/tag/v1.1.0",
     "history": [
       {
         "date": "2026-12-02",
         "text": "v0.2.0 pubblicata con file NRO."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "1.0.0: catture interne e cartelle di rete; 1.1.0: copia e condivisione locale tramite QR."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/kaiphotos.svg",
+    "coverAlt": "KaiPhotos — Album e rete locale"
   },
   {
     "slug": "kaicanvas",
@@ -1263,21 +1275,27 @@
     "name": "Brewstore",
     "author": "HerXayah",
     "category": "homebrew",
-    "version": "1.4.0",
-    "checkedAt": "2026-12-04",
-    "status": "Release pubblica (sperimentale)",
+    "version": "1.4.1",
+    "checkedAt": "2026-12-06",
+    "status": "Release pubblica",
     "description": "Catalogo e gestore software homebrew.",
     "requirements": "kaiHEN, connessione Internet.",
-    "details": "Gestione dipendenze NRO/librerie e aggiornamenti componenti; checksum.",
-    "limits": "Funzioni descritte dal README; non tutte attribuibili alla sola release 1.4.0.",
+    "details": "Cataloghi, gestione dipendenze NRO/librerie e aggiornamenti; 1.4.1 sposta download/estrazione su thread dedicato e introduce download paralleli.",
+    "limits": "Le release non documentano un benchmark indipendente; verificare provenienza dei pacchetti.",
     "repository": "https://github.com/HerXayah/brewstore",
-    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.4.0",
+    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.4.1",
     "history": [
       {
         "date": "2026-12-02",
         "text": "1.4.0: Catalogo e gestore software homebrew."
+      },
+      {
+        "date": "2026-12-05",
+        "text": "1.4.1: download paralleli, lavoro in background e correzioni."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/brewstore.svg",
+    "coverAlt": "Brewstore — Catalogo homebrew"
   },
   {
     "slug": "iz2s-cheese",
@@ -1662,21 +1680,27 @@
     "name": "SW2 Store",
     "author": "TheeTeempire",
     "category": "homebrew",
-    "version": "v2.6",
-    "checkedAt": "2026-12-04",
-    "status": "Release pubblica (sperimentale)",
+    "version": "v2.15",
+    "checkedAt": "2026-12-06",
+    "status": "Release pubblica",
     "description": "Store homebrew in formato NRO.",
     "requirements": "Ambiente homebrew compatibile e connessione Internet.",
-    "details": "Cataloghi suggeriti, sincronizzazione oraria e verifica SHA-256.",
-    "limits": "Nessun test indipendente verificato; controllare la provenienza dei pacchetti.",
+    "details": "Avvio con catalogo in cache, gestione Update All, percorsi visibili a hbmenu, sincronizzazione componenti e controllo manuale della propria versione.",
+    "limits": "Nessun test indipendente verificato; controllare provenienza e compatibilità dei pacchetti.",
     "repository": "https://github.com/theeteempire/sw2store",
-    "releases": "https://github.com/theeteempire/sw2store/releases/tag/v2.6",
+    "releases": "https://github.com/theeteempire/sw2store/releases/tag/v2.15",
     "history": [
       {
         "date": "2026-12-03",
         "text": "v2.6: Store homebrew in formato NRO."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "2.9–2.15: cache e aggiornamenti, correzione percorsi, controllo manuale nuova versione."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/sw2store.svg",
+    "coverAlt": "SW2 Store — Gestione homebrew"
   },
   {
     "slug": "oot-sw2se",
@@ -1698,5 +1722,101 @@
         "text": "v1.1.0: Editor di salvataggi per PC e browser."
       }
     ]
+  },
+  {
+    "slug": "kanso",
+    "name": "Kanso",
+    "author": "v0lumehi",
+    "category": "loaders",
+    "version": "0.1.1",
+    "checkedAt": "2026-12-06",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
+    "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
+    "details": "Interfaccia GPU, navigazione touch e gamepad, organizzazione libreria, avvio emulatori esterni, gestione mod LayeredFS e trasferimenti USB 3.0 MTP. La 0.1.1 corregge trasferimenti oltre 4 GiB.",
+    "limits": "Prima generazione del progetto, compatibilità per titolo e firmware esatto non verificati indipendentemente. Nessun nuovo exploit.",
+    "repository": "https://github.com/v0lumehi/kanso",
+    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.1.1",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "text": "0.1.0: prima release pubblica; 0.1.1: fix MTP oltre 4 GiB."
+      }
+    ],
+    "cover": "images/covers/projects/kanso.svg",
+    "coverAlt": "Kanso — Launcher e companion"
+  },
+  {
+    "slug": "kaivesper-prep",
+    "name": "KaiVesper-Prep",
+    "author": "Sank-kab",
+    "category": "pc-accessori",
+    "version": "0.6.0-beta",
+    "checkedAt": "2026-12-06",
+    "status": "Beta",
+    "description": "Companion Windows per preparare i profili KaiVesper e i propri dump.",
+    "requirements": "Windows, Node.js 18+, Python 3.9+ per il packing; Docker o WSL2 solo per le funzioni specificate dal progetto.",
+    "details": "Prima release ZIP, gestione metadati dei profili e pacchetti Switch 2 Edition, correzioni OunceMTP e nomi Unicode.",
+    "limits": "Beta; non sostituisce un ambiente kaiHEN compatibile. Le funzioni avanzate dipendono da versione e titolo.",
+    "repository": "https://github.com/Sank-kab/KaiVesper-Prep",
+    "releases": "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "0.6.0 beta: prima release Windows impacchettata."
+      }
+    ],
+    "cover": "images/covers/projects/kaivesper-prep.svg",
+    "coverAlt": "KaiVesper-Prep — Companion Windows"
+  },
+  {
+    "slug": "nx2-flow-plk",
+    "name": "nx2-flow PLK",
+    "author": "itsPLK",
+    "category": "loaders",
+    "version": "0.7.0-plk.1",
+    "checkedAt": "2026-12-06",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Fork di nx2-flow con stand-in integrato e supporto migliorato per Switch 2 Edition.",
+    "requirements": "kaiHEN ufficiale 20261201.1; usare soltanto dump propri.",
+    "details": "Riconoscimento edizioni potenziate, pacchetti upgrade, salvataggi legati alla console sulla scheda e log crash LayeredFS.",
+    "limits": "Test dichiarati su pochi titoli. AOC non provato su console; alcune edizioni non funzionano ancora. USB/PC e altre funzioni dipendenti dal fork HEN/RO originale non disponibili con kaiHEN ufficiale.",
+    "repository": "https://github.com/itsPLK/nx2-flow",
+    "releases": "https://github.com/itsPLK/nx2-flow/releases/tag/v0.7.0-plk.1",
+    "history": [
+      {
+        "date": "2026-12-04",
+        "text": "v0.7.0-plk.1: release del fork con stand-in compilato nel repository."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-flow-plk.svg",
+    "coverAlt": "nx2-flow PLK — Fork per kaiHEN ufficiale"
+  },
+  {
+    "slug": "ns2xzilla",
+    "name": "NS2xZilla",
+    "author": "blueshockz47",
+    "category": "homebrew",
+    "version": "1.0.2-Stable",
+    "checkedAt": "2026-12-06",
+    "status": "Release pubblica",
+    "description": "File manager Switch 2 con FTP e collegamento USBDirect per PC.",
+    "requirements": "Ambiente homebrew kaiHEN; Windows e cavo USB dati per USBDirect.",
+    "details": "Navigazione a griglia/lista, gestione file, FTP, trasferimento USBDirect, avanzamento e rimozione sicura. USBDirect e FTP non contemporanei.",
+    "limits": "FTP non cifrato: rete locale fidata; USBDirect solo con computer fidati. Nessun benchmark SuperSpeed indipendente verificato.",
+    "repository": "https://github.com/blueshockz47/NS2xZilla",
+    "releases": "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "text": "1.0.0: prima release stabile."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "1.0.2: interfaccia Liquid Glass e integrazione USBDirect."
+      }
+    ],
+    "cover": "images/covers/projects/ns2xzilla.svg",
+    "coverAlt": "NS2xZilla — File manager e USBDirect"
   }
 ]
