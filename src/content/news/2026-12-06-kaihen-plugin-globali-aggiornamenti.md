@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/54","https://github.com/ouncebrew/kaihen/pull/61","https://github.com/ouncebrew/kaihen/pull/60","https://github.com/ouncebrew/kaihen/issues/53","https://github.com/ouncebrew/kaihen/issues/39","https://github.com/ouncebrew/kaihen/issues/59","https://github.com/ouncebrew/kaihen/issues/57","https://github.com/ouncebrew/kaihen/issues/45","https://github.com/ouncebrew/kaihen/issues/56","https://github.com/ouncebrew/kaihen/pull/63","https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163","https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/ouncebrew/kaihen/pull/67"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/54","https://github.com/ouncebrew/kaihen/pull/61","https://github.com/ouncebrew/kaihen/pull/60","https://github.com/ouncebrew/kaihen/issues/53","https://github.com/ouncebrew/kaihen/issues/39","https://github.com/ouncebrew/kaihen/issues/59","https://github.com/ouncebrew/kaihen/issues/57","https://github.com/ouncebrew/kaihen/issues/45","https://github.com/ouncebrew/kaihen/issues/56","https://github.com/ouncebrew/kaihen/pull/63","https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163","https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/ouncebrew/kaihen/pull/67","https://github.com/ouncebrew/kaihen/issues/68"]
 cover: "images/covers/news/kaihen-plugin-globali-aggiornamenti.svg"
 coverAlt: "kaiHEN — Nuove proposte per mod e plugin"
 ---
@@ -50,3 +50,7 @@ La PR #66 estende CodeFS alle applet e ai programmi di sistema avviati dopo HEN.
 La PR #67 propone di ignorare il tasto di apertura di hbmenu quando un gioco è attivo. Secondo l'autore, la modifica evita sia l'apertura involontaria di hbmenu al lancio successivo sia il blocco di applet come Album e Impostazioni. Entrambi i problemi sono stati riprodotti e corretti nei suoi test.
 
 Le tre PR sono ancora aperte al momento del controllo. Non sono disponibili test indipendenti né un firmware numerico specifico per queste prove; non dimostrano compatibilità con nuovi firmware.
+
+## Aggiornamento del 7 dicembre: alcune mod di codice Switch 1 non partono
+
+La issue #68 descrive un problema con le mod exlaunch che presuppongono moduli eseguibili contigui in memoria. Su Switch 2 il loader può collocarli diversamente: le risorse RomFS vengono caricate, ma i riferimenti del codice possono causare un crash. Il segnalante riferisce di aver raggiunto la schermata iniziale di Luminescent Platinum con una correzione offline, usando firmware 23.0.1 e kaiHEN 20261201.1 modificato per KaiVesper-Prep. Propone un modulo di compatibilità opzionale, non ancora distribuito. Il test non dimostra la piena giocabilità né una correzione generale.

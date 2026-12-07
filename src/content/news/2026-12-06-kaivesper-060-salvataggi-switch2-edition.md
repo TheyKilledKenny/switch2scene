@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: loaders
 featured: true
 projects: ["kaivesper","kaivesper-prep"]
-sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta"]
+sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79"]
 cover: "images/covers/news/kaivesper-060-salvataggi-switch2-edition.svg"
 coverAlt: "KaiVesper 0.6.0 — Salvataggi su SD e Switch 2 Edition"
 ---
@@ -24,3 +24,7 @@ La beta introduce un terzo slot host dedicato alle Switch 2 Edition, oltre a que
 ## Requisiti
 
 Il riferimento è kaiHEN 20261201.1; alcune funzioni avanzate richiedono le modifiche previste dal progetto. Il pacchetto Windows necessita di Node.js e, per determinate operazioni, Python; Docker e WSL2 riguardano funzioni specifiche. Si tratta di prerelease: non dimostra un nuovo jailbreak o la compatibilità con il firmware 23.5.0.
+
+## Aggiornamento del 7 dicembre: KaiVesper 0.6.1-beta
+
+Il nuovo commit aggiorna lo stand-in con rilevamento dinamico dei servizi, capacità di 128 punti di intercettazione e 64 servizi, e un fallback Mii valido. La modalità ON + Log aggiunge diagnostica su microSD per individuare problemi di compatibilità; resta disponibile la modalità ON senza logging. Sono modifiche ai sorgenti: non è confermata la disponibilità del nuovo NRO né la compatibilità con tutti i giochi. Il riferimento rimane kaiHEN 20261201.1+ e il firmware 23.0.1; nessuna estensione dimostrata. Conservate backup dei salvataggi.

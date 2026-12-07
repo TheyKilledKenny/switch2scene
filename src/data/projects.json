@@ -10,7 +10,7 @@
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
     "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria). Proposte aperte per ricarica HEN, CodeFS delle applet e stabilità dell'override.",
-    "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build.",
+    "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build. Issue #68: alcune mod di codice Switch 1 richiedono adattamenti al layout dei moduli; soluzione generale non disponibile.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
     "history": [
@@ -37,6 +37,10 @@
       {
         "date": "2026-12-07",
         "text": "PR #65–67 aperte: ricarica HEN, CodeFS per applet e correzione override durante il gioco; test dichiarati, non release."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Issue #68: crash di mod exlaunch con layout non contiguo; workaround offline dichiarato, modulo di compatibilità proposto."
       }
     ]
   },
@@ -118,11 +122,11 @@
     "category": "loaders",
     "author": "Sank-kab",
     "version": "0.6.0-beta",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-07",
     "status": "Beta",
     "description": "Gestione di profili LayeredFS, host, mod e salvataggi diretti su microSD.",
     "requirements": "kaiHEN 20261201.1+; per alcune funzioni avanzate utilizzare la build compatibile indicata dal progetto.",
-    "details": "Stand-in integrato per profili a 64 bit, salvataggi Account/Device/Temporary/Cache sulla microSD, migrazione dei vecchi salvataggi, gestione dedicata delle Switch 2 Edition e Upgrade Pack. Companion KaiVesper-Prep per Windows.",
+    "details": "Stand-in integrato per profili a 64 bit, salvataggi Account/Device/Temporary/Cache sulla microSD, migrazione dei vecchi salvataggi, gestione dedicata delle Switch 2 Edition e Upgrade Pack. Companion KaiVesper-Prep per Windows. Sorgenti 0.6.1-beta: rilevamento dinamico dei servizi e diagnostica ON + Log.",
     "limits": "Beta: migrazione e recupero dei salvataggi dichiarati dall'autore, non prova indipendente; conservare backup. Firmware 23.5.0 non verificato.",
     "repository": "https://github.com/Sank-kab/KaiVesper",
     "releases": "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta",
@@ -146,6 +150,10 @@
       {
         "date": "2026-12-06",
         "text": "0.6.0 beta: stand-in integrato, SD Direct Saves, gestione Switch 2 Edition e AOC."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "0.6.1-beta nei sorgenti: compatibilità stand-in e diagnostica; nuovo NRO non verificato."
       }
     ],
     "cover": "images/covers/projects/kaivesper.svg",

@@ -747,7 +747,8 @@
         "https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871",
         "https://github.com/ouncebrew/kaihen/pull/65",
         "https://github.com/ouncebrew/kaihen/pull/66",
-        "https://github.com/ouncebrew/kaihen/pull/67"
+        "https://github.com/ouncebrew/kaihen/pull/67",
+        "https://github.com/ouncebrew/kaihen/issues/68"
       ],
       "eventIds": [],
       "repositories": [
@@ -850,6 +851,12 @@
           "type": "pull",
           "identifier": "67",
           "url": "https://github.com/ouncebrew/kaihen/pull/67"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "68",
+          "url": "https://github.com/ouncebrew/kaihen/issues/68"
         }
       ],
       "versions": [
@@ -1107,7 +1114,8 @@
       ],
       "sources": [
         "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta",
-        "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta"
+        "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta",
+        "https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79"
       ],
       "eventIds": [],
       "repositories": [
@@ -1126,6 +1134,12 @@
           "type": "release",
           "identifier": "v0.6.0-beta",
           "url": "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper",
+          "type": "commit",
+          "identifier": "956f1720e10585ed3495c16ce26281f4cc229f79",
+          "url": "https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79"
         }
       ],
       "versions": [
