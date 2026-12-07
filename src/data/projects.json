@@ -2111,5 +2111,28 @@
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
     "coverAlt": "Ounce2NX — Runtime sperimentale"
+  },
+  {
+    "slug": "kaizhar",
+    "name": "Kaizhar",
+    "author": "wowilookgood",
+    "category": "emulatori",
+    "version": "2126.2-kaizhar3",
+    "checkedAt": "2026-12-07",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Port non ufficiale di Azahar per emulare Nintendo 3DS su Switch 2.",
+    "requirements": "kaiHEN, copie proprie dei giochi; 3DS personale per configurare Pretendo. Firmware numerico non dichiarato.",
+    "details": "Cinque layout a risoluzione 4x, 120 Hz in portatile, input touch e Joy-Con mouse, multiplayer tramite stanze e Pretendo.",
+    "limits": "Scatti alla prima esecuzione, niente fotocamera o CIA cifrati; online non supportato ufficialmente da Pretendo. Nessun test indipendente.",
+    "repository": "https://github.com/wowilookgood/kaizhar",
+    "releases": "https://github.com/wowilookgood/kaizhar/releases/tag/2126.2-kaizhar3",
+    "history": [
+      {
+        "date": "2026-11-21",
+        "text": "2126.2-kaizhar3: multiplayer, Pretendo, impostazioni, layout 4x e 120 Hz in portatile."
+      }
+    ],
+    "cover": "images/covers/projects/kaizhar.svg",
+    "coverAlt": "Kaizhar — Emulatore Nintendo 3DS"
   }
 ]

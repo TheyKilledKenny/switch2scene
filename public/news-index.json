@@ -947,6 +947,38 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-kaizhar-3ds-multiplayer-switch2.md",
+      "slug": "kaizhar-3ds-multiplayer-switch2",
+      "title": "Kaizhar: Nintendo 3DS su Switch 2, anche in multiplayer",
+      "description": "Il port non ufficiale di Azahar supporta stanze multiplayer, Pretendo e cinque layout a risoluzione quadrupla.",
+      "date": "2026-12-07",
+      "category": "emulatori",
+      "projects": [
+        "kaizhar"
+      ],
+      "sources": [
+        "https://github.com/wowilookgood/kaizhar/releases/tag/2126.2-kaizhar3",
+        "https://github.com/wowilookgood/kaizhar/blob/2126.2-kaizhar3/README.md",
+        "https://github.com/Fractal-Echo/kaihen-azahar3DS"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fractal-echo/kaihen-azahar3ds",
+        "https://github.com/wowilookgood/kaizhar"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/wowilookgood/kaizhar",
+          "type": "release",
+          "identifier": "2126.2-kaizhar3",
+          "url": "https://github.com/wowilookgood/kaizhar/releases/tag/2126.2-kaizhar3"
+        }
+      ],
+      "versions": [
+        "2126.2-kaizhar3"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-kanso-launcher-cover-flow-usb.md",
       "slug": "kanso-launcher-cover-flow-usb",
       "title": "Kanso: un nuovo launcher 3D per Switch 2, con companion USB",
