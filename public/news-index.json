@@ -1060,7 +1060,10 @@
       ],
       "sources": [
         "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0",
-        "https://github.com/Sank-kab/KaiTube"
+        "https://github.com/Sank-kab/KaiTube",
+        "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.1",
+        "https://github.com/Sank-kab/KaiTube/commit/4371d0bbeba884a6e4993279ec71cb3f44b730ea",
+        "https://github.com/Sank-kab/KaiTube/blob/4371d0bbeba884a6e4993279ec71cb3f44b730ea/BINARY-AUDIT.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -1072,10 +1075,23 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaitube",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.1"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaitube",
+          "type": "commit",
+          "identifier": "4371d0bbeba884a6e4993279ec71cb3f44b730ea",
+          "url": "https://github.com/Sank-kab/KaiTube/commit/4371d0bbeba884a6e4993279ec71cb3f44b730ea"
         }
       ],
       "versions": [
-        "v1.0.0"
+        "v1.0.0",
+        "v1.0.1"
       ]
     },
     {

@@ -1916,21 +1916,25 @@
     "name": "KaiTube",
     "author": "Sank-kab",
     "category": "homebrew",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "Release pubblica (sperimentale)",
     "description": "Client YouTube nativo non ufficiale per Switch 2.",
-    "requirements": "kaiHEN compatibile; build con libkaihen 20261201.1, rete Internet.",
+    "requirements": "Switch 2 con kaiHEN compatibile, hbmenu in modalità memoria completa (title override), rete Internet. Firmware numerico non dichiarato.",
     "details": "Login QR/codice, player rinnovato, decodifica hardware H.264/VP9/AV1 con fallback software, qualità fino a 4K.",
-    "limits": "Prestazioni e compatibilità dipendono da video, decoder e servizio YouTube; nessun nuovo firmware confermato; prudenza con account e sessioni.",
+    "limits": "4K e stabilità non verificati indipendentemente; dipendenza dal servizio YouTube. Token e cookie non cifrati sulla SD.",
     "repository": "https://github.com/Sank-kab/KaiTube",
-    "releases": "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0",
+    "releases": "https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.1",
     "history": [
       {
         "date": "2026-12-06",
         "text": "1.0.0: login QR, player e toolchain aggiornati."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "1.0.1: menu qualità dinamico, correzioni decoder 1440p/4K, buffering e sincronizzazione audio."
       }
     ],
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-07",
     "cover": "images/covers/projects/kaitube.svg",
     "coverAlt": "KaiTube — Client video nativo"
   },
