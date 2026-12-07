@@ -1816,6 +1816,38 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-ouncedew-valley-stardew-mod-switch2.md",
+      "slug": "ouncedew-valley-stardew-mod-switch2",
+      "title": "Stardew Valley con le mod su Switch 2: arriva OunceDew Valley",
+      "description": "Il progetto esegue il codice .NET della versione macOS con SMAPI, senza emulare un PC.",
+      "date": "2026-12-07",
+      "category": "porting",
+      "projects": [
+        "ouncedew-valley"
+      ],
+      "sources": [
+        "https://github.com/DylanStrine/OunceDew-Valley",
+        "https://github.com/DylanStrine/OunceDew-Valley/releases/tag/runtime-4a4f57de36c94cd5",
+        "https://github.com/asuasu/ounce-the-spire-2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/asuasu/ounce-the-spire-2",
+        "https://github.com/dylanstrine/ouncedew-valley"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/dylanstrine/ouncedew-valley",
+          "type": "release",
+          "identifier": "runtime-4a4f57de36c94cd5",
+          "url": "https://github.com/DylanStrine/OunceDew-Valley/releases/tag/runtime-4a4f57de36c94cd5"
+        }
+      ],
+      "versions": [
+        "runtime-4a4f57de36c94cd5"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-ouncedvr-video-encoder-ffmpeg.md",
       "slug": "ouncedvr-video-encoder-ffmpeg",
       "title": "Streaming dalla Switch 2: OunceDVR, encoder H.264 e FFmpeg",

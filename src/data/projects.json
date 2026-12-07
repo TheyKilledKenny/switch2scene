@@ -2059,5 +2059,28 @@
     ],
     "cover": "images/covers/projects/infamous2-switch2.svg",
     "coverAlt": "inFAMOUS 2 — Port nativo da PS3"
+  },
+  {
+    "slug": "ouncedew-valley",
+    "name": "OunceDew Valley",
+    "author": "DylanStrine",
+    "category": "porting",
+    "version": "Sorgenti / runtime",
+    "checkedAt": "2026-12-07",
+    "status": "In sviluppo (sorgenti)",
+    "description": "Esecuzione della versione macOS di Stardew Valley con SMAPI e mod su Switch 2.",
+    "requirements": "Mac con Docker Desktop, copia Steam macOS propria, kaiHEN; sviluppo su firmware 23.0.1, circa 1 GB su SD.",
+    "details": "CoreCLR 9 adattato, SMAPI 4.5.2, controller, touch e periferiche USB; runtime precompilato disponibile.",
+    "limits": "Mod con librerie native e funzioni Steam non supportate; possibili crash e stutter; nessun pacchetto gioco distribuito.",
+    "repository": "https://github.com/DylanStrine/OunceDew-Valley",
+    "releases": "https://github.com/DylanStrine/OunceDew-Valley/releases/tag/runtime-4a4f57de36c94cd5",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "Pubblicato runtime CoreCLR precompilato; documentato supporto SMAPI e test con mod."
+      }
+    ],
+    "cover": "images/covers/projects/ouncedew-valley.svg",
+    "coverAlt": "OunceDew Valley — Runtime .NET e SMAPI"
   }
 ]
