@@ -744,7 +744,10 @@
         "https://github.com/ouncebrew/kaihen/issues/56",
         "https://github.com/ouncebrew/kaihen/pull/63",
         "https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163",
-        "https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871"
+        "https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871",
+        "https://github.com/ouncebrew/kaihen/pull/65",
+        "https://github.com/ouncebrew/kaihen/pull/66",
+        "https://github.com/ouncebrew/kaihen/pull/67"
       ],
       "eventIds": [],
       "repositories": [
@@ -829,6 +832,24 @@
           "type": "commit",
           "identifier": "7e849cbbbbab4ab15b95a104debcbd862816b871",
           "url": "https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "65",
+          "url": "https://github.com/ouncebrew/kaihen/pull/65"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "66",
+          "url": "https://github.com/ouncebrew/kaihen/pull/66"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "67",
+          "url": "https://github.com/ouncebrew/kaihen/pull/67"
         }
       ],
       "versions": [

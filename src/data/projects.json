@@ -9,7 +9,7 @@
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
-    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria).",
+    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria). Proposte aperte per ricarica HEN, CodeFS delle applet e stabilità dell'override.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
@@ -33,6 +33,10 @@
       {
         "date": "2026-12-06",
         "text": "PR #63 integrata: avvio, arresto e riavvio dei plugin; test su console dichiarati dall'autore, nessun nuovo firmware confermato."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "PR #65–67 aperte: ricarica HEN, CodeFS per applet e correzione override durante il gioco; test dichiarati, non release."
       }
     ]
   },

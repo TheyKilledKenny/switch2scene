@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/54","https://github.com/ouncebrew/kaihen/pull/61","https://github.com/ouncebrew/kaihen/pull/60","https://github.com/ouncebrew/kaihen/issues/53","https://github.com/ouncebrew/kaihen/issues/39","https://github.com/ouncebrew/kaihen/issues/59","https://github.com/ouncebrew/kaihen/issues/57","https://github.com/ouncebrew/kaihen/issues/45","https://github.com/ouncebrew/kaihen/issues/56","https://github.com/ouncebrew/kaihen/pull/63","https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163","https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/54","https://github.com/ouncebrew/kaihen/pull/61","https://github.com/ouncebrew/kaihen/pull/60","https://github.com/ouncebrew/kaihen/issues/53","https://github.com/ouncebrew/kaihen/issues/39","https://github.com/ouncebrew/kaihen/issues/59","https://github.com/ouncebrew/kaihen/issues/57","https://github.com/ouncebrew/kaihen/issues/45","https://github.com/ouncebrew/kaihen/issues/56","https://github.com/ouncebrew/kaihen/pull/63","https://github.com/ouncebrew/kaihen/commit/28e3044f486eec4c405e2794c98c2888b500e163","https://github.com/ouncebrew/kaihen-plugin-manager/commit/7e849cbbbbab4ab15b95a104debcbd862816b871","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/ouncebrew/kaihen/pull/67"]
 cover: "images/covers/news/kaihen-plugin-globali-aggiornamenti.svg"
 coverAlt: "kaiHEN — Nuove proposte per mod e plugin"
 ---
@@ -38,3 +38,15 @@ La PR #63 di Malev0 è stata integrata nel ramo principale il 6 dicembre alle 20
 L'autore riferisce prove su Switch 2 con ftpd, SeedSwap e plugin-echo, comprese chiusure ordinate e forzate. Non ha verificato specificamente l'avvio simultaneo di un gioco o un plugin che si blocca durante l'avvio. Alcuni plugin privi di servizio possono inoltre non essere identificabili dopo la chiusura di altri processi.
 
 Il nuovo repository ufficiale kaihen-plugin-manager contiene già il sorgente di un'interfaccia che elenca i plugin, ne mostra lo stato e rileva modifiche ai file. Non va confuso con il meccanismo sperimentale di sostituzione del payload del fork okaihen. Non è confermata una release binaria con le nuove API; il firmware preciso dei test non è indicato e non si tratta di un nuovo exploit.
+
+## Aggiornamento del 7 dicembre: ricarica di HEN, mod di sistema e stabilità
+
+Tre nuove proposte aperte ampliano il lavoro su kaiHEN, senza costituire una nuova release.
+
+La PR #65 propone di sostituire HEN, RO e LayeredFS durante la sessione, riavviando anche i plugin. L'autore riferisce dieci ricariche consecutive su Switch 2 con LayeredFS e quattro plugin attivi. La prima installazione richiede comunque un riavvio; durante la ricarica non devono essere aperte altre applicazioni e alcuni errori richiedono un riavvio. È il meccanismo richiesto da kaiHEN Updater, non un nuovo exploit.
+
+La PR #66 estende CodeFS alle applet e ai programmi di sistema avviati dopo HEN. L'autore dichiara prove con creport e una patch dimostrativa dell'Album. Non estende RomFS, né modifica i programmi già avviati al boot, come il menu HOME.
+
+La PR #67 propone di ignorare il tasto di apertura di hbmenu quando un gioco è attivo. Secondo l'autore, la modifica evita sia l'apertura involontaria di hbmenu al lancio successivo sia il blocco di applet come Album e Impostazioni. Entrambi i problemi sono stati riprodotti e corretti nei suoi test.
+
+Le tre PR sono ancora aperte al momento del controllo. Non sono disponibili test indipendenti né un firmware numerico specifico per queste prove; non dimostrano compatibilità con nuovi firmware.
