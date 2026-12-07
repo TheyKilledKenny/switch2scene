@@ -2283,5 +2283,28 @@
     ],
     "cover": "images/covers/projects/versionforge-fork.svg",
     "coverAlt": "VersionForge 2.4.0 — Installazione aggiornamenti"
+  },
+  {
+    "slug": "kaihen-ips-patches",
+    "name": "kaiHEN IPS patches",
+    "author": "nyathea",
+    "category": "modding",
+    "version": "",
+    "checkedAt": "2026-12-07",
+    "status": "Sorgenti / WIP",
+    "description": "Una raccolta di patch per Persona 3 Reload, Persona 5 Royal e NieR:Automata modifica limiti di frame rate, risoluzione e avvio.",
+    "requirements": "kaiHEN compatibile e versioni dei giochi indicate nel README. Firmware numerico non dichiarato.",
+    "details": "Patch IPS per frame rate, risoluzione dock e avvio rapido.",
+    "limits": "60 FPS non garantiti; test indipendenti assenti.",
+    "repository": "https://github.com/nyathea/kaihen-ips-patches",
+    "releases": "https://github.com/nyathea/kaihen-ips-patches",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "Documentate patch per Persona 3 Reload, Persona 5 Royal e NieR:Automata."
+      }
+    ],
+    "cover": "images/covers/projects/kaihen-ips-patches.svg",
+    "coverAlt": "kaiHEN IPS patches — Raccolta di patch per giochi"
   }
 ]

@@ -651,6 +651,28 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-kaihen-ips-patches.md",
+      "slug": "kaihen-ips-patches",
+      "title": "Patch IPS per kaiHEN: Persona e NieR puntano ai 60 FPS",
+      "description": "Una raccolta di patch per Persona 3 Reload, Persona 5 Royal e NieR:Automata modifica limiti di frame rate, risoluzione e avvio.",
+      "date": "2026-12-07",
+      "category": "modding",
+      "projects": [
+        "kaihen-ips-patches",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/nyathea/kaihen-ips-patches"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nyathea/kaihen-ips-patches",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-01-kaihen-plugin-cheat-exlaunch.md",
       "slug": "kaihen-plugin-cheat-exlaunch",
       "title": "kaiHEN apre ai cheat engine: plugin, mod del codice e homebrew dai giochi Switch 1",
