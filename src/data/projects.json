@@ -2084,6 +2084,10 @@
       {
         "date": "2026-12-06",
         "text": "Pubblicato runtime CoreCLR precompilato; documentato supporto SMAPI e test con mod."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "Commit 38a2601: correzioni salvataggi e memoria, 4K sperimentale, salto intro e ottimizzazioni di caricamento."
       }
     ],
     "cover": "images/covers/projects/ouncedew-valley.svg",

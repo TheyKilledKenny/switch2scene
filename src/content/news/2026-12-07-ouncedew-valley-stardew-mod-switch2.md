@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: porting
 featured: false
 projects: ["ouncedew-valley"]
-sources: ["https://github.com/DylanStrine/OunceDew-Valley","https://github.com/DylanStrine/OunceDew-Valley/releases/tag/runtime-4a4f57de36c94cd5","https://github.com/asuasu/ounce-the-spire-2"]
+sources: ["https://github.com/DylanStrine/OunceDew-Valley","https://github.com/DylanStrine/OunceDew-Valley/releases/tag/runtime-4a4f57de36c94cd5","https://github.com/asuasu/ounce-the-spire-2","https://github.com/DylanStrine/OunceDew-Valley/commit/38a26010b8380f2601be6b73b08e662b15b906c9"]
 cover: "images/covers/news/ouncedew-valley-stardew-mod-switch2.svg"
 coverAlt: "Stardew Valley con le mod — OunceDew Valley"
 ---
@@ -24,3 +24,9 @@ Sono documentati Joy-Con, Pro Controller, touchscreen e tastiera e mouse USB. Le
 ## Cosa serve
 
 Il progetto richiede un Mac con Docker Desktop, una propria copia Steam macOS del gioco e una Switch 2 con kaiHEN funzionante. Lo sviluppo è avvenuto sul firmware **23.0.1**; non è una conferma di compatibilità con altri firmware. Il download pubblicato contiene solo il runtime, non il gioco: il pacchetto giocabile deve essere preparato localmente dalla propria copia. È consigliabile conservare un backup dei salvataggi prima degli aggiornamenti.
+
+## Aggiornamento — 7 dicembre 2026
+
+Il nuovo commit interviene sul salvataggio a fine giornata: corregge la sostituzione dei file esistenti e il recupero della memoria da parte del runtime .NET. Aggiunge la compattazione della memoria quando necessario, il salto dell'introduzione per le nuove partite e una barra di avanzamento durante il caricamento. La lettura anticipata dei file e la cache delle DLL delle mod mirano a ridurre i tempi soprattutto dagli avvii successivi al primo.
+
+La modalità 4K in dock, ancora sperimentale, ora usa buffer grafici alla risoluzione effettiva e può essere selezionata dalle opzioni con SwitchTweaks e SMAPI. Non significa che la grafica originale acquisti nuovi dettagli. Le modifiche sono documentate nei sorgenti: non abbiamo conferma indipendente dei tempi di caricamento, della stabilità dei salvataggi o di un nuovo pacchetto binario.

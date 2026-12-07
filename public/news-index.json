@@ -2064,7 +2064,8 @@
       "sources": [
         "https://github.com/DylanStrine/OunceDew-Valley",
         "https://github.com/DylanStrine/OunceDew-Valley/releases/tag/runtime-4a4f57de36c94cd5",
-        "https://github.com/asuasu/ounce-the-spire-2"
+        "https://github.com/asuasu/ounce-the-spire-2",
+        "https://github.com/DylanStrine/OunceDew-Valley/commit/38a26010b8380f2601be6b73b08e662b15b906c9"
       ],
       "eventIds": [],
       "repositories": [
@@ -2077,6 +2078,12 @@
           "type": "release",
           "identifier": "runtime-4a4f57de36c94cd5",
           "url": "https://github.com/DylanStrine/OunceDew-Valley/releases/tag/runtime-4a4f57de36c94cd5"
+        },
+        {
+          "repository": "https://github.com/dylanstrine/ouncedew-valley",
+          "type": "commit",
+          "identifier": "38a26010b8380f2601be6b73b08e662b15b906c9",
+          "url": "https://github.com/DylanStrine/OunceDew-Valley/commit/38a26010b8380f2601be6b73b08e662b15b906c9"
         }
       ],
       "versions": [
