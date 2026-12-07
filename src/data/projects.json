@@ -2205,7 +2205,8 @@
       }
     ],
     "cover": "images/covers/projects/gr2port-nx2.svg",
-    "coverAlt": "GR2Port-NX2 — Porting e ricompilazione"
+    "coverAlt": "GR2Port-NX2 — Porting e ricompilazione",
+    "releases": "https://github.com/203Null/GR2port-NX2"
   },
   {
     "slug": "fo3ounce",
