@@ -2138,5 +2138,96 @@
     ],
     "cover": "images/covers/projects/kaizhar.svg",
     "coverAlt": "Kaizhar — Emulatore Nintendo 3DS"
+  },
+  {
+    "slug": "kaimods",
+    "name": "KaiMods",
+    "author": "jasdhfafdsf-web",
+    "category": "modding",
+    "version": "1.0.2",
+    "checkedAt": "2026-12-07",
+    "status": "Release sperimentale",
+    "description": "Un gestore per cercare, installare e attivare mod compatibili con kaiHEN, con controlli sui file e trasferimento locale.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu. Firmware numerico non dichiarato.",
+    "details": "GameBanana, Nexus Mods, LayeredFS, controllo dei file e gestione dei conflitti, FTP e MTP.",
+    "limits": "Compatibilità stimata, non garantita; download Nexus diretto riservato a Premium. FTP locale senza password. Nessun test indipendente.",
+    "repository": "https://github.com/jasdhfafdsf-web/KaiMods",
+    "releases": "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.2",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "Release 1.0.2 pubblicata."
+      }
+    ],
+    "cover": "images/covers/projects/kaimods.svg",
+    "coverAlt": "KaiMods — Gestione homebrew"
+  },
+  {
+    "slug": "kaihen-updater",
+    "name": "kaiHEN Updater",
+    "author": "ouncebrew",
+    "category": "homebrew",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-07",
+    "status": "Release sperimentale",
+    "description": "Il nuovo strumento di ouncebrew propone aggiornamento online, installazione da ZIP e ricarica a caldo.",
+    "requirements": "Switch 2 con hbmenu e build kaiHEN dotata di hot reload (PR #65). Firmware numerico non dichiarato.",
+    "details": "Aggiornamento online, installazione da ZIP locale e ricarica dopo sostituzione manuale dei file.",
+    "limits": "Richiede hot reload; integrazione nella release ufficiale kaiHEN e test indipendenti non confermati.",
+    "repository": "https://github.com/ouncebrew/kaihen-updater",
+    "releases": "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "Release 1.0.0 pubblicata."
+      }
+    ],
+    "cover": "images/covers/projects/kaihen-updater.svg",
+    "coverAlt": "kaiHEN Updater — Gestione homebrew"
+  },
+  {
+    "slug": "gr2port-nx2",
+    "name": "GR2Port-NX2",
+    "author": "203Null",
+    "category": "porting",
+    "version": "WIP",
+    "checkedAt": "2026-12-07",
+    "status": "In sviluppo",
+    "description": "Un fork di GR2port adatta il gioco PS4 alla console con ricompilazione ARM64 e renderer Vulkan.",
+    "requirements": "Copia PS4 personale v1.11, Switch 2 con homebrew in modalità memoria completa. Firmware numerico non dichiarato.",
+    "details": "Runtime ARM64, renderer Vulkan, controlli Horizon, profili energetici e cache di avvio generata sulla console.",
+    "limits": "Nessuna release binaria pubblica verificata, nessun benchmark o test indipendente.",
+    "repository": "https://github.com/203Null/GR2port-NX2",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "Adattamento Switch 2 documentato nei sorgenti."
+      }
+    ],
+    "cover": "images/covers/projects/gr2port-nx2.svg",
+    "coverAlt": "GR2Port-NX2 — Porting e ricompilazione"
+  },
+  {
+    "slug": "fo3ounce",
+    "name": "fo3Ounce",
+    "author": "Bugel",
+    "category": "porting",
+    "version": "1.11",
+    "checkedAt": "2026-12-07",
+    "status": "Release sperimentale",
+    "description": "Ricompilazione statica del gioco PC in ARM64, con Vulkan e una prima release NRO.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu, copia PC personale 1.7.0.3 e circa 10 GB liberi. Firmware numerico non dichiarato.",
+    "details": "Ricompilatore condiviso con fnvOunce, adattamento Windows, Direct3D 9 tramite Vulkan e DirectSound.",
+    "limits": "Prestazioni e completabilità non verificate indipendentemente; nessun gioco incluso.",
+    "repository": "https://github.com/Bugel/fo3Ounce",
+    "releases": "https://github.com/Bugel/fo3Ounce/releases/tag/initialrelease/v1.11",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "Release 1.11 pubblicata."
+      }
+    ],
+    "cover": "images/covers/projects/fo3ounce.svg",
+    "coverAlt": "fo3Ounce — Porting e ricompilazione"
   }
 ]

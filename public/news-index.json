@@ -275,6 +275,77 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-fo3ounce.md",
+      "slug": "fo3ounce",
+      "title": "Fallout 3 arriva su Switch 2 con fo3Ounce",
+      "description": "Ricompilazione statica del gioco PC in ARM64, con Vulkan e una prima release NRO.",
+      "date": "2026-12-07",
+      "category": "porting",
+      "projects": [
+        "fo3ounce"
+      ],
+      "sources": [
+        "https://github.com/Bugel/fo3Ounce",
+        "https://github.com/Bugel/fo3Ounce/releases/tag/initialrelease/v1.11",
+        "https://github.com/Bugel/fo3Ounce/commit/25608973911494a166d6cdfb670746b88dec45f5",
+        "https://github.com/Bugel/fnvOunce",
+        "https://github.com/momusdigital/f3_decomp"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bugel/fnvounce",
+        "https://github.com/bugel/fo3ounce",
+        "https://github.com/momusdigital/f3_decomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/bugel/fo3ounce",
+          "type": "release",
+          "identifier": "initialrelease/v1.11",
+          "url": "https://github.com/Bugel/fo3Ounce/releases/tag/initialrelease/v1.11"
+        },
+        {
+          "repository": "https://github.com/bugel/fo3ounce",
+          "type": "commit",
+          "identifier": "25608973911494a166d6cdfb670746b88dec45f5",
+          "url": "https://github.com/Bugel/fo3Ounce/commit/25608973911494a166d6cdfb670746b88dec45f5"
+        }
+      ],
+      "versions": [
+        "initialrelease/v1.11"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-07-gr2port-nx2.md",
+      "slug": "gr2port-nx2",
+      "title": "Gravity Rush 2 su Switch 2: il porting nativo GR2Port-NX2",
+      "description": "Un fork di GR2port adatta il gioco PS4 alla console con ricompilazione ARM64 e renderer Vulkan.",
+      "date": "2026-12-07",
+      "category": "porting",
+      "projects": [
+        "gr2port-nx2"
+      ],
+      "sources": [
+        "https://github.com/203Null/GR2port-NX2",
+        "https://github.com/203Null/GR2port-NX2/commit/4b92a7eb19fee1009c9252f0d836ac08a34fa107",
+        "https://github.com/junminlee2004/GR2port"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/203null/gr2port-nx2",
+        "https://github.com/junminlee2004/gr2port"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/203null/gr2port-nx2",
+          "type": "commit",
+          "identifier": "4b92a7eb19fee1009c9252f0d836ac08a34fa107",
+          "url": "https://github.com/203Null/GR2port-NX2/commit/4b92a7eb19fee1009c9252f0d836ac08a34fa107"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-hamidashi-creative-semi-untethered.md",
       "slug": "hamidashi-creative-semi-untethered",
       "title": "Hamidashi Creative: un nuovo percorso semi-untethered per kaiHEN",
@@ -765,6 +836,45 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-kaihen-updater.md",
+      "slug": "kaihen-updater",
+      "title": "kaiHEN Updater: aggiornare e ricaricare HEN senza riavviare",
+      "description": "Il nuovo strumento di ouncebrew propone aggiornamento online, installazione da ZIP e ricarica a caldo.",
+      "date": "2026-12-07",
+      "category": "homebrew",
+      "projects": [
+        "kaihen-updater",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/kaihen-updater",
+        "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0",
+        "https://github.com/ouncebrew/kaihen/pull/65"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/ouncebrew/kaihen-updater"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/kaihen-updater",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "65",
+          "url": "https://github.com/ouncebrew/kaihen/pull/65"
+        }
+      ],
+      "versions": [
+        "1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-kaijam-110-midi-piano-batteria.md",
       "slug": "kaijam-110-midi-piano-batteria",
       "title": "KaiJam 1.1 trasforma Switch 2 in un piccolo studio musicale",
@@ -800,6 +910,45 @@
       "versions": [
         "v1.0.0",
         "v1.1.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-07-kaimods.md",
+      "slug": "kaimods",
+      "title": "KaiMods 1.0.2: le mod si gestiscono direttamente su Switch 2",
+      "description": "Un gestore per cercare, installare e attivare mod compatibili con kaiHEN, con controlli sui file e trasferimento locale.",
+      "date": "2026-12-07",
+      "category": "modding",
+      "projects": [
+        "kaimods",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/jasdhfafdsf-web/KaiMods",
+        "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.2",
+        "https://github.com/jasdhfafdsf-web/KaiMods/commit/7ff5931aebbb9de565eec68cd5aa392b24572528"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jasdhfafdsf-web/kaimods",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/jasdhfafdsf-web/kaimods",
+          "type": "release",
+          "identifier": "v1.0.2",
+          "url": "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.2"
+        },
+        {
+          "repository": "https://github.com/jasdhfafdsf-web/kaimods",
+          "type": "commit",
+          "identifier": "7ff5931aebbb9de565eec68cd5aa392b24572528",
+          "url": "https://github.com/jasdhfafdsf-web/KaiMods/commit/7ff5931aebbb9de565eec68cd5aa392b24572528"
+        }
+      ],
+      "versions": [
+        "v1.0.2"
       ]
     },
     {
