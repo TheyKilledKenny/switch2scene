@@ -6,7 +6,9 @@ date: "2026-12-04"
 category: loaders
 featured: true
 projects: ["nx2-flow","n-launcher","nx2-brerun","nx2-relink"]
-sources: ["https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.5","https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.6","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30","https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0","https://github.com/Olmectron/nx2-flow/pull/81","https://github.com/Olmectron/nx2-flow/pull/96","https://github.com/Olmectron/nx2-relink/pull/37"]
+sources: ["https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.5","https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.6","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30","https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0","https://github.com/Olmectron/nx2-flow/pull/81","https://github.com/Olmectron/nx2-flow/pull/96","https://github.com/Olmectron/nx2-relink/pull/37","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.37","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.38","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.39"]
+cover: "images/covers/news/loader-file-suddivisi-memoria-gpu.svg"
+coverAlt: "Game loader — Memoria e salvataggi"
 ---
 
 nx2-flow 0.6.5 introduce strumenti per estrarre, segmentare e ricomporre file, con ripresa dopo interruzione. La prerelease 0.6.6 aggiunge memoria GPU configurabile per gioco (32–512 MB o valore originale). Il supporto USB rimane limitato al rilevamento e a misure di lettura: non permette ancora di avviare giochi da USB.
@@ -18,3 +20,9 @@ N Launcher 0.0.30 integra il backend 0.6.4 di nx2-flow, con aggiornamento del mo
 Le PR #81 e #96 di nx2-flow propongono rispettivamente backup datati dei salvataggi e validazioni delle strutture NUP. La PR #37 di nx2-relink propone una gestione alternativa delle allocazioni. Sono contributi in sviluppo, non garanzie di disponibilità nelle release. Conservate backup indipendenti.
 
 **Aggiornamento del 4 dicembre:** la successiva prerelease 0.7.0 introduce la lettura da USB e PC con un fork kaiHEN aggiornato. Il limite USB descritto sopra riguarda la 0.6.6. Fonte: [release 0.7.0](https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.0).
+
+## Aggiornamento del 7 dicembre: N Launcher 0.0.37–0.0.39
+
+La 0.0.37 introduce la suddivisione dei RomFS da almeno 4 GiB su FAT32 e l'isolamento dei DLC del titolo host. La 0.0.38 integra una correzione della memoria grafica per Hyrule Warriors: Age of Imprisonment, dichiarato funzionante dall'autore con Split Fiction come host. La 0.0.39 corregge l'errore di rilettura dei salvataggi di Kirby Air Riders, con un ciclo avvio–salvataggio–chiusura–riapertura dichiarato riuscito su hardware reale, e la selezione dei donor nativi Switch 2 in LayeredFS.
+
+La release 0.0.39 include ZIP e NRO. Il README indica 19 titoli Switch 2 e 9 Switch 1 funzionanti nelle combinazioni provate, non una compatibilità generale. Per Switch 1 è raccomandato kaiHEN 20261201.1 o successivo; il firmware numerico non è dichiarato. Restano rischi per i salvataggi, soprattutto quando si usa un donor: conservare copie indipendenti. Nessuna verifica hardware indipendente.

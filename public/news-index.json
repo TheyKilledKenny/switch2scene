@@ -1509,7 +1509,10 @@
         "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0",
         "https://github.com/Olmectron/nx2-flow/pull/81",
         "https://github.com/Olmectron/nx2-flow/pull/96",
-        "https://github.com/Olmectron/nx2-relink/pull/37"
+        "https://github.com/Olmectron/nx2-relink/pull/37",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.37",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.38",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.39"
       ],
       "eventIds": [],
       "repositories": [
@@ -1560,10 +1563,31 @@
           "type": "pull",
           "identifier": "37",
           "url": "https://github.com/Olmectron/nx2-relink/pull/37"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.37",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.37"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.38",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.38"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.39",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.39"
         }
       ],
       "versions": [
         "v0.0.30",
+        "v0.0.37",
+        "v0.0.38",
+        "v0.0.39",
         "v0.6.5",
         "v0.6.6",
         "v0.9.0"
@@ -3009,14 +3033,18 @@
       "date": "2026-12-06",
       "category": "homebrew",
       "projects": [
-        "versionforge"
+        "versionforge",
+        "versionforge-fork"
       ],
       "sources": [
         "https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0",
-        "https://github.com/MaxLiebe/VersionForge"
+        "https://github.com/MaxLiebe/VersionForge",
+        "https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.4.0",
+        "https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/jasdhfafdsf-web/versionforge",
         "https://github.com/maxliebe/versionforge"
       ],
       "events": [
@@ -3025,10 +3053,23 @@
           "type": "release",
           "identifier": "v2.1.0",
           "url": "https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0"
+        },
+        {
+          "repository": "https://github.com/jasdhfafdsf-web/versionforge",
+          "type": "release",
+          "identifier": "v2.4.0",
+          "url": "https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.4.0"
+        },
+        {
+          "repository": "https://github.com/jasdhfafdsf-web/versionforge",
+          "type": "commit",
+          "identifier": "5b5d239c013e9714937e037dd0eee4e2fe81b26e",
+          "url": "https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e"
         }
       ],
       "versions": [
-        "v2.1.0"
+        "v2.1.0",
+        "v2.4.0"
       ]
     },
     {

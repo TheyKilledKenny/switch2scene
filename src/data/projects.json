@@ -237,15 +237,15 @@
     "name": "N Launcher",
     "category": "loaders",
     "author": "davidkalil10",
-    "version": "0.0.30",
-    "checkedAt": "2026-12-04",
+    "version": "0.0.39",
+    "checkedAt": "2026-12-07",
     "status": "Release pubblica (sperimentale)",
-    "description": "Backend nx2-flow 0.6.4 e gestione salvataggi SD.",
-    "requirements": "kaiHEN compatibile; LayeredFS 20261128.1+ per la modalità Switch 1.",
-    "details": "Aggiorna standin per contenuto, opzioni per gioco e recupero file orfani.",
-    "limits": "Restano vincoli LayeredFS e rischi salvataggi.",
+    "description": "Game manager sperimentale con gestione salvataggi SD, mod e profili memoria.",
+    "requirements": "kaiHEN compatibile; 20261201.1+ raccomandato per LayeredFS Switch 1 (20261128.1 minimo). Firmware numerico non dichiarato.",
+    "details": "FAT32 split RomFS, isolamento DLC, correzioni memoria grafica e salvataggi Kirby Air Riders.",
+    "limits": "Compatibilità dipendente da titolo e donor; risultati dell'autore, non indipendenti. Backup dei salvataggi consigliato.",
     "repository": "https://github.com/davidkalil10/n-launcher",
-    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30",
+    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.39",
     "history": [
       {
         "date": "2026-12-01",
@@ -258,8 +258,14 @@
       {
         "date": "2026-12-02",
         "text": "0.0.30: Backend nx2-flow 0.6.4 e gestione salvataggi SD."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "0.0.37–0.0.39: split FAT32, fix Hyrule Warriors e Kirby Air Riders, selezione donor Switch 2."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/n-launcher.svg",
+    "coverAlt": "N Launcher — Salvataggi e compatibilità"
   },
   {
     "slug": "nx2-brerun",
@@ -2238,5 +2244,28 @@
     ],
     "cover": "images/covers/projects/fo3ounce.svg",
     "coverAlt": "fo3Ounce — Porting e ricompilazione"
+  },
+  {
+    "slug": "versionforge-fork",
+    "name": "VersionForge (fork)",
+    "author": "jasdhfafdsf-web",
+    "category": "homebrew",
+    "version": "2.4.0",
+    "checkedAt": "2026-12-07",
+    "status": "Release sperimentale",
+    "description": "Fork di VersionForge con installazione di aggiornamenti da file personali sulla microSD.",
+    "requirements": "Switch 2 con kaiHEN, spazio libero su microSD. Firmware numerico non dichiarato.",
+    "details": "Importazione aggiornamenti NSP o cartella estratta, verifica corrispondenza del titolo e gestione errori.",
+    "limits": "Build riuscita secondo l'autore, non ancora confermata su console. NSZ non supportato; rischi per salvataggi e metadati.",
+    "repository": "https://github.com/jasdhfafdsf-web/VersionForge",
+    "releases": "https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.4.0",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "2.4.0: aggiunta installazione da file locali."
+      }
+    ],
+    "cover": "images/covers/projects/versionforge-fork.svg",
+    "coverAlt": "VersionForge 2.4.0 — Installazione aggiornamenti"
   }
 ]
