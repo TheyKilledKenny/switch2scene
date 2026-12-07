@@ -1047,21 +1047,27 @@
     "name": "Lastlight",
     "author": "Ben216k",
     "category": "modding",
-    "version": "1.0.0",
-    "checkedAt": "2026-12-04",
+    "version": "1.1.0",
+    "checkedAt": "2026-12-07",
     "status": "Release pubblica (sperimentale)",
     "description": "Report di crash non cifrati per gli sviluppatori.",
     "requirements": "Fork kaiHEN 20261201.1.sysprog; riattivazione dell'ambiente.",
-    "details": "Sostituisce creport e conserva registri CPU, backtrace, moduli e mappe memoria.",
+    "details": "Sostituisce creport e conserva registri CPU, backtrace, moduli e mappe memoria. La 1.1.0 aggiunge nomi dei thread, codici errore, registri FP/SIMD e screenshot quando richiesti dal sistema.",
     "limits": "Modifica programmi di sistema, non intercetta tutti i crash; rischio console e account.",
     "repository": "https://github.com/Ben216k/Lastlight",
-    "releases": "https://github.com/Ben216k/Lastlight/releases/tag/v1.0.0",
+    "releases": "https://github.com/Ben216k/Lastlight/releases/tag/v1.1.0",
     "history": [
       {
         "date": "2026-12-02",
         "text": "1.0.0: Report di crash non cifrati per gli sviluppatori."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "1.1.0: report più completi e gestione degli errori nascosti nella cronologia di sistema."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/lastlight.svg",
+    "coverAlt": "Lastlight — Diagnostica dei crash"
   },
   {
     "slug": "kaihen-sysprog",

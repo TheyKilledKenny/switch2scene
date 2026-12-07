@@ -1036,7 +1036,8 @@
       ],
       "sources": [
         "https://github.com/Ben216k/Lastlight/releases/tag/v1.0.0",
-        "https://github.com/Ben216k/kaihen/releases/tag/20261201.1.sysprog"
+        "https://github.com/Ben216k/kaihen/releases/tag/20261201.1.sysprog",
+        "https://github.com/Ben216k/Lastlight/releases/tag/v1.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -1056,11 +1057,18 @@
           "type": "release",
           "identifier": "20261201.1.sysprog",
           "url": "https://github.com/Ben216k/kaihen/releases/tag/20261201.1.sysprog"
+        },
+        {
+          "repository": "https://github.com/ben216k/lastlight",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/Ben216k/Lastlight/releases/tag/v1.1.0"
         }
       ],
       "versions": [
         "20261201.1.sysprog",
-        "v1.0.0"
+        "v1.0.0",
+        "v1.1.0"
       ]
     },
     {
