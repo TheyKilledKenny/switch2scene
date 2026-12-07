@@ -2306,5 +2306,32 @@
     ],
     "cover": "images/covers/projects/kaihen-ips-patches.svg",
     "coverAlt": "kaiHEN IPS patches — Raccolta di patch per giochi"
+  },
+  {
+    "slug": "pkforge-switch2",
+    "name": "PKForge Switch 2",
+    "author": "silver115",
+    "category": "homebrew",
+    "version": "0.5.2",
+    "checkedAt": "2026-12-07",
+    "status": "Release sperimentale",
+    "description": "Editor dei salvataggi Pokémon direttamente sulla console, con backup e supporto a quattro giochi dichiarato dall'autore.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu, circa 230 MB liberi. Test dichiarati su firmware 23.0.1.",
+    "details": "Editor basato su PKHeX.Core, backup, punti di ripristino, immagini scaricate su richiesta.",
+    "limits": "Scrittura dichiarata per quattro giochi; dock non testato. Rischio corruzione e ban online; nessun test indipendente.",
+    "repository": "https://github.com/silver115/PKForge-Switch2",
+    "releases": "https://github.com/silver115/PKForge-Switch2/releases/tag/v0.5.2",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "0.5.2: immagini su richiesta e avviso aggiornamenti."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "NRO ricostruito senza script di test."
+      }
+    ],
+    "cover": "images/covers/projects/pkforge-switch2.svg",
+    "coverAlt": "PKForge — Editor salvataggi Pokémon"
   }
 ]

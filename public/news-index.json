@@ -2257,6 +2257,40 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-07-pkforge-switch2.md",
+      "slug": "pkforge-switch2",
+      "title": "PKForge 0.5.2: modifica i salvataggi Pokémon direttamente su Switch 2",
+      "description": "Editor dei salvataggi Pokémon direttamente sulla console, con backup e supporto a quattro giochi dichiarato dall'autore.",
+      "date": "2026-12-07",
+      "category": "homebrew",
+      "projects": [
+        "pkforge-switch2",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/silver115/PKForge-Switch2",
+        "https://github.com/silver115/PKForge-Switch2/releases/tag/v0.5.2",
+        "https://github.com/sofianeelhor/PKForge"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/silver115/pkforge-switch2",
+        "https://github.com/sofianeelhor/pkforge"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/silver115/pkforge-switch2",
+          "type": "release",
+          "identifier": "v0.5.2",
+          "url": "https://github.com/silver115/PKForge-Switch2/releases/tag/v0.5.2"
+        }
+      ],
+      "versions": [
+        "v0.5.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-porting-terraria-emerald-kaikart-doom.md",
       "slug": "porting-terraria-emerald-kaikart-doom",
       "title": "Terraria, Mario Kart Wii, DOOM e altri porting nativi",
