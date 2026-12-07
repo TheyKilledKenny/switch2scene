@@ -2094,7 +2094,7 @@
     "name": "Ounce2NX",
     "author": "traumzip",
     "category": "porting",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "checkedAt": "2026-12-07",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
@@ -2102,11 +2102,15 @@
     "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco.",
     "limits": "Pokopia e Mario Tennis Fever indicati nella FAQ; Fast Fusion in sviluppo. Calo di frame rate, difetti grafici, dock non testato, nessuna verifica indipendente.",
     "repository": "https://github.com/traumzip/Ounce2NX",
-    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1",
+    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2",
     "history": [
       {
         "date": "2026-12-06",
         "text": "v0.1.1: AppImage Linux e toolkit precompilato."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "0.1.2: correzione dFdy e ricompilazione incrementale degli shader; pacchetto correttivo opzionale."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",

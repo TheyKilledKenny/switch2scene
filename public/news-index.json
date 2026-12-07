@@ -1869,7 +1869,9 @@
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1",
         "https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md",
         "https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md",
-        "https://github.com/traumzip/Ounce2NX"
+        "https://github.com/traumzip/Ounce2NX",
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2",
+        "https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50"
       ],
       "eventIds": [],
       "repositories": [
@@ -1881,10 +1883,23 @@
           "type": "release",
           "identifier": "v0.1.1",
           "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.2",
+          "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "commit",
+          "identifier": "90540279ccf594c7b6d7a1da196ee42b59fd1c50",
+          "url": "https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50"
         }
       ],
       "versions": [
-        "v0.1.1"
+        "v0.1.1",
+        "v0.1.2"
       ]
     },
     {

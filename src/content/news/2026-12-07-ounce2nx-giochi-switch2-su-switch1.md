@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: porting
 featured: false
 projects: ["ounce2nx"]
-sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX"]
+sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50"]
 cover: "images/covers/news/ounce2nx-giochi-switch2-su-switch1.svg"
 coverAlt: "Ounce2NX — Switch 2 su Switch 1"
 ---
@@ -24,3 +24,7 @@ La FAQ della versione 0.1.1 indica Pokopia e Mario Tennis Fever, mentre Fast Fus
 ## Requisiti
 
 Occorrono una prima Switch modificata con Atmosphère e supporto ai titoli non firmati, un PC Linux o Windows con WSL2, il dump di un gioco posseduto e le chiavi della propria console. La release contiene il toolkit e l'AppImage, non giochi o chiavi. Il firmware numerico non è specificato. Non è un jailbreak Switch 2 e non estende la compatibilità di kaiHEN: è un progetto sperimentale di adattamento tra generazioni.
+
+## Aggiornamento del 7 dicembre — versione 0.1.2
+
+La nuova release corregge un errore nella traduzione degli shader che, in Fast Fusion, faceva sovrapporre il terreno desertico alla pista. Il compilatore ora gestisce correttamente la derivata verticale dFdy. Inoltre, quando si aggiorna il compilatore, vengono ricostruiti soltanto gli shader modificati: si può scegliere se riscrivere il pacchetto completo o produrre un piccolo pacchetto correttivo. La release include nuovamente AppImage e strumenti precompilati per Linux. La correzione non dimostra che Fast Fusion sia interamente giocabile né amplia la compatibilità firmware.
