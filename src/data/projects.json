@@ -2333,5 +2333,28 @@
     ],
     "cover": "images/covers/projects/pkforge-switch2.svg",
     "coverAlt": "PKForge — Editor salvataggi Pokémon"
+  },
+  {
+    "slug": "kaicheat",
+    "name": "KaiCheat",
+    "author": "Bryce4643",
+    "category": "modding",
+    "version": "0.6.1",
+    "checkedAt": "2026-12-07",
+    "status": "Release sperimentale",
+    "description": "Menu in-game e gestore dei cheat Atmosphère per i giochi Switch 1 a 64 bit eseguiti su Switch 2 con kaiHEN.",
+    "requirements": "Switch 2 con kaiHEN, LayeredFS e hbmenu; giochi Switch 1 a 64 bit. Firmware di riferimento 23.0.1.",
+    "details": "Menu in-game, VM cheat Atmosphère, manager, contatore FPS, Force 60 FPS e CPU boost.",
+    "limits": "Non supporta titoli nativi Switch 2; compatibilità dipendente dal build ID, maggiore consumo con boost, test indipendenti assenti.",
+    "repository": "https://github.com/Bryce4643/KaiCheat",
+    "releases": "https://github.com/Bryce4643/KaiCheat/releases/tag/v0.6.1",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "Release 0.6.1 con manager NRO."
+      }
+    ],
+    "cover": "images/covers/projects/kaicheat.svg",
+    "coverAlt": "KaiCheat — Menu cheat per giochi Switch 1"
   }
 ]

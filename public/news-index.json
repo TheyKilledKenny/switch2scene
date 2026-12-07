@@ -651,6 +651,47 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-kaicheat.md",
+      "slug": "kaicheat",
+      "title": "KaiCheat 0.6.1: cheat, FPS e CPU boost per i giochi Switch 1 su Switch 2",
+      "description": "Menu in-game e gestore dei cheat Atmosphère per i giochi Switch 1 a 64 bit eseguiti su Switch 2 con kaiHEN.",
+      "date": "2026-12-07",
+      "category": "modding",
+      "projects": [
+        "kaicheat",
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/Bryce4643/KaiCheat",
+        "https://github.com/Bryce4643/KaiCheat/releases/tag/v0.6.1",
+        "https://github.com/Bryce4643/KaiCheat/commit/ebeb755764e92351391c73dc1662d5675a53c8a7",
+        "https://github.com/HamletDuFromage/switch-cheats-db"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bryce4643/kaicheat",
+        "https://github.com/hamletdufromage/switch-cheats-db",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/bryce4643/kaicheat",
+          "type": "release",
+          "identifier": "v0.6.1",
+          "url": "https://github.com/Bryce4643/KaiCheat/releases/tag/v0.6.1"
+        },
+        {
+          "repository": "https://github.com/bryce4643/kaicheat",
+          "type": "commit",
+          "identifier": "ebeb755764e92351391c73dc1662d5675a53c8a7",
+          "url": "https://github.com/Bryce4643/KaiCheat/commit/ebeb755764e92351391c73dc1662d5675a53c8a7"
+        }
+      ],
+      "versions": [
+        "v0.6.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-07-kaihen-ips-patches.md",
       "slug": "kaihen-ips-patches",
       "title": "Patch IPS per kaiHEN: Persona e NieR puntano ai 60 FPS",
