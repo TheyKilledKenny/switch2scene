@@ -2082,5 +2082,28 @@
     ],
     "cover": "images/covers/projects/ouncedew-valley.svg",
     "coverAlt": "OunceDew Valley — Runtime .NET e SMAPI"
+  },
+  {
+    "slug": "ounce2nx",
+    "name": "Ounce2NX",
+    "author": "traumzip",
+    "category": "porting",
+    "version": "0.1.1",
+    "checkedAt": "2026-12-07",
+    "status": "Release sperimentale",
+    "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
+    "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
+    "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco.",
+    "limits": "Pokopia e Mario Tennis Fever indicati nella FAQ; Fast Fusion in sviluppo. Calo di frame rate, difetti grafici, dock non testato, nessuna verifica indipendente.",
+    "repository": "https://github.com/traumzip/Ounce2NX",
+    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "v0.1.1: AppImage Linux e toolkit precompilato."
+      }
+    ],
+    "cover": "images/covers/projects/ounce2nx.svg",
+    "coverAlt": "Ounce2NX — Runtime sperimentale"
   }
 ]

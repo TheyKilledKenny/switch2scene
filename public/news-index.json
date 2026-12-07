@@ -1816,6 +1816,38 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-07-ounce2nx-giochi-switch2-su-switch1.md",
+      "slug": "ounce2nx-giochi-switch2-su-switch1",
+      "title": "Ounce2NX: giochi Switch 2 sulla prima Switch? Il runtime sperimentale",
+      "description": "La release 0.1.1 adatta codice, servizi e shader per alcuni giochi, ma la compatibilità resta limitata.",
+      "date": "2026-12-07",
+      "category": "porting",
+      "projects": [
+        "ounce2nx"
+      ],
+      "sources": [
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1",
+        "https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md",
+        "https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md",
+        "https://github.com/traumzip/Ounce2NX"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/traumzip/ounce2nx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.1",
+          "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1"
+        }
+      ],
+      "versions": [
+        "v0.1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-07-ouncedew-valley-stardew-mod-switch2.md",
       "slug": "ouncedew-valley-stardew-mod-switch2",
       "title": "Stardew Valley con le mod su Switch 2: arriva OunceDew Valley",

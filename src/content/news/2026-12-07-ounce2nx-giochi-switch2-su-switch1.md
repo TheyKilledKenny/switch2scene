@@ -1,0 +1,26 @@
+---
+slug: "ounce2nx-giochi-switch2-su-switch1"
+title: "Ounce2NX: giochi Switch 2 sulla prima Switch? Il runtime sperimentale"
+description: "La release 0.1.1 adatta codice, servizi e shader per alcuni giochi, ma la compatibilità resta limitata."
+date: "2026-12-07"
+category: porting
+featured: false
+projects: ["ounce2nx"]
+sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX"]
+cover: "images/covers/news/ounce2nx-giochi-switch2-su-switch1.svg"
+coverAlt: "Ounce2NX — Switch 2 su Switch 1"
+---
+
+Il 6 dicembre traumzip ha pubblicato Ounce2NX v0.1.1, con un'applicazione desktop Linux e strumenti precompilati. L'obiettivo è ambizioso: adattare alcuni giochi Switch 2 alla prima Nintendo Switch, senza emulare integralmente la nuova console.
+
+## Come funziona
+
+Le due console condividono l'architettura ARM64, ma non tutte le istruzioni, i servizi di sistema e le capacità grafiche. Il progetto esegue direttamente il codice compatibile e supplisce alle differenze attraverso un runtime. Gli shader vengono tradotti e compilati sul PC per la GPU della prima Switch. Ogni gioco richiede un profilo specifico, con impostazioni e correzioni legate alla versione del titolo. Non basta quindi che un gioco sia ARM64 per renderlo compatibile.
+
+## Quali giochi?
+
+La FAQ della versione 0.1.1 indica Pokopia e Mario Tennis Fever, mentre Fast Fusion è ancora in lavorazione. L'autore avverte di cali di frame rate e difetti grafici; gli altri giochi non sono stati testati. Il runtime produce immagini a 1280 × 720 e il funzionamento in dock non è stato verificato. Non abbiamo benchmark indipendenti né conferma che i giochi siano completabili dall'inizio alla fine.
+
+## Requisiti
+
+Occorrono una prima Switch modificata con Atmosphère e supporto ai titoli non firmati, un PC Linux o Windows con WSL2, il dump di un gioco posseduto e le chiavi della propria console. La release contiene il toolkit e l'AppImage, non giochi o chiavi. Il firmware numerico non è specificato. Non è un jailbreak Switch 2 e non estende la compatibilità di kaiHEN: è un progetto sperimentale di adattamento tra generazioni.
