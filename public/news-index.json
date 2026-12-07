@@ -3040,7 +3040,9 @@
         "https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0",
         "https://github.com/MaxLiebe/VersionForge",
         "https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.4.0",
-        "https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e"
+        "https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e",
+        "https://github.com/MaxLiebe/VersionForge/commit/f9654176e8a380ac93d0d275887c3e555841ccdd",
+        "https://github.com/MaxLiebe/VersionForge/commit/d0e407156305a10dfafe691d51259b555395a20d"
       ],
       "eventIds": [],
       "repositories": [
@@ -3065,6 +3067,18 @@
           "type": "commit",
           "identifier": "5b5d239c013e9714937e037dd0eee4e2fe81b26e",
           "url": "https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e"
+        },
+        {
+          "repository": "https://github.com/maxliebe/versionforge",
+          "type": "commit",
+          "identifier": "f9654176e8a380ac93d0d275887c3e555841ccdd",
+          "url": "https://github.com/MaxLiebe/VersionForge/commit/f9654176e8a380ac93d0d275887c3e555841ccdd"
+        },
+        {
+          "repository": "https://github.com/maxliebe/versionforge",
+          "type": "commit",
+          "identifier": "d0e407156305a10dfafe691d51259b555395a20d",
+          "url": "https://github.com/MaxLiebe/VersionForge/commit/d0e407156305a10dfafe691d51259b555395a20d"
         }
       ],
       "versions": [

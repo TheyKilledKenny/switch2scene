@@ -2013,18 +2013,22 @@
     "category": "homebrew",
     "author": "Amalox (MaxLiebe)",
     "version": "2.1.0",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-07",
     "status": "Release",
     "description": "Gestione reversibile degli aggiornamenti installati dei giochi Switch e Switch 2.",
     "requirements": "Switch 2 con kaiHEN e spazio libero su microSD; firmware specifico non dichiarato.",
-    "details": "Salva contenuti e metadati degli aggiornamenti, permette il ritorno alla versione base e il ripristino del backup.",
-    "limits": "Salvataggi recenti potenzialmente incompatibili con la versione base; restrizioni Nintendo non sempre rimovibili; il titolo host in uso non è modificabile.",
+    "details": "Salva contenuti e metadati degli aggiornamenti, permette il ritorno alla versione base e il ripristino del backup. Nei sorgenti 2.3.0 è documentata anche la soppressione dell'avviso di aggiornamento.",
+    "limits": "Salvataggi recenti potenzialmente incompatibili con la versione base; restrizioni Nintendo non sempre rimovibili; il titolo host in uso non è modificabile. La connessione ai server Nintendo può ripristinare l'avviso; binari 2.2.0 e 2.3.0 non verificati.",
     "repository": "https://github.com/MaxLiebe/VersionForge",
     "releases": "https://github.com/MaxLiebe/VersionForge/releases",
     "history": [
       {
         "date": "2026-12-06",
         "text": "2.1.0: nuova cartella dati e migrazione automatica dei backup 2.0.x senza sovrascrittura."
+      },
+      {
+        "date": "2026-12-06",
+        "text": "Sorgenti 2.2.0 e 2.3.0: stati blacklist più chiari, gestione giochi fisici e soppressione avviso aggiornamento."
       }
     ],
     "cover": "images/covers/projects/versionforge.svg",

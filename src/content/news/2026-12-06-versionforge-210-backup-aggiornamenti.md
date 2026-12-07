@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["versionforge","versionforge-fork"]
-sources: ["https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0","https://github.com/MaxLiebe/VersionForge","https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.4.0","https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e"]
+sources: ["https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0","https://github.com/MaxLiebe/VersionForge","https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.4.0","https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e","https://github.com/MaxLiebe/VersionForge/commit/f9654176e8a380ac93d0d275887c3e555841ccdd","https://github.com/MaxLiebe/VersionForge/commit/d0e407156305a10dfafe691d51259b555395a20d"]
 cover: "images/covers/news/versionforge-210-backup-aggiornamenti.svg"
 coverAlt: "VersionForge 2.1.0 — Backup e ripristino"
 ---
@@ -28,3 +28,7 @@ Serve kaiHEN funzionante e spazio sufficiente sulla microSD. Il firmware esatto 
 Il fork di jasdhfafdsf-web aggiunge l'installazione di aggiornamenti personali trasferiti dal PC sulla microSD, oltre al ripristino dei backup creati dall'app. Accetta NSP o cartelle estratte, non NSZ; verifica la corrispondenza con il gioco e lo spazio libero. L'opzione è prevista per titoli senza aggiornamento installato. Il file sorgente sulla scheda viene conservato.
 
 La [release 2.4.0](https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.4.0) contiene il NRO, ma l'autore dichiara che la build non è ancora stata confermata su console. Non va confusa con una nuova release dell'upstream MaxLiebe. Il README descrive anche la gestione dell'avviso di aggiornamento, che modifica la lista versioni della console: non elimina tutte le restrizioni Nintendo. Backup dei salvataggi consigliato; firmware minimo non dichiarato.
+
+## Integrazione del 7 dicembre: upstream 2.2.0 e 2.3.0 nei sorgenti
+
+Due commit di Amalox del 6 dicembre documentano novità del progetto originale. La 2.2.0 distingue i giochi bloccati dalla blacklist Nintendo da quelli con file mancanti e conserva nome e versione dei giochi fisici dopo il downgrade. La 2.3.0 introduce un'opzione per nascondere la normale notifica di aggiornamento, salvando una copia della lista versioni prima di modificare la voce del gioco. La connessione ai server Nintendo può ripristinare l'avviso. Non modifica la blacklist e non garantisce l'avvio di titoli bloccati. Si tratta di versioni nei sorgenti, non di nuove release binarie verificate; nessun test indipendente.
