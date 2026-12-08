@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: homebrew
 featured: false
 projects: ["kaihen-updater","kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70"]
+sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70","https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1"]
 cover: "images/covers/news/kaihen-updater.svg"
 coverAlt: "kaiHEN Updater — Strumenti per kaiHEN"
 ---
@@ -26,3 +26,7 @@ L'app richiede esplicitamente una build kaiHEN con la funzione proposta nella PR
 La PR #65 è stata integrata nel ramo main di kaiHEN: il reload sostituisce HEN e RO, reinstalla LayeredFS e riavvia i plugin. L'autore dichiara dieci ricariche consecutive su console con quattro plugin attivi. La prima installazione richiede comunque un riavvio; il bootstrap non viene sostituito e durante il reload non devono essere aperte altre applicazioni.
 
 Anche la PR #70 è stata integrata: corregge problemi nel reload e nella gestione dei plugin e modifica il comportamento del tasto R, che deve rimanere premuto durante l'avvio del gioco per aprire hbmenu. L'autore dichiara test su console e host, con due controlli aggiunti dopo i test su console. Si tratta di codice integrato nel ramo di sviluppo, non di una nuova release stabile confermata. Nessuna nuova compatibilità firmware dimostrata.
+
+## Aggiornamento — 8 dicembre 2026
+
+Il commit 94fe4ea introduce nei sorgenti la selezione degli ZIP kaiHEN presenti nella radice della SD, identificati dal contenuto anziché dal nome. Si può scegliere la versione e conservare o eliminare l'archivio; per le versioni senza hot reload è richiesto il riavvio. La release pubblica rimane 1.0.0: queste modifiche non sono ancora confermate in un nuovo NRO distribuito.

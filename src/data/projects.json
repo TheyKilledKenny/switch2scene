@@ -1127,21 +1127,27 @@
     "name": "OunceDVR",
     "author": "calbeeb",
     "category": "homebrew",
-    "version": "0.5.1",
-    "checkedAt": "2026-12-04",
+    "version": "1.0",
+    "checkedAt": "2026-12-08",
     "status": "Release pubblica (sperimentale)",
     "description": "Acquisizione e streaming video dei giochi Switch 2 verso PC.",
-    "requirements": "Firmware 23.0.1, kaiHEN 20261201.1, mod specifica per titolo.",
-    "details": "Plugin e client TCP, H.264 1080p60 dichiarati, stereo 48 kHz, bitrate configurabile.",
-    "limits": "Solo giochi Switch 2 supportati dal progetto, niente menu HOME; latenza non misurata; rischio crash.",
+    "requirements": "kaiHEN 20261201.1; firmware di riferimento 23.0.1; fork inclusi di kaiHEN e ounce-hbloader.",
+    "details": "Patch globale, streaming giochi Switch 1 e Switch 2 e homebrew, USB, client multipiattaforma.",
+    "limits": "Compatibilità globale dichiarata, non verificata indipendentemente; componenti precedenti incompatibili, rischio crash.",
     "repository": "https://github.com/calbeeb/OunceDVR",
-    "releases": "https://github.com/calbeeb/OunceDVR/releases/tag/v0.5.1",
+    "releases": "https://github.com/calbeeb/OunceDVR/releases/tag/v1.0",
     "history": [
       {
         "date": "2026-12-02",
         "text": "0.5.1: Acquisizione e streaming video dei giochi Switch 2 verso PC."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "1.0: patch globale, giochi Switch 1, homebrew, USB e riavvio plugin."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/ouncedvr.svg",
+    "coverAlt": "OunceDVR — Streaming video"
   },
   {
     "slug": "libounce",
@@ -2242,6 +2248,10 @@
       {
         "date": "2026-12-08",
         "text": "Hot reload integrato in main (PR #65); correzioni reload e tasto R integrate (PR #70). Nessuna nuova release stabile confermata."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "Sorgenti: scelta ZIP locale e conservazione opzionale; release invariata."
       }
     ],
     "cover": "images/covers/projects/kaihen-updater.svg",
@@ -2392,5 +2402,74 @@
     ],
     "cover": "images/covers/projects/kaicheat.svg",
     "coverAlt": "KaiCheat — Menu cheat per giochi Switch 1"
+  },
+  {
+    "slug": "kaiclear",
+    "name": "KaiClear",
+    "author": "Sank-kab",
+    "category": "homebrew",
+    "version": "0.1.0-beta",
+    "checkedAt": "2026-12-08",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Visualizzatore e gestore dei rapporti di errore Horizon OS.",
+    "requirements": "Firmware 23.0.1 e kaiHEN protocollo 14 (test dichiarato).",
+    "details": "Decodifica dei report, backup su SD e conferma delle operazioni.",
+    "limits": "Non elimina tutte le telemetrie e non protegge dai ban; beta.",
+    "repository": "https://github.com/Sank-kab/KaiClear",
+    "releases": "https://github.com/Sank-kab/KaiClear/releases/tag/v0.1.0-beta",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "text": "Visualizzatore e gestore dei rapporti di errore Horizon OS."
+      }
+    ],
+    "cover": "images/covers/projects/kaiclear.svg",
+    "coverAlt": "KaiClear — Rapporti di errore"
+  },
+  {
+    "slug": "nfsu1-switch2",
+    "name": "NFS Underground",
+    "author": "Pyro1992",
+    "category": "porting",
+    "version": "0.4.0-Switch2",
+    "checkedAt": "2026-12-08",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Ricompilazione sperimentale del gioco Xbox originale per Switch 2.",
+    "requirements": "Ambiente homebrew con title takeover, file estratti della propria copia Xbox e configurazione allegata.",
+    "details": "NRO OpenGL, fork del progetto antoxa2584x, supporto multilingue.",
+    "limits": "Test limitati; Vulkan non disponibile, stabilità e firmware numerico non confermati.",
+    "repository": "https://github.com/Pyro1992/nfsu1-Switch2",
+    "releases": "https://github.com/Pyro1992/nfsu1-Switch2/releases/tag/0.4.0-Switch2",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "text": "Ricompilazione sperimentale del gioco Xbox originale per Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/nfsu1-switch2.svg",
+    "coverAlt": "NFS Underground — Ricompilazione Xbox"
+  },
+  {
+    "slug": "nfsu2-switch2",
+    "name": "NFS Underground 2",
+    "author": "Pyro1992",
+    "category": "porting",
+    "version": "0.5.13-Switch2",
+    "checkedAt": "2026-12-08",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Ricompilazione sperimentale del gioco Xbox originale per Switch 2.",
+    "requirements": "Ambiente homebrew con title takeover, file estratti della propria copia Xbox e configurazione allegata.",
+    "details": "NRO OpenGL, fork del progetto antoxa2584x, supporto multilingue.",
+    "limits": "Test limitati; Vulkan non disponibile, stabilità e firmware numerico non confermati.",
+    "repository": "https://github.com/Pyro1992/nfsu2-Switch2",
+    "releases": "https://github.com/Pyro1992/nfsu2-Switch2/releases/tag/v0.5.13-Switch2",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "text": "Ricompilazione sperimentale del gioco Xbox originale per Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/nfsu2-switch2.svg",
+    "coverAlt": "NFS Underground 2 — Ricompilazione Xbox"
   }
 ]

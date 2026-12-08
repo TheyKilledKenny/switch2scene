@@ -692,6 +692,35 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-08-kaiclear-rapporti-errore.md",
+      "slug": "kaiclear-rapporti-errore",
+      "title": "KaiClear: leggere e gestire i rapporti di errore su Switch 2",
+      "description": "Prima beta del visualizzatore dei report di Horizon OS con backup su SD.",
+      "date": "2026-12-08",
+      "category": "homebrew",
+      "projects": [
+        "kaiclear"
+      ],
+      "sources": [
+        "https://github.com/Sank-kab/KaiClear/releases/tag/v0.1.0-beta"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/sank-kab/kaiclear"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/sank-kab/kaiclear",
+          "type": "release",
+          "identifier": "v0.1.0-beta",
+          "url": "https://github.com/Sank-kab/KaiClear/releases/tag/v0.1.0-beta"
+        }
+      ],
+      "versions": [
+        "v0.1.0-beta"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-08-kaihen-installer-46-app.md",
       "slug": "kaihen-installer-46-app",
       "title": "kaiHEN Installer: il catalogo sale a 46 app",
@@ -1016,7 +1045,8 @@
         "https://github.com/ouncebrew/kaihen-updater",
         "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0",
         "https://github.com/ouncebrew/kaihen/pull/65",
-        "https://github.com/ouncebrew/kaihen/pull/70"
+        "https://github.com/ouncebrew/kaihen/pull/70",
+        "https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1"
       ],
       "eventIds": [],
       "repositories": [
@@ -1041,6 +1071,12 @@
           "type": "pull",
           "identifier": "70",
           "url": "https://github.com/ouncebrew/kaihen/pull/70"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen-updater",
+          "type": "commit",
+          "identifier": "94fe4ea30eca533d8210a6766694a611e57d3ec1",
+          "url": "https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1"
         }
       ],
       "versions": [
@@ -1850,6 +1886,55 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-08-need-for-speed-underground-switch2.md",
+      "slug": "need-for-speed-underground-switch2",
+      "title": "Need for Speed Underground 1 e 2: prime build per Switch 2",
+      "description": "Due ricompilazioni sperimentali Xbox con renderer OpenGL.",
+      "date": "2026-12-08",
+      "category": "porting",
+      "projects": [
+        "nfsu1-switch2",
+        "nfsu2-switch2"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/nfsu1-Switch2/releases/tag/0.4.0-Switch2",
+        "https://github.com/Pyro1992/nfsu2-Switch2/releases/tag/v0.5.13-Switch2",
+        "https://github.com/antoxa2584x/nfsu1-sw",
+        "https://github.com/antoxa2584x/nfsu2-sw/pull/26"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/antoxa2584x/nfsu1-sw",
+        "https://github.com/antoxa2584x/nfsu2-sw",
+        "https://github.com/pyro1992/nfsu1-switch2",
+        "https://github.com/pyro1992/nfsu2-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/nfsu1-switch2",
+          "type": "release",
+          "identifier": "0.4.0-Switch2",
+          "url": "https://github.com/Pyro1992/nfsu1-Switch2/releases/tag/0.4.0-Switch2"
+        },
+        {
+          "repository": "https://github.com/pyro1992/nfsu2-switch2",
+          "type": "release",
+          "identifier": "v0.5.13-Switch2",
+          "url": "https://github.com/Pyro1992/nfsu2-Switch2/releases/tag/v0.5.13-Switch2"
+        },
+        {
+          "repository": "https://github.com/antoxa2584x/nfsu2-sw",
+          "type": "pull",
+          "identifier": "26",
+          "url": "https://github.com/antoxa2584x/nfsu2-sw/pull/26"
+        }
+      ],
+      "versions": [
+        "0.4.0-Switch2",
+        "v0.5.13-Switch2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-ns2xusbdirect-050-trasferimenti-usb.md",
       "slug": "ns2xusbdirect-050-trasferimenti-usb",
       "title": "NS2xUSBDirect: trasferimenti USB 3 oltre 100 MiB/s nei test dell'autore",
@@ -2357,7 +2442,8 @@
       "sources": [
         "https://github.com/calbeeb/OunceDVR/releases/tag/v0.5.1",
         "https://github.com/ouncebrew/libounce/pull/21",
-        "https://github.com/ouncebrew/FFmpeg/commit/d598c6d553b32cf0d7825951c35ce3fb285eebc4"
+        "https://github.com/ouncebrew/FFmpeg/commit/d598c6d553b32cf0d7825951c35ce3fb285eebc4",
+        "https://github.com/calbeeb/OunceDVR/releases/tag/v1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -2383,10 +2469,17 @@
           "type": "commit",
           "identifier": "d598c6d553b32cf0d7825951c35ce3fb285eebc4",
           "url": "https://github.com/ouncebrew/FFmpeg/commit/d598c6d553b32cf0d7825951c35ce3fb285eebc4"
+        },
+        {
+          "repository": "https://github.com/calbeeb/ouncedvr",
+          "type": "release",
+          "identifier": "v1.0",
+          "url": "https://github.com/calbeeb/OunceDVR/releases/tag/v1.0"
         }
       ],
       "versions": [
-        "v0.5.1"
+        "v0.5.1",
+        "v1.0"
       ]
     },
     {
@@ -2803,7 +2896,8 @@
       "sources": [
         "https://github.com/kurumuz/skyline-ounce",
         "https://github.com/ouncebrew/exlaunch-ounce",
-        "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1"
+        "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1",
+        "https://github.com/ouncebrew/kaihen/issues/69"
       ],
       "eventIds": [],
       "repositories": [
@@ -2817,6 +2911,12 @@
           "type": "release",
           "identifier": "20261201.1",
           "url": "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "69",
+          "url": "https://github.com/ouncebrew/kaihen/issues/69"
         }
       ],
       "versions": [
