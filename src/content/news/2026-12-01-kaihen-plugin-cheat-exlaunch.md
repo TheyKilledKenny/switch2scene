@@ -6,7 +6,9 @@ date: "2026-12-01"
 category: modding
 featured: true
 projects: ["kaihen", "exlaunch-ounce", "civ-autoloader"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201", "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1", "https://github.com/ouncebrew/kaihen/pull/36", "https://github.com/ouncebrew/kaihen/pull/44", "https://github.com/ouncebrew/exlaunch-ounce", "https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5", "https://github.com/ouncebrew/kaihen/pull/47"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta"]
+cover: "images/covers/news/kaihen-plugin-cheat-exlaunch.svg"
+coverAlt: "kaiHEN — Plugin e avvio homebrew"
 ---
 
 La scena modding di Switch 2 sta sbloccando un nuovo livello. Dopo LayeredFS, ouncebrew ha pubblicato due aggiornamenti di kaiHEN che mettono a disposizione degli sviluppatori strumenti decisamente più potenti.
@@ -32,3 +34,7 @@ Il 1° dicembre è nato exlaunch-ounce, un adattamento del framework exlaunch pe
 Anche Civ-Autoloader passa alla versione 1.5, separando la distribuzione di kaiHEN dal pacchetto autoloader. Lo sviluppatore raccomanda il proprio fork 20261201.2, che aggiunge correzioni all'apertura di hbmenu da Switch 1/Switch 2 Edition e log su SD. Non va confuso con le release ufficiali ouncebrew: la correzione upstream corrispondente (PR #47) è ancora aperta.
 
 Nessuna di queste novità costituisce un nuovo exploit kernel o un bypass confermato per il firmware 23.5.0. kaiHEN rimane sperimentale, con accesso alla memoria interna e rischi concreti per la console. L'autore raccomanda un riavvio prima di cambiare build.
+
+## Aggiornamento dell'8 dicembre — Civ-Autoloader 1.6.0 e 1.6.1 beta
+
+La beta introduce un gestore grafico dei salvataggi su Switch 2: selezione utente, conferma prima della sovrascrittura e copia dell'originale su SD. La 1.6.1, pubblicata l'8 dicembre, ripristina una versione precedente di CivSwitchFS dopo segnalazioni di bassa percentuale di successo della 1.6.0. Richiede kaiHEN almeno 20261127.1, distribuito separatamente; il fork raccomandato non coincide con upstream. Firmware di riferimento 23.0.1. Nessuna garanzia contro brick e nessun test indipendente.

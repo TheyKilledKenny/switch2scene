@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: true
 projects: ["kaitube"]
-sources: ["https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0","https://github.com/Sank-kab/KaiTube","https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.1","https://github.com/Sank-kab/KaiTube/commit/4371d0bbeba884a6e4993279ec71cb3f44b730ea","https://github.com/Sank-kab/KaiTube/blob/4371d0bbeba884a6e4993279ec71cb3f44b730ea/BINARY-AUDIT.md"]
+sources: ["https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.0","https://github.com/Sank-kab/KaiTube","https://github.com/Sank-kab/KaiTube/releases/tag/v1.0.1","https://github.com/Sank-kab/KaiTube/commit/4371d0bbeba884a6e4993279ec71cb3f44b730ea","https://github.com/Sank-kab/KaiTube/blob/4371d0bbeba884a6e4993279ec71cb3f44b730ea/BINARY-AUDIT.md","https://github.com/Sank-kab/KaiTube/releases/tag/v1.1.0"]
 cover: "images/covers/news/kaitube-100-youtube-video-hardware.svg"
 coverAlt: "KaiTube 1.0 — YouTube e video hardware"
 ---
@@ -36,3 +36,7 @@ La nuova release pubblica include il NRO e un file di checksum. Il menu della qu
 Il lavoro più importante riguarda 1440p e 4K: l'autore ha modificato la gestione dei buffer del decoder hardware per evitare blocchi, con ripiego software e passaggio a uno stream alternativo se la riproduzione si ferma. Durante il buffering anche l'audio viene sospeso per mantenere la sincronizzazione. Sono gestiti meglio anche i video verticali e ultrawide. Non sono benchmark indipendenti né una garanzia di 4K fluido.
 
 La build mantiene il collegamento statico delle librerie per ridurre gli errori di incompatibilità ABI con kaiHEN. È richiesto l'avvio di hbmenu in modalità memoria completa (title override); non è dichiarato un nuovo firmware compatibile. Attenzione: token e cookie di sessione sono conservati senza cifratura sulla microSD. Non condividere questi file o i relativi backup.
+
+## Aggiornamento dell'8 dicembre — KaiTube 1.1.0
+
+La release del 7 dicembre aggiunge aggiornamento integrato del NRO con verifica SHA-256 e rollback, temi, azioni sull'account, filtri di ricerca e cache su SD. Il player integra capitoli, tracce audio alternative, anteprime durante lo scorrimento, modalità audio con schermo oscurato e chat live in sola lettura. Rimangono i requisiti kaiHEN e title override e le cautele sui token di sessione. Le prestazioni dichiarate non sono misure indipendenti.
