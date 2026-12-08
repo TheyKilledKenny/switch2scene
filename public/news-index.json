@@ -859,12 +859,14 @@
         "https://github.com/ouncebrew/kaihen/issues/68",
         "https://github.com/ouncebrew/kaihen/pull/70",
         "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7494204992",
-        "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7505446783"
+        "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7505446783",
+        "https://github.com/Panic0916/lumi-switch2-fix/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/ouncebrew/kaihen",
-        "https://github.com/ouncebrew/kaihen-plugin-manager"
+        "https://github.com/ouncebrew/kaihen-plugin-manager",
+        "https://github.com/panic0916/lumi-switch2-fix"
       ],
       "events": [
         {
@@ -986,10 +988,17 @@
           "type": "issue",
           "identifier": "68",
           "url": "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7505446783"
+        },
+        {
+          "repository": "https://github.com/panic0916/lumi-switch2-fix",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Panic0916/lumi-switch2-fix/releases/tag/v1.0.0"
         }
       ],
       "versions": [
-        "20261201.1"
+        "20261201.1",
+        "v1.0.0"
       ]
     },
     {
