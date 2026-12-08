@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: homebrew
 featured: false
 projects: ["kaihen-updater","kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65"]
+sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70"]
 cover: "images/covers/news/kaihen-updater.svg"
 coverAlt: "kaiHEN Updater — Strumenti per kaiHEN"
 ---
@@ -20,3 +20,9 @@ Il README descrive il download dell'ultima versione di kaiHEN, l'installazione d
 ## Attenzione ai requisiti
 
 L'app richiede esplicitamente una build kaiHEN con la funzione proposta nella PR #65. La presenza del NRO non dimostra che la funzione sia già disponibile nella release ufficiale di kaiHEN. Non è un nuovo exploit, non rende HEN persistente e non amplia i firmware compatibili. Il firmware numerico non è dichiarato; non abbiamo test indipendenti.
+
+## Aggiornamento — 8 dicembre 2026
+
+La PR #65 è stata integrata nel ramo main di kaiHEN: il reload sostituisce HEN e RO, reinstalla LayeredFS e riavvia i plugin. L'autore dichiara dieci ricariche consecutive su console con quattro plugin attivi. La prima installazione richiede comunque un riavvio; il bootstrap non viene sostituito e durante il reload non devono essere aperte altre applicazioni.
+
+Anche la PR #70 è stata integrata: corregge problemi nel reload e nella gestione dei plugin e modifica il comportamento del tasto R, che deve rimanere premuto durante l'avvio del gioco per aprire hbmenu. L'autore dichiara test su console e host, con due controlli aggiunti dopo i test su console. Si tratta di codice integrato nel ramo di sviluppo, non di una nuova release stabile confermata. Nessuna nuova compatibilità firmware dimostrata.

@@ -940,7 +940,8 @@
       "sources": [
         "https://github.com/ouncebrew/kaihen-updater",
         "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0",
-        "https://github.com/ouncebrew/kaihen/pull/65"
+        "https://github.com/ouncebrew/kaihen/pull/65",
+        "https://github.com/ouncebrew/kaihen/pull/70"
       ],
       "eventIds": [],
       "repositories": [
@@ -959,6 +960,12 @@
           "type": "pull",
           "identifier": "65",
           "url": "https://github.com/ouncebrew/kaihen/pull/65"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "70",
+          "url": "https://github.com/ouncebrew/kaihen/pull/70"
         }
       ],
       "versions": [
