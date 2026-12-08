@@ -856,7 +856,10 @@
         "https://github.com/ouncebrew/kaihen/pull/65",
         "https://github.com/ouncebrew/kaihen/pull/66",
         "https://github.com/ouncebrew/kaihen/pull/67",
-        "https://github.com/ouncebrew/kaihen/issues/68"
+        "https://github.com/ouncebrew/kaihen/issues/68",
+        "https://github.com/ouncebrew/kaihen/pull/70",
+        "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7494204992",
+        "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7505446783"
       ],
       "eventIds": [],
       "repositories": [
@@ -965,6 +968,24 @@
           "type": "issue",
           "identifier": "68",
           "url": "https://github.com/ouncebrew/kaihen/issues/68"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "70",
+          "url": "https://github.com/ouncebrew/kaihen/pull/70"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "68",
+          "url": "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7494204992"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "68",
+          "url": "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7505446783"
         }
       ],
       "versions": [
