@@ -49,15 +49,15 @@
     "name": "nx2-flow",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.7.4-alpha",
-    "checkedAt": "2026-12-08",
+    "version": "0.7.5",
+    "checkedAt": "2026-12-09",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
-    "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato).",
-    "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura. La 0.7.0 legge i dati da USB FAT32/exFAT o PC con companion 0.6.0; il codice resta sulla microSD. La 0.7.1 corregge compatibilità e controllo NUP, la 0.7.2 semplifica il menu e la 0.7.3 introduce log versionati (loader 0.1.11).",
-    "limits": "Prerelease: test su una console, pochi giochi; Wi-Fi non testato, titoli Switch 2 possono bloccarsi per throughput insufficiente. Firmware esatto non indicato. Rischi per dati e account; 0.6.6 consigliata per uso solo SD. La 0.7.3 non è stata testata su console dall’autore; USB/PC invariati rispetto alla 0.7.0.",
+    "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
+    "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura. La 0.7.0 legge i dati da USB FAT32/exFAT o PC con companion 0.6.0; il codice resta sulla microSD. La 0.7.1 corregge compatibilità e controllo NUP, la 0.7.2 semplifica il menu e la 0.7.3 introduce log versionati (loader 0.1.11). La 0.7.5 mantiene aperto RomFS su SD, riducendo l'overhead delle richieste di lettura.",
+    "limits": "Prerelease: test su una console, pochi giochi; Wi-Fi non testato, titoli Switch 2 possono bloccarsi per throughput insufficiente. Firmware esatto non indicato. Rischi per dati e account; 0.6.6 consigliata per uso solo SD. La 0.7.3 non è stata testata su console dall’autore; USB/PC invariati rispetto alla 0.7.0. La 0.7.5 è stata provata su una sola console; nessuna accelerazione USB/PC o con kaiHEN ufficiale.",
     "repository": "https://github.com/Olmectron/nx2-flow",
-    "releases": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.4-alpha",
+    "releases": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.5",
     "history": [
       {
         "date": "2026-12-02",
@@ -94,6 +94,10 @@
       {
         "date": "2026-12-08",
         "text": "Alpha con quattro fix del loader; test hardware limitati."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "0.7.5: ottimizzazione RomFS su microSD con fork dedicato; fino a 2.900 richieste/s dichiarate."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",

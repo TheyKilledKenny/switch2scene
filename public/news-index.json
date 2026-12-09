@@ -2212,13 +2212,16 @@
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.1",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.2",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.3",
-        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.4-alpha"
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.4-alpha",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.5",
+        "https://github.com/SeanHeuc/kaihen/releases/tag/20261208.1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/olmectron/kaihen",
         "https://github.com/olmectron/nx2-flow",
-        "https://github.com/olmectron/nx2-flow-companion"
+        "https://github.com/olmectron/nx2-flow-companion",
+        "https://github.com/seanheuc/kaihen"
       ],
       "events": [
         {
@@ -2256,15 +2259,29 @@
           "type": "release",
           "identifier": "v0.7.4-alpha",
           "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.4-alpha"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.7.5",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.5"
+        },
+        {
+          "repository": "https://github.com/seanheuc/kaihen",
+          "type": "release",
+          "identifier": "20261208.1",
+          "url": "https://github.com/SeanHeuc/kaihen/releases/tag/20261208.1"
         }
       ],
       "versions": [
+        "20261208.1",
         "v0.6.0",
         "v0.7.0",
         "v0.7.1",
         "v0.7.2",
         "v0.7.3",
-        "v0.7.4-alpha"
+        "v0.7.4-alpha",
+        "v0.7.5"
       ]
     },
     {
