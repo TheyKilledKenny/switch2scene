@@ -2309,6 +2309,35 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-nx2apple-154.md",
+      "slug": "nx2apple-154",
+      "title": "NX2Apple 1.5.4: più profili, multiutente e frame generation",
+      "description": "Il port builder per dispositivi Apple aggiorna il motore e introduce nuove funzioni per salvataggi, controller e rete.",
+      "date": "2026-12-09",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2apple"
+      ],
+      "sources": [
+        "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/lnpandy/nx2apple"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/lnpandy/nx2apple",
+          "type": "release",
+          "identifier": "v1.5.4",
+          "url": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4"
+        }
+      ],
+      "versions": [
+        "v1.5.4"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-okaihen-plugin-hot-reload.md",
       "slug": "okaihen-plugin-hot-reload",
       "title": "okaihen: il fork che sperimenta plugin aggiornabili senza riavvio",

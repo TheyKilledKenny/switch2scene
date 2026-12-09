@@ -2475,5 +2475,28 @@
     ],
     "cover": "images/covers/projects/nfsu2-switch2.svg",
     "coverAlt": "NFS Underground 2 — Ricompilazione Xbox"
+  },
+  {
+    "slug": "nx2apple",
+    "name": "NX2Apple",
+    "category": "pc-accessori",
+    "author": "LNPANDY",
+    "version": "1.5.4",
+    "checkedAt": "2026-12-09",
+    "status": "Release pubblica",
+    "description": "Port builder per dispositivi Apple.",
+    "requirements": "iOS/iPadOS 26+; per NVN su Mac macOS 26.6+ e Xcode 27.2+.",
+    "details": "Profili di gioco, multiutente, frame generation, LAN e Amiibo virtuali.",
+    "limits": "486 profili non equivalgono a giochi verificati; compatibilità e prestazioni non testate indipendentemente.",
+    "repository": "https://github.com/LNPANDY/NX2Apple",
+    "releases": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "1.5.4: aggiornamento motore, multiutente e nuove funzioni."
+      }
+    ],
+    "cover": "images/covers/projects/nx2apple.svg",
+    "coverAlt": "NX2Apple — Port builder per Apple"
   }
 ]
