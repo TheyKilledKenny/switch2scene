@@ -3020,5 +3020,28 @@
     "checkedAt": "2026-12-09",
     "cover": "images/covers/projects/cocoa-hub.svg",
     "coverAlt": "Cocoa Hub — Mod per Mario Kart World"
+  },
+  {
+    "slug": "seedswap",
+    "name": "SeedSwap",
+    "author": "Hinoaaaaaf212",
+    "category": "loaders",
+    "version": "1.7.0",
+    "status": "Disponibile",
+    "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
+    "requirements": "Firmware 23.0.1 e kaiHEN 20261201.1 secondo README; giochi propri.",
+    "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition.",
+    "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente.",
+    "repository": "https://github.com/Hinoaaaaaf212/SeedSwap",
+    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.7.0",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "1.7.0: miglioramenti Switch 2 Edition, DLC e avvio."
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "cover": "images/covers/projects/seedswap.svg",
+    "coverAlt": "SeedSwap — Gestione dei giochi su Switch 2"
   }
 ]

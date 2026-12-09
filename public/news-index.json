@@ -3464,6 +3464,44 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-seedswap-170.md",
+      "slug": "seedswap-170",
+      "title": "SeedSwap 1.7.0: novità per le Switch 2 Edition",
+      "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
+      "date": "2026-12-09",
+      "category": "loaders",
+      "projects": [
+        "seedswap"
+      ],
+      "sources": [
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.7.0",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.6.2",
+        "https://github.com/Hinoaaaaaf212/SeedSwap"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hinoaaaaaf212/seedswap"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v1.7.0",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.7.0"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v1.6.2",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.6.2"
+        }
+      ],
+      "versions": [
+        "v1.6.2",
+        "v1.7.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-skyline-ounce-modding.md",
       "slug": "skyline-ounce-modding",
       "title": "Skyline-Ounce: un altro passo verso le mod avanzate su Switch 2",
