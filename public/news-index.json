@@ -102,6 +102,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-civswitchfs-safe-edition-101.md",
+      "slug": "civswitchfs-safe-edition-101",
+      "title": "CivSwitchFS Safe Edition: un installer Windows con rete isolata",
+      "description": "L'alternativa per predisporre microSD e componenti ESP32 punta all'isolamento della rete, non a eliminare i rischi del jailbreak.",
+      "date": "2026-12-09",
+      "category": "pc-accessori",
+      "projects": [
+        "civswitchfs-safe-edition"
+      ],
+      "sources": [
+        "https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition/releases/tag/v1.0.1",
+        "https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/soniciso1/civswitchfs-kaihen-safe-edition"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/soniciso1/civswitchfs-kaihen-safe-edition",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/soniciso1/CivSwitchFS-kaiHEN-Safe-Edition/releases/tag/v1.0.1"
+        }
+      ],
+      "versions": [
+        "v1.0.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-01-drako3d-api-grafica-switch2.md",
       "slug": "drako3d-api-grafica-switch2",
       "title": "Drako3D: l’API grafica open source pensata per la GPU di Nintendo Switch 2",
@@ -209,7 +239,8 @@
         "https://github.com/Rodpad/SW2NES/commit/b6083c950edbb3d0752d3214b989b61eacb3e4e9",
         "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1",
         "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.2",
-        "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.2"
+        "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.2",
+        "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -259,12 +290,19 @@
           "type": "release",
           "identifier": "v1.6.2",
           "url": "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.2"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2ps2",
+          "type": "release",
+          "identifier": "v1.8.2",
+          "url": "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.2"
         }
       ],
       "versions": [
         "v1.6.1",
         "v1.6.2",
         "v1.8.1",
+        "v1.8.2",
         "v2.18.1",
         "v2.18.1-experimental.8",
         "v2.18.2"
@@ -1766,6 +1804,56 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-09-lichii-build-596.md",
+      "slug": "lichii-build-596",
+      "title": "Lichii build 596: nuovi progressi nell'emulazione Switch 2",
+      "description": "Ottimizzazioni CPU/GPU e miglioramenti della gestione dei contenuti nella release dell'8 dicembre.",
+      "date": "2026-12-09",
+      "category": "pc-accessori",
+      "projects": [
+        "lichii"
+      ],
+      "sources": [
+        "https://github.com/zortos293/Lichii/releases/tag/build-596",
+        "https://github.com/zortos293/Lichii/pull/3172",
+        "https://github.com/zortos293/Lichii/pull/3179",
+        "https://github.com/zortos293/Lichii/pull/3190"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/zortos293/lichii"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "build-596",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/build-596"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "pull",
+          "identifier": "3172",
+          "url": "https://github.com/zortos293/Lichii/pull/3172"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "pull",
+          "identifier": "3179",
+          "url": "https://github.com/zortos293/Lichii/pull/3179"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "pull",
+          "identifier": "3190",
+          "url": "https://github.com/zortos293/Lichii/pull/3190"
+        }
+      ],
+      "versions": [
+        "build-596"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-loader-donor-main-npdm.md",
       "slug": "loader-donor-main-npdm",
       "title": "Perché i game loader non avviano tutti i giochi? Il ruolo del donor e di main.npdm",
@@ -2034,6 +2122,45 @@
       "versions": [
         "0.4.0-Switch2",
         "v0.5.13-Switch2"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-09-ns2xsnes9x-130.md",
+      "slug": "ns2xsnes9x-130",
+      "title": "NS2xSNES9x 1.3.0: la libreria SNES diventa più reattiva",
+      "description": "Il fork di SW2SNES migliora la navigazione e la gestione delle cover, anche per giochi su NAS.",
+      "date": "2026-12-09",
+      "category": "emulatori",
+      "projects": [
+        "ns2xsnes9x",
+        "sw2snes"
+      ],
+      "sources": [
+        "https://github.com/blueshockz47/NS2xSNES9x/releases/tag/v1.3.0",
+        "https://github.com/blueshockz47/NS2xSNES9x/releases/tag/v1.2.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blueshockz47/ns2xsnes9x",
+        "https://github.com/rodpad/sw2snes"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blueshockz47/ns2xsnes9x",
+          "type": "release",
+          "identifier": "v1.3.0",
+          "url": "https://github.com/blueshockz47/NS2xSNES9x/releases/tag/v1.3.0"
+        },
+        {
+          "repository": "https://github.com/blueshockz47/ns2xsnes9x",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/blueshockz47/NS2xSNES9x/releases/tag/v1.2.0"
+        }
+      ],
+      "versions": [
+        "v1.2.0",
+        "v1.3.0"
       ]
     },
     {
@@ -2424,6 +2551,46 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-nx2cloudbuilder-ios.md",
+      "slug": "nx2cloudbuilder-ios",
+      "title": "NX2CloudBuilder: controllare le compilazioni NX2Apple direttamente da iOS",
+      "description": "Un progetto complementare delega la compilazione a GitHub Actions e gestisce i profili da smartphone.",
+      "date": "2026-12-09",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2cloudbuilder",
+        "nx2apple"
+      ],
+      "sources": [
+        "https://github.com/abc09-lab/NX2CloudBuilder",
+        "https://github.com/abc09-lab/NX2CloudBuilder/releases/tag/cloud-builder-app",
+        "https://github.com/abc09-lab/NX2CloudBuilder/releases/tag/nx2apple-shell"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/abc09-lab/nx2cloudbuilder",
+        "https://github.com/lnpandy/nx2apple"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/abc09-lab/nx2cloudbuilder",
+          "type": "release",
+          "identifier": "cloud-builder-app",
+          "url": "https://github.com/abc09-lab/NX2CloudBuilder/releases/tag/cloud-builder-app"
+        },
+        {
+          "repository": "https://github.com/abc09-lab/nx2cloudbuilder",
+          "type": "release",
+          "identifier": "nx2apple-shell",
+          "url": "https://github.com/abc09-lab/NX2CloudBuilder/releases/tag/nx2apple-shell"
+        }
+      ],
+      "versions": [
+        "cloud-builder-app",
+        "nx2apple-shell"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-okaihen-plugin-hot-reload.md",
       "slug": "okaihen-plugin-hot-reload",
       "title": "okaihen: il fork che sperimenta plugin aggiornabili senza riavvio",
@@ -2437,7 +2604,9 @@
         "https://github.com/HerXayah/okaihen",
         "https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08",
         "https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5",
-        "https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md"
+        "https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md",
+        "https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842",
+        "https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938"
       ],
       "eventIds": [],
       "repositories": [
@@ -2455,6 +2624,18 @@
           "type": "commit",
           "identifier": "da4e3b0ae3b5144873f79804c78bb2d25551cec5",
           "url": "https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5"
+        },
+        {
+          "repository": "https://github.com/herxayah/okaihen",
+          "type": "commit",
+          "identifier": "c2d1788e8e7a9e0a66813276e12606027030f842",
+          "url": "https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842"
+        },
+        {
+          "repository": "https://github.com/herxayah/okaihen",
+          "type": "commit",
+          "identifier": "d9a93e3fbf1db9566ee5f9e7a1b12def1f391938",
+          "url": "https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938"
         }
       ],
       "versions": []
@@ -3337,6 +3518,39 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-switch2-rete-locale-gatedwifi-switchnest.md",
+      "slug": "switch2-rete-locale-gatedwifi-switchnest",
+      "title": "Switch2GatedWifi e SwitchNest: gestire la console su una rete locale isolata",
+      "description": "Due progetti, uno per Raspberry Pi e uno per Android, propongono connessioni locali per i trasferimenti homebrew.",
+      "date": "2026-12-09",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2gatedwifi",
+        "switchnest-android"
+      ],
+      "sources": [
+        "https://github.com/trueicecold/Switch2GatedWifi",
+        "https://github.com/blueshockz47/SwitchNest-Android/releases/tag/v1.0.0-Beta-stable",
+        "https://github.com/blueshockz47/SwitchNest-Android"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blueshockz47/switchnest-android",
+        "https://github.com/trueicecold/switch2gatedwifi"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blueshockz47/switchnest-android",
+          "type": "release",
+          "identifier": "v1.0.0-Beta-stable",
+          "url": "https://github.com/blueshockz47/SwitchNest-Android/releases/tag/v1.0.0-Beta-stable"
+        }
+      ],
+      "versions": [
+        "v1.0.0-Beta-stable"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-switch2mobile-android-ios.md",
       "slug": "switch2mobile-android-ios",
       "title": "Switch2Mobile: homebrew Switch su Android e iOS",
@@ -3618,6 +3832,36 @@
         "v2.1.0",
         "v2.4.0",
         "v2.7.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-09-wiliwili-plus-switch2.md",
+      "slug": "wiliwili-plus-switch2",
+      "title": "wiliwili-plus: nuove build sperimentali del client video per Switch 2",
+      "description": "La nightly del 6 dicembre include un pacchetto NRO, ma i test su console restano distinti dai controlli automatici.",
+      "date": "2026-12-09",
+      "category": "homebrew",
+      "projects": [
+        "wiliwili-plus"
+      ],
+      "sources": [
+        "https://github.com/thedavidweng/wiliwili-plus/releases/tag/nightly-c80750cc5901",
+        "https://github.com/thedavidweng/wiliwili-plus"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/thedavidweng/wiliwili-plus"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/thedavidweng/wiliwili-plus",
+          "type": "release",
+          "identifier": "nightly-c80750cc5901",
+          "url": "https://github.com/thedavidweng/wiliwili-plus/releases/tag/nightly-c80750cc5901"
+        }
+      ],
+      "versions": [
+        "nightly-c80750cc5901"
       ]
     },
     {

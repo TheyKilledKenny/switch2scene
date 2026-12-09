@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["okaihen"]
-sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md"]
+sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938"]
 cover: "images/covers/news/okaihen-plugin-hot-reload.svg"
 coverAlt: "okaihen — Plugin senza riavvio"
 ---
@@ -26,3 +26,9 @@ Il README descrive anche un'applicazione per le impostazioni HEN e un'interfacci
 I commit del 4 e 5 dicembre modificano inoltre la gestione dell'avvio dei giochi e il loader dei payload, con correzioni a regressioni. Il progetto è una build di sviluppo dichiaratamente sperimentale: **non risultano release pubbliche taggate né test indipendenti** delle nuove funzioni.
 
 okaihen non è kaiHEN ufficiale, non è un nuovo exploit e non dimostra supporto a firmware aggiuntivi. I sorgenti sono consultabili, ma non vanno confusi con una distribuzione pronta per l'uso quotidiano.
+
+## Aggiornamento del 9 dicembre — notifiche direttamente nei giochi
+
+I commit dell'8 dicembre aggiungono al fork un pannello di notifiche disegnato tramite l'hook del gioco, una modalità sperimentale per notifiche globali e la persistenza delle impostazioni dell'overlay. L'obiettivo è ridurre le interferenze con i servizi video del sistema quando il menu non è aperto. Non è un port ufficiale di Ultrahand né una nuova release kaiHEN.
+
+Le notifiche, il menu Ultrahand e le notifiche globali sono disattivati per impostazione predefinita: il codice avverte esplicitamente del rischio di crash. Non risultano prove indipendenti, compatibilità firmware aggiuntiva o una release binaria verificata. I [sorgenti del commit](https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842) documentano il lavoro in corso.

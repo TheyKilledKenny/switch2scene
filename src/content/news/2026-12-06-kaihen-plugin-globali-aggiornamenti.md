@@ -64,3 +64,9 @@ Sulla issue #68 due sviluppatori riferiscono di aver raggiunto il gameplay di Po
 ## Integrazione dell'8 dicembre: patcher pubblico per Luminescent Platinum
 
 Panic0916 ha pubblicato alle 08:23 UTC lumi-switch2-fix v1.0.0, uno script Python non ufficiale per Luminescent Platinum 2.2F. L'autore riferisce di aver corretto i crash al logo e al caricamento, oltre a un errore di verifica della mod. Il test dichiarato riguarda una sola Switch 2 con kaiHEN 20261201.1, NX2 BreRun 0.9.5, Pokémon Diamante Lucente USA 1.3.0 e service stand-in disattivato. Il firmware numerico non è indicato nella release. Richiede Python 3.8+ e i propri file; la release non contiene giochi né la mod. L'output senza lz4 non è stato provato su console. Non è una soluzione universale, né un nuovo exploit. Conservate copie dei salvataggi.
+
+## Approfondimento del 9 dicembre — due direzioni per le mod di codice
+
+Le PR [#54](https://github.com/ouncebrew/kaihen/pull/54) e [#66](https://github.com/ouncebrew/kaihen/pull/66) restano aperte al controllo del 9 dicembre. La prima riguarda la distribuzione di moduli condivisi fra più giochi, distinguendo gli eseguibili delle due generazioni; la seconda amplia invece il tipo di programma a cui CodeFS può applicare modifiche, limitandosi ai programmi avviati dopo HEN. Sono due proposte complementari, non una singola funzione già disponibile.
+
+La distinzione conta per chi sviluppa mod: ridurre le copie di uno stesso modulo non equivale a rendere modificabile l'intero sistema. I test su firmware 23.0.1 dichiarati per la #54 e i PoC su Album e creport per la #66 non dimostrano compatibilità universale, né supporto a 23.5.0. Nessuna nuova integrazione o release è stata accertata.
