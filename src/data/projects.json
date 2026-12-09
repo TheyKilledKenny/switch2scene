@@ -2878,5 +2878,28 @@
     ],
     "cover": "images/covers/projects/ns2xpcsx.svg",
     "coverAlt": "NS2xPCSX — PlayStation su Switch 2"
+  },
+  {
+    "slug": "ouncemtp",
+    "name": "OunceMTP",
+    "category": "homebrew",
+    "author": "venustrikes",
+    "version": "1.0.0",
+    "status": "Release pubblica",
+    "description": "Trasferimento di file tra PC e microSD della Switch 2 tramite USB.",
+    "requirements": "Ambiente homebrew compatibile e cavo USB dati; firmware numerico non documentato.",
+    "details": "Trasferimenti bidirezionali senza rete locale; release NRO disponibile.",
+    "limits": "Compatibilità host, velocità e stabilità non documentate; nessun test indipendente.",
+    "repository": "https://github.com/venustrikes/ouncemtp",
+    "releases": "https://github.com/venustrikes/ouncemtp/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-09",
+    "history": [
+      {
+        "date": "2026-11-17",
+        "text": "Prima release NRO pubblica."
+      }
+    ],
+    "cover": "images/covers/projects/ouncemtp.svg",
+    "coverAlt": "OunceMTP — Trasferimenti USB"
   }
 ]

@@ -2918,6 +2918,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-ouncemtp-100.md",
+      "slug": "ouncemtp-100",
+      "title": "OunceMTP: trasferire file su Switch 2 via USB",
+      "description": "La prima release pubblica offre un'alternativa ai trasferimenti via rete per la microSD.",
+      "date": "2026-12-09",
+      "category": "homebrew",
+      "projects": [
+        "ouncemtp"
+      ],
+      "sources": [
+        "https://github.com/venustrikes/ouncemtp/releases/tag/v1.0.0",
+        "https://github.com/venustrikes/ouncemtp"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/venustrikes/ouncemtp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/venustrikes/ouncemtp",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/venustrikes/ouncemtp/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-ounceshell-vitashell-switch2.md",
       "slug": "ounceshell-vitashell-switch2",
       "title": "OunceShell: il progetto che porta VitaShell su Nintendo Switch 2",
