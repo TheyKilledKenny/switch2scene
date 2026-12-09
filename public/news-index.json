@@ -3908,6 +3908,37 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-ultrahand-overlay-switch2.md",
+      "slug": "ultrahand-overlay-switch2",
+      "title": "Ultrahand Overlay prepara il debutto su Switch 2",
+      "description": "L'autore mostra il porting su kaiHEN: overlay a 1080p e UltraGB ricompilato, ma nessuna release Switch 2 ancora disponibile.",
+      "date": "2026-12-09",
+      "category": "modding",
+      "projects": [
+        "ultrahand-overlay-switch2"
+      ],
+      "sources": [
+        "https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/",
+        "https://github.com/ppkantorski/Ultrahand-Overlay",
+        "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ppkantorski/ultrahand-overlay"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ppkantorski/ultrahand-overlay",
+          "type": "release",
+          "identifier": "v2.6.5",
+          "url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5"
+        }
+      ],
+      "versions": [
+        "v2.6.5"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-usb-tool-checkpoint-hozon-bunkatsu.md",
       "slug": "usb-tool-checkpoint-hozon-bunkatsu",
       "title": "File e salvataggi: USB Tool, Checkpoint, Hozon e Bunkatsu",

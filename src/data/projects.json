@@ -2924,5 +2924,28 @@
     "checkedAt": "2026-12-09",
     "cover": "images/covers/projects/switch2-lab.svg",
     "coverAlt": "switch2-lab — Strumenti di ricerca homebrew"
+  },
+  {
+    "slug": "ultrahand-overlay-switch2",
+    "name": "Ultrahand Overlay",
+    "author": "ppkantorski",
+    "category": "modding",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Ambiente overlay e pacchetti di comandi in adattamento a Switch 2.",
+    "requirements": "kaiHEN; firmware numerico non dichiarato per il porting.",
+    "details": "Annuncio del 9 dicembre: rendering 1080p, 32 MB riservati agli overlay e UltraGB ricompilato.",
+    "limits": "Nessuna release Switch 2 verificata; test dichiarati dall'autore, effetto vetro sfocato ancora in sviluppo.",
+    "repository": "https://github.com/ppkantorski/Ultrahand-Overlay",
+    "releases": "https://github.com/ppkantorski/Ultrahand-Overlay",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Annunciato il porting sperimentale su kaiHEN."
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "cover": "images/covers/projects/ultrahand-overlay-switch2.svg",
+    "coverAlt": "Ultrahand Overlay — Ambiente overlay"
   }
 ]
