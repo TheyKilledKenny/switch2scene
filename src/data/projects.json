@@ -2809,5 +2809,51 @@
     ],
     "cover": "images/covers/projects/advanced-warfare-switch2.svg",
     "coverAlt": "Advanced Warfare su Switch 2 — Ricompilazione nativa Xbox 360"
+  },
+  {
+    "slug": "chlorine",
+    "name": "Chlorine",
+    "author": "Ben216k",
+    "category": "homebrew",
+    "version": "1.1.1",
+    "status": "Release pubblica",
+    "description": "Crash reporter non cifrato per sviluppatori Switch 2.",
+    "requirements": "Switch 2 con fork kaiHEN specifico; firmware numerico non dichiarato.",
+    "details": "Report con backtrace, registri e mappa memoria, esportabili su SD.",
+    "limits": "Sostituisce creport e scrive nella cronologia errori; rischio ban esplicitamente dichiarato. Non intercetta tutti i crash.",
+    "repository": "https://github.com/Ben216k/Chlorine",
+    "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1",
+    "checkedAt": "2026-12-09",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Report con backtrace, registri e mappa memoria, esportabili su SD."
+      }
+    ],
+    "cover": "images/covers/projects/chlorine.svg",
+    "coverAlt": "Chlorine — Diagnostica dei crash"
+  },
+  {
+    "slug": "toontown-rewritten-nx",
+    "name": "Toontown Rewritten NX",
+    "author": "adobro020",
+    "category": "porting",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Launcher non ufficiale per Toontown Rewritten.",
+    "requirements": "Switch 2 con kaiHEN; build da sorgenti e connessione al servizio.",
+    "details": "Python ARM64 e motore Linux x86-64 tramite Box64; test dichiarato il 7 dicembre.",
+    "limits": "Circa 20 fps dichiarati a 720p; nessuna release, build Switch 1 non provata su console. Password recuperabile dalla SD se salvata.",
+    "repository": "https://github.com/adobro020/Toontown-Rewritten-NX",
+    "releases": "https://github.com/adobro020/Toontown-Rewritten-NX",
+    "checkedAt": "2026-12-09",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Python ARM64 e motore Linux x86-64 tramite Box64; test dichiarato il 7 dicembre."
+      }
+    ],
+    "cover": "images/covers/projects/toontown-rewritten-nx.svg",
+    "coverAlt": "Toontown NX — Launcher sperimentale"
   }
 ]

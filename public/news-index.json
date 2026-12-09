@@ -93,6 +93,53 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-chlorine-crash-reporter.md",
+      "slug": "chlorine-crash-reporter",
+      "title": "Chlorine 1.1.1: crash report leggibili per chi sviluppa mod su Switch 2",
+      "description": "Crash reporter non cifrato per sviluppatori Switch 2.",
+      "date": "2026-12-09",
+      "category": "homebrew",
+      "projects": [
+        "chlorine"
+      ],
+      "sources": [
+        "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1",
+        "https://github.com/Ben216k/Chlorine",
+        "https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine",
+        "https://github.com/ouncebrew/kaihen/pull/66"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ben216k/chlorine",
+        "https://github.com/ben216k/kaihen",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ben216k/chlorine",
+          "type": "release",
+          "identifier": "v1.1.1",
+          "url": "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1"
+        },
+        {
+          "repository": "https://github.com/ben216k/kaihen",
+          "type": "release",
+          "identifier": "20261207.chlorine",
+          "url": "https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "66",
+          "url": "https://github.com/ouncebrew/kaihen/pull/66"
+        }
+      ],
+      "versions": [
+        "20261207.chlorine",
+        "v1.1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-chromium-nx-switch2-browser.md",
       "slug": "chromium-nx-switch2-browser",
       "title": "Chromium NX porta il browser completo su Switch 2",
@@ -3662,6 +3709,26 @@
       "versions": [
         "v1.4.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-09-toontown-rewritten-nx-switch2.md",
+      "slug": "toontown-rewritten-nx-switch2",
+      "title": "Toontown Rewritten su Switch 2: primi test del launcher non ufficiale",
+      "description": "Launcher non ufficiale per Toontown Rewritten.",
+      "date": "2026-12-09",
+      "category": "porting",
+      "projects": [
+        "toontown-rewritten-nx"
+      ],
+      "sources": [
+        "https://github.com/adobro020/Toontown-Rewritten-NX"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/adobro020/toontown-rewritten-nx"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-toronja-transfer-120.md",
