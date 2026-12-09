@@ -5,7 +5,7 @@ description: "Tre emulatori di Rodpad introducono tecniche per migliorare la per
 date: "2026-12-07"
 category: emulatori
 featured: true
-projects: ["sw2ps2"]
+projects: ["sw2ps2","sw2nes","sw2snes"]
 sources: ["https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.1","https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.1","https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1-experimental.8","https://github.com/Rodpad/SW2NES/commit/b6083c950edbb3d0752d3214b989b61eacb3e4e9","https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1","https://github.com/Rodpad/SW2NES/releases/tag/v2.18.2","https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.2"]
 cover: "images/covers/news/emulatori-rodpad-120hz.svg"
 coverAlt: "Emulatori Rodpad — BFI e frame generation a 120 Hz"

@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["ns2xzilla"]
-sources: ["https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable","https://github.com/blueshockz47/NS2xZilla"]
+sources: ["https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable","https://github.com/blueshockz47/NS2xZilla","https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1"]
 cover: "images/covers/news/ns2xzilla-102-usbdirect.svg"
 coverAlt: "NS2xZilla — File manager e USBDirect"
 ---
@@ -18,3 +18,7 @@ La novità principale è USBDirect: permette di trasferire file fra un PC Window
 Il redesign Liquid Glass introduce caratteri più leggibili, finestre aggiornate e viste a griglia e lista più ordinate. Il server FTP rimane disponibile, ma deve essere fermato prima di abilitare USBDirect.
 
 USBDirect richiede un cavo dati compatibile e non è una funzione di avvio dei giochi direttamente dal PC. Il supporto SuperSpeed dipende anche dalla porta e dal cavo; non sono disponibili misure indipendenti nella release. FTP non è cifrato: utilizzarlo soltanto su reti locali fidate, così come USBDirect con computer affidabili.
+
+## Aggiornamento del 9 dicembre — USBDirect 1.0.3 RC1
+
+La [release candidate del 7 dicembre](https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1) migliora i trasferimenti oltre 4 GiB su Windows e Linux, calcola l'avanzamento sulle scritture effettive e verifica che il file sia stato salvato integralmente prima di indicare il completamento. È possibile annullare il trasferimento dalla console; l'autore dichiara pulizia e riconnessione automatiche. FTP e file manager restano invariati. La 1.0.2 resta la release stabile; non abbiamo verificato indipendentemente l'affidabilità della RC.

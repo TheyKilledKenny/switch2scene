@@ -1882,11 +1882,11 @@
     "author": "blueshockz47",
     "category": "homebrew",
     "version": "1.0.2-Stable",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-09",
     "status": "Release pubblica",
     "description": "File manager Switch 2 con FTP e collegamento USBDirect per PC.",
     "requirements": "Ambiente homebrew kaiHEN; Windows e cavo USB dati per USBDirect.",
-    "details": "Navigazione a griglia/lista, gestione file, FTP, trasferimento USBDirect, avanzamento e rimozione sicura. USBDirect e FTP non contemporanei.",
+    "details": "Navigazione a griglia/lista, gestione file, FTP, trasferimento USBDirect, avanzamento e rimozione sicura. USBDirect e FTP non contemporanei. La RC 1.0.3 migliora USBDirect: file oltre 4 GiB su Windows/Linux, verifica della scrittura completa e annullamento.",
     "limits": "FTP non cifrato: rete locale fidata; USBDirect solo con computer fidati. Nessun benchmark SuperSpeed indipendente verificato.",
     "repository": "https://github.com/blueshockz47/NS2xZilla",
     "releases": "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable",
@@ -1898,6 +1898,10 @@
       {
         "date": "2026-12-06",
         "text": "1.0.2: interfaccia Liquid Glass e integrazione USBDirect."
+      },
+      {
+        "date": "2026-12-07",
+        "text": "1.0.3 RC1 (non stabile): miglioramenti USBDirect."
       }
     ],
     "cover": "images/covers/projects/ns2xzilla.svg",
@@ -2498,5 +2502,74 @@
     ],
     "cover": "images/covers/projects/nx2apple.svg",
     "coverAlt": "NX2Apple — Port builder per Apple"
+  },
+  {
+    "slug": "sw2nes",
+    "name": "SW2NES",
+    "version": "2.18.2",
+    "category": "emulatori",
+    "author": "Rodpad",
+    "checkedAt": "2026-12-09",
+    "status": "Release pubblica",
+    "description": "Emulatore NES per Switch 2.",
+    "requirements": "Ambiente homebrew kaiHEN compatibile; firmware esatto non indicato.",
+    "details": "BFI, simulazione CRT e frame generation su display compatibili a 120 Hz; cornici TV, overscan e regolazioni video.",
+    "limits": "Nessun benchmark indipendente; frame generation non equivale a 120 fps nativi.",
+    "repository": "https://github.com/Rodpad/SW2NES",
+    "releases": "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.2",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "text": "2.18.2: cornici TV e regolazioni video."
+      }
+    ],
+    "cover": "images/covers/projects/sw2nes.svg",
+    "coverAlt": "SW2NES — Emulatore NES"
+  },
+  {
+    "slug": "sw2snes",
+    "name": "SW2SNES",
+    "version": "1.6.2",
+    "category": "emulatori",
+    "author": "Rodpad",
+    "checkedAt": "2026-12-09",
+    "status": "Release pubblica",
+    "description": "Emulatore Super Nintendo per Switch 2.",
+    "requirements": "Ambiente homebrew kaiHEN compatibile; firmware esatto non indicato.",
+    "details": "BFI, simulazione CRT e frame generation su display compatibili a 120 Hz; cornici TV, overscan e regolazioni video.",
+    "limits": "Nessun benchmark indipendente; frame generation non equivale a 120 fps nativi.",
+    "repository": "https://github.com/Rodpad/SW2SNES",
+    "releases": "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.2",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "text": "1.6.2: cornici TV e regolazioni video."
+      }
+    ],
+    "cover": "images/covers/projects/sw2snes.svg",
+    "coverAlt": "SW2SNES — Emulatore Super Nintendo"
+  },
+  {
+    "slug": "toronja-transfer",
+    "name": "Toronja Transfer",
+    "category": "homebrew",
+    "author": "Olmectron",
+    "version": "1.2.0",
+    "checkedAt": "2026-12-09",
+    "status": "Release pubblica",
+    "description": "Utility di trasferimento e gestione remota dei file su microSD.",
+    "requirements": "Homebrew Menu e client PC compatibile con il protocollo.",
+    "details": "RENAME, RMTREE, STAT, COPY e GETAT; ripresa dei download e operazioni locali sulla scheda.",
+    "limits": "Test dichiarato su Switch 2; build Switch 1 non provata su console. Backup consigliato.",
+    "repository": "https://github.com/Olmectron/toronja",
+    "releases": "https://github.com/Olmectron/toronja/releases/tag/transfer-v1.2.0",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "1.2.0: cinque nuovi comandi."
+      }
+    ],
+    "cover": "images/covers/projects/toronja-transfer.svg",
+    "coverAlt": "Toronja Transfer — Gestione file da PC"
   }
 ]
