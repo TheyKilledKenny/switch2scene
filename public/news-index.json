@@ -1097,10 +1097,14 @@
         "https://github.com/ouncebrew/kaihen/pull/70",
         "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7494204992",
         "https://github.com/ouncebrew/kaihen/issues/68#issuecomment-7505446783",
-        "https://github.com/Panic0916/lumi-switch2-fix/releases/tag/v1.0.0"
+        "https://github.com/Panic0916/lumi-switch2-fix/releases/tag/v1.0.0",
+        "https://github.com/ouncebrew/kaihen/pull/47",
+        "https://github.com/ouncebrew/kaihen/pull/64",
+        "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/calbeeb/kaihen-dvr",
         "https://github.com/ouncebrew/kaihen",
         "https://github.com/ouncebrew/kaihen-plugin-manager",
         "https://github.com/panic0916/lumi-switch2-fix"
@@ -1231,6 +1235,24 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/Panic0916/lumi-switch2-fix/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "47",
+          "url": "https://github.com/ouncebrew/kaihen/pull/47"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "64",
+          "url": "https://github.com/ouncebrew/kaihen/pull/64"
+        },
+        {
+          "repository": "https://github.com/calbeeb/kaihen-dvr",
+          "type": "commit",
+          "identifier": "4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa",
+          "url": "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa"
         }
       ],
       "versions": [
