@@ -2786,5 +2786,28 @@
     "checkedAt": "2026-12-09",
     "cover": "images/covers/projects/wiliwili-plus.svg",
     "coverAlt": "wiliwili-plus — Client video sperimentale"
+  },
+  {
+    "slug": "advanced-warfare-switch2",
+    "name": "aw-nx2",
+    "category": "porting",
+    "author": "yassinsolim e contributori",
+    "version": "",
+    "checkedAt": "2026-12-09",
+    "status": "Sorgenti / WIP",
+    "description": "Ricompilazione nativa di Call of Duty: Advanced Warfare per Switch 2.",
+    "requirements": "Windows 10/11, devkitPro, ounce-devkit, Mesa SDK, LLVM, kaiHEN compatibile e propri dischi Xbox 360.",
+    "details": "XenonRecomp, runtime ARM64 e renderer Vulkan NVK; campagna ed Exo Zombies dichiarati funzionanti.",
+    "limits": "Firmware preciso non indicato; prestazioni dichiarate dall'autore, nessuna release Switch 2 verificata.",
+    "repository": "https://github.com/yassinsolim/aw-nx",
+    "releases": "https://github.com/yassinsolim/aw-nx/blob/main/README-switch2.md",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Documentazione Switch 2 verificata; test dichiarati di novembre 2026."
+      }
+    ],
+    "cover": "images/covers/projects/advanced-warfare-switch2.svg",
+    "coverAlt": "Advanced Warfare su Switch 2 — Ricompilazione nativa Xbox 360"
   }
 ]

@@ -2,6 +2,27 @@
   "schema": 1,
   "articles": [
     {
+      "file": "src/content/news/2026-12-09-advanced-warfare-switch2.md",
+      "slug": "advanced-warfare-switch2",
+      "title": "Advanced Warfare su Switch 2: la ricompilazione nativa punta ai 60 fps",
+      "description": "aw-nx2 adatta il codice Xbox 360 a Switch 2 con XenonRecomp, Vulkan e un runtime dedicato.",
+      "date": "2026-12-09",
+      "category": "porting",
+      "projects": [
+        "advanced-warfare-switch2"
+      ],
+      "sources": [
+        "https://github.com/yassinsolim/aw-nx/blob/main/README-switch2.md",
+        "https://github.com/yassinsolim/aw-nx"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yassinsolim/aw-nx"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-bloodborne-ounce.md",
       "slug": "bloodborne-ounce",
       "title": "Bloodborne su Switch 2: arriva la ricompilazione 0.1.0",
