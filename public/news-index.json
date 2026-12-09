@@ -3505,12 +3505,15 @@
         "https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1",
         "https://github.com/theeteempire/sw2store/releases/tag/v2.9",
         "https://github.com/theeteempire/sw2store/releases/tag/v2.13",
-        "https://github.com/theeteempire/sw2store/releases/tag/v2.15"
+        "https://github.com/theeteempire/sw2store/releases/tag/v2.15",
+        "https://github.com/theeteempire/sw2store-backups",
+        "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/herxayah/brewstore",
-        "https://github.com/theeteempire/sw2store"
+        "https://github.com/theeteempire/sw2store",
+        "https://github.com/theeteempire/sw2store-backups"
       ],
       "events": [
         {
@@ -3536,10 +3539,17 @@
           "type": "release",
           "identifier": "v2.15",
           "url": "https://github.com/theeteempire/sw2store/releases/tag/v2.15"
+        },
+        {
+          "repository": "https://github.com/theeteempire/sw2store-backups",
+          "type": "release",
+          "identifier": "nro-archive",
+          "url": "https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive"
         }
       ],
       "versions": [
         "1.4.1",
+        "nro-archive",
         "v2.13",
         "v2.15",
         "v2.9"

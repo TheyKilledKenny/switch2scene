@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["brewstore","sw2store"]
-sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15"]
+sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15","https://github.com/theeteempire/sw2store-backups","https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive"]
 cover: "images/covers/news/store-homebrew-brewstore-sw2store.svg"
 coverAlt: "Homebrew store — Download e aggiornamenti"
 ---
@@ -22,3 +22,9 @@ Il changelog del progetto HerXayah mostra lo spostamento del download e dell'est
 La serie 2.9–2.15 ha introdotto l'avvio con catalogo in cache, aggiornamenti cumulativi, correzioni nella cancellazione delle applicazioni e una gestione più coerente dei percorsi visibili a hbmenu. La 2.15 aggiunge il controllo manuale della versione dello store nelle impostazioni e migliora la lettura del suo file di stato.
 
 Sono strumenti per un ambiente homebrew funzionante, non exploit. Utilizzate cataloghi affidabili e verificate la provenienza delle app: installazione e aggiornamento di software homebrew possono modificare file della microSD.
+
+## Aggiornamento del 9 dicembre 2026 — un archivio di riserva per le app
+
+Il progetto SW2 Store documenta un archivio separato per mantenere disponibili i file NRO anche quando i link originali smettono di funzionare. Il sistema descritto sincronizza il catalogo, calcola SHA-256 e conserva le due versioni più recenti di ogni app; i file oltre 32 MiB restano esclusi dal backup. Il catalogo può indicare un URL alternativo per il download. Si tratta di una misura di disponibilità, non di una garanzia di sicurezza o autenticità del software. Non abbiamo verificato indipendentemente il funzionamento della sincronizzazione né la disponibilità di tutti gli asset.
+
+[Repository dell'archivio](https://github.com/theeteempire/sw2store-backups).
