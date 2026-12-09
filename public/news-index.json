@@ -747,6 +747,51 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-kaidump-110-fat32.md",
+      "slug": "kaidump-110-fat32",
+      "title": "KaiDump 1.0.10: backup NUP oltre 4 GiB anche su FAT32",
+      "description": "Il fork di KaiDump divide i backup in più parti e migliora avanzamento e nomi dei file.",
+      "date": "2026-12-09",
+      "category": "homebrew",
+      "projects": [
+        "kaidump"
+      ],
+      "sources": [
+        "https://github.com/kraibse/KaiDump/releases/tag/1.0.10",
+        "https://github.com/kraibse/KaiDump/pull/2",
+        "https://github.com/kraibse/KaiDump/pull/3",
+        "https://github.com/BlafKing/KaiDump"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blafking/kaidump",
+        "https://github.com/kraibse/kaidump"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kraibse/kaidump",
+          "type": "release",
+          "identifier": "1.0.10",
+          "url": "https://github.com/kraibse/KaiDump/releases/tag/1.0.10"
+        },
+        {
+          "repository": "https://github.com/kraibse/kaidump",
+          "type": "pull",
+          "identifier": "2",
+          "url": "https://github.com/kraibse/KaiDump/pull/2"
+        },
+        {
+          "repository": "https://github.com/kraibse/kaidump",
+          "type": "pull",
+          "identifier": "3",
+          "url": "https://github.com/kraibse/KaiDump/pull/3"
+        }
+      ],
+      "versions": [
+        "1.0.10"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-08-kaihen-installer-46-app.md",
       "slug": "kaihen-installer-46-app",
       "title": "kaiHEN Installer: il catalogo sale a 46 app",
