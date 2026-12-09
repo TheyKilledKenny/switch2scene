@@ -3002,6 +3002,38 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-09-pikmin4-fps-switch2.md",
+      "slug": "pikmin4-fps-switch2",
+      "title": "Pikmin 4 a 60 FPS su Switch 2",
+      "description": "Una conversione delle patch Eden per hardware reale, con correzioni del movimento.",
+      "date": "2026-12-09",
+      "category": "modding",
+      "projects": [
+        "pikmin4-fps-switch2"
+      ],
+      "sources": [
+        "https://github.com/Cristonimus/pikmin4-fps-switch2/releases/tag/v1.0.0",
+        "https://github.com/Cristonimus/pikmin4-fps-switch2",
+        "https://github.com/milkywaysheriff/pikmin4-eden-enhancements"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cristonimus/pikmin4-fps-switch2",
+        "https://github.com/milkywaysheriff/pikmin4-eden-enhancements"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cristonimus/pikmin4-fps-switch2",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Cristonimus/pikmin4-fps-switch2/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-07-pkforge-switch2.md",
       "slug": "pkforge-switch2",
       "title": "PKForge 0.5.2: modifica i salvataggi Pokémon direttamente su Switch 2",
@@ -3227,6 +3259,36 @@
       "versions": [
         "v0.2.0",
         "v0.3.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-09-rehomm4.md",
+      "slug": "rehomm4",
+      "title": "Heroes IV su Switch 2: ReHoMM4 0.5.7",
+      "description": "Il port nativo migliora il campo di battaglia e la gestione del layout in dock e portatile.",
+      "date": "2026-12-09",
+      "category": "porting",
+      "projects": [
+        "rehomm4"
+      ],
+      "sources": [
+        "https://github.com/evilHazzarD/ReHoMM4/releases/tag/v0.5.7",
+        "https://github.com/evilHazzarD/ReHoMM4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/evilhazzard/rehomm4"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/evilhazzard/rehomm4",
+          "type": "release",
+          "identifier": "v0.5.7",
+          "url": "https://github.com/evilHazzarD/ReHoMM4/releases/tag/v0.5.7"
+        }
+      ],
+      "versions": [
+        "v0.5.7"
       ]
     },
     {

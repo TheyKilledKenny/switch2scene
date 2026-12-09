@@ -2951,5 +2951,51 @@
     "checkedAt": "2026-12-09",
     "cover": "images/covers/projects/ultrahand-overlay-switch2.svg",
     "coverAlt": "Ultrahand Overlay — Ambiente overlay"
+  },
+  {
+    "slug": "pikmin4-fps-switch2",
+    "name": "Pikmin 4 FPS mod",
+    "category": "modding",
+    "author": "Cristonimus",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-09",
+    "status": "Disponibile",
+    "description": "Una conversione delle patch Eden per hardware reale, con correzioni del movimento.",
+    "requirements": "Pikmin 4 1.1.1; test dichiarato su firmware 23.0.1 e kaiHEN 20261201.1.",
+    "details": "Patch a 60 FPS con correzioni del movimento dei Pikmin e di Oatchi.",
+    "limits": "60 FPS testati dall’autore; 120 e 180 FPS sperimentali e non testati su console.",
+    "repository": "https://github.com/Cristonimus/pikmin4-fps-switch2",
+    "releases": "https://github.com/Cristonimus/pikmin4-fps-switch2/releases/tag/v1.0.0",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Patch a 60 FPS con correzioni del movimento dei Pikmin e di Oatchi."
+      }
+    ],
+    "cover": "images/covers/projects/pikmin4-fps-switch2.svg",
+    "coverAlt": "Pikmin 4 FPS mod — Patch per hardware reale"
+  },
+  {
+    "slug": "rehomm4",
+    "name": "ReHoMM4",
+    "category": "porting",
+    "author": "evilHazzarD",
+    "version": "0.5.7",
+    "checkedAt": "2026-12-09",
+    "status": "Disponibile",
+    "description": "Il port nativo migliora il campo di battaglia e la gestione del layout in dock e portatile.",
+    "requirements": "Switch 2 con kaiHEN, copia GOG di Heroes IV Complete Edition, circa 3 GB liberi.",
+    "details": "Port nativo con espansioni, widescreen, generatore mappe e NRO specifico Switch 2.",
+    "limits": "Correzioni Joy-Con e touch compilate ma non testate su console; firmware preciso non dichiarato.",
+    "repository": "https://github.com/evilHazzarD/ReHoMM4",
+    "releases": "https://github.com/evilHazzarD/ReHoMM4/releases/tag/v0.5.7",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Port nativo con espansioni, widescreen, generatore mappe e NRO specifico Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/rehomm4.svg",
+    "coverAlt": "ReHoMM4 — Port nativo per Switch 2"
   }
 ]
