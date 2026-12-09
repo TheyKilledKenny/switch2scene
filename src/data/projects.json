@@ -2571,5 +2571,28 @@
     ],
     "cover": "images/covers/projects/toronja-transfer.svg",
     "coverAlt": "Toronja Transfer — Gestione file da PC"
+  },
+  {
+    "slug": "kaidump",
+    "name": "KaiDump",
+    "category": "homebrew",
+    "author": "kraibse (fork)",
+    "version": "1.0.10",
+    "checkedAt": "2026-12-09",
+    "status": "Release pubblica",
+    "description": "Fork del dumper grafico per titoli Switch 2.",
+    "requirements": "Ambiente kaiHEN compatibile; utilizzare esclusivamente i propri contenuti.",
+    "details": "Suddivisione NUP per FAT32, avanzamento della copia e normalizzazione dei nomi dei file.",
+    "limits": "Firmware preciso e test indipendenti non documentati.",
+    "repository": "https://github.com/kraibse/KaiDump",
+    "releases": "https://github.com/kraibse/KaiDump/releases/tag/1.0.10",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "1.0.10: suddivisione FAT32 e correzione nomi."
+      }
+    ],
+    "cover": "images/covers/projects/kaidump.svg",
+    "coverAlt": "KaiDump — Backup dei propri titoli"
   }
 ]
