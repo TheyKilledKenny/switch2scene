@@ -2901,5 +2901,28 @@
     ],
     "cover": "images/covers/projects/ouncemtp.svg",
     "coverAlt": "OunceMTP — Trasferimenti USB"
+  },
+  {
+    "slug": "switch2-lab",
+    "name": "switch2-lab",
+    "author": "DialingSpoon527",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Raccolta di strumenti sperimentali per sviluppatori kaiHEN.",
+    "requirements": "Sessione kaiHEN compatibile; SDK e Node.js per il bridge. Firmware numerico non dichiarato.",
+    "details": "Bridge 0.3.0, runtime derivato da kaiHEN 20261201.1 e Seedsow FS cleanup 0.1.2.",
+    "limits": "Test su una console; bridge senza autenticazione o cifratura, rischio di danni ai dati. Nessuna release formale verificata.",
+    "repository": "https://github.com/DialingSpoon527/switch2-lab",
+    "releases": "https://github.com/DialingSpoon527/switch2-lab",
+    "history": [
+      {
+        "date": "2026-12-06",
+        "text": "Avvio del runtime basato su kaiHEN 20261201.1 con LayeredFS."
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "cover": "images/covers/projects/switch2-lab.svg",
+    "coverAlt": "switch2-lab — Strumenti di ricerca homebrew"
   }
 ]

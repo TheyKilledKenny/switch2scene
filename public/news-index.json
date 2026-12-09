@@ -3646,6 +3646,29 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-switch2-lab.md",
+      "slug": "switch2-lab",
+      "title": "switch2-lab: tre esperimenti per sviluppatori kaiHEN",
+      "description": "Un bridge PC, un runtime modificato e uno strumento per i salvataggi Seedsow, con test e limiti documentati.",
+      "date": "2026-12-09",
+      "category": "homebrew",
+      "projects": [
+        "switch2-lab"
+      ],
+      "sources": [
+        "https://github.com/DialingSpoon527/switch2-lab",
+        "https://github.com/DialingSpoon527/switch2-lab/blob/main/hen-command-bridge/README.md",
+        "https://github.com/DialingSpoon527/switch2-lab/blob/main/hen-runtime/README.md",
+        "https://github.com/DialingSpoon527/switch2-lab/blob/main/seedsow-fs-cleaner/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/dialingspoon527/switch2-lab"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-switch2-rete-locale-gatedwifi-switchnest.md",
       "slug": "switch2-rete-locale-gatedwifi-switchnest",
       "title": "Switch2GatedWifi e SwitchNest: gestire la console su una rete locale isolata",
