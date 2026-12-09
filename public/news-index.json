@@ -2193,6 +2193,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-ns2xpcsx-100.md",
+      "slug": "ns2xpcsx-100",
+      "title": "NS2xPCSX 1.0.0: la prima PlayStation arriva su Switch 2",
+      "description": "L'emulatore basato su PCSX ReARMed offre una libreria XMB, accesso NAS e multiplayer locale.",
+      "date": "2026-12-09",
+      "category": "emulatori",
+      "projects": [
+        "ns2xpcsx"
+      ],
+      "sources": [
+        "https://github.com/blueshockz47/NS2xPCSX-Enhanced/releases/tag/v1.0.0-Stable",
+        "https://www.reddit.com/r/switch2hacks/comments/1ygjkx4/release_ns2xpcsx_v100stable_ps1_on_switch_2/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blueshockz47/ns2xpcsx-enhanced"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blueshockz47/ns2xpcsx-enhanced",
+          "type": "release",
+          "identifier": "v1.0.0-Stable",
+          "url": "https://github.com/blueshockz47/NS2xPCSX-Enhanced/releases/tag/v1.0.0-Stable"
+        }
+      ],
+      "versions": [
+        "v1.0.0-Stable"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-09-ns2xsnes9x-130.md",
       "slug": "ns2xsnes9x-130",
       "title": "NS2xSNES9x 1.3.0: la libreria SNES diventa più reattiva",

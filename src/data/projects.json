@@ -2855,5 +2855,28 @@
     ],
     "cover": "images/covers/projects/toontown-rewritten-nx.svg",
     "coverAlt": "Toontown NX — Launcher sperimentale"
+  },
+  {
+    "slug": "ns2xpcsx",
+    "name": "NS2xPCSX",
+    "author": "blueshockz47",
+    "category": "emulatori",
+    "version": "1.0.0 Stable",
+    "checkedAt": "2026-12-09",
+    "status": "Release pubblica",
+    "description": "Emulatore PlayStation basato su PCSX ReARMed.",
+    "requirements": "Switch 2 con kaiHEN compatibile, BIOS e giochi propri.",
+    "details": "Libreria XMB, SMB 2/3 in sola lettura, memory card, salvataggi e due Joy-Con.",
+    "limits": "Firmware preciso non indicato; prestazioni e funzioni hardware non verificate indipendentemente. 4K solo interfaccia.",
+    "repository": "https://github.com/blueshockz47/NS2xPCSX-Enhanced",
+    "releases": "https://github.com/blueshockz47/NS2xPCSX-Enhanced/releases/tag/v1.0.0-Stable",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "text": "Prima release stabile con ZIP installabile e sorgenti."
+      }
+    ],
+    "cover": "images/covers/projects/ns2xpcsx.svg",
+    "coverAlt": "NS2xPCSX — PlayStation su Switch 2"
   }
 ]
