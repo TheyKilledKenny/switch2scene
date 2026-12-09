@@ -1315,21 +1315,27 @@
     "name": "Switch2-HBmenu-Home",
     "author": "NoelleTGS",
     "category": "homebrew",
-    "version": "",
-    "checkedAt": "2026-12-04",
-    "status": "Sorgenti / WIP",
+    "version": "2.2.1",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
     "description": "Frontend homebrew ispirato al menu HOME ufficiale.",
     "requirements": "kaiHEN e OunceVK.",
-    "details": "Carosello, griglia, gruppi virtuali, temi, musica e touch; scorciatoie HPAK e OunceShell.",
+    "details": "Video di avvio FFmpeg, transizioni, gruppi virtuali corretti.",
     "limits": "Sorgenti del ramo osservato, nessuna release in quel repository; prestazioni 60 fps dichiarate.",
-    "repository": "https://github.com/NoelleTGS/Switch2-HBmenu-Home",
-    "releases": "https://github.com/NoelleTGS/Switch2-HBmenu-Home",
+    "repository": "https://github.com/ImDella/Switch2-HBmenu-Home",
+    "releases": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.2.1",
     "history": [
       {
         "date": "2026-12-04",
         "text": "Frontend homebrew ispirato al menu HOME ufficiale."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "Video di avvio FFmpeg, transizioni, gruppi virtuali corretti."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/hbmenu-home.svg",
+    "coverAlt": "HBmenu HOME — Video e transizioni"
   },
   {
     "slug": "sphaira",
@@ -1573,21 +1579,27 @@
     "name": "Phantasy Star Portable 2 Infinity",
     "author": "Prlxd",
     "category": "porting",
-    "version": "0.9.92",
-    "checkedAt": "2026-12-04",
+    "version": "0.9.93",
+    "checkedAt": "2026-12-10",
     "status": "Release pubblica (sperimentale)",
     "description": "Port nativo da ricompilazione del gioco PSP.",
     "requirements": "kaiHEN, ISO propria; versione giapponese o patch inglese compatibile.",
-    "details": "Modalità Multi in solitaria, opzioni camera e controlli, supporto versione giapponese.",
+    "details": "Gurhal Boost Road in Multi solitario, barre vita, palette immediata e schede personaggi.",
     "limits": "Solo offline; prestazioni variabili e compatibilità non indipendente.",
     "repository": "https://github.com/Prlxd/psp2i-switch2-port",
-    "releases": "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92",
+    "releases": "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.93",
     "history": [
       {
         "date": "2026-12-04",
         "text": "0.9.92: Port nativo da ricompilazione del gioco PSP."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "Gurhal Boost Road in Multi solitario, barre vita, palette immediata e schede personaggi."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/psp2i-switch2.svg",
+    "coverAlt": "Phantasy Star — Missioni e HUD"
   },
   {
     "slug": "eglantine",
@@ -3089,5 +3101,28 @@
     "checkedAt": "2026-12-09",
     "cover": "images/covers/projects/ounzedoom.svg",
     "coverAlt": "oUnZeDoom — Doom nativo con Vulkan"
+  },
+  {
+    "slug": "lunanx",
+    "name": "LunaNX",
+    "author": "KazaR-RooT",
+    "category": "homebrew",
+    "description": "Client cloud gaming non ufficiale con Vulkan e tastiera virtuale personalizzabile.",
+    "requirements": "Homebrew in modalità applicazione, account Amazon con accesso Luna, rete.",
+    "limits": "Servizio dipendente da paese e abbonamento; firmware e prestazioni non verificati indipendentemente.",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software."
+      }
+    ],
+    "version": "4.2.0",
+    "status": "Release pubblica (sperimentale)",
+    "details": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software.",
+    "repository": "https://github.com/kazar-root/LunaNX",
+    "releases": "https://github.com/kazar-root/LunaNX/releases/tag/v4.2.0",
+    "checkedAt": "2026-12-10",
+    "cover": "images/covers/projects/lunanx.svg",
+    "coverAlt": "LunaNX — Cloud gaming su Switch 2"
   }
 ]

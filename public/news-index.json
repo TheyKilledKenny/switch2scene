@@ -568,6 +568,59 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-hbmenu-home-221.md",
+      "slug": "hbmenu-home-221",
+      "title": "HBmenu HOME 2.2.1: video di avvio e transizioni",
+      "description": "Video riprodotti direttamente con FFmpeg, animazioni e correzioni Vulkan.",
+      "date": "2026-12-10",
+      "category": "homebrew",
+      "projects": [
+        "hbmenu-home"
+      ],
+      "sources": [
+        "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.2.1",
+        "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.2.0",
+        "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.1",
+        "https://github.com/ImDella/Switch2-HBmenu-Home",
+        "https://github.com/ImDella/Switch2-HBmenu-Home/pull/4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/imdella/switch2-hbmenu-home"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "release",
+          "identifier": "v2.2.1",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.2.1"
+        },
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "release",
+          "identifier": "v2.2.0",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.2.0"
+        },
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "release",
+          "identifier": "v2.1.1",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.1"
+        },
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "pull",
+          "identifier": "4",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/pull/4"
+        }
+      ],
+      "versions": [
+        "v2.1.1",
+        "v2.2.0",
+        "v2.2.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-homebrew-menu-cataloghi-sphaira.md",
       "slug": "homebrew-menu-cataloghi-sphaira",
       "title": "Homebrew menu e cataloghi: Sphaira, HOME, Cheese e Brewstore",
@@ -2170,6 +2223,59 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-lunanx-420.md",
+      "slug": "lunanx-420",
+      "title": "LunaNX porta Amazon Luna su Switch 2",
+      "description": "Client cloud gaming non ufficiale con Vulkan e tastiera virtuale personalizzabile.",
+      "date": "2026-12-10",
+      "category": "homebrew",
+      "projects": [
+        "lunanx"
+      ],
+      "sources": [
+        "https://github.com/kazar-root/LunaNX/releases/tag/v4.2.0",
+        "https://github.com/kazar-root/LunaNX/releases/tag/v4.1.0",
+        "https://github.com/kazar-root/LunaNX/releases/tag/v4.0.0",
+        "https://github.com/kazar-root/LunaNX",
+        "https://github.com/kazar-root/LunaNX/pull/7"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kazar-root/lunanx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "release",
+          "identifier": "v4.2.0",
+          "url": "https://github.com/kazar-root/LunaNX/releases/tag/v4.2.0"
+        },
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "release",
+          "identifier": "v4.1.0",
+          "url": "https://github.com/kazar-root/LunaNX/releases/tag/v4.1.0"
+        },
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "release",
+          "identifier": "v4.0.0",
+          "url": "https://github.com/kazar-root/LunaNX/releases/tag/v4.0.0"
+        },
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "pull",
+          "identifier": "7",
+          "url": "https://github.com/kazar-root/LunaNX/pull/7"
+        }
+      ],
+      "versions": [
+        "v4.0.0",
+        "v4.1.0",
+        "v4.2.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-melonds-nx2-11-online-microfono.md",
       "slug": "melonds-nx2-11-online-microfono",
       "title": "melonDS NX2 1.1: online e microfono per i giochi Nintendo DS",
@@ -3277,6 +3383,36 @@
       ],
       "versions": [
         "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-psp2i-0993.md",
+      "slug": "psp2i-0993",
+      "title": "Phantasy Star Portable 2 Infinity: nuove missioni e HUD",
+      "description": "La 0.9.93 aggiunge Gurhal Boost Road, barre vita e condivisione personaggi di supporto.",
+      "date": "2026-12-10",
+      "category": "porting",
+      "projects": [
+        "psp2i-switch2"
+      ],
+      "sources": [
+        "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.93",
+        "https://github.com/Prlxd/psp2i-switch2-port"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/prlxd/psp2i-switch2-port"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/prlxd/psp2i-switch2-port",
+          "type": "release",
+          "identifier": "v0.9.93",
+          "url": "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.93"
+        }
+      ],
+      "versions": [
+        "v0.9.93"
       ]
     },
     {
