@@ -1,0 +1,24 @@
+---
+slug: "nx2-savekeeper"
+title: "nx2-savekeeper: backup automatici dei salvataggi"
+description: "Un servizio Docker per conservare versioni dei salvataggi nx2-flow via rete."
+date: "2026-12-09"
+category: homebrew
+featured: false
+projects: ["nx2-savekeeper"]
+sources: ["https://github.com/LeanoJ/nx2-savekeeper"]
+cover: "images/covers/news/nx2-savekeeper.svg"
+coverAlt: "nx2-savekeeper — Backup versionati via rete"
+---
+
+nx2-savekeeper è un progetto indipendente che conserva sul PC o NAS le versioni dei salvataggi gestiti da nx2-flow sulla microSD. Il servizio Docker controlla la disponibilità della console via FTP o Transfer e acquisisce le modifiche quando la console è raggiungibile.
+
+## Come funziona
+
+I file vengono compressi e deduplicati tramite SHA-256; una politica di conservazione configurabile mantiene versioni giornaliere, settimanali e mensili. L'interfaccia web permette di scaricare o ripristinare una versione e segnala possibili perdite di progressi. Sono previste notifiche tramite Home Assistant, Discord e altri webhook.
+
+## Limiti
+
+Il servizio non può leggere direttamente i salvataggi nella memoria interna. Il ripristino richiede conferma e scrive sulla console; chiudere il gioco prima di ripristinare. L'interfaccia web non ha autenticazione predefinita: mantenerla su rete fidata o configurare una password. Il README documenta un'immagine Docker, ma non risulta una release GitHub; non abbiamo provato il servizio né verificato il firmware numerico.
+
+[Progetto originale](https://github.com/LeanoJ/nx2-savekeeper).

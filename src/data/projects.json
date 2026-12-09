@@ -3043,5 +3043,51 @@
     "checkedAt": "2026-12-09",
     "cover": "images/covers/projects/seedswap.svg",
     "coverAlt": "SeedSwap — Gestione dei giochi su Switch 2"
+  },
+  {
+    "slug": "nx2-savekeeper",
+    "name": "nx2-savekeeper",
+    "author": "LeanoJ",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Un servizio Docker per conservare versioni dei salvataggi nx2-flow via rete.",
+    "requirements": "Docker o Unraid, console raggiungibile via FTP o Transfer di nx2-flow.",
+    "details": "Backup incrementali, deduplicazione SHA-256, retention e notifiche.",
+    "limits": "Non accede ai salvataggi nella memoria interna; ripristino manuale; nessuna release GitHub verificata.",
+    "repository": "https://github.com/LeanoJ/nx2-savekeeper",
+    "releases": "https://github.com/LeanoJ/nx2-savekeeper/releases",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Backup incrementali, deduplicazione SHA-256, retention e notifiche."
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "cover": "images/covers/projects/nx2-savekeeper.svg",
+    "coverAlt": "nx2-savekeeper — Backup versionati via rete"
+  },
+  {
+    "slug": "ounzedoom",
+    "name": "oUnZeDoom",
+    "author": "nealcobu-1989",
+    "category": "porting",
+    "version": "0.9.0",
+    "status": "Disponibile",
+    "description": "Prima beta del port UZDoom per Switch 2, con launcher, mod e supporto giroscopio.",
+    "requirements": "Switch 2 con homebrew NRO; dati IWAD propri oppure Freedoom.",
+    "details": "UZDoom 5.1 in sviluppo, OunceVK, launcher per campagne e mod, controlli gyro.",
+    "limits": "Beta: uscire dal gioco chiude il programma; prestazioni e firmware non verificati indipendentemente.",
+    "repository": "https://github.com/nealcobu-1989/oUnZeDoom",
+    "releases": "https://github.com/nealcobu-1989/oUnZeDoom/releases/tag/v0.9.0",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "UZDoom 5.1 in sviluppo, OunceVK, launcher per campagne e mod, controlli gyro."
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "cover": "images/covers/projects/ounzedoom.svg",
+    "coverAlt": "oUnZeDoom — Doom nativo con Vulkan"
   }
 ]

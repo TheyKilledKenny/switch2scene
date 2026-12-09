@@ -2675,6 +2675,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-nx2-savekeeper.md",
+      "slug": "nx2-savekeeper",
+      "title": "nx2-savekeeper: backup automatici dei salvataggi",
+      "description": "Un servizio Docker per conservare versioni dei salvataggi nx2-flow via rete.",
+      "date": "2026-12-09",
+      "category": "homebrew",
+      "projects": [
+        "nx2-savekeeper"
+      ],
+      "sources": [
+        "https://github.com/LeanoJ/nx2-savekeeper"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/leanoj/nx2-savekeeper"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-nx2apple-154.md",
       "slug": "nx2apple-154",
       "title": "NX2Apple 1.5.4: più profili, multiutente e frame generation",
@@ -3023,6 +3043,38 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-09-ounzedoom.md",
+      "slug": "ounzedoom",
+      "title": "oUnZeDoom 0.9.0: Doom nativo con Vulkan",
+      "description": "Prima beta del port UZDoom per Switch 2, con launcher, mod e supporto giroscopio.",
+      "date": "2026-12-09",
+      "category": "porting",
+      "projects": [
+        "ounzedoom"
+      ],
+      "sources": [
+        "https://github.com/nealcobu-1989/oUnZeDoom/releases/tag/v0.9.0",
+        "https://github.com/nealcobu-1989/oUnZeDoom",
+        "https://github.com/UZDoom/uzdoom"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nealcobu-1989/ounzedoom",
+        "https://github.com/uzdoom/uzdoom"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nealcobu-1989/ounzedoom",
+          "type": "release",
+          "identifier": "v0.9.0",
+          "url": "https://github.com/nealcobu-1989/oUnZeDoom/releases/tag/v0.9.0"
+        }
+      ],
+      "versions": [
+        "v0.9.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-pikmin4-fps-switch2.md",
