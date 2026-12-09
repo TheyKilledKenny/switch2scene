@@ -2,6 +2,37 @@
   "schema": 1,
   "articles": [
     {
+      "file": "src/content/news/2026-12-09-bloodborne-ounce.md",
+      "slug": "bloodborne-ounce",
+      "title": "Bloodborne su Switch 2: arriva la ricompilazione 0.1.0",
+      "description": "Il progetto di cpypwn ricompila il gioco PS4 per ARM e usa un renderer derivato da shadPS4.",
+      "date": "2026-12-09",
+      "category": "porting",
+      "projects": [
+        "bloodborne-ounce"
+      ],
+      "sources": [
+        "https://github.com/cpypwn/bloodborne-ounce/releases/tag/0.1.0",
+        "https://github.com/cpypwn/bloodborne-ounce/blob/main/README.md",
+        "https://www.reddit.com/r/switch2hacks/comments/1yfqgfz/i_ported_bloodborne/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cpypwn/bloodborne-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cpypwn/bloodborne-ounce",
+          "type": "release",
+          "identifier": "0.1.0",
+          "url": "https://github.com/cpypwn/bloodborne-ounce/releases/tag/0.1.0"
+        }
+      ],
+      "versions": [
+        "0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-cheeky-nands-02-prodinfof.md",
       "slug": "cheeky-nands-02-prodinfof",
       "title": "cheeky-nands 0.2 amplia il backup della memoria interna di Switch 2",

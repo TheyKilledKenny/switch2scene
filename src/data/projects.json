@@ -2594,5 +2594,28 @@
     ],
     "cover": "images/covers/projects/kaidump.svg",
     "coverAlt": "KaiDump — Backup dei propri titoli"
+  },
+  {
+    "slug": "bloodborne-ounce",
+    "name": "Bloodborne-ounce",
+    "category": "porting",
+    "author": "cpypwn",
+    "version": "0.1.0",
+    "checkedAt": "2026-12-09",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Ricompilazione del gioco PS4 per Switch 2.",
+    "requirements": "kaiHEN 20261201.1 o successivo; copia personale PS4 1.09; Mac/Linux o WSL; circa 32 GB per i dati.",
+    "details": "Ricompilazione anticipata x86-64 verso ARM, interprete residuo e renderer derivato da shadPS4.",
+    "limits": "Firmware preciso non indicato; prestazioni e stabilità non verificate indipendentemente.",
+    "repository": "https://github.com/cpypwn/bloodborne-ounce",
+    "releases": "https://github.com/cpypwn/bloodborne-ounce/releases/tag/0.1.0",
+    "history": [
+      {
+        "date": "2026-12-08",
+        "text": "0.1.0: builder e sorgenti pubblicati."
+      }
+    ],
+    "cover": "images/covers/projects/bloodborne-ounce.svg",
+    "coverAlt": "Bloodborne-ounce — Ricompilazione PS4"
   }
 ]
