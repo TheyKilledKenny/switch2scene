@@ -1534,10 +1534,13 @@
       "sources": [
         "https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta",
         "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta",
-        "https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79"
+        "https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79",
+        "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta",
+        "https://github.com/Sank-kab/Kai-MTP"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/sank-kab/kai-mtp",
         "https://github.com/sank-kab/kaivesper",
         "https://github.com/sank-kab/kaivesper-prep"
       ],
@@ -1559,10 +1562,17 @@
           "type": "commit",
           "identifier": "956f1720e10585ed3495c16ce26281f4cc229f79",
           "url": "https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper-prep",
+          "type": "release",
+          "identifier": "v0.7.1-beta",
+          "url": "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta"
         }
       ],
       "versions": [
-        "v0.6.0-beta"
+        "v0.6.0-beta",
+        "v0.7.1-beta"
       ]
     },
     {

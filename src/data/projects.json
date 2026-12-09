@@ -1839,19 +1839,23 @@
     "name": "KaiVesper-Prep",
     "author": "Sank-kab",
     "category": "pc-accessori",
-    "version": "0.6.0-beta",
-    "checkedAt": "2026-12-06",
+    "version": "0.7.1-beta",
+    "checkedAt": "2026-12-09",
     "status": "Beta",
     "description": "Companion Windows per preparare i profili KaiVesper e i propri dump.",
     "requirements": "Windows, Node.js 18+, Python 3.9+ per il packing; Docker o WSL2 solo per le funzioni specificate dal progetto.",
-    "details": "Prima release ZIP, gestione metadati dei profili e pacchetti Switch 2 Edition, correzioni OunceMTP e nomi Unicode.",
+    "details": "Prima release ZIP, gestione metadati dei profili e pacchetti Switch 2 Edition, correzioni OunceMTP e nomi Unicode. La beta 0.7.1 ripristina MTP diretto, integra Kai-MTP Turbo, evita duplicazioni temporanee RomFS e aggiorna il builder kaiHEN.",
     "limits": "Beta; non sostituisce un ambiente kaiHEN compatibile. Le funzioni avanzate dipendono da versione e titolo.",
     "repository": "https://github.com/Sank-kab/KaiVesper-Prep",
-    "releases": "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta",
+    "releases": "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta",
     "history": [
       {
         "date": "2026-12-06",
         "text": "0.6.0 beta: prima release Windows impacchettata."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "0.7.1 beta: MTP diretto, Kai-MTP Turbo, streaming RomFS senza duplicazione e builder aggiornato alle PR 63, 65 e 70."
       }
     ],
     "cover": "images/covers/projects/kaivesper-prep.svg",

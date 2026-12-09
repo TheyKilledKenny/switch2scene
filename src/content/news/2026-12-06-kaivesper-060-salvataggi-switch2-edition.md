@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: loaders
 featured: true
 projects: ["kaivesper","kaivesper-prep"]
-sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79"]
+sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta","https://github.com/Sank-kab/Kai-MTP"]
 cover: "images/covers/news/kaivesper-060-salvataggi-switch2-edition.svg"
 coverAlt: "KaiVesper 0.6.0 — Salvataggi su SD e Switch 2 Edition"
 ---
@@ -28,3 +28,11 @@ Il riferimento è kaiHEN 20261201.1; alcune funzioni avanzate richiedono le modi
 ## Aggiornamento del 7 dicembre: KaiVesper 0.6.1-beta
 
 Il nuovo commit aggiorna lo stand-in con rilevamento dinamico dei servizi, capacità di 128 punti di intercettazione e 64 servizi, e un fallback Mii valido. La modalità ON + Log aggiunge diagnostica su microSD per individuare problemi di compatibilità; resta disponibile la modalità ON senza logging. Sono modifiche ai sorgenti: non è confermata la disponibilità del nuovo NRO né la compatibilità con tutti i giochi. Il riferimento rimane kaiHEN 20261201.1+ e il firmware 23.0.1; nessuna estensione dimostrata. Conservate backup dei salvataggi.
+
+## Aggiornamento del 9 dicembre: KaiVesper-Prep 0.7.1-beta
+
+Il companion Windows ripristina i trasferimenti USB MTP diretti in tutte e tre le modalità principali. Riconosce Kai-MTP v3.0 Turbo e mantiene il fallback per OunceMTP. I dati RomFS già preparati vengono trasferiti senza duplicarli in cartelle temporanee; l'indicatore di avanzamento mostra byte, velocità e tempo residuo e raggiunge il 100% soltanto a operazione conclusa.
+
+Il builder integra il commit kaiHEN 75b2ab1c con le PR #63, #65 e #70, dedicate alla gestione dinamica dei plugin e al reload. È una build specifica del progetto, non una nuova release ufficiale di kaiHEN. L'autore dichiara velocità USB fino a circa 200 MiB/s con Kai-MTP e USB 3.0; non abbiamo verificato indipendentemente queste prestazioni. Il firmware esatto non è specificato nella release e la compatibilità con 23.5.0 non è dimostrata.
+
+La prerelease è disponibile come [ZIP Windows](https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta). Conservate backup dei vostri dati prima di aggiornare.
