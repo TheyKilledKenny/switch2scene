@@ -173,7 +173,10 @@
         "https://github.com/Rodpad/SW2PS2/releases/tag/v1.8.1",
         "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.1",
         "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1-experimental.8",
-        "https://github.com/Rodpad/SW2NES/commit/b6083c950edbb3d0752d3214b989b61eacb3e4e9"
+        "https://github.com/Rodpad/SW2NES/commit/b6083c950edbb3d0752d3214b989b61eacb3e4e9",
+        "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1",
+        "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.2",
+        "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -205,12 +208,33 @@
           "type": "commit",
           "identifier": "b6083c950edbb3d0752d3214b989b61eacb3e4e9",
           "url": "https://github.com/Rodpad/SW2NES/commit/b6083c950edbb3d0752d3214b989b61eacb3e4e9"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2nes",
+          "type": "release",
+          "identifier": "v2.18.1",
+          "url": "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.1"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2nes",
+          "type": "release",
+          "identifier": "v2.18.2",
+          "url": "https://github.com/Rodpad/SW2NES/releases/tag/v2.18.2"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2snes",
+          "type": "release",
+          "identifier": "v1.6.2",
+          "url": "https://github.com/Rodpad/SW2SNES/releases/tag/v1.6.2"
         }
       ],
       "versions": [
         "v1.6.1",
+        "v1.6.2",
         "v1.8.1",
-        "v2.18.1-experimental.8"
+        "v2.18.1",
+        "v2.18.1-experimental.8",
+        "v2.18.2"
       ]
     },
     {
