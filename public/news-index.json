@@ -200,6 +200,29 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-09-cocoa-hub.md",
+      "slug": "cocoa-hub",
+      "title": "Cocoa Hub: mod di Mario Kart World dal browser",
+      "description": "Catalogo, patcher locale e informazioni sulle sessioni della community per Switch 2.",
+      "date": "2026-12-09",
+      "category": "modding",
+      "projects": [
+        "cocoa-hub"
+      ],
+      "sources": [
+        "https://github.com/calamityCocoa/cocoa-hub",
+        "https://github.com/calamityCocoa/cocoa-hub/blob/main/README.md",
+        "https://github.com/calamityCocoa/cocoa-hub/blob/main/public/data/catalog.json",
+        "https://cocoa-hub.vercel.app"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/calamitycocoa/cocoa-hub"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-01-drako3d-api-grafica-switch2.md",
       "slug": "drako3d-api-grafica-switch2",
       "title": "Drako3D: l’API grafica open source pensata per la GPU di Nintendo Switch 2",

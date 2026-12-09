@@ -2997,5 +2997,28 @@
     ],
     "cover": "images/covers/projects/rehomm4.svg",
     "coverAlt": "ReHoMM4 — Port nativo per Switch 2"
+  },
+  {
+    "slug": "cocoa-hub",
+    "name": "Cocoa Hub",
+    "author": "calamityCocoa",
+    "category": "modding",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Catalogo, patcher locale e informazioni sulle sessioni della community per Switch 2.",
+    "requirements": "Browser; propria copia del gioco in formato NUP e mod scaricate dagli autori; ambiente nx2-flow compatibile.",
+    "details": "Patcher nel browser, catalogo Cocoa Checked, stato Reservoir/Droplet e gestore locale opzionale.",
+    "limits": "Nessuna release formale verificata; compatibilità firmware e test indipendenti non accertati.",
+    "repository": "https://github.com/calamityCocoa/cocoa-hub",
+    "releases": "https://github.com/calamityCocoa/cocoa-hub/releases",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Repository pubblico con catalogo, patcher e stato community."
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "cover": "images/covers/projects/cocoa-hub.svg",
+    "coverAlt": "Cocoa Hub — Mod per Mario Kart World"
   }
 ]
