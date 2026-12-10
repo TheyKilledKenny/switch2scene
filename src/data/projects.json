@@ -3532,5 +3532,28 @@
     ],
     "cover": "images/covers/projects/totk-switch2pro-gyro.svg",
     "coverAlt": "TOTK Recomp — Giroscopio wireless"
+  },
+  {
+    "slug": "s3-max-linux-updater",
+    "name": "S3 Max Linux Updater",
+    "author": "hanneshoerti",
+    "category": "pc-accessori",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un updater indipendente per il chip Chrontel CH7218 con backup e ripristino.",
+    "requirements": "Linux x86-64 per AppImage, dock S3 Max CH7218, firmware ufficiale del produttore.",
+    "details": "Lettura versione, backup, aggiornamento e ripristino con verifica del dispositivo.",
+    "limits": "Un solo modello e configurazione dichiarati testati; rischio di rendere inutilizzabile il dock.",
+    "repository": "https://github.com/hanneshoerti/Switch2-Dock-S3-Max-Linux-Updater",
+    "releases": "https://github.com/hanneshoerti/Switch2-Dock-S3-Max-Linux-Updater/releases/tag/v1.0.0",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "Prima release AppImage e CLI."
+      }
+    ],
+    "cover": "images/covers/projects/s3-max-linux-updater.svg",
+    "coverAlt": "S3 Max — Updater Linux"
   }
 ]

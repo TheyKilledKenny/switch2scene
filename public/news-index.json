@@ -4138,6 +4138,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-s3-max-linux-updater.md",
+      "slug": "s3-max-linux-updater",
+      "title": "Dock S3 Max: aggiornamenti firmware anche da Linux",
+      "description": "Un updater indipendente per il chip Chrontel CH7218 con backup e ripristino.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "s3-max-linux-updater"
+      ],
+      "sources": [
+        "https://github.com/hanneshoerti/Switch2-Dock-S3-Max-Linux-Updater/releases/tag/v1.0.0",
+        "https://github.com/hanneshoerti/Switch2-Dock-S3-Max-Linux-Updater"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hanneshoerti/switch2-dock-s3-max-linux-updater"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hanneshoerti/switch2-dock-s3-max-linux-updater",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/hanneshoerti/Switch2-Dock-S3-Max-Linux-Updater/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-09-seedswap-170.md",
       "slug": "seedswap-170",
       "title": "SeedSwap 1.7.0: novità per le Switch 2 Edition",
