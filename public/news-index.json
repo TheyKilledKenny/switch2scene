@@ -493,6 +493,22 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-firmware-2360.md",
+      "slug": "firmware-2360",
+      "title": "Switch 2: firmware 23.6.0, attenzione alla compatibilità kaiHEN",
+      "description": "Nintendo pubblica un aggiornamento di sistema il 9 dicembre; nessuna compatibilità kaiHEN confermata.",
+      "date": "2026-12-10",
+      "category": "jailbreak",
+      "projects": [],
+      "sources": [
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473"
+      ],
+      "eventIds": [],
+      "repositories": [],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-fo3ounce.md",
       "slug": "fo3ounce",
       "title": "Fallout 3 arriva su Switch 2 con fo3Ounce",
