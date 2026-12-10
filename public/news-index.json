@@ -1351,7 +1351,8 @@
         "https://github.com/Panic0916/lumi-switch2-fix/releases/tag/v1.0.0",
         "https://github.com/ouncebrew/kaihen/pull/47",
         "https://github.com/ouncebrew/kaihen/pull/64",
-        "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa"
+        "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa",
+        "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328"
       ],
       "eventIds": [],
       "repositories": [
@@ -1504,6 +1505,12 @@
           "type": "commit",
           "identifier": "4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa",
           "url": "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "3c14bf87fb956201e6cf2150988db16d3a49f328",
+          "url": "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328"
         }
       ],
       "versions": [
@@ -4802,6 +4809,37 @@
       ],
       "versions": [
         "transfer-v1.2.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-totk-switch2pro-gyro.md",
+      "slug": "totk-switch2pro-gyro",
+      "title": "TOTK Recomp: giroscopio wireless con il Pro Controller 2",
+      "description": "Patch sperimentale per Windows con calibrazione del movimento e protocollo DSU.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "totk-switch2pro-gyro"
+      ],
+      "sources": [
+        "https://github.com/niubdpq/totk-switch2pro-gyro",
+        "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/niubdpq/totk-switch2pro-gyro",
+        "https://github.com/valentderah/totk-pc-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/valentderah/totk-pc-recomp",
+          "type": "release",
+          "identifier": "v0.5.2",
+          "url": "https://github.com/valentderah/totk-pc-recomp/releases/tag/v0.5.2"
+        }
+      ],
+      "versions": [
+        "v0.5.2"
       ]
     },
     {

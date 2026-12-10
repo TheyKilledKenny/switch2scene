@@ -5,11 +5,11 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-10",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
-    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria). Proposte aperte per ricarica HEN, CodeFS delle applet e stabilità dell'override.",
+    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria). Proposte aperte per ricarica HEN, CodeFS delle applet e stabilità dell'override. Dal 10 dicembre il ramo principale notifica ai plugin l'identificativo dell'applicazione attiva.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build. Issue #68: alcune mod di codice Switch 1 richiedono adattamenti al layout dei moduli; soluzione generale non disponibile.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
@@ -41,6 +41,10 @@
       {
         "date": "2026-12-07",
         "text": "Issue #68: crash di mod exlaunch con layout non contiguo; workaround offline dichiarato, modulo di compatibilità proposto."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "Commit 3c14bf8: notifica ai plugin dell'applicazione attiva, presente nei sorgenti, non nuova release."
       }
     ]
   },
@@ -3501,5 +3505,28 @@
     ],
     "cover": "images/covers/projects/orchid.svg",
     "coverAlt": "Orchid — Emulatore sperimentale"
+  },
+  {
+    "slug": "totk-switch2pro-gyro",
+    "name": "TOTK Switch 2 Pro Gyro",
+    "author": "niubdpq",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "checkedAt": "2026-12-10",
+    "status": "Sorgenti / sperimentale",
+    "description": "Patch sperimentale per Windows con calibrazione del movimento e protocollo DSU.",
+    "requirements": "Windows, TOTK Recomp 0.5.2 x86-64-v3, Pro Controller 2 Bluetooth, fork ConnectYourPro2, Python 3.10+.",
+    "details": "DSU, calibrazione degli assi e profilo persistente, patch runtime compilata localmente.",
+    "limits": "Test dichiarato con gioco 1.4.3; installer consolidato non testato; nessuna release verificata.",
+    "repository": "https://github.com/niubdpq/totk-switch2pro-gyro",
+    "releases": "https://github.com/niubdpq/totk-switch2pro-gyro",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "Pubblicazione sorgenti e utility di calibrazione DSU."
+      }
+    ],
+    "cover": "images/covers/projects/totk-switch2pro-gyro.svg",
+    "coverAlt": "TOTK Recomp — Giroscopio wireless"
   }
 ]
