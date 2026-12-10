@@ -1866,6 +1866,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-kanso-020-runtime.md",
+      "slug": "kanso-020-runtime",
+      "title": "Kanso 0.2.0: un runtime senza titolo host",
+      "description": "Il launcher Rust introduce avvio diretto e traduzione NVN verso Vulkan. I risultati sui giochi Switch 2 restano contrastanti.",
+      "date": "2026-12-10",
+      "category": "loaders",
+      "projects": [
+        "kanso"
+      ],
+      "sources": [
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.0",
+        "https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/v0lumehi/kanso"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.0"
+        }
+      ],
+      "versions": [
+        "v0.2.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-kanso-launcher-cover-flow-usb.md",
       "slug": "kanso-launcher-cover-flow-usb",
       "title": "Kanso: un nuovo launcher 3D per Switch 2, con companion USB",

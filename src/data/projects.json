@@ -1852,19 +1852,23 @@
     "name": "Kanso",
     "author": "v0lumehi",
     "category": "loaders",
-    "version": "0.1.1",
-    "checkedAt": "2026-12-06",
+    "version": "0.2.0",
+    "checkedAt": "2026-12-10",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
     "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
-    "details": "Interfaccia GPU, navigazione touch e gamepad, organizzazione libreria, avvio emulatori esterni, gestione mod LayeredFS e trasferimenti USB 3.0 MTP. La 0.1.1 corregge trasferimenti oltre 4 GiB.",
-    "limits": "Prima generazione del progetto, compatibilità per titolo e firmware esatto non verificati indipendentemente. Nessun nuovo exploit.",
+    "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware.",
+    "limits": "Note release e tabella al tag discordanti sui giochi Switch 2: giocabilità non confermata. Firmware numerico e test indipendenti non verificati.",
     "repository": "https://github.com/v0lumehi/kanso",
-    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.1.1",
+    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.0",
     "history": [
       {
         "date": "2026-12-05",
         "text": "0.1.0: prima release pubblica; 0.1.1: fix MTP oltre 4 GiB."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "0.2.0: runtime diretto, shader pack e driver dedicato; compatibilità Switch 2 da chiarire."
       }
     ],
     "cover": "images/covers/projects/kanso.svg",

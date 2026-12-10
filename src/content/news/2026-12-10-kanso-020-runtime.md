@@ -1,0 +1,24 @@
+---
+slug: "kanso-020-runtime"
+title: "Kanso 0.2.0: un runtime senza titolo host"
+description: "Il launcher Rust introduce avvio diretto e traduzione NVN verso Vulkan. I risultati sui giochi Switch 2 restano contrastanti."
+date: "2026-12-10"
+category: loaders
+featured: false
+projects: ["kanso"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md"]
+cover: "images/covers/news/kanso-020-runtime.svg"
+coverAlt: "Kanso 0.2.0 — Runtime diretto"
+---
+
+La release 0.2.0 del 10 dicembre cambia l'architettura di Kanso: il nuovo runtime avvia i giochi estratti direttamente dal launcher, senza titolo host e senza LayeredFS. Richiede comunque un ambiente homebrew kaiHEN già funzionante: non è un nuovo exploit.
+
+Il progetto descrive un approccio simile a un livello di compatibilità: il codice del gioco usa il proprio SDK, mentre il runtime gestisce richieste di sistema e servizi e traduce NVN della prima Switch verso Vulkan. I video sfruttano il decoder hardware della console. Sono previsti DLC, salvataggi su SD e mod; il companion installa il driver Vulkan dedicato e prepara i pacchetti shader dei giochi Switch 1.
+
+## Compatibilità: due fonti ufficiali non concordano
+
+Le note della release elencano quattro titoli Switch 2 come giocabili, ma la tabella di compatibilità al tag v0.2.0 li classifica tutti come semplici avvii: Mario Kart World e Zelda senza immagine, Wonder con arresto durante l'avvio e Fire Emblem senza immagine dopo cinque minuti. Per prudenza non li consideriamo giocabili.
+
+La stessa tabella riporta Celeste, Pokémon Diamante Lucente e Super Mario Galaxy come giocabili; Octopath Traveler II raggiunge il gameplay e Smash Ultimate si ferma dopo l'avvio del combattimento. Sono risultati dichiarati dal progetto, non test indipendenti.
+
+La release include menu, loader e companion per Windows, Linux e macOS. Firmware numerico non specificato nella release; non prova supporto a 23.6.0. Usare dump propri e conservare backup dei salvataggi.
