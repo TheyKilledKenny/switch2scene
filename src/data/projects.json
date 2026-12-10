@@ -664,15 +664,15 @@
     "name": "ounce-mtp",
     "category": "homebrew",
     "author": "asuasu",
-    "version": "0.0.1",
-    "checkedAt": "2026-12-04",
+    "version": "0.0.3",
+    "checkedAt": "2026-12-10",
     "status": "Prima release",
     "description": "Server MTP USB per accedere ai file della microSD da computer.",
     "requirements": "Switch 2 con kaiHEN, cavo dati USB; exFAT per file di almeno 4 GiB.",
     "details": "Trasferimento, lettura parziale, gestione file e cartelle. L'autore misura con macOS/libmtp 105–116 MiB/s in download e 100–103 MiB/s in upload su USB 3; la cartella Nintendo è protetta.",
     "limits": "Windows e Linux non ancora provati dall'autore; nomi non ASCII rifiutati, un trasferimento per volta, prestazioni dipendenti da scheda e client.",
     "repository": "https://github.com/asuasu/ounce-mtp",
-    "releases": "https://github.com/asuasu/ounce-mtp/releases",
+    "releases": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3",
     "history": [
       {
         "date": "2026-12-02",
@@ -681,6 +681,10 @@
       {
         "date": "2026-12-03",
         "text": "Correzione descrittori USB, self-test macOS dichiarato; versione binaria successiva non verificata."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "0.0.2–0.0.3: prestazioni e upload di grandi dimensioni su Windows, pausa e annullamento."
       }
     ]
   },
@@ -3555,5 +3559,51 @@
     ],
     "cover": "images/covers/projects/s3-max-linux-updater.svg",
     "coverAlt": "S3 Max — Updater Linux"
+  },
+  {
+    "slug": "kaiupdater",
+    "name": "KaiUpdater",
+    "author": "thedavidweng",
+    "category": "homebrew",
+    "version": "0.1.0",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un gestore nativo per le applicazioni NRO, distinto da kaiHEN Updater.",
+    "requirements": "Switch 2 con kaiHEN; test iniziali dichiarati su 23.0.1; Internet per aggiornamenti.",
+    "details": "Catalogo iniziale di 91 pacchetti, verifica TLS e SHA256, transazioni con backup e rollback.",
+    "limits": "Non modifica kaiHEN, plugin o file di sistema. Non gestisce pacchetti complessi; test hardware parziali.",
+    "repository": "https://github.com/thedavidweng/kaiupdater",
+    "releases": "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0",
+    "history": [
+      {
+        "date": "2026-12-02",
+        "text": "0.1.0: prima release pubblica."
+      }
+    ],
+    "cover": "images/covers/projects/kaiupdater.svg",
+    "coverAlt": "KaiUpdater — progetto"
+  },
+  {
+    "slug": "uzdoom-nx2",
+    "name": "UZDoom NX2",
+    "author": "DidierSardine",
+    "category": "porting",
+    "version": "0.1.4",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il port di DidierSardine include Freedoom, supporto mod e giroscopio.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non specificato.",
+    "details": "UZDoom 5.0.3, OunceVK, launcher profili e mod, giroscopio e feedback aptico dichiarati.",
+    "limits": "Release sperimentale; alcune mod non funzionano, prestazioni variabili.",
+    "repository": "https://github.com/DidierSardine/UZDoom-NX2",
+    "releases": "https://github.com/DidierSardine/UZDoom-NX2/releases/tag/v0.1.4",
+    "history": [
+      {
+        "date": "2026-11-23",
+        "text": "0.1.4: prima release pubblica."
+      }
+    ],
+    "cover": "images/covers/projects/uzdoom-nx2.svg",
+    "coverAlt": "UZDoom NX2 — progetto"
   }
 ]

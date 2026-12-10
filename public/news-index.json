@@ -1779,6 +1779,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-kaiupdater.md",
+      "slug": "kaiupdater",
+      "title": "KaiUpdater 0.1.0: aggiornare gli homebrew con verifica e recupero",
+      "description": "Un gestore nativo per le applicazioni NRO, distinto da kaiHEN Updater.",
+      "date": "2026-12-10",
+      "category": "homebrew",
+      "projects": [
+        "kaiupdater"
+      ],
+      "sources": [
+        "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0",
+        "https://github.com/thedavidweng/kaiupdater"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/thedavidweng/kaiupdater"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/thedavidweng/kaiupdater",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-kaivesper-060-salvataggi-switch2-edition.md",
       "slug": "kaivesper-060-salvataggi-switch2-edition",
       "title": "KaiVesper 0.6.0 beta: salvataggi diretti su SD e Switch 2 Edition",
@@ -3417,7 +3447,9 @@
       ],
       "sources": [
         "https://github.com/asuasu/ounce-mtp",
-        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1"
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1",
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2",
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -3429,10 +3461,24 @@
           "type": "release",
           "identifier": "0.0.1",
           "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-mtp",
+          "type": "release",
+          "identifier": "0.0.2",
+          "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-mtp",
+          "type": "release",
+          "identifier": "0.0.3",
+          "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3"
         }
       ],
       "versions": [
-        "0.0.1"
+        "0.0.1",
+        "0.0.2",
+        "0.0.3"
       ]
     },
     {
@@ -5025,6 +5071,36 @@
         "v0.2.4",
         "v5.3.0-switch2-2",
         "v5.4.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-uzdoom-nx2.md",
+      "slug": "uzdoom-nx2",
+      "title": "UZDoom NX2: un altro port Vulkan di Doom per Switch 2",
+      "description": "Il port di DidierSardine include Freedoom, supporto mod e giroscopio.",
+      "date": "2026-12-10",
+      "category": "porting",
+      "projects": [
+        "uzdoom-nx2"
+      ],
+      "sources": [
+        "https://github.com/DidierSardine/UZDoom-NX2/releases/tag/v0.1.4",
+        "https://github.com/DidierSardine/UZDoom-NX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/didiersardine/uzdoom-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/didiersardine/uzdoom-nx2",
+          "type": "release",
+          "identifier": "v0.1.4",
+          "url": "https://github.com/DidierSardine/UZDoom-NX2/releases/tag/v0.1.4"
+        }
+      ],
+      "versions": [
+        "v0.1.4"
       ]
     },
     {

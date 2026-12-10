@@ -1,0 +1,18 @@
+---
+slug: "kaiupdater"
+title: "KaiUpdater 0.1.0: aggiornare gli homebrew con verifica e recupero"
+description: "Un gestore nativo per le applicazioni NRO, distinto da kaiHEN Updater."
+date: "2026-12-10"
+category: homebrew
+featured: false
+projects: ["kaiupdater"]
+sources: ["https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0","https://github.com/thedavidweng/kaiupdater"]
+cover: "images/covers/news/kaiupdater.svg"
+coverAlt: "KaiUpdater — 0.1.0"
+---
+
+La prima release pubblica, del 2 dicembre, introduce un gestore per aggiornare gli homebrew già presenti sulla microSD. KaiUpdater di thedavidweng è distinto da kaiHEN Updater: quest'ultimo riguarda HEN, mentre qui si aggiornano applicazioni NRO.
+
+Il catalogo iniziale contiene 91 pacchetti Switch 2 e quattro voci da aggiornare manualmente. Il programma identifica le versioni locali, gestisce la scelta tra repository e fork, verifica i certificati TLS e le impronte SHA-256 degli asset. La procedura utilizza backup e un registro di recupero per gli aggiornamenti interrotti.
+
+Il README dichiara prove iniziali su console 23.0.1 per rilevamento, aggiornamento NRO ed estrazione di ZIP con un singolo NRO. Non scrive kaiHEN, plugin o file di sistema, e non aggiorna se stesso. I pacchetti più complessi richiedono ancora intervento manuale. Le prove sono dichiarate dall'autore, non indipendenti; l'accesso a Internet comporta rischi per la console e l'account.
