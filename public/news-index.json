@@ -3324,6 +3324,51 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-10-orchid-0143.md",
+      "slug": "orchid-0143",
+      "title": "Orchid 0.14.3: correzioni video e shader per Switch 2",
+      "description": "Il fork di Eden migliora il caricamento su Linux AMD e corregge gli shader delle cutscene di Zelda.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "orchid"
+      ],
+      "sources": [
+        "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.3",
+        "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.2",
+        "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mythosofs/orchid"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mythosofs/orchid",
+          "type": "release",
+          "identifier": "v0.14.3",
+          "url": "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.3"
+        },
+        {
+          "repository": "https://github.com/mythosofs/orchid",
+          "type": "release",
+          "identifier": "v0.14.2",
+          "url": "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.2"
+        },
+        {
+          "repository": "https://github.com/mythosofs/orchid",
+          "type": "release",
+          "identifier": "v0.14.0",
+          "url": "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.0"
+        }
+      ],
+      "versions": [
+        "v0.14.0",
+        "v0.14.2",
+        "v0.14.3"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-ounce-mtp-usb3.md",
       "slug": "ounce-mtp-usb3",
       "title": "ounce-mtp: trasferimenti USB oltre 100 MiB/s su Switch 2",

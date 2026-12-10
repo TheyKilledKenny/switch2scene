@@ -3478,5 +3478,28 @@
     ],
     "cover": "images/covers/projects/infinitefusion-switch2.svg",
     "coverAlt": "Infinite Fusion — progetto"
+  },
+  {
+    "slug": "orchid",
+    "name": "Orchid",
+    "author": "MythosOfs",
+    "category": "pc-accessori",
+    "version": "0.14.3",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il fork di Eden migliora il caricamento su Linux AMD e corregge gli shader delle cutscene di Zelda.",
+    "requirements": "Windows, Linux o macOS; Vulkan; dump propri.",
+    "details": "Fork Eden; correzioni shader, cache e stabilità.",
+    "limits": "Android e OpenGL rimossi nella serie 0.14; Kirby può bloccare la GPU; fix cutscene non provato nel gioco.",
+    "repository": "https://github.com/MythosOfs/Orchid",
+    "releases": "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.3",
+    "history": [
+      {
+        "date": "2026-12-09",
+        "text": "0.14.3: shader cutscene, cache Mesa e stabilità."
+      }
+    ],
+    "cover": "images/covers/projects/orchid.svg",
+    "coverAlt": "Orchid — Emulatore sperimentale"
   }
 ]
