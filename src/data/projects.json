@@ -3124,5 +3124,51 @@
     "checkedAt": "2026-12-10",
     "cover": "images/covers/projects/lunanx.svg",
     "coverAlt": "LunaNX — Cloud gaming su Switch 2"
+  },
+  {
+    "slug": "bedrop",
+    "name": "BedROP",
+    "author": "falsidge",
+    "category": "jailbreak",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Un progetto sperimentale basato su Minecraft, distinto da kaiHEN e dagli exploit FS.",
+    "requirements": "Minecraft Bedrock edizione Switch 1 v26.62 su Switch 2; Switch modificata già associata come amico. Riferimento 23.0.1 secondo note community.",
+    "details": "Entrypoint a livello di gioco basato sul lavoro di Gezine.",
+    "limits": "Instabilità dichiarata; nessun exploit FS, kernel o kaiHEN per 23.5.0 dimostrato.",
+    "repository": "https://github.com/falsidge/bedROP",
+    "releases": "https://github.com/falsidge/bedROP",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Entrypoint a livello di gioco basato sul lavoro di Gezine."
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "cover": "images/covers/projects/bedrop.svg",
+    "coverAlt": "BedROP — Entrypoint Minecraft Bedrock"
+  },
+  {
+    "slug": "switch2-npdm-explorer",
+    "name": "NPDM Explorer",
+    "author": "tasenjo80",
+    "category": "pc",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Uno strumento web offline per consultare metadati e relazioni IPC dei moduli di sistema.",
+    "requirements": "Browser moderno; dataset riferito al firmware 23.0.1.",
+    "details": "Visualizzazione di 64 moduli, permessi, servizi IPC e confronto dei metadati.",
+    "limits": "Snapshot del 24 ottobre; nessun dataset 23.5.0, nessun exploit nuovo. Provenienza community.",
+    "repository": "https://github.com/tasenjo80/switch2-npdm-explorer",
+    "releases": "https://github.com/tasenjo80/switch2-npdm-explorer",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Visualizzazione di 64 moduli, permessi, servizi IPC e confronto dei metadati."
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "cover": "images/covers/projects/switch2-npdm-explorer.svg",
+    "coverAlt": "NPDM Explorer — Metadati e servizi di sistema"
   }
 ]

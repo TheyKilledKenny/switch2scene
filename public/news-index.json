@@ -23,6 +23,28 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-10-bedrop.md",
+      "slug": "bedrop",
+      "title": "BedROP: Minecraft Bedrock come entrypoint alternativo",
+      "description": "Un progetto sperimentale basato su Minecraft, distinto da kaiHEN e dagli exploit FS.",
+      "date": "2026-12-10",
+      "category": "jailbreak",
+      "projects": [
+        "bedrop"
+      ],
+      "sources": [
+        "https://github.com/falsidge/bedROP",
+        "https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/docs/status-2026-12-10.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/falsidge/bedrop",
+        "https://github.com/tasenjo80/switch2-npdm-explorer"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-bloodborne-ounce.md",
       "slug": "bloodborne-ounce",
       "title": "Bloodborne su Switch 2: arriva la ricompilazione 0.1.0",
@@ -4017,6 +4039,27 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/dialingspoon527/switch2-lab"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-10-switch2-npdm-explorer.md",
+      "slug": "switch2-npdm-explorer",
+      "title": "NPDM Explorer: una mappa dei moduli di sistema Switch 2",
+      "description": "Uno strumento web offline per consultare metadati e relazioni IPC dei moduli di sistema.",
+      "date": "2026-12-10",
+      "category": "pc",
+      "projects": [
+        "switch2-npdm-explorer"
+      ],
+      "sources": [
+        "https://github.com/tasenjo80/switch2-npdm-explorer",
+        "https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/DATA-PROVENANCE.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/tasenjo80/switch2-npdm-explorer"
       ],
       "events": [],
       "versions": []
