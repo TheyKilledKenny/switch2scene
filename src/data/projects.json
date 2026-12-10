@@ -253,15 +253,15 @@
     "name": "N Launcher",
     "category": "loaders",
     "author": "davidkalil10",
-    "version": "0.0.43",
-    "checkedAt": "2026-12-08",
+    "version": "0.0.45",
+    "checkedAt": "2026-12-10",
     "status": "Release pubblica (sperimentale)",
     "description": "Game manager sperimentale con gestione salvataggi SD, mod e profili memoria.",
     "requirements": "kaiHEN compatibile; 20261201.1+ raccomandato per LayeredFS Switch 1 (20261128.1 minimo). Firmware numerico non dichiarato.",
-    "details": "FAT32 split RomFS, isolamento DLC, correzioni memoria grafica e salvataggi Kirby Air Riders.",
+    "details": "FAT32 split RomFS, isolamento DLC, correzioni memoria grafica e salvataggi Kirby Air Riders. Release 0.0.44–0.0.45: decompressione RomFS, DLC Switch 1 e fix grafico Elden Ring.",
     "limits": "Compatibilità dipendente da titolo e donor; risultati dell'autore, non indipendenti. Backup dei salvataggi consigliato.",
     "repository": "https://github.com/davidkalil10/n-launcher",
-    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.43",
+    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45",
     "history": [
       {
         "date": "2026-12-01",
@@ -282,6 +282,10 @@
       {
         "date": "2026-12-08",
         "text": "Adattamento dinamico syscall; 42 titoli dichiarati funzionanti."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "0.0.44: decompressione RomFS e DLC Switch 1; 0.0.45: correzione grafica Elden Ring 1.0.1."
       }
     ],
     "cover": "images/covers/projects/n-launcher.svg",

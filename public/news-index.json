@@ -2337,6 +2337,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-n-launcher-045.md",
+      "slug": "n-launcher-045",
+      "title": "N Launcher 0.0.45: fix grafico per Elden Ring e novità Switch 1",
+      "description": "Due release del 9 dicembre migliorano la gestione dei contenuti Switch 1 e correggono un crash grafico di Elden Ring.",
+      "date": "2026-12-10",
+      "category": "loaders",
+      "projects": [
+        "n-launcher"
+      ],
+      "sources": [
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.44",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/davidkalil10/n-launcher"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.44",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.44"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.45",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45"
+        }
+      ],
+      "versions": [
+        "v0.0.44",
+        "v0.0.45"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-08-need-for-speed-underground-switch2.md",
       "slug": "need-for-speed-underground-switch2",
       "title": "Need for Speed Underground 1 e 2: prime build per Switch 2",
