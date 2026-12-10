@@ -1761,15 +1761,15 @@
     "name": "kaiHEN Installer",
     "author": "yyoossk",
     "category": "pc-accessori",
-    "version": "20261208-1116",
-    "checkedAt": "2026-12-08",
+    "version": "20261210-1208",
+    "checkedAt": "2026-12-10",
     "status": "Release pubblica (sperimentale)",
     "description": "Strumento esterno per installare kaiHEN.",
     "requirements": "Windows o Android; firmware 23.0.1 e kaiHEN 20261201.1 indicati.",
     "details": "Distribuzione con build stock kaiHEN.",
     "limits": "Avvio Android non verificato; rischio brick. Non dimostra compatibilità con altri firmware.",
     "repository": "https://github.com/yyoossk/kaihen-installer",
-    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116",
+    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208",
     "history": [
       {
         "date": "2026-12-03",
@@ -1778,6 +1778,10 @@
       {
         "date": "2026-12-08",
         "text": "Catalogo stock da 40 a 46 app; selezione corretta degli ZIP di installazione."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "VersionForge aggiunto al catalogo stock: 47 app."
       }
     ],
     "cover": "images/covers/projects/kaihen-installer.svg",
@@ -3201,5 +3205,28 @@
     "checkedAt": "2026-12-10",
     "cover": "images/covers/projects/mac2jb.svg",
     "coverAlt": "mac2jb — Tool per Mac"
+  },
+  {
+    "slug": "sw2transfer",
+    "name": "SW2Transfer",
+    "author": "Rodpad",
+    "category": "homebrew",
+    "version": "2.2.0",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato.",
+    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.",
+    "limits": "Traffico non cifrato, password disattivata di default; prestazioni dichiarate dall'autore.",
+    "repository": "https://github.com/Rodpad/SW2Transfer",
+    "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "2.2.0: aggiornamento automatico dell'app e del plugin, download ZIP e gestione file web."
+      }
+    ],
+    "cover": "images/covers/projects/sw2transfer.svg",
+    "coverAlt": "SW2Transfer — Server file"
   }
 ]

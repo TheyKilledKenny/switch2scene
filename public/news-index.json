@@ -1063,7 +1063,8 @@
         "kaihen-installer"
       ],
       "sources": [
-        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116"
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116",
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208"
       ],
       "eventIds": [],
       "repositories": [
@@ -1075,10 +1076,17 @@
           "type": "release",
           "identifier": "20261208-1116",
           "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "release",
+          "identifier": "20261210-1208",
+          "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208"
         }
       ],
       "versions": [
-        "20261208-1116"
+        "20261208-1116",
+        "20261210-1208"
       ]
     },
     {
@@ -4159,6 +4167,36 @@
         "v1.7.0-experimental.2",
         "v1.7.0-experimental.3",
         "v1.7.0-experimental.4"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-sw2transfer-220.md",
+      "slug": "sw2transfer-220",
+      "title": "SW2Transfer 2.2.0: aggiornamenti automatici e trasferimenti in background",
+      "description": "Il server file per Switch 2 aggiorna app e plugin, con download ZIP e controlli di sicurezza.",
+      "date": "2026-12-10",
+      "category": "homebrew",
+      "projects": [
+        "sw2transfer"
+      ],
+      "sources": [
+        "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
+        "https://github.com/Rodpad/SW2Transfer"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/rodpad/sw2transfer"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "release",
+          "identifier": "v2.2.0",
+          "url": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0"
+        }
+      ],
+      "versions": [
+        "v2.2.0"
       ]
     },
     {
