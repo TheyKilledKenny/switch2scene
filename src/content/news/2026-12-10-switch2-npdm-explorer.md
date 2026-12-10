@@ -3,7 +3,7 @@ slug: "switch2-npdm-explorer"
 title: "NPDM Explorer: una mappa dei moduli di sistema Switch 2"
 description: "Uno strumento web offline per consultare metadati e relazioni IPC dei moduli di sistema."
 date: "2026-12-10"
-category: pc
+category: pc-accessori
 featured: false
 projects: ["switch2-npdm-explorer"]
 sources: ["https://github.com/tasenjo80/switch2-npdm-explorer","https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/DATA-PROVENANCE.md"]

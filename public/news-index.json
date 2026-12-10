@@ -34,15 +34,25 @@
       ],
       "sources": [
         "https://github.com/falsidge/bedROP",
-        "https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/docs/status-2026-12-10.md"
+        "https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/docs/status-2026-12-10.md",
+        "https://github.com/falsidge/bedROP/releases/tag/v1.1.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/falsidge/bedrop",
         "https://github.com/tasenjo80/switch2-npdm-explorer"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/falsidge/bedrop",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/falsidge/bedROP/releases/tag/v1.1.0"
+        }
+      ],
+      "versions": [
+        "v1.1.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-bloodborne-ounce.md",
@@ -4049,7 +4059,7 @@
       "title": "NPDM Explorer: una mappa dei moduli di sistema Switch 2",
       "description": "Uno strumento web offline per consultare metadati e relazioni IPC dei moduli di sistema.",
       "date": "2026-12-10",
-      "category": "pc",
+      "category": "pc-accessori",
       "projects": [
         "switch2-npdm-explorer"
       ],
