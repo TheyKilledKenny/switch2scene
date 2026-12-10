@@ -2308,6 +2308,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-mac2jb.md",
+      "slug": "mac2jb",
+      "title": "mac2jb 0.9.5: più opzioni per kaiHEN su Mac",
+      "description": "Il tool per Apple Silicon aggiorna i componenti CivSwitch, SmileBASIC e Seedsow e migliora la gestione dei salvataggi.",
+      "date": "2026-12-10",
+      "category": "jailbreak",
+      "projects": [
+        "mac2jb"
+      ],
+      "sources": [
+        "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.5",
+        "https://github.com/cpypwn/mac2jb/blob/v0.9.5/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cpypwn/mac2jb"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cpypwn/mac2jb",
+          "type": "release",
+          "identifier": "v0.9.5",
+          "url": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.5"
+        }
+      ],
+      "versions": [
+        "v0.9.5"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-melonds-nx2-11-online-microfono.md",
       "slug": "melonds-nx2-11-online-microfono",
       "title": "melonDS NX2 1.1: online e microfono per i giochi Nintendo DS",

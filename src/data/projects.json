@@ -3174,5 +3174,28 @@
     "checkedAt": "2026-12-10",
     "cover": "images/covers/projects/switch2-npdm-explorer.svg",
     "coverAlt": "NPDM Explorer — Metadati e servizi di sistema"
+  },
+  {
+    "slug": "mac2jb",
+    "name": "mac2jb",
+    "author": "cpypwn",
+    "category": "jailbreak",
+    "version": "0.9.5",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il tool per Apple Silicon aggiorna i componenti CivSwitch, SmileBASIC e Seedsow e migliora la gestione dei salvataggi.",
+    "requirements": "Apple Silicon, macOS 14+; Switch 2 firmware 23.0.1 per CivSwitch e SmileBASIC; Seedsow con salvataggio Artemis compatibile.",
+    "details": "Host alternativi e correzioni backup e pulizia sessioni.",
+    "limits": "Semi-untethered sperimentale; driver USB opzionale non firmato; nessuna compatibilità 23.6.0 dimostrata.",
+    "repository": "https://github.com/cpypwn/mac2jb",
+    "releases": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.5",
+    "history": [
+      {
+        "date": "2026-12-07",
+        "text": "0.9.5: host alternativi, backup CivSwitch e pulizia sessioni."
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "cover": "images/covers/projects/mac2jb.svg",
+    "coverAlt": "mac2jb — Tool per Mac"
   }
 ]
