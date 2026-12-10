@@ -2577,6 +2577,28 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-moonlight-nx2.md",
+      "slug": "moonlight-nx2",
+      "title": "Moonlight-nx2: streaming nativo su Switch 2",
+      "description": "Client Rust per Sunshine con decodifica hardware AV1 e H.264.",
+      "date": "2026-12-11",
+      "category": "homebrew",
+      "projects": [
+        "moonlight-nx2"
+      ],
+      "sources": [
+        "https://gitlab.com/Azkali/moonlight-nx2",
+        "https://github.com/tasenjo80/switch2-npdm-explorer"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/tasenjo80/switch2-npdm-explorer",
+        "https://gitlab.com/Azkali/moonlight-nx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-n-launcher-045.md",
       "slug": "n-launcher-045",
       "title": "N Launcher 0.0.45: fix grafico per Elden Ring e novità Switch 1",
@@ -4212,6 +4234,28 @@
       "versions": [
         "v1.0.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-11-seedsow-semi-untethered.md",
+      "slug": "seedsow-semi-untethered",
+      "title": "Seedsow: kaiHEN senza PC dopo la configurazione",
+      "description": "Un percorso sperimentale semi-untethered su firmware 23.0.1.",
+      "date": "2026-12-11",
+      "category": "jailbreak",
+      "projects": [
+        "seedsow-semi-untethered"
+      ],
+      "sources": [
+        "https://gitlab.com/rushinz/seedsow-semi-untethered",
+        "https://github.com/Malev0/seedsow-fs-kaihen"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/malev0/seedsow-fs-kaihen",
+        "https://gitlab.com/rushinz/seedsow-semi-untethered"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-seedswap-170.md",

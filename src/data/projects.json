@@ -3605,5 +3605,51 @@
     ],
     "cover": "images/covers/projects/uzdoom-nx2.svg",
     "coverAlt": "UZDoom NX2 — progetto"
+  },
+  {
+    "slug": "seedsow-semi-untethered",
+    "name": "Seedsow semi-untethered",
+    "author": "rushinz",
+    "category": "jailbreak",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Un percorso sperimentale semi-untethered su firmware 23.0.1.",
+    "requirements": "Firmware 23.0.1, Seedsow Lullaby e configurazione iniziale compatibile.",
+    "details": "Avvio senza PC o rete dopo la preparazione iniziale.",
+    "limits": "Rischio di blocchi e brick; non è coldboot. Nessuna compatibilità 23.6.0 dimostrata.",
+    "repository": "https://gitlab.com/rushinz/seedsow-semi-untethered",
+    "releases": "https://gitlab.com/rushinz/seedsow-semi-untethered",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Documentazione pubblica verificata; ultima release non confermata."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/seedsow-semi-untethered.svg",
+    "coverAlt": "Seedsow semi-untethered — Avvio semi-untethered"
+  },
+  {
+    "slug": "moonlight-nx2",
+    "name": "Moonlight-nx2",
+    "author": "Azkali",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Client Rust per Sunshine con decodifica hardware AV1 e H.264.",
+    "requirements": "kaiHEN compatibile, SD e PC con Sunshine.",
+    "details": "Client NRO nativo con decodifica hardware e supporto controller.",
+    "limits": "Prestazioni dichiarate, non testate indipendentemente; ultima release binaria non verificata.",
+    "repository": "https://gitlab.com/Azkali/moonlight-nx2",
+    "releases": "https://gitlab.com/Azkali/moonlight-nx2",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Documentazione pubblica verificata; ultima release non confermata."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/moonlight-nx2.svg",
+    "coverAlt": "Moonlight-nx2 — Streaming nativo con Sunshine"
   }
 ]
