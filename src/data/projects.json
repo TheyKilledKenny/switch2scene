@@ -3380,19 +3380,31 @@
     "name": "nx2-flow Companion",
     "author": "Olmectron",
     "category": "pc-accessori",
-    "version": "0.4.1",
+    "version": "0.6.1",
     "checkedAt": "2026-12-10",
     "status": "Release pubblica (sperimentale)",
     "description": "Copertine, stili e configurazione del menu senza connettere la console a Internet.",
     "requirements": "Windows, macOS o Linux; lettore microSD oppure FTP locale.",
-    "details": "Gestione libreria, immagini SteamGridDB, stili condivisi, viste e configurazione.",
-    "limits": "0.4.1 corregge solo un testo; versioni successive non accertate.",
+    "details": "Gestione immagini e stili; dalla 0.5.0 segmentazione FAT32, dalla 0.6.0 server giochi in LAN, dalla 0.6.1 controlli sui percorsi e timeout.",
+    "limits": "0.6.1 prerelease sperimentale; server giochi richiede nx2-flow 0.7.0 e fork HEN/RO corrispondente; test indipendenti non verificati.",
     "repository": "https://github.com/Olmectron/nx2-flow-companion",
-    "releases": "https://github.com/Olmectron/nx2-flow-companion/releases/tag/v0.4.1",
+    "releases": "https://github.com/Olmectron/nx2-flow-companion/releases/tag/v0.6.1",
     "history": [
       {
         "date": "2026-12-10",
         "text": "0.4.1: Gestione libreria, immagini SteamGridDB, stili condivisi, viste e configurazione."
+      },
+      {
+        "date": "2026-12-03",
+        "text": "0.5.0: invio giochi e segmentazione FAT32."
+      },
+      {
+        "date": "2026-12-04",
+        "text": "0.6.0: server giochi su rete locale."
+      },
+      {
+        "date": "2026-12-08",
+        "text": "0.6.1: prevenzione path traversal, timeout e stop trasferimento FTP."
       }
     ],
     "cover": "images/covers/projects/nx2-flow-companion.svg",
