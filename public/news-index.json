@@ -2807,6 +2807,54 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-nx2-flow-sviluppo-dlc-mpa.md",
+      "slug": "nx2-flow-sviluppo-dlc-mpa",
+      "title": "nx2-flow: DLC, giochi multiprogramma e lingua nelle nuove proposte",
+      "description": "Quattro pull request del 10 dicembre puntano a migliorare compatibilità e configurazione del loader. Non sono ancora una release.",
+      "date": "2026-12-10",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/pull/123",
+        "https://github.com/Olmectron/nx2-flow/pull/122",
+        "https://github.com/Olmectron/nx2-flow/pull/120",
+        "https://github.com/Olmectron/nx2-flow/pull/117"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/nx2-flow"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "123",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/123"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "122",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/122"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "120",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/120"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "117",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/117"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-04-nx2-flow-usb-pc-070.md",
       "slug": "nx2-flow-usb-pc-070",
       "title": "nx2-flow 0.7.0: i giochi arrivano da USB e PC, senza copiarli interamente sulla microSD",

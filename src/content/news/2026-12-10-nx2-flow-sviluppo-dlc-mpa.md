@@ -1,0 +1,28 @@
+---
+slug: "nx2-flow-sviluppo-dlc-mpa"
+title: "nx2-flow: DLC, giochi multiprogramma e lingua nelle nuove proposte"
+description: "Quattro pull request del 10 dicembre puntano a migliorare compatibilità e configurazione del loader. Non sono ancora una release."
+date: "2026-12-10"
+category: loaders
+featured: false
+projects: ["nx2-flow"]
+sources: ["https://github.com/Olmectron/nx2-flow/pull/123","https://github.com/Olmectron/nx2-flow/pull/122","https://github.com/Olmectron/nx2-flow/pull/120","https://github.com/Olmectron/nx2-flow/pull/117"]
+cover: "images/covers/news/nx2-flow-sviluppo-dlc-mpa.svg"
+coverAlt: "nx2-flow — Quattro proposte di sviluppo"
+---
+
+Quattro contributi aperti il 10 dicembre puntano a estendere nx2-flow oltre la prerelease 0.7.5. Sono proposte ancora aperte, non funzioni disponibili nella release ufficiale.
+
+## DLC e programmi multipli
+
+La [PR #123](https://github.com/Olmectron/nx2-flow/pull/123) propone la gestione dei contenuti aggiuntivi da microSD attraverso LayeredFS e un modulo stand-in aggiornato. Il contributore dichiara test con Donkey Kong Bananza e Red Dead Redemption Switch 2 Edition. La proposta non supporta titoli a 32 bit e l'estrazione dei DLC è limitata al formato NUP. Il firmware del test non è indicato.
+
+La [PR #122](https://github.com/Olmectron/nx2-flow/pull/122) permette il passaggio fra programmi dello stesso titolo, mantenendo i dati del gioco e ripulendo le risorse del programma precedente. Il contributore dichiara test su Switch 2 con firmware 23.0.1 e kaiHEN, entrando e uscendo da Club SEGA in Yakuza 0 Director's Cut v1.15.
+
+## Lingua e memoria
+
+La [PR #120](https://github.com/Olmectron/nx2-flow/pull/120) propone una lingua globale o specifica per gioco. Vale per il game loader, non per LayeredFS, e non aggiunge traduzioni assenti dal titolo. Il test dichiarato è locale.
+
+La [PR #117](https://github.com/Olmectron/nx2-flow/pull/117) aumenta automaticamente la memoria riservata alle sezioni BSS quando necessario, rispettando le impostazioni manuali. L'autore dichiara l'avvio di Super Mario Galaxy 2 v1.4.0 su firmware 23.0.1.
+
+Nessuno di questi contributi dimostra compatibilità con firmware 23.6.0. I test sono dichiarati dai rispettivi autori e non riprodotti indipendentemente. Utilizzare esclusivamente contenuti propri.
