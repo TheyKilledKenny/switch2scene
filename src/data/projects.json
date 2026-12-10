@@ -1003,15 +1003,15 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.12.1",
-    "checkedAt": "2026-12-04",
+    "version": "0.13.7",
+    "checkedAt": "2026-12-10",
     "status": "Release pubblica (sperimentale)",
     "description": "Aggiornamento chat e crossplay.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
     "details": "Tutti i dispositivi devono utilizzare 0.12.1; test precedente con pausa lettura Switch 2 di circa 4 secondi.",
     "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7",
     "history": [
       {
         "date": "2026-12-02",
@@ -1020,6 +1020,10 @@
       {
         "date": "2026-12-03",
         "text": "0.12.1: Aggiornamento chat e crossplay."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "0.13.7: collegamento diretto online con fallback server; leaderboard PC."
       }
     ]
   },
@@ -1614,19 +1618,23 @@
     "name": "Eglantine",
     "author": "Eglantine-Community",
     "category": "pc-accessori",
-    "version": "daily-20261203",
-    "checkedAt": "2026-12-04",
+    "version": "daily-20261209",
+    "checkedAt": "2026-12-10",
     "status": "Release pubblica (sperimentale)",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
     "details": "Build nx2-experimental con Ampere nativo, ottimizzazioni NVN/Vulkan e APK ARM64.",
     "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
     "repository": "https://github.com/Eglantine-Community/Eglantine",
-    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261203",
+    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209",
     "history": [
       {
         "date": "2026-12-03",
         "text": "daily-20261203: Emulatore sperimentale su PC e Android."
+      },
+      {
+        "date": "2026-12-09",
+        "text": "Build sperimentale con modifiche bindless e catalogo Ocarina of Time."
       }
     ]
   },
@@ -3228,5 +3236,235 @@
     ],
     "cover": "images/covers/projects/sw2transfer.svg",
     "coverAlt": "SW2Transfer — Server file"
+  },
+  {
+    "slug": "ns2mcp",
+    "name": "NS2MCP",
+    "author": "RealRobertBrownieJr",
+    "category": "homebrew",
+    "version": "0.4.0",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un agente AI può interagire con file e salvataggi attraverso un homebrew sperimentale.",
+    "requirements": "Switch 2 con kaiHEN Seedsow FS; firmware numerico non indicato.",
+    "details": "Server MCP e HTTP, gestione file, salvataggi, elenco titoli e cattura schermo.",
+    "limits": "NRO in primo piano; scrittura NAND di sistema pericolosa, disabilitata di default.",
+    "repository": "https://github.com/RealRobertBrownieJr/NS2MCP",
+    "releases": "https://github.com/RealRobertBrownieJr/NS2MCP/releases/tag/v0.4.0",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "0.4.0: Server MCP e HTTP, gestione file, salvataggi, elenco titoli e cattura schermo."
+      }
+    ],
+    "cover": "images/covers/projects/ns2mcp.svg",
+    "coverAlt": "NS2MCP — progetto"
+  },
+  {
+    "slug": "speed7",
+    "name": "Speed7",
+    "author": "StormPrompt",
+    "category": "jailbreak",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Interfaccia guidata e access point locale per la procedura kaiHEN già nota.",
+    "requirements": "Switch 1 con Atmosphère; Switch 2 firmware 23.0.1, Civilization VII Switch 1 e file kaiHEN 20261201 corrispondenti.",
+    "details": "Fork con flusso guidato, anteprima in sola lettura e access point locale.",
+    "limits": "Non è un exploit nuovo; nessun supporto dimostrato a firmware successivi.",
+    "repository": "https://github.com/StormPrompt/Speed7",
+    "releases": "https://github.com/StormPrompt/Speed7/releases/tag/v1.0.0",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "1.0.0: Fork con flusso guidato, anteprima in sola lettura e access point locale."
+      }
+    ],
+    "cover": "images/covers/projects/speed7.svg",
+    "coverAlt": "Speed7 — progetto"
+  },
+  {
+    "slug": "spr-recomp",
+    "name": "SPR Recomp",
+    "author": "Elie-0066",
+    "category": "porting",
+    "version": "0.2.7",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Ricompilazione statica sperimentale con correzioni AMD e memoria sui portatili.",
+    "requirements": "Windows o Linux x86-64, Vulkan, dump proprio; update 65536 di riferimento.",
+    "details": "Fork DKB Recomp, codice ARM64 tradotto in C e compilato con Clang.",
+    "limits": "Giocabile solo in parte; correzioni handheld sperimentali.",
+    "repository": "https://github.com/Elie-0066/SPR-Recomp-Project",
+    "releases": "https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.2.7",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "0.2.7: Fork DKB Recomp, codice ARM64 tradotto in C e compilato con Clang."
+      }
+    ],
+    "cover": "images/covers/projects/spr-recomp.svg",
+    "coverAlt": "SPR Recomp — progetto"
+  },
+  {
+    "slug": "oboromi",
+    "name": "oboromi",
+    "author": "0xNikilite",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "checkedAt": "2026-12-10",
+    "status": "Sorgenti / WIP",
+    "description": "Rust, Qt e primi test CPU e GPU: i giochi commerciali non si avviano.",
+    "requirements": "Rust, Qt 6, CMake, Ninja e compilatore C++.",
+    "details": "Demo NRO, esecuzione AArch64 e copia texture; frontend di debug.",
+    "limits": "Nessuna release verificata; servizi Horizon e shader ancora incompleti.",
+    "repository": "https://github.com/0xNikilite/oboromi",
+    "releases": "https://github.com/0xNikilite/oboromi",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Sorgenti: Demo NRO, esecuzione AArch64 e copia texture; frontend di debug."
+      }
+    ],
+    "cover": "images/covers/projects/oboromi.svg",
+    "coverAlt": "oboromi — progetto"
+  },
+  {
+    "slug": "hermit",
+    "name": "Hermit",
+    "author": "azmasm",
+    "category": "porting",
+    "version": "0.5.1",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il progetto precedentemente chiamato switch2mac punta alla compilazione locale su Apple Silicon.",
+    "requirements": "Mac Apple Silicon, Xcode con Metal Toolchain, .NET 10 e dump propri.",
+    "details": "Runtime Horizon nativo e traduzione anticipata della grafica verso Metal.",
+    "limits": "Compatibilità variabile, installer non firmato con Developer ID, ampio spazio disco.",
+    "repository": "https://github.com/azmasm/hermit",
+    "releases": "https://github.com/azmasm/hermit/releases/tag/v0.5.1",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "0.5.1: Runtime Horizon nativo e traduzione anticipata della grafica verso Metal."
+      }
+    ],
+    "cover": "images/covers/projects/hermit.svg",
+    "coverAlt": "Hermit — progetto"
+  },
+  {
+    "slug": "cyberpunk-switch2-android",
+    "name": "Cyberpunk Android",
+    "author": "Kuzan-dev",
+    "category": "porting",
+    "version": "Sorgenti",
+    "checkedAt": "2026-12-10",
+    "status": "Sorgenti / WIP",
+    "description": "Un fork di Banana Native raggiunge il mondo di gioco, ma con prestazioni ancora basse.",
+    "requirements": "Android con GPU Adreno, dump proprio, ambiente di build Android.",
+    "details": "Profilo Cyberpunk, adattamenti shader, runtime e Vulkan.",
+    "limits": "Un solo telefono testato; 10–16 fps dichiarati prima delle ultime ottimizzazioni.",
+    "repository": "https://github.com/Kuzan-dev/cyberpunk-switch2-android",
+    "releases": "https://github.com/Kuzan-dev/cyberpunk-switch2-android",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Sorgenti: Profilo Cyberpunk, adattamenti shader, runtime e Vulkan."
+      }
+    ],
+    "cover": "images/covers/projects/cyberpunk-switch2-android.svg",
+    "coverAlt": "Cyberpunk Android — progetto"
+  },
+  {
+    "slug": "nx2-flow-companion",
+    "name": "nx2-flow Companion",
+    "author": "Olmectron",
+    "category": "pc-accessori",
+    "version": "0.4.1",
+    "checkedAt": "2026-12-10",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Copertine, stili e configurazione del menu senza connettere la console a Internet.",
+    "requirements": "Windows, macOS o Linux; lettore microSD oppure FTP locale.",
+    "details": "Gestione libreria, immagini SteamGridDB, stili condivisi, viste e configurazione.",
+    "limits": "0.4.1 corregge solo un testo; versioni successive non accertate.",
+    "repository": "https://github.com/Olmectron/nx2-flow-companion",
+    "releases": "https://github.com/Olmectron/nx2-flow-companion/releases/tag/v0.4.1",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "0.4.1: Gestione libreria, immagini SteamGridDB, stili condivisi, viste e configurazione."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-flow-companion.svg",
+    "coverAlt": "nx2-flow Companion — progetto"
+  },
+  {
+    "slug": "8bitdo-ultimate-2c-linux",
+    "name": "8BitDo Ultimate 2C Linux",
+    "author": "nickcoimbra",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "checkedAt": "2026-12-10",
+    "status": "Sorgenti / WIP",
+    "description": "Un fork aggiunge backup e verifica del firmware per il controller cablato.",
+    "requirements": "8BitDo Ultimate 2C Wired, Linux, toolchain e USB.",
+    "details": "Backup, controlli modello, verifica readback e recupero; firmware upstream invariato.",
+    "limits": "Test su un controller; modelli wireless non validati; rischio di rendere inutilizzabile il pad.",
+    "repository": "https://github.com/nickcoimbra/8bitdo-ultimate-2c-switch2-linux",
+    "releases": "https://github.com/nickcoimbra/8bitdo-ultimate-2c-switch2-linux",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Sorgenti: Backup, controlli modello, verifica readback e recupero; firmware upstream invariato."
+      }
+    ],
+    "cover": "images/covers/projects/8bitdo-ultimate-2c-linux.svg",
+    "coverAlt": "8BitDo Ultimate 2C Linux — progetto"
+  },
+  {
+    "slug": "switch2-wake-up",
+    "name": "Switch 2 Wake Up",
+    "author": "BMouser",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "checkedAt": "2026-12-10",
+    "status": "Sorgenti / WIP",
+    "description": "Un proof of concept usa ESP32 o Flipper Zero per risvegliare la console.",
+    "requirements": "ESP32 con ESPHome oppure Flipper Zero; controller già associato alla propria console.",
+    "details": "Riproduzione del segnale BLE di risveglio del Joy-Con 2.",
+    "limits": "Codice di ricerca; parametri ESPHome hardcoded, nessuna release verificata.",
+    "repository": "https://github.com/BMouser/switch2-wake-up",
+    "releases": "https://github.com/BMouser/switch2-wake-up",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Sorgenti: Riproduzione del segnale BLE di risveglio del Joy-Con 2."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-wake-up.svg",
+    "coverAlt": "Switch 2 Wake Up — progetto"
+  },
+  {
+    "slug": "infinitefusion-switch2",
+    "name": "Infinite Fusion",
+    "author": "C0D-3",
+    "category": "porting",
+    "version": "Sorgenti",
+    "checkedAt": "2026-12-10",
+    "status": "Sorgenti / WIP",
+    "description": "Adattamento di mkxp-z per eseguire il fangame RPG Maker sulla console.",
+    "requirements": "Switch 2 con kaiHEN; microSD FAT32 o exFAT; file del fangame ottenuti legittimamente.",
+    "details": "Port mkxp-z con adattamenti FAT32 e indice sprite offline.",
+    "limits": "Nessuna release verificata; test indipendenti non disponibili.",
+    "repository": "https://github.com/C0D-3/Switch2-InfiniteFusion",
+    "releases": "https://github.com/C0D-3/Switch2-InfiniteFusion",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Sorgenti: Port mkxp-z con adattamenti FAT32 e indice sprite offline."
+      }
+    ],
+    "cover": "images/covers/projects/infinitefusion-switch2.svg",
+    "coverAlt": "Infinite Fusion — progetto"
   }
 ]

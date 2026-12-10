@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["nx2-flow"]
-sources: ["https://github.com/Olmectron/nx2-flow/pull/123","https://github.com/Olmectron/nx2-flow/pull/122","https://github.com/Olmectron/nx2-flow/pull/120","https://github.com/Olmectron/nx2-flow/pull/117"]
+sources: ["https://github.com/Olmectron/nx2-flow/pull/123","https://github.com/Olmectron/nx2-flow/pull/122","https://github.com/Olmectron/nx2-flow/pull/120","https://github.com/Olmectron/nx2-flow/pull/117","https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5"]
 cover: "images/covers/news/nx2-flow-sviluppo-dlc-mpa.svg"
 coverAlt: "nx2-flow — Quattro proposte di sviluppo"
 ---
@@ -26,3 +26,5 @@ La [PR #120](https://github.com/Olmectron/nx2-flow/pull/120) propone una lingua 
 La [PR #117](https://github.com/Olmectron/nx2-flow/pull/117) aumenta automaticamente la memoria riservata alle sezioni BSS quando necessario, rispettando le impostazioni manuali. L'autore dichiara l'avvio di Super Mario Galaxy 2 v1.4.0 su firmware 23.0.1.
 
 Nessuno di questi contributi dimostra compatibilità con firmware 23.6.0. I test sono dichiarati dai rispettivi autori e non riprodotti indipendentemente. Utilizzare esclusivamente contenuti propri.
+
+**Aggiornamento del 10 dicembre 2026:** il fork nx2-flow-language distribuisce un pacchetto 0.7.5 con selettore lingua. È una release del fork, non dell'upstream. L'autore dichiara test su una sola console; vale soltanto per il game loader e non aggiunge traduzioni mancanti.

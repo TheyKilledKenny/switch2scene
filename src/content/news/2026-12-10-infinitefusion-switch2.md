@@ -1,0 +1,18 @@
+---
+slug: "infinitefusion-switch2"
+title: "Pokémon Infinite Fusion: progetto porting per Switch 2"
+description: "Adattamento di mkxp-z per eseguire il fangame RPG Maker sulla console."
+date: "2026-12-10"
+category: porting
+featured: false
+projects: ["infinitefusion-switch2"]
+sources: ["https://github.com/C0D-3/Switch2-InfiniteFusion"]
+cover: "images/covers/news/infinitefusion-switch2.svg"
+coverAlt: "Infinite Fusion — Sorgenti"
+---
+
+Il repository documenta un adattamento di mkxp-z per eseguire Pokémon Infinite Fusion su Switch 2. Riprende il port Switch di GQster e il fork mkxp-z-nx di eonlynx, aggiungendo modifiche per la nuova console, la ricerca degli sprite su FAT32 e gli indici offline.
+
+Il README descrive l'avvio tramite homebrew menu e l'uso del pacchetto di sprite offline. Il progetto è separato dal fangame originale, i cui autori e artisti sono accreditati.
+
+Non è stata verificata una release pubblica né una prova indipendente di compatibilità. La disponibilità dei sorgenti non equivale a una versione installabile verificata.

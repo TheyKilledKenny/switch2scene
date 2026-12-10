@@ -2,6 +2,26 @@
   "schema": 1,
   "articles": [
     {
+      "file": "src/content/news/2026-12-10-8bitdo-ultimate-2c-linux.md",
+      "slug": "8bitdo-ultimate-2c-linux",
+      "title": "8BitDo Ultimate 2C su Switch 2: strumenti Linux",
+      "description": "Un fork aggiunge backup e verifica del firmware per il controller cablato.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "8bitdo-ultimate-2c-linux"
+      ],
+      "sources": [
+        "https://github.com/nickcoimbra/8bitdo-ultimate-2c-switch2-linux"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nickcoimbra/8bitdo-ultimate-2c-switch2-linux"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-advanced-warfare-switch2.md",
       "slug": "advanced-warfare-switch2",
       "title": "Advanced Warfare su Switch 2: la ricompilazione nativa punta ai 60 fps",
@@ -255,6 +275,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-10-cyberpunk-switch2-android.md",
+      "slug": "cyberpunk-switch2-android",
+      "title": "Cyberpunk 2077 Switch 2 su Android: esperimento nativo",
+      "description": "Un fork di Banana Native raggiunge il mondo di gioco, ma con prestazioni ancora basse.",
+      "date": "2026-12-10",
+      "category": "porting",
+      "projects": [
+        "cyberpunk-switch2-android"
+      ],
+      "sources": [
+        "https://github.com/Kuzan-dev/cyberpunk-switch2-android"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kuzan-dev/cyberpunk-switch2-android"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-01-drako3d-api-grafica-switch2.md",
       "slug": "drako3d-api-grafica-switch2",
       "title": "Drako3D: l’API grafica open source pensata per la GPU di Nintendo Switch 2",
@@ -294,6 +334,35 @@
       "versions": [
         "0.5.0",
         "0.5.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-eglantine-daily-20261209.md",
+      "slug": "eglantine-daily-20261209",
+      "title": "Eglantine: nuova build sperimentale del 9 dicembre",
+      "description": "Modifiche alla gestione bindless e al catalogo, senza nuovi giochi verificati.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "eglantine"
+      ],
+      "sources": [
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/eglantine-community/eglantine"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261209",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209"
+        }
+      ],
+      "versions": [
+        "daily-20261209"
       ]
     },
     {
@@ -669,6 +738,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-hermit-macos.md",
+      "slug": "hermit-macos",
+      "title": "Hermit: giochi Switch e Switch 2 nativi su Mac",
+      "description": "Il progetto precedentemente chiamato switch2mac punta alla compilazione locale su Apple Silicon.",
+      "date": "2026-12-10",
+      "category": "porting",
+      "projects": [
+        "hermit"
+      ],
+      "sources": [
+        "https://github.com/azmasm/hermit/releases/tag/v0.5.1",
+        "https://github.com/azmasm/hermit"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/azmasm/hermit"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/azmasm/hermit",
+          "type": "release",
+          "identifier": "v0.5.1",
+          "url": "https://github.com/azmasm/hermit/releases/tag/v0.5.1"
+        }
+      ],
+      "versions": [
+        "v0.5.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-homebrew-menu-cataloghi-sphaira.md",
       "slug": "homebrew-menu-cataloghi-sphaira",
       "title": "Homebrew menu e cataloghi: Sphaira, HOME, Cheese e Brewstore",
@@ -900,6 +999,26 @@
         "https://github.com/4evry1/infamous2-port-nx",
         "https://github.com/bryce4643/infamous2-port-nx",
         "https://github.com/samienazi/infamous2-port"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-10-infinitefusion-switch2.md",
+      "slug": "infinitefusion-switch2",
+      "title": "Pokémon Infinite Fusion: progetto porting per Switch 2",
+      "description": "Adattamento di mkxp-z per eseguire il fangame RPG Maker sulla console.",
+      "date": "2026-12-10",
+      "category": "porting",
+      "projects": [
+        "infinitefusion-switch2"
+      ],
+      "sources": [
+        "https://github.com/C0D-3/Switch2-InfiniteFusion"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/c0d-3/switch2-infinitefusion"
       ],
       "events": [],
       "versions": []
@@ -2477,6 +2596,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-ns2mcp-040.md",
+      "slug": "ns2mcp-040",
+      "title": "NS2MCP 0.4.0: un server MCP per Switch 2",
+      "description": "Un agente AI può interagire con file e salvataggi attraverso un homebrew sperimentale.",
+      "date": "2026-12-10",
+      "category": "homebrew",
+      "projects": [
+        "ns2mcp"
+      ],
+      "sources": [
+        "https://github.com/RealRobertBrownieJr/NS2MCP/releases/tag/v0.4.0",
+        "https://github.com/RealRobertBrownieJr/NS2MCP"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/realrobertbrowniejr/ns2mcp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/realrobertbrowniejr/ns2mcp",
+          "type": "release",
+          "identifier": "v0.4.0",
+          "url": "https://github.com/RealRobertBrownieJr/NS2MCP/releases/tag/v0.4.0"
+        }
+      ],
+      "versions": [
+        "v0.4.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-09-ns2xpcsx-100.md",
       "slug": "ns2xpcsx-100",
       "title": "NS2xPCSX 1.0.0: la prima PlayStation arriva su Switch 2",
@@ -2711,6 +2860,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-nx2-flow-companion.md",
+      "slug": "nx2-flow-companion",
+      "title": "nx2-flow Companion: gestire la libreria da PC",
+      "description": "Copertine, stili e configurazione del menu senza connettere la console a Internet.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2-flow-companion"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow-companion/releases/tag/v0.4.1",
+        "https://github.com/Olmectron/nx2-flow-companion"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/nx2-flow-companion"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow-companion",
+          "type": "release",
+          "identifier": "v0.4.1",
+          "url": "https://github.com/Olmectron/nx2-flow-companion/releases/tag/v0.4.1"
+        }
+      ],
+      "versions": [
+        "v0.4.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-nx2-flow-plk-switch2-edition.md",
       "slug": "nx2-flow-plk-switch2-edition",
       "title": "nx2-flow PLK: nuove possibilità per le Switch 2 Edition",
@@ -2828,10 +3007,12 @@
         "https://github.com/Olmectron/nx2-flow/pull/123",
         "https://github.com/Olmectron/nx2-flow/pull/122",
         "https://github.com/Olmectron/nx2-flow/pull/120",
-        "https://github.com/Olmectron/nx2-flow/pull/117"
+        "https://github.com/Olmectron/nx2-flow/pull/117",
+        "https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/ggiuliano93/nx2-flow-language",
         "https://github.com/olmectron/nx2-flow"
       ],
       "events": [
@@ -2858,9 +3039,17 @@
           "type": "pull",
           "identifier": "117",
           "url": "https://github.com/Olmectron/nx2-flow/pull/117"
+        },
+        {
+          "repository": "https://github.com/ggiuliano93/nx2-flow-language",
+          "type": "release",
+          "identifier": "0.7.5",
+          "url": "https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5"
         }
       ],
-      "versions": []
+      "versions": [
+        "0.7.5"
+      ]
     },
     {
       "file": "src/content/news/2026-12-04-nx2-flow-usb-pc-070.md",
@@ -3039,6 +3228,26 @@
         "cloud-builder-app",
         "nx2apple-shell"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-oboromi.md",
+      "slug": "oboromi",
+      "title": "oboromi: le fondamenta di un emulatore Switch 2",
+      "description": "Rust, Qt e primi test CPU e GPU: i giochi commerciali non si avviano.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "oboromi"
+      ],
+      "sources": [
+        "https://github.com/0xNikilite/oboromi"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/0xnikilite/oboromi"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-06-okaihen-plugin-hot-reload.md",
@@ -3943,6 +4152,35 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-10-sonic-riders-rebuilt-0137.md",
+      "slug": "sonic-riders-rebuilt-0137",
+      "title": "Riders Rebuilt 0.13.7: meno latenza nelle gare online",
+      "description": "Collegamento diretto tra giocatori e ritorno al server se necessario.",
+      "date": "2026-12-10",
+      "category": "porting",
+      "projects": [
+        "sonic-riders-rebuilt"
+      ],
+      "sources": [
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/teclilla18/sonic-riders-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.13.7",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7"
+        }
+      ],
+      "versions": [
+        "v0.13.7"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-sonic-riders-rebuilt-crossplay.md",
       "slug": "sonic-riders-rebuilt-crossplay",
       "title": "Sonic Riders Rebuilt: corse native e cross-play anche su Switch 2",
@@ -3979,6 +4217,66 @@
       "versions": [
         "v0.11.0",
         "v0.12.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-speed7-100.md",
+      "slug": "speed7-100",
+      "title": "Speed7 1.0.0: un nuovo fork di Seed7",
+      "description": "Interfaccia guidata e access point locale per la procedura kaiHEN già nota.",
+      "date": "2026-12-10",
+      "category": "jailbreak",
+      "projects": [
+        "speed7"
+      ],
+      "sources": [
+        "https://github.com/StormPrompt/Speed7/releases/tag/v1.0.0",
+        "https://github.com/StormPrompt/Speed7"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/stormprompt/speed7"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/stormprompt/speed7",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/StormPrompt/Speed7/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-spr-recomp-027.md",
+      "slug": "spr-recomp-027",
+      "title": "Splatoon Raiders su PC: SPR Recomp 0.2.7",
+      "description": "Ricompilazione statica sperimentale con correzioni AMD e memoria sui portatili.",
+      "date": "2026-12-10",
+      "category": "porting",
+      "projects": [
+        "spr-recomp"
+      ],
+      "sources": [
+        "https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.2.7",
+        "https://github.com/Elie-0066/SPR-Recomp-Project"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/elie-0066/spr-recomp-project"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/elie-0066/spr-recomp-project",
+          "type": "release",
+          "identifier": "v0.2.7",
+          "url": "https://github.com/Elie-0066/SPR-Recomp-Project/releases/tag/v0.2.7"
+        }
+      ],
+      "versions": [
+        "v0.2.7"
       ]
     },
     {
@@ -4275,6 +4573,26 @@
       "versions": [
         "v1.0.0-Beta-stable"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-10-switch2-wake-up.md",
+      "slug": "switch2-wake-up",
+      "title": "Switch 2 Wake Up: risveglio BLE con ESPHome",
+      "description": "Un proof of concept usa ESP32 o Flipper Zero per risvegliare la console.",
+      "date": "2026-12-10",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-wake-up"
+      ],
+      "sources": [
+        "https://github.com/BMouser/switch2-wake-up"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bmouser/switch2-wake-up"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-switch2mobile-android-ios.md",
