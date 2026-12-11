@@ -4318,7 +4318,9 @@
         "https://github.com/kurumuz/skyline-ounce",
         "https://github.com/ouncebrew/exlaunch-ounce",
         "https://github.com/ouncebrew/kaihen/releases/tag/20261201.1",
-        "https://github.com/ouncebrew/kaihen/issues/69"
+        "https://github.com/ouncebrew/kaihen/issues/69",
+        "https://github.com/ouncebrew/kaihen/issues/68",
+        "https://github.com/ouncebrew/kaihen/issues/69#issuecomment-7600912361"
       ],
       "eventIds": [],
       "repositories": [
@@ -4338,6 +4340,18 @@
           "type": "issue",
           "identifier": "69",
           "url": "https://github.com/ouncebrew/kaihen/issues/69"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "68",
+          "url": "https://github.com/ouncebrew/kaihen/issues/68"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "69",
+          "url": "https://github.com/ouncebrew/kaihen/issues/69#issuecomment-7600912361"
         }
       ],
       "versions": [
