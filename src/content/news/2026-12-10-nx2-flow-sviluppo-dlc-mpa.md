@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["nx2-flow"]
-sources: ["https://github.com/Olmectron/nx2-flow/pull/123","https://github.com/Olmectron/nx2-flow/pull/122","https://github.com/Olmectron/nx2-flow/pull/120","https://github.com/Olmectron/nx2-flow/pull/117","https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5"]
+sources: ["https://github.com/Olmectron/nx2-flow/pull/123","https://github.com/Olmectron/nx2-flow/pull/122","https://github.com/Olmectron/nx2-flow/pull/120","https://github.com/Olmectron/nx2-flow/pull/117","https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5","https://github.com/Olmectron/nx2-flow/issues/124"]
 cover: "images/covers/news/nx2-flow-sviluppo-dlc-mpa.svg"
 coverAlt: "nx2-flow — Quattro proposte di sviluppo"
 ---
@@ -28,3 +28,8 @@ La [PR #117](https://github.com/Olmectron/nx2-flow/pull/117) aumenta automaticam
 Nessuno di questi contributi dimostra compatibilità con firmware 23.6.0. I test sono dichiarati dai rispettivi autori e non riprodotti indipendentemente. Utilizzare esclusivamente contenuti propri.
 
 **Aggiornamento del 10 dicembre 2026:** il fork nx2-flow-language distribuisce un pacchetto 0.7.5 con selettore lingua. È una release del fork, non dell'upstream. L'autore dichiara test su una sola console; vale soltanto per il game loader e non aggiunge traduzioni mancanti.
+
+
+## Aggiornamento dell'11 dicembre: attenzione ai metadati dei salvataggi
+
+Una [segnalazione aperta il 10 dicembre](https://github.com/Olmectron/nx2-flow/issues/124) descrive miniature e metadati scritti nella partizione del gioco donatore e persistenti dopo il riavvio. La configurazione riportata è nx2-flow 0.3.2 con kaiHEN 20261201.1 e uno stand-in proveniente da un fork. Non è una prova che la versione 0.7.5 presenti lo stesso problema, né una perdita di salvataggi accertata. La correzione proposta non risulta integrata. Prima di sperimentare, conservate un backup indipendente dei salvataggi del donatore; non cancellateli per tentare una correzione senza aver verificato il backup.
