@@ -1636,15 +1636,15 @@
     "name": "Eglantine",
     "author": "Eglantine-Community",
     "category": "pc-accessori",
-    "version": "daily-20261209",
-    "checkedAt": "2026-12-10",
-    "status": "Release pubblica (sperimentale)",
+    "version": "v1.0.1",
+    "checkedAt": "2026-12-11",
+    "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
-    "details": "Build nx2-experimental con Ampere nativo, ottimizzazioni NVN/Vulkan e APK ARM64.",
+    "details": "Percorso grafico NVN selezionabile per gioco, frontend shader Ampere, supporto aptico e build Android ARM64 dichiarata.",
     "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
     "repository": "https://github.com/Eglantine-Community/Eglantine",
-    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209",
+    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
     "history": [
       {
         "date": "2026-12-03",
@@ -1653,8 +1653,14 @@
       {
         "date": "2026-12-09",
         "text": "Build sperimentale con modifiche bindless e catalogo Ocarina of Time."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Prima stabile v0.1.0 secondo il team; v1.0.1 corregge distribuzione e aggiornamenti."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/eglantine.svg",
+    "coverAlt": "Eglantine — Emulazione NX2"
   },
   {
     "slug": "local-update-tool",

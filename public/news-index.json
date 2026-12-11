@@ -356,6 +356,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-eglantine-101.md",
+      "slug": "eglantine-101",
+      "title": "Eglantine: prima stabile e aggiornamento 1.0.1",
+      "description": "Nuovo percorso grafico NVN, miglioramenti dichiarati nei giochi e distribuzione dei pacchetti aggiornata.",
+      "date": "2026-12-11",
+      "category": "pc-accessori",
+      "projects": [
+        "eglantine"
+      ],
+      "sources": [
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v0.1.0",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/eglantine-community/eglantine"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1"
+        }
+      ],
+      "versions": [
+        "v0.1.0",
+        "v1.0.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-10-eglantine-daily-20261209.md",
       "slug": "eglantine-daily-20261209",
       "title": "Eglantine: nuova build sperimentale del 9 dicembre",
