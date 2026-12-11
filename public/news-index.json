@@ -4843,6 +4843,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-switch2-wake-from-pi.md",
+      "slug": "switch2-wake-from-pi",
+      "title": "Switch 2 Wake from Pi: accendere la console dallo standby con Pico W",
+      "description": "Un firmware MicroPython per Raspberry Pi Pico W permette il risveglio remoto della console via rete locale.",
+      "date": "2026-12-11",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-wake-from-pi"
+      ],
+      "sources": [
+        "https://github.com/Recognition101/switch2-wake-from-pi",
+        "https://github.com/Recognition101/switch2-wake-from-pi/commit/76a546748f17f4a136d1a2241e8dc630bca7868e"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/recognition101/switch2-wake-from-pi"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/recognition101/switch2-wake-from-pi",
+          "type": "commit",
+          "identifier": "76a546748f17f4a136d1a2241e8dc630bca7868e",
+          "url": "https://github.com/Recognition101/switch2-wake-from-pi/commit/76a546748f17f4a136d1a2241e8dc630bca7868e"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-switch2-wake-up.md",
       "slug": "switch2-wake-up",
       "title": "Switch 2 Wake Up: risveglio BLE con ESPHome",

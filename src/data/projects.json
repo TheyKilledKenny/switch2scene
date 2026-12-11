@@ -3682,5 +3682,28 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/warthog-switch2.svg",
     "coverAlt": "Warthog Switch 2 — Porting nativo di Halo CE"
+  },
+  {
+    "slug": "switch2-wake-from-pi",
+    "name": "Switch 2 Wake from Pi",
+    "author": "Recognition101",
+    "category": "pc-accessori",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Un firmware MicroPython per Raspberry Pi Pico W permette il risveglio remoto della console via rete locale.",
+    "requirements": "Raspberry Pi Pico W, Joy-Con 2 destro associato alla propria console, rete locale.",
+    "details": "Firmware MicroPython con modulo Bluetooth e interfaccia HTTP; memorizza il segnale di risveglio.",
+    "limits": "Nessuna release binaria verificata; non è un exploit. Usare solo sulla propria console e su rete fidata; nessuna prova indipendente.",
+    "repository": "https://github.com/Recognition101/switch2-wake-from-pi",
+    "releases": "https://github.com/Recognition101/switch2-wake-from-pi",
+    "checkedAt": "2026-12-11",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "Aggiornamento dipendenza ty; funzionalità di risveglio già documentata."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-wake-from-pi.svg",
+    "coverAlt": "Switch 2 Wake from Pi — Controller remoto Pico W"
   }
 ]
