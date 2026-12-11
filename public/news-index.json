@@ -570,7 +570,8 @@
       "category": "jailbreak",
       "projects": [],
       "sources": [
-        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473"
+        "https://en-americas-support.nintendo.com/app/answers/detail/a_id/68473",
+        "https://s2-help.wasmer.app/"
       ],
       "eventIds": [],
       "repositories": [],
