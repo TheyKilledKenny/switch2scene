@@ -2122,6 +2122,38 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-kirikiroid2-nx2.md",
+      "slug": "kirikiroid2-nx2",
+      "title": "Kirikiroid2-NX2 1.0.3: le visual novel incontrano il mouse dei Joy-Con 2",
+      "description": "Port per Switch 2 del motore Kirikiroid2, con binario NRO dedicato e controllo ottico dei Joy-Con 2.",
+      "date": "2026-12-11",
+      "category": "homebrew",
+      "projects": [
+        "kirikiroid2-nx2"
+      ],
+      "sources": [
+        "https://github.com/pdapandapda/Kirikiroid2-NX2/releases/tag/1.0.3",
+        "https://github.com/pdapandapda/Kirikiroid2-NX2",
+        "https://github.com/Erige005/Kirikiroid2-NX"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/erige005/kirikiroid2-nx",
+        "https://github.com/pdapandapda/kirikiroid2-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pdapandapda/kirikiroid2-nx2",
+          "type": "release",
+          "identifier": "1.0.3",
+          "url": "https://github.com/pdapandapda/Kirikiroid2-NX2/releases/tag/1.0.3"
+        }
+      ],
+      "versions": [
+        "1.0.3"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-kokiri-save-manager-110-backup.md",
       "slug": "kokiri-save-manager-110-backup",
       "title": "Kokiri Save Manager 1.1: backup automatici e salvataggi tra emulatori e porting",
@@ -2753,16 +2785,25 @@
         "moonlight-nx2"
       ],
       "sources": [
-        "https://gitlab.com/Azkali/moonlight-nx2",
-        "https://github.com/tasenjo80/switch2-npdm-explorer"
+        "https://gitlab.com/Azkali/moonlight-nx2/-/releases/v1.2.3",
+        "https://gitlab.com/Azkali/moonlight-nx2/-/tags",
+        "https://gitlab.com/Azkali/moonlight-nx2"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/tasenjo80/switch2-npdm-explorer",
         "https://gitlab.com/Azkali/moonlight-nx2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://gitlab.com/Azkali/moonlight-nx2",
+          "type": "release",
+          "identifier": "v1.2.3",
+          "url": "https://gitlab.com/Azkali/moonlight-nx2/-/releases/v1.2.3"
+        }
+      ],
+      "versions": [
+        "v1.2.3"
+      ]
     },
     {
       "file": "src/content/news/2026-12-10-n-launcher-045.md",

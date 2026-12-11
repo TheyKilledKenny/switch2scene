@@ -3652,13 +3652,17 @@
     "description": "Un percorso sperimentale semi-untethered su firmware 23.0.1.",
     "requirements": "Firmware 23.0.1, Seedsow Lullaby e configurazione iniziale compatibile.",
     "details": "Avvio senza PC o rete dopo la preparazione iniziale.",
-    "limits": "Rischio di blocchi e brick; non è coldboot. Nessuna compatibilità 23.6.0 dimostrata.",
+    "limits": "Sviluppo sperimentale, rischio blocchi e perdita salvataggi; l'autore avverte di non uscire dal gioco dopo un arresto non sicuro e consiglia spegnimento forzato (15 s). Non è coldboot né CFW persistente; nessuna prova firmware 23.6.0.",
     "repository": "https://gitlab.com/rushinz/seedsow-semi-untethered",
     "releases": "https://gitlab.com/rushinz/seedsow-semi-untethered",
     "history": [
       {
         "date": "2026-12-11",
         "text": "Documentazione pubblica verificata; ultima release non confermata."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Verificato aggiornamento documentazione con avvertenza sullo stop non sicuro; release binaria più recente non confermata."
       }
     ],
     "checkedAt": "2026-12-11",
@@ -3670,18 +3674,22 @@
     "name": "Moonlight-nx2",
     "author": "Azkali",
     "category": "homebrew",
-    "version": "",
-    "status": "Sorgenti / WIP",
+    "version": "1.2.3",
+    "status": "Release pubblica",
     "description": "Client Rust per Sunshine con decodifica hardware AV1 e H.264.",
     "requirements": "kaiHEN compatibile, SD e PC con Sunshine.",
-    "details": "Client NRO nativo con decodifica hardware e supporto controller.",
-    "limits": "Prestazioni dichiarate, non testate indipendentemente; ultima release binaria non verificata.",
+    "details": "NRO Rust per Sunshine: decodifica AV1/H.264, fino a quattro controller e touch, joystick virtuale, mouse Joy-Con e opzioni 120 Hz/4K60 secondo lo sviluppatore.",
+    "limits": "Requisito kaiHEN; modalità 4K solo docked, 60 fps e AV1; 120 Hz dipendono da schermo/host/rete. Compatibilità e prestazioni non testate indipendentemente.",
     "repository": "https://gitlab.com/Azkali/moonlight-nx2",
-    "releases": "https://gitlab.com/Azkali/moonlight-nx2",
+    "releases": "https://gitlab.com/Azkali/moonlight-nx2/-/releases/v1.2.3",
     "history": [
       {
         "date": "2026-12-11",
         "text": "Documentazione pubblica verificata; ultima release non confermata."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Verificati tag e release ufficiali v1.2.3 del 8 dicembre 2026; aggiornate funzionalità e disponibilità del pacchetto."
       }
     ],
     "checkedAt": "2026-12-11",
@@ -3848,5 +3856,28 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/banana-native.svg",
     "coverAlt": "Banana Native — Cambio di manutentore"
+  },
+  {
+    "slug": "kirikiroid2-nx2",
+    "name": "Kirikiroid2-NX2",
+    "author": "pdapanda (fork di Erige005)",
+    "category": "homebrew",
+    "version": "1.0.3",
+    "status": "Release pubblica",
+    "description": "Port di Kirikiroid2 per visual novel KiriKiri su Switch 2, con mouse ottico Joy-Con 2.",
+    "requirements": "Nintendo Switch 2 con kaiHEN e file di visual novel posseduti legalmente; versione firmware compatibile non verificata.",
+    "details": "Fork del port Kirikiroid2 di Erige005: engine TJS2/KAG/KAGEX, archivi XP3 e controlli tramite touch/joypad; la 1.0.3 introduce il mouse ottico Joy-Con 2 e corregge un errore allo spegnimento in-game.",
+    "limits": "La release offre due NRO separati per Switch 1 e Switch 2; compatibilità completa con tutte le visual novel e test hardware indipendenti non verificati. Alcuni plugin originali sono assenti.",
+    "repository": "https://github.com/pdapandapda/Kirikiroid2-NX2",
+    "releases": "https://github.com/pdapandapda/Kirikiroid2-NX2/releases/tag/1.0.3",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Verificata release v1.0.3 pubblicata il 6 dicembre, con asset NRO dedicato Switch 2; mouse ottico Joy-Con 2 e fix exit."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/kirikiroid2-nx2.svg",
+    "coverAlt": "Kirikiroid2-NX2 — Visual novel su Switch 2"
   }
 ]

@@ -17,4 +17,8 @@ Il progetto di rushinz propone una componente Lua autonoma per avviare kaiHEN tr
 
 Il riferimento è il firmware 23.0.1. Non è un coldboot né un CFW persistente. I test sono dichiarati dagli autori; l'accesso FS comporta rischi di blocco e brick. Nessuna compatibilità 23.6.0 dimostrata. L'ultima release GitLab non è stata verificata direttamente.
 
+## Aggiornamento dell'11 dicembre: avviso sulla sicurezza
+
+Il README originale ora avverte che, in caso di un arresto in stato non sicuro durante i tentativi dell'exploit, non bisogna chiudere normalmente il gioco. L'autore raccomanda di tenere premuto **Power per 15 secondi** per forzare lo spegnimento. È una precauzione dichiarata dal progetto, **non una garanzia contro danni o corruzione dei salvataggi**. Il backup preventivo resta indispensabile. La pubblicazione delle release più recenti non è stata confermata.
+
 [Repository e sorgenti](https://gitlab.com/rushinz/seedsow-semi-untethered).
