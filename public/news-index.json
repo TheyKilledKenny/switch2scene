@@ -4848,7 +4848,8 @@
       ],
       "sources": [
         "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
-        "https://github.com/Rodpad/SW2Transfer"
+        "https://github.com/Rodpad/SW2Transfer",
+        "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6"
       ],
       "eventIds": [],
       "repositories": [
@@ -4860,6 +4861,12 @@
           "type": "release",
           "identifier": "v2.2.0",
           "url": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "commit",
+          "identifier": "7a8a4796e3331e3d8b4c820d360a501c512ac9a6",
+          "url": "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6"
         }
       ],
       "versions": [

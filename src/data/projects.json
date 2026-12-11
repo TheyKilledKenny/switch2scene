@@ -3254,11 +3254,11 @@
     "author": "Rodpad",
     "category": "homebrew",
     "version": "2.2.0",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "Release pubblica (sperimentale)",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
     "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato.",
-    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.",
+    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile.",
     "limits": "Traffico non cifrato, password disattivata di default; prestazioni dichiarate dall'autore.",
     "repository": "https://github.com/Rodpad/SW2Transfer",
     "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
@@ -3266,6 +3266,10 @@
       {
         "date": "2026-12-10",
         "text": "2.2.0: aggiornamento automatico dell'app e del plugin, download ZIP e gestione file web."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "Commit 2.2.1: checksum dei file sulla console, interfaccia web adattata ai telefoni; release non verificata."
       }
     ],
     "cover": "images/covers/projects/sw2transfer.svg",
