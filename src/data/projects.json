@@ -2888,16 +2888,20 @@
     "version": "1.1.1",
     "status": "Release pubblica",
     "description": "Crash reporter non cifrato per sviluppatori Switch 2.",
-    "requirements": "Switch 2 con fork kaiHEN specifico; firmware numerico non dichiarato.",
+    "requirements": "Switch 2 con fork kaiHEN 20261207.chlorine, basato sul commit 28e3044; firmware di riferimento della scena 23.0.1, non esplicitamente confermato per Chlorine.",
     "details": "Report con backtrace, registri e mappa memoria, esportabili su SD.",
     "limits": "Sostituisce creport e scrive nella cronologia errori; rischio ban esplicitamente dichiarato. Non intercetta tutti i crash.",
     "repository": "https://github.com/Ben216k/Chlorine",
     "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-11",
     "history": [
       {
         "date": "2026-12-09",
         "text": "Report con backtrace, registri e mappa memoria, esportabili su SD."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Precisati i limiti della PR #66: solo CodeFS per programmi avviati dopo HEN; test dichiarati su creport e Album."
       }
     ],
     "cover": "images/covers/projects/chlorine.svg",

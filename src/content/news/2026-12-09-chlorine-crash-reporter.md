@@ -20,3 +20,7 @@ Chlorine richiede il fork kaiHEN dell'autore, perché il caricamento di moduli n
 ## Rischi e limiti
 
 Il progetto scrive nella cronologia errori della console e avverte esplicitamente del rischio di ban in caso di ritorno online. Non intercetta tutti i tipi di crash. È uno strumento per ricerca e sviluppo, non un nuovo exploit; nessun test indipendente è disponibile.
+
+## Aggiornamento dell'11 dicembre
+
+La [PR #66](https://github.com/ouncebrew/kaihen/pull/66), ancora aperta, estende le modifiche CodeFS (codice eseguibile) ad alcuni programmi di sistema e applet. Non estende RomFS, non include i programmi dati e non modifica i processi già avviati prima di HEN, come il menu HOME. L'autore dichiara test su creport e Album, non verificati indipendentemente. Il fork richiesto è 20261207.chlorine, basato sul commit 28e3044: il firmware di riferimento della scena è 23.0.1, ma la documentazione di Chlorine non dichiara un test su una versione numerica specifica. Non è una nuova release upstream né un bypass per 23.6.0.
