@@ -3796,5 +3796,51 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/switch2-controller-api.svg",
     "coverAlt": "Switch 2 Controller API — Controller virtuale via HTTP"
+  },
+  {
+    "slug": "hearthlight",
+    "name": "Hearthlight",
+    "author": "appleforever11",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Un alpha porta preset e temperatura colore nell'homebrew, ma non modifica ancora giochi o HOME.",
+    "requirements": "Switch 2 con kaiHEN e accesso a hbmenu; firmware specifico non verificato.",
+    "details": "Motore colore Fizeau, sei preset, programmazione giorno/notte, diagnostica dei servizi video.",
+    "limits": "Solo schermata propria; nessun filtro globale o overlay. Test desktop dichiarati, primo test su console ancora da effettuare.",
+    "repository": "https://github.com/appleforever11/Hearthlight",
+    "releases": "https://github.com/appleforever11/Hearthlight",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Un alpha porta preset e temperatura colore nell'homebrew, ma non modifica ancora giochi o HOME."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/hearthlight.svg",
+    "coverAlt": "Hearthlight — Motore colore sperimentale"
+  },
+  {
+    "slug": "banana-native",
+    "name": "Banana Native",
+    "author": "moceure / Wick3dPhant0m",
+    "category": "pc-accessori",
+    "version": "0.3.54",
+    "status": "Release sperimentale",
+    "description": "La versione 0.3.54 del 28 novembre annuncia il cambio di firma Android per le prossime release.",
+    "requirements": "Android; requisiti e compatibilità dipendono da dispositivo e gioco; usare copie personali.",
+    "details": "Layer di compatibilità Android per titoli Switch 2; passaggio di manutenzione dal 30 novembre 2026.",
+    "limits": "La 0.3.54 non introduce nuove capacità di gioco; la prossima release firmata dal nuovo team richiederà installazione separata.",
+    "repository": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
+    "releases": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative/releases/tag/v0.3.54",
+    "history": [
+      {
+        "date": "2026-11-28",
+        "text": "La versione 0.3.54 del 28 novembre annuncia il cambio di firma Android per le prossime release."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/banana-native.svg",
+    "coverAlt": "Banana Native — Cambio di manutentore"
   }
 ]

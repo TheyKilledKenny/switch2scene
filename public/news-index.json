@@ -43,6 +43,25 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-11-banana-native.md",
+      "slug": "banana-native",
+      "title": "Banana Native cambia manutentore: attenzione ai salvataggi",
+      "description": "La versione 0.3.54 del 28 novembre annuncia il cambio di firma Android per le prossime release.",
+      "date": "2026-12-11",
+      "category": "pc-accessori",
+      "projects": [
+        "banana-native"
+      ],
+      "sources": [
+        "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative",
+        "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative/releases/tag/v0.3.54"
+      ],
+      "eventIds": [],
+      "repositories": [],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-bedrop.md",
       "slug": "bedrop",
       "title": "BedROP: Minecraft Bedrock come entrypoint alternativo",
@@ -737,6 +756,28 @@
         "v2.2.0",
         "v2.2.1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-11-hearthlight.md",
+      "slug": "hearthlight",
+      "title": "Hearthlight: il motore colore di Fizeau arriva su Switch 2",
+      "description": "Un alpha porta preset e temperatura colore nell'homebrew, ma non modifica ancora giochi o HOME.",
+      "date": "2026-12-11",
+      "category": "homebrew",
+      "projects": [
+        "hearthlight"
+      ],
+      "sources": [
+        "https://github.com/appleforever11/Hearthlight",
+        "https://github.com/averne/Fizeau"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/appleforever11/hearthlight",
+        "https://github.com/averne/fizeau"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-10-hermit-macos.md",
