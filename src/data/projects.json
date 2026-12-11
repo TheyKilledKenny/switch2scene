@@ -406,7 +406,7 @@
         "text": "Documentazione di un secondo repository omonimo confrontata: nessuna nuova funzionalità accertata."
       }
     ],
-    "cover": "images/covers/projects/hozon-switch2.svg",
+    "cover": "images/covers/projects/hozon.svg",
     "coverAlt": "Hozon — Salvataggi Switch 2 e PC"
   },
   {
@@ -1787,15 +1787,15 @@
     "name": "kaiHEN Installer",
     "author": "yyoossk",
     "category": "pc-accessori",
-    "version": "20261210-1208",
-    "checkedAt": "2026-12-10",
+    "version": "20261211-1035",
+    "checkedAt": "2026-12-11",
     "status": "Release pubblica (sperimentale)",
     "description": "Strumento esterno per installare kaiHEN.",
     "requirements": "Windows o Android; firmware 23.0.1 e kaiHEN 20261201.1 indicati.",
     "details": "Distribuzione con build stock kaiHEN.",
     "limits": "Avvio Android non verificato; rischio brick. Non dimostra compatibilità con altri firmware.",
     "repository": "https://github.com/yyoossk/kaihen-installer",
-    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208",
+    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035",
     "history": [
       {
         "date": "2026-12-03",
@@ -1808,6 +1808,10 @@
       {
         "date": "2026-12-10",
         "text": "VersionForge aggiunto al catalogo stock: 47 app."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "NS2xPCSX-Enhanced aggiunto al catalogo stock: 48 app."
       }
     ],
     "cover": "images/covers/projects/kaihen-installer.svg",
@@ -2774,9 +2778,13 @@
       {
         "date": "2026-12-08",
         "text": "Build 596: ottimizzazioni CPU/GPU e gestione contenuti."
+      },
+      {
+        "date": "2026-12-10",
+        "text": "Build 650 (4c0e80c), pre-release automatica; distinta dalla build stabile 596."
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/lichii.svg",
     "coverAlt": "Lichii — Emulazione su sistemi esterni"
   },
@@ -3757,5 +3765,28 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/ovrclock-tool.svg",
     "coverAlt": "ovrclock-tool — Profili di frequenza per gioco"
+  },
+  {
+    "slug": "switch2-controller-api",
+    "name": "Switch 2 Controller API",
+    "author": "msageha",
+    "category": "pc-accessori",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "API REST per inviare pulsanti, stick e macro a Switch 2 tramite Bluetooth da Linux.",
+    "requirements": "Debian 13, adattatore Bluetooth Classic, BlueZ e nuxbt.",
+    "details": "API REST per pairing, riconnessione, pulsanti, stick e macro; emulazione Pro Controller tramite nuxbt.",
+    "limits": "Nessuna autenticazione: usare solo una rete fidata. Test hardware e release binaria non verificati.",
+    "repository": "https://github.com/msageha/switch2-controller-api",
+    "releases": "https://github.com/msageha/switch2-controller-api",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Documentazione pubblica verificata."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/switch2-controller-api.svg",
+    "coverAlt": "Switch 2 Controller API — Controller virtuale via HTTP"
   }
 ]

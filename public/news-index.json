@@ -1240,7 +1240,8 @@
       ],
       "sources": [
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116",
-        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208"
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208",
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035"
       ],
       "eventIds": [],
       "repositories": [
@@ -1258,11 +1259,18 @@
           "type": "release",
           "identifier": "20261210-1208",
           "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "release",
+          "identifier": "20261211-1035",
+          "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035"
         }
       ],
       "versions": [
         "20261208-1116",
-        "20261210-1208"
+        "20261210-1208",
+        "20261211-1035"
       ]
     },
     {
@@ -2306,7 +2314,8 @@
         "https://github.com/zortos293/Lichii/releases/tag/build-596",
         "https://github.com/zortos293/Lichii/pull/3172",
         "https://github.com/zortos293/Lichii/pull/3179",
-        "https://github.com/zortos293/Lichii/pull/3190"
+        "https://github.com/zortos293/Lichii/pull/3190",
+        "https://github.com/zortos293/Lichii/releases/tag/build-650"
       ],
       "eventIds": [],
       "repositories": [
@@ -2336,10 +2345,17 @@
           "type": "pull",
           "identifier": "3190",
           "url": "https://github.com/zortos293/Lichii/pull/3190"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "build-650",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/build-650"
         }
       ],
       "versions": [
-        "build-596"
+        "build-596",
+        "build-650"
       ]
     },
     {
@@ -4848,6 +4864,28 @@
       "versions": [
         "v2.2.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-11-switch2-controller-api.md",
+      "slug": "switch2-controller-api",
+      "title": "Switch 2 Controller API: comandi via rete da Linux",
+      "description": "API REST per inviare pulsanti, stick e macro a Switch 2 tramite Bluetooth da Linux.",
+      "date": "2026-12-11",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-controller-api"
+      ],
+      "sources": [
+        "https://github.com/msageha/switch2-controller-api",
+        "https://github.com/hannahbee91/nuxbt"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hannahbee91/nuxbt",
+        "https://github.com/msageha/switch2-controller-api"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-switch2-lab.md",
