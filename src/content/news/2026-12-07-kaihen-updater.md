@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: homebrew
 featured: false
 projects: ["kaihen-updater","kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70","https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1"]
+sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70","https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1","https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32"]
 cover: "images/covers/news/kaihen-updater.svg"
 coverAlt: "kaiHEN Updater — Strumenti per kaiHEN"
 ---
@@ -30,3 +30,7 @@ Anche la PR #70 è stata integrata: corregge problemi nel reload e nella gestion
 ## Aggiornamento — 8 dicembre 2026
 
 Il commit 94fe4ea introduce nei sorgenti la selezione degli ZIP kaiHEN presenti nella radice della SD, identificati dal contenuto anziché dal nome. Si può scegliere la versione e conservare o eliminare l'archivio; per le versioni senza hot reload è richiesto il riavvio. La release pubblica rimane 1.0.0: queste modifiche non sono ancora confermate in un nuovo NRO distribuito.
+
+## Aggiornamento — 11 dicembre 2026
+
+Il commit del 10 dicembre introduce il confronto delle versioni kaiHEN a tre componenti (ad esempio 1.0.2 e 1.0.10), considerando precedenti tutte le build con numerazione basata sulla data. La modifica riguarda anche l'ordinamento degli ZIP locali e il riconoscimento degli aggiornamenti online. Sono presenti nuovi casi di test nel codice, ma non ne abbiamo verificato l'esecuzione. Questo cambiamento prepara il nuovo schema di numerazione: non dimostra che kaiHEN 1.0.0 sia già stato pubblicato né che siano supportati nuovi firmware.

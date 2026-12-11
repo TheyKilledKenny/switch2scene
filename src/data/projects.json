@@ -2296,7 +2296,7 @@
     "author": "ouncebrew",
     "category": "homebrew",
     "version": "1.0.0",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-11",
     "status": "Release sperimentale",
     "description": "Il nuovo strumento di ouncebrew propone aggiornamento online, installazione da ZIP e ricarica a caldo.",
     "requirements": "Switch 2 con hbmenu e build kaiHEN dotata di hot reload (PR #65). Firmware numerico non dichiarato.",
@@ -2316,6 +2316,10 @@
       {
         "date": "2026-12-08",
         "text": "Sorgenti: scelta ZIP locale e conservazione opzionale; release invariata."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Sorgenti: confronto versioni a tre componenti, build datate considerate precedenti; nessuna nuova release kaiHEN confermata."
       }
     ],
     "cover": "images/covers/projects/kaihen-updater.svg",

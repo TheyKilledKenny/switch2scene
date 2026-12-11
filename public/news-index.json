@@ -1534,7 +1534,8 @@
         "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0",
         "https://github.com/ouncebrew/kaihen/pull/65",
         "https://github.com/ouncebrew/kaihen/pull/70",
-        "https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1"
+        "https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1",
+        "https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32"
       ],
       "eventIds": [],
       "repositories": [
@@ -1565,6 +1566,12 @@
           "type": "commit",
           "identifier": "94fe4ea30eca533d8210a6766694a611e57d3ec1",
           "url": "https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen-updater",
+          "type": "commit",
+          "identifier": "b3f127176c0284bc1f423e022e8cecea4e179b32",
+          "url": "https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32"
         }
       ],
       "versions": [
