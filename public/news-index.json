@@ -1057,6 +1057,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-jinkies.md",
+      "slug": "jinkies",
+      "title": "Jinkies!: un nuovo entrypoint per kaiHEN con Jinki Resurrection",
+      "description": "Il salvataggio di Jinki Resurrection diventa un percorso semi-untethered su Switch 2 23.0.1.",
+      "date": "2026-12-11",
+      "category": "jailbreak",
+      "projects": [
+        "jinkies"
+      ],
+      "sources": [
+        "https://github.com/cpypwn/Jinkies"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cpypwn/jinkies"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-kaicheat.md",
       "slug": "kaicheat",
       "title": "KaiCheat 0.6.1: cheat, FPS e CPU boost per i giochi Switch 1 su Switch 2",
@@ -3763,6 +3783,26 @@
       "versions": [
         "v0.9.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-11-ovrclock-tool.md",
+      "slug": "ovrclock-tool",
+      "title": "ovrclock-tool: profili CPU, GPU e memoria per kaiHEN",
+      "description": "Un plugin sperimentale e un'app companion per gestire le frequenze per gioco.",
+      "date": "2026-12-11",
+      "category": "homebrew",
+      "projects": [
+        "ovrclock-tool"
+      ],
+      "sources": [
+        "https://github.com/pawchive/ovrclock-tool"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pawchive/ovrclock-tool"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-pikmin4-fps-switch2.md",

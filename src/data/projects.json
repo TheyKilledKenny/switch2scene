@@ -3705,5 +3705,51 @@
     ],
     "cover": "images/covers/projects/switch2-wake-from-pi.svg",
     "coverAlt": "Switch 2 Wake from Pi — Controller remoto Pico W"
+  },
+  {
+    "slug": "jinkies",
+    "name": "Jinkies!",
+    "author": "cpypwn",
+    "category": "jailbreak",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Il salvataggio di Jinki Resurrection diventa un percorso semi-untethered su Switch 2 23.0.1.",
+    "requirements": "Switch 2 23.0.1, Jinki: Resurrection 1.0.0, accesso iniziale al salvataggio e kaiHEN su SD.",
+    "details": "Port di Seedsow semi-untethered, avvio dal salvataggio Artemis senza hardware aggiuntivo dopo la preparazione.",
+    "limits": "Non supporta JINKI -Infinity-; nessun test indipendente o supporto 23.6.0 dimostrato; rischio FS e NAND.",
+    "repository": "https://github.com/cpypwn/Jinkies",
+    "releases": "https://github.com/cpypwn/Jinkies",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Documentazione pubblica verificata; release non confermata."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/jinkies.svg",
+    "coverAlt": "Jinkies! — Nuovo entrypoint Artemis"
+  },
+  {
+    "slug": "ovrclock-tool",
+    "name": "ovrclock-tool",
+    "author": "pawchive",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Un plugin sperimentale e un'app companion per gestire le frequenze per gioco.",
+    "requirements": "kaiHEN compatibile e ounce-devkit per compilare; firmware numerico non dichiarato.",
+    "details": "Plugin NSO con clkrst e app NRO per visualizzare frequenze e modificare profili.",
+    "limits": "Binari e test hardware non verificati; rischi termici e instabilità; riferimento a kaiHEN 1.0 non prova una release.",
+    "repository": "https://github.com/pawchive/ovrclock-tool",
+    "releases": "https://github.com/pawchive/ovrclock-tool",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Documentazione pubblica verificata; release non confermata."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/ovrclock-tool.svg",
+    "coverAlt": "ovrclock-tool — Profili di frequenza per gioco"
   }
 ]
