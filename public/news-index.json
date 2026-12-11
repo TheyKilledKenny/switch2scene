@@ -4051,6 +4051,40 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-portal2-switch2.md",
+      "slug": "portal2-switch2",
+      "title": "Portal 2 su Switch 2: arriva la prima release della ricompilazione",
+      "description": "La v0.1.0 permette di generare un NRO da una copia Steam del gioco, con co-op locale e rumble dichiarati.",
+      "date": "2026-12-11",
+      "category": "porting",
+      "projects": [
+        "portal2-switch2"
+      ],
+      "sources": [
+        "https://github.com/pirobut/portal2-switch2",
+        "https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0",
+        "https://github.com/kanapitsas/source-recomp",
+        "https://github.com/OverkillLabs3/halflife-switch2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kanapitsas/source-recomp",
+        "https://github.com/overkilllabs3/halflife-switch2",
+        "https://github.com/pirobut/portal2-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pirobut/portal2-switch2",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-porting-terraria-emerald-kaikart-doom.md",
       "slug": "porting-terraria-emerald-kaikart-doom",
       "title": "Terraria, Mario Kart Wii, DOOM e altri porting nativi",

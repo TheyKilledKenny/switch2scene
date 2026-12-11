@@ -3879,5 +3879,28 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/kirikiroid2-nx2.svg",
     "coverAlt": "Kirikiroid2-NX2 — Visual novel su Switch 2"
+  },
+  {
+    "slug": "portal2-switch2",
+    "name": "Portal 2 Switch 2",
+    "author": "pirobut",
+    "category": "porting",
+    "version": "v0.1.0",
+    "status": "Release",
+    "description": "Ricompilazione statica di Portal 2 per Switch 2 con kaiHEN.",
+    "requirements": "Switch 2 con kaiHEN, copia Steam di Portal 2 e file Linux, Python e strumenti di compilazione. Firmware numerico non specificato.",
+    "details": "Installer genera il NRO localmente; co-op locale split screen, rumble e menu multilingue dichiarati.",
+    "limits": "Build testata su macOS; Linux e Windows non testati secondo la release. Nessun NRO o file del gioco distribuito; prestazioni su console non quantificate.",
+    "repository": "https://github.com/pirobut/portal2-switch2",
+    "releases": "https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Prima release v0.1.0 con installer Python."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/portal2-switch2.svg",
+    "coverAlt": "Portal 2 Switch 2 — Ricompilazione statica"
   }
 ]
