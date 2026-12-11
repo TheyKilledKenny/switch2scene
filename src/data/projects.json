@@ -3655,5 +3655,28 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/moonlight-nx2.svg",
     "coverAlt": "Moonlight-nx2 — Streaming nativo con Sunshine"
+  },
+  {
+    "slug": "warthog-switch2",
+    "name": "Warthog for Switch 2",
+    "author": "thedavidweng",
+    "category": "porting",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Il porting di Halo: Combat Evolved per kaiHEN punta a grafica nativa e multiplayer, ma attende test interattivi su console.",
+    "requirements": "kaiHEN, hbmenu in modalità applicazione, circa 2 GB su SD e dati del proprio disco Xbox Halo CE.",
+    "details": "Build AArch64 nativa, Drako3D/UAM2, rete Chupathingy, input gyro e GameShare in sviluppo.",
+    "limits": "Test host e deploy FTP dichiarati; campagna, rendering e multiplayer su hardware ancora da verificare. MCC non supportato; release binaria non verificata.",
+    "repository": "https://github.com/thedavidweng/warthog-switch2",
+    "releases": "https://github.com/thedavidweng/warthog-switch2",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Documentazione del porting e stato pre-release verificati."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/warthog-switch2.svg",
+    "coverAlt": "Warthog Switch 2 — Porting nativo di Halo CE"
   }
 ]

@@ -5245,6 +5245,27 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-warthog-switch2.md",
+      "slug": "warthog-switch2",
+      "title": "Halo Combat Evolved su Switch 2: Warthog prepara il porting nativo",
+      "description": "Il porting di Halo: Combat Evolved per kaiHEN punta a grafica nativa e multiplayer, ma attende test interattivi su console.",
+      "date": "2026-12-11",
+      "category": "porting",
+      "projects": [
+        "warthog-switch2"
+      ],
+      "sources": [
+        "https://github.com/thedavidweng/warthog-switch2",
+        "https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/thedavidweng/warthog-switch2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-wiliwili-plus-switch2.md",
       "slug": "wiliwili-plus-switch2",
       "title": "wiliwili-plus: nuove build sperimentali del client video per Switch 2",

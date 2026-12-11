@@ -1,0 +1,26 @@
+---
+slug: "warthog-switch2"
+title: "Halo Combat Evolved su Switch 2: Warthog prepara il porting nativo"
+description: "Il porting di Halo: Combat Evolved per kaiHEN punta a grafica nativa e multiplayer, ma attende test interattivi su console."
+date: "2026-12-11"
+category: porting
+featured: false
+projects: ["warthog-switch2"]
+sources: ["https://github.com/thedavidweng/warthog-switch2","https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md"]
+cover: "images/covers/news/warthog-switch2.svg"
+coverAlt: "Warthog Switch 2 — Halo CE: porting nativo in sviluppo"
+---
+
+Warthog for Switch 2 è un fork del porting Switch di Chupathingy, basato sulla decompilazione di Halo: Combat Evolved. Il progetto mira a eseguire il gioco direttamente come homebrew AArch64 sotto kaiHEN, senza emulatore Xbox.
+
+## Grafica e multiplayer
+
+Il codice usa Drako3D e UAM2 per la grafica Ampere. Sono previste modalità fino a 4K60 in dock e 120 Hz a risoluzioni inferiori, oltre a giroscopio, multiplayer locale, GameShare e collegamenti con le altre piattaforme Chupathingy. Sono obiettivi e funzionalità implementate secondo la documentazione, non prestazioni dimostrate su console.
+
+## Stato reale del progetto
+
+Il README dichiara build, controlli dei pacchetti, test host e trasferimento FTP riusciti. Restano da verificare campagna, rendering, input e rete su Switch 2 reale prima della prima versione stabile. La disponibilità di un pacchetto pubblico non è stata verificata direttamente.
+
+Servono kaiHEN, hbmenu in modalità applicazione e i dati del proprio disco Xbox originale di Halo CE. Le mappe MCC non sono supportate; il repository non include i dati del gioco.
+
+[Repository e sorgenti](https://github.com/thedavidweng/warthog-switch2).
