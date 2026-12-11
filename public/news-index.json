@@ -789,13 +789,17 @@
         "https://github.com/HerXayah/brewstore/releases/tag/1.4.0",
         "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0",
         "https://github.com/ouncebrew/hpak-repo/pull/3",
-        "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1"
+        "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1",
+        "https://github.com/dadadush/switch2-homebrew-catalog",
+        "https://github.com/MarioMasta64/switch2-homebrew-catalog"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/byizmysh/iz2s-cheese",
+        "https://github.com/dadadush/switch2-homebrew-catalog",
         "https://github.com/herxayah/brewstore",
         "https://github.com/imdella/switch2-hbmenu-home",
+        "https://github.com/mariomasta64/switch2-homebrew-catalog",
         "https://github.com/nagaa95/sphaira",
         "https://github.com/noelletgs/switch2-hbmenu-home",
         "https://github.com/ouncebrew/hpak",
@@ -917,6 +921,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-11-hozon-switch2.md",
+      "slug": "hozon-switch2",
+      "title": "Hozon: i salvataggi viaggiano tra Switch 2 e PC",
+      "description": "Sincronizzazione bidirezionale via LAN, gestione dei conflitti e backup dei salvataggi.",
+      "date": "2026-12-11",
+      "category": "homebrew",
+      "projects": [
+        "hozon-switch2"
+      ],
+      "sources": [
+        "https://github.com/969981/hozon-switch2/blob/main/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/969981/hozon-switch2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-11-30-hpak.md",
       "slug": "hpak-e-nuovi-homebrew",
       "title": "HPAK, KaiVesper, hbmenu grid e Switchboard",
@@ -1014,11 +1038,13 @@
         "infinitefusion-switch2"
       ],
       "sources": [
-        "https://github.com/C0D-3/Switch2-InfiniteFusion"
+        "https://github.com/C0D-3/Switch2-InfiniteFusion",
+        "https://github.com/C0D-3/Switch2-InfiniteFusion-InfiniteFusion2/blob/main/README.md"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/c0d-3/switch2-infinitefusion"
+        "https://github.com/c0d-3/switch2-infinitefusion",
+        "https://github.com/c0d-3/switch2-infinitefusion-infinitefusion2"
       ],
       "events": [],
       "versions": []
@@ -1372,7 +1398,8 @@
         "https://github.com/ouncebrew/kaihen/pull/47",
         "https://github.com/ouncebrew/kaihen/pull/64",
         "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa",
-        "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328"
+        "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328",
+        "https://github.com/ouncebrew/kaihen/pull/71"
       ],
       "eventIds": [],
       "repositories": [
@@ -1531,6 +1558,12 @@
           "type": "commit",
           "identifier": "3c14bf87fb956201e6cf2150988db16d3a49f328",
           "url": "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "71",
+          "url": "https://github.com/ouncebrew/kaihen/pull/71"
         }
       ],
       "versions": [

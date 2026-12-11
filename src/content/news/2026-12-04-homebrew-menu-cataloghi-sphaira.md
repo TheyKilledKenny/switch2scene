@@ -6,7 +6,9 @@ date: "2026-12-04"
 category: homebrew
 featured: true
 projects: ["hbmenu-home","sphaira","brewstore","iz2s-cheese","hpak","screentester-ounce"]
-sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1"]
+sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog"]
+cover: "images/covers/news/homebrew-menu-cataloghi-sphaira.svg"
+coverAlt: "Homebrew e cataloghi — Cheese e distribuzione"
 ---
 
 Switch2-HBmenu-Home introduce carosello, griglia e gruppi virtuali senza spostare i file NRO. Il 4 dicembre sono state aggiunte scorciatoie a HPAK e OunceShell. Il repository NoelleTGS non distribuisce release; il README rimanda al progetto ImDella, dove esiste una release 2.1.0 del 28 novembre. Non confondete quella build con i commit più recenti.
@@ -16,3 +18,7 @@ Sphaira 1.1.2 (3 dicembre) aggiunge mouse Joy-Con, gestione dei giochi, esportaz
 IZ2S Cheese 0.9.0 aggiunge pacchetti ZIP con risorse, catalogo automatico e riconoscimento di rebuild della stessa versione. Il 4 dicembre sono stati aggiornati gli asset per correggere un crash durante l'estrazione IZA.
 
 HPAK ha integrato ScreenTester-Ounce il 3 dicembre: il progetto risale al 14 novembre e permette di individuare pixel difettosi con schermate a colori, senza garanzia di ripararli.
+
+## Aggiornamento dell'11 dicembre
+
+Il catalogo comunitario di dadadush offre un feed IZSTORE4 per Cheese 0.9.0 e successivi, con pacchetti ZIP e risorse, limite di 512 MiB per file e metadati SHA-256 per archivio e NRO. Il README dichiara controlli orari delle release GitHub. I feed precedenti restano disponibili per le versioni meno recenti di Cheese. Il repository MarioMasta64 rimanda al catalogo dadadush: non è una seconda novità indipendente.

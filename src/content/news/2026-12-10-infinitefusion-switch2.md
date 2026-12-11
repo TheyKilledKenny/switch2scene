@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: porting
 featured: false
 projects: ["infinitefusion-switch2"]
-sources: ["https://github.com/C0D-3/Switch2-InfiniteFusion"]
+sources: ["https://github.com/C0D-3/Switch2-InfiniteFusion","https://github.com/C0D-3/Switch2-InfiniteFusion-InfiniteFusion2/blob/main/README.md"]
 cover: "images/covers/news/infinitefusion-switch2.svg"
 coverAlt: "Infinite Fusion — Sorgenti"
 ---
@@ -16,3 +16,7 @@ Il repository documenta un adattamento di mkxp-z per eseguire Pokémon Infinite 
 Il README descrive l'avvio tramite homebrew menu e l'uso del pacchetto di sprite offline. Il progetto è separato dal fangame originale, i cui autori e artisti sono accreditati.
 
 Non è stata verificata una release pubblica né una prova indipendente di compatibilità. La disponibilità dei sorgenti non equivale a una versione installabile verificata.
+
+## Aggiornamento dell'11 dicembre
+
+Il nuovo repository dello stesso autore include anche Infinite Fusion 2 - Hoenn. La documentazione descrive artwork condiviso, cache e slot di salvataggio separati. Sono dichiarati test desktop della mappa iniziale e degli sprite, ma le prove di Hoenn su Switch 2 sono ancora pendenti. Il runtime deriva da mkxp-z-nx di eonlynx e dal port Switch di GQster.

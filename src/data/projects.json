@@ -3751,5 +3751,28 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/ovrclock-tool.svg",
     "coverAlt": "ovrclock-tool — Profili di frequenza per gioco"
+  },
+  {
+    "slug": "hozon-switch2",
+    "name": "Hozon",
+    "author": "969981",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Sincronizzazione bidirezionale via LAN, gestione dei conflitti e backup dei salvataggi.",
+    "requirements": "Switch 2 firmware 23.0.1 con kaiHEN e hbmenu funzionanti; PC sulla stessa LAN.",
+    "details": "Sincronizzazione bidirezionale via HTTP, conflitti, backup e verifica hash; supporto RetroArch.",
+    "limits": "Rischio di perdita dei salvataggi; backup indipendente indispensabile. Release binaria e test indipendenti non confermati.",
+    "repository": "https://github.com/969981/hozon-switch2",
+    "releases": "https://github.com/969981/hozon-switch2",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "Documentazione del progetto consultata."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/hozon-switch2.svg",
+    "coverAlt": "Hozon — Salvataggi Switch 2 e PC"
   }
 ]
