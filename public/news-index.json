@@ -4222,6 +4222,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-ps5-savesync.md",
+      "slug": "ps5-savesync",
+      "title": "PS5 SaveSync 0.9.1: i salvataggi viaggiano tra PS5 e Switch 2",
+      "description": "Un NRO sincronizza i progressi dei giochi compatibili in entrambe le direzioni, con backup e conversione.",
+      "date": "2026-12-11",
+      "category": "homebrew",
+      "projects": [
+        "ps5-savesync"
+      ],
+      "sources": [
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
+          "type": "release",
+          "identifier": "v0.9.1",
+          "url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1"
+        }
+      ],
+      "versions": [
+        "v0.9.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-10-psp2i-0993.md",
       "slug": "psp2i-0993",
       "title": "Phantasy Star Portable 2 Infinity: nuove missioni e HUD",
@@ -4518,6 +4548,44 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-11-savetinker.md",
+      "slug": "savetinker",
+      "title": "SaveTinker: editor di salvataggi con Lua anche su Switch 2",
+      "description": "Editor modulari per gioco, backup, undo e revisione delle modifiche prima della scrittura.",
+      "date": "2026-12-11",
+      "category": "modding",
+      "projects": [
+        "savetinker"
+      ],
+      "sources": [
+        "https://github.com/mrissaoussama/SaveTinker",
+        "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0",
+        "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mrissaoussama/savetinker"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mrissaoussama/savetinker",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/mrissaoussama/savetinker",
+          "type": "release",
+          "identifier": "v0.2.1",
+          "url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1"
+        }
+      ],
+      "versions": [
+        "v0.2.0",
+        "v0.2.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-11-seedsow-semi-untethered.md",
       "slug": "seedsow-semi-untethered",
       "title": "Seedsow: kaiHEN senza PC dopo la configurazione",
@@ -4700,6 +4768,43 @@
       ],
       "versions": [
         "v0.13.7"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-11-sonic-riders-rebuilt-0141.md",
+      "slug": "sonic-riders-rebuilt-0141",
+      "title": "Riders Rebuilt 0.14.1: Shadow in pista online e musica personalizzata",
+      "description": "Le due release dell'11 dicembre ampliano le gare online e correggono il loop musicale.",
+      "date": "2026-12-11",
+      "category": "porting",
+      "projects": [
+        "sonic-riders-rebuilt"
+      ],
+      "sources": [
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/teclilla18/sonic-riders-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.14.0",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.14.1",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1"
+        }
+      ],
+      "versions": [
+        "v0.14.0",
+        "v0.14.1"
       ]
     },
     {

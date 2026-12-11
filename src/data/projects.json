@@ -1021,15 +1021,15 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.13.7",
-    "checkedAt": "2026-12-10",
+    "version": "0.14.1",
+    "checkedAt": "2026-12-11",
     "status": "Release pubblica (sperimentale)",
-    "description": "Aggiornamento chat e crossplay.",
+    "description": "Ricompilazione con gare online, nuovi personaggi e musica personalizzata.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
-    "details": "Tutti i dispositivi devono utilizzare 0.12.1; test precedente con pausa lettura Switch 2 di circa 4 secondi.",
+    "details": "0.14.0–0.14.1: Shadow's Shoes e Super Shadow online, CPU nelle gare, menu rinnovato e fix loop musicale.",
     "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1",
     "history": [
       {
         "date": "2026-12-02",
@@ -1042,6 +1042,10 @@
       {
         "date": "2026-12-10",
         "text": "0.13.7: collegamento diretto online con fallback server; leaderboard PC."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "0.14.0–0.14.1: nuovi gear online, musica personalizzata e correzione loop."
       }
     ]
   },
@@ -3902,5 +3906,51 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/portal2-switch2.svg",
     "coverAlt": "Portal 2 Switch 2 — Ricompilazione statica"
+  },
+  {
+    "slug": "ps5-savesync",
+    "name": "PS5 SaveSync",
+    "author": "xiangpenpendexiaoye",
+    "category": "homebrew",
+    "version": "0.9.1",
+    "status": "Release pubblica",
+    "description": "Sincronizzazione bidirezionale dei salvataggi tra PS5 e Switch 2.",
+    "requirements": "kaiHEN 20261117b o successivo consigliato; firmware supportato da kaiHEN, PS5 modificata con Garlic SaveMgr 2.0+, rete locale.",
+    "details": "Conversione GVAS e JSON, backup integrale prima della sincronizzazione; Stellar Blade testato in entrambe le direzioni dall'autore.",
+    "limits": "PRAGMATA non supportato per contenitore cifrato su Switch 2; compatibilità per gioco, nessun test indipendente.",
+    "repository": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
+    "releases": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "v0.9.1: NRO pubblico, backup e ripristino, interfaccia cinese/inglese."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/ps5-savesync.svg",
+    "coverAlt": "PS5 SaveSync — Salvataggi tra console"
+  },
+  {
+    "slug": "savetinker",
+    "name": "SaveTinker",
+    "author": "mrissaoussama",
+    "category": "modding",
+    "version": "0.2.1",
+    "status": "Release pubblica",
+    "description": "Editor modulare di salvataggi con script Lua e backup.",
+    "requirements": "Ambiente homebrew compatibile; NRO dedicato Switch 2. Firmware numerico non confermato.",
+    "details": "Editor specifici per gioco, undo/redo, ricerca, editor esadecimale e revisione modifiche prima della scrittura.",
+    "limits": "Compatibilità dipendente dagli editor; nessun test hardware indipendente verificato.",
+    "repository": "https://github.com/mrissaoussama/SaveTinker",
+    "releases": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1",
+    "history": [
+      {
+        "date": "2026-12-05",
+        "text": "0.2.0–0.2.1: controller, ordinamento, nomi compressi firmware 21 e pacchetto Windows."
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "cover": "images/covers/projects/savetinker.svg",
+    "coverAlt": "SaveTinker — Editor Lua e backup"
   }
 ]
