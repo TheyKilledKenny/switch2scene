@@ -3129,7 +3129,9 @@
         "https://github.com/Olmectron/nx2-flow/pull/120",
         "https://github.com/Olmectron/nx2-flow/pull/117",
         "https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5",
-        "https://github.com/Olmectron/nx2-flow/issues/124"
+        "https://github.com/Olmectron/nx2-flow/issues/124",
+        "https://github.com/Olmectron/nx2-flow/issues/115#issuecomment-7607620217",
+        "https://github.com/Olmectron/nx2-flow/issues/50#issuecomment-7607622487"
       ],
       "eventIds": [],
       "repositories": [
@@ -3172,6 +3174,18 @@
           "type": "issue",
           "identifier": "124",
           "url": "https://github.com/Olmectron/nx2-flow/issues/124"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "issue",
+          "identifier": "115",
+          "url": "https://github.com/Olmectron/nx2-flow/issues/115#issuecomment-7607620217"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "issue",
+          "identifier": "50",
+          "url": "https://github.com/Olmectron/nx2-flow/issues/50#issuecomment-7607622487"
         }
       ],
       "versions": [

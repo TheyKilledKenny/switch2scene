@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["nx2-flow"]
-sources: ["https://github.com/Olmectron/nx2-flow/pull/123","https://github.com/Olmectron/nx2-flow/pull/122","https://github.com/Olmectron/nx2-flow/pull/120","https://github.com/Olmectron/nx2-flow/pull/117","https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5","https://github.com/Olmectron/nx2-flow/issues/124"]
+sources: ["https://github.com/Olmectron/nx2-flow/pull/123","https://github.com/Olmectron/nx2-flow/pull/122","https://github.com/Olmectron/nx2-flow/pull/120","https://github.com/Olmectron/nx2-flow/pull/117","https://github.com/ggiuliano93/nx2-flow-language/releases/tag/0.7.5","https://github.com/Olmectron/nx2-flow/issues/124","https://github.com/Olmectron/nx2-flow/issues/115#issuecomment-7607620217","https://github.com/Olmectron/nx2-flow/issues/50#issuecomment-7607622487"]
 cover: "images/covers/news/nx2-flow-sviluppo-dlc-mpa.svg"
 coverAlt: "nx2-flow — Quattro proposte di sviluppo"
 ---
@@ -33,3 +33,9 @@ Nessuno di questi contributi dimostra compatibilità con firmware 23.6.0. I test
 ## Aggiornamento dell'11 dicembre: attenzione ai metadati dei salvataggi
 
 Una [segnalazione aperta il 10 dicembre](https://github.com/Olmectron/nx2-flow/issues/124) descrive miniature e metadati scritti nella partizione del gioco donatore e persistenti dopo il riavvio. La configurazione riportata è nx2-flow 0.3.2 con kaiHEN 20261201.1 e uno stand-in proveniente da un fork. Non è una prova che la versione 0.7.5 presenti lo stesso problema, né una perdita di salvataggi accertata. La correzione proposta non risulta integrata. Prima di sperimentare, conservate un backup indipendente dei salvataggi del donatore; non cancellateli per tentare una correzione senza aver verificato il backup.
+
+## Aggiornamento dell'11 dicembre: Cyberpunk 2077 e cache
+
+Lo sviluppatore zakthompson ha pubblicato una modifica sperimentale allo stand-in del fork itsPLK. Nel suo test Cyberpunk 2077 si chiudeva dopo la selezione dell'utente perché il titolo ospitante non prevedeva lo spazio cache richiesto (errore 2002-6069). La modifica gestisce la cache sulla microSD e, secondo l'autore, permette di proseguire nel gioco. L'identificazione di una delle richieste IPC resta da confermare. Non risolve BCAT o storage temporaneo, non è una release ufficiale e non è stata verificata indipendentemente. Il firmware del singolo test non è indicato.
+
+[Discussione e diff originale](https://github.com/Olmectron/nx2-flow/issues/115#issuecomment-7607620217).

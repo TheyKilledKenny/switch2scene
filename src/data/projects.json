@@ -54,7 +54,7 @@
     "category": "loaders",
     "author": "Olmectron",
     "version": "0.7.5",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-11",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
@@ -106,6 +106,10 @@
       {
         "date": "2026-12-10",
         "text": "PR aperte #123, #122, #120 e #117: DLC, programmi multipli, lingua e memoria BSS; non ancora integrate nella release."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Proposta sperimentale community per cache LayeredFS di Cyberpunk 2077; non integrata in una release verificata."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
