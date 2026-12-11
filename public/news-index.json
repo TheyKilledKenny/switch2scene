@@ -923,22 +923,33 @@
     {
       "file": "src/content/news/2026-12-11-hozon-switch2.md",
       "slug": "hozon-switch2",
-      "title": "Hozon: i salvataggi viaggiano tra Switch 2 e PC",
-      "description": "Sincronizzazione bidirezionale via LAN, gestione dei conflitti e backup dei salvataggi.",
+      "title": "Hozon: chiarimento sui due repository",
+      "description": "Due repository descrivono lo stesso strumento di sincronizzazione: la scheda Hozon resta unica.",
       "date": "2026-12-11",
       "category": "homebrew",
       "projects": [
-        "hozon-switch2"
+        "hozon"
       ],
       "sources": [
-        "https://github.com/969981/hozon-switch2/blob/main/README.md"
+        "https://github.com/969981/hozon-switch2/blob/main/README.md",
+        "https://github.com/theOcarinaGuy/hozon-switch2/releases/tag/v0.2.4"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/969981/hozon-switch2"
+        "https://github.com/969981/hozon-switch2",
+        "https://github.com/theocarinaguy/hozon-switch2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/theocarinaguy/hozon-switch2",
+          "type": "release",
+          "identifier": "v0.2.4",
+          "url": "https://github.com/theOcarinaGuy/hozon-switch2/releases/tag/v0.2.4"
+        }
+      ],
+      "versions": [
+        "v0.2.4"
+      ]
     },
     {
       "file": "src/content/news/2026-11-30-hpak.md",
