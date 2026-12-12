@@ -885,15 +885,15 @@
     "name": "Switch2Mobile",
     "category": "pc-accessori",
     "author": "omarcosdecastro",
-    "version": "0.1.0-preview.4",
-    "checkedAt": "2026-12-04",
+    "version": "0.1.0-preview.5",
+    "checkedAt": "2026-12-12",
     "status": "Release pubblica (sperimentale)",
     "description": "Anteprima Android con catalogo homebrew e APK legacy.",
     "requirements": "Android 13+ ARM64; per iOS build di sviluppo e firma, secondo la documentazione.",
-    "details": "Importazione NRO da ZIP selezionati, checksum; frontend iOS sperimentale.",
+    "details": "Importazione NRO da ZIP selezionati, checksum; frontend iOS sperimentale. Preview 5: avvio offline, riparazione copie, annullamento trasferimenti e memoria cartelle rimovibili.",
     "limits": "Non dimostra l'emulazione di giochi commerciali.",
     "repository": "https://github.com/omarcosdecastro/Switch2Mobile",
-    "releases": "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.4",
+    "releases": "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.5",
     "history": [
       {
         "date": "2026-12-02",
@@ -902,6 +902,10 @@
       {
         "date": "2026-12-03",
         "text": "0.1.0-preview.4: Anteprima Android con catalogo homebrew e APK legacy."
+      },
+      {
+        "date": "2026-12-12",
+        "text": "Preview 5: gestione offline e trasferimenti; APK ARM64 standard e Legacy."
       }
     ]
   },

@@ -495,7 +495,8 @@
       "sources": [
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261202",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261203",
-        "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.4"
+        "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.4",
+        "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -520,12 +521,19 @@
           "type": "release",
           "identifier": "v0.1.0-preview.4",
           "url": "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.4"
+        },
+        {
+          "repository": "https://github.com/omarcosdecastro/switch2mobile",
+          "type": "release",
+          "identifier": "v0.1.0-preview.5",
+          "url": "https://github.com/omarcosdecastro/Switch2Mobile/releases/tag/v0.1.0-preview.5"
         }
       ],
       "versions": [
         "daily-20261202",
         "daily-20261203",
-        "v0.1.0-preview.4"
+        "v0.1.0-preview.4",
+        "v0.1.0-preview.5"
       ]
     },
     {
