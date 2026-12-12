@@ -679,15 +679,19 @@
     "category": "homebrew",
     "author": "asuasu",
     "version": "0.0.3",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-12",
     "status": "Prima release",
-    "description": "Server MTP USB per accedere ai file della microSD da computer.",
+    "description": "Server MTP USB per accedere a microSD e salvataggi da computer.",
     "requirements": "Switch 2 con kaiHEN, cavo dati USB; exFAT per file di almeno 4 GiB.",
-    "details": "Trasferimento, lettura parziale, gestione file e cartelle. L'autore misura con macOS/libmtp 105–116 MiB/s in download e 100–103 MiB/s in upload su USB 3; la cartella Nintendo è protetta.",
-    "limits": "Windows e Linux non ancora provati dall'autore; nomi non ASCII rifiutati, un trasferimento per volta, prestazioni dipendenti da scheda e client.",
+    "details": "Trasferimento, lettura parziale, gestione file e cartelle. L'autore misura con macOS/libmtp 105–116 MiB/s in download e 100–103 MiB/s in upload su USB 3; la cartella Nintendo è protetta. I sorgenti attuali documentano accesso diretto ai salvataggi e gestione cache; test Windows dichiarati fino a 25 GB in download e 6 GB in upload.",
+    "limits": "Linux non testato; nomi non ASCII rifiutati, un trasferimento per volta. Modifiche ai salvataggi immediate: fare backup e chiudere il gioco. Nuove funzioni non confermate nella release 0.0.3.",
     "repository": "https://github.com/asuasu/ounce-mtp",
     "releases": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3",
     "history": [
+      {
+        "date": "2026-12-12",
+        "text": "README: gestione salvataggi e cache, test Windows su file grandi; versione binaria non verificata."
+      },
       {
         "date": "2026-12-02",
         "text": "Prima release NRO; trasferimenti superiori a 4 GiB testati con confronto dei file."
@@ -700,7 +704,9 @@
         "date": "2026-12-03",
         "text": "0.0.2–0.0.3: prestazioni e upload di grandi dimensioni su Windows, pausa e annullamento."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/ounce-mtp.svg",
+    "coverAlt": "ounce-mtp — MicroSD e salvataggi via USB"
   },
   {
     "slug": "exfatte2",
