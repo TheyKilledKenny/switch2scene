@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: homebrew
 featured: false
 projects: ["ps5-savesync"]
-sources: ["https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1"]
+sources: ["https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d"]
 cover: "images/covers/news/ps5-savesync.svg"
 coverAlt: "PS5 SaveSync 0.9.1 — Salvataggi tra console"
 ---
@@ -22,3 +22,7 @@ La PS5 deve eseguire Garlic SaveMgr 2.0 o superiore su un firmware compatibile; 
 L'autore dichiara test bidirezionali riusciti su Stellar Blade. PRAGMATA non è supportato: il contenitore Switch 2 è cifrato e il programma rifiuta la scrittura. Non è un convertitore universale e non sono disponibili test indipendenti. Conservare sempre una copia separata dei progressi; l'uso di homebrew comporta rischi per console e account.
 
 [Release v0.9.1](https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1).
+
+## Aggiornamento del 12 dicembre — Resident Evil Requiem
+
+La documentazione aggiornata del progetto segnala che anche Resident Evil Requiem (RE9) usa su Switch 2 un contenitore DSSS con dati cifrati, mentre il corrispondente salvataggio PS5 è in chiaro. Il limite già osservato in PRAGMATA si ripete quindi in un secondo gioco RE Engine. SaveSync riconosce questi contenitori e rifiuta la scrittura: non è stata annunciata una soluzione né una nuova release. [Documentazione del commit](https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d).

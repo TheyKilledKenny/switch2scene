@@ -4241,7 +4241,8 @@
       ],
       "sources": [
         "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
-        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1"
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1",
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d"
       ],
       "eventIds": [],
       "repositories": [
@@ -4253,6 +4254,12 @@
           "type": "release",
           "identifier": "v0.9.1",
           "url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1"
+        },
+        {
+          "repository": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
+          "type": "commit",
+          "identifier": "013b28a637e8e7721cc33b5cc14c502f47e4482d",
+          "url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d"
         }
       ],
       "versions": [

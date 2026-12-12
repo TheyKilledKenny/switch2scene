@@ -3935,16 +3935,20 @@
     "description": "Sincronizzazione bidirezionale dei salvataggi tra PS5 e Switch 2.",
     "requirements": "kaiHEN 20261117b o successivo consigliato; firmware supportato da kaiHEN, PS5 modificata con Garlic SaveMgr 2.0+, rete locale.",
     "details": "Conversione GVAS e JSON, backup integrale prima della sincronizzazione; Stellar Blade testato in entrambe le direzioni dall'autore.",
-    "limits": "PRAGMATA non supportato per contenitore cifrato su Switch 2; compatibilità per gioco, nessun test indipendente.",
+    "limits": "PRAGMATA e Resident Evil Requiem non supportati per contenitore DSSS cifrato su Switch 2; compatibilità per gioco, nessun test indipendente.",
     "repository": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
     "releases": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1",
     "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentato lo stesso limite DSSS anche in Resident Evil Requiem; nessuna nuova release."
+      },
       {
         "date": "2026-12-11",
         "text": "v0.9.1: NRO pubblico, backup e ripristino, interfaccia cinese/inglese."
       }
     ],
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-12",
     "cover": "images/covers/projects/ps5-savesync.svg",
     "coverAlt": "PS5 SaveSync — Salvataggi tra console"
   },
