@@ -3956,5 +3956,28 @@
     "checkedAt": "2026-12-11",
     "cover": "images/covers/projects/savetinker.svg",
     "coverAlt": "SaveTinker — Editor Lua e backup"
+  },
+  {
+    "slug": "sw2tide",
+    "name": "SW2Tide",
+    "author": "Rodpad",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Lettore TIDAL non ufficiale per Switch 2 homebrew.",
+    "requirements": "Ambiente homebrew Switch 2, rete e abbonamento TIDAL personale.",
+    "details": "Streaming FLAC, decodifica FFmpeg, login QR, EQ 15 bande, playlist e visualizzatori.",
+    "limits": "API non documentate, uscita audio 48 kHz/16 bit; firmware, binario e test indipendenti non confermati.",
+    "repository": "https://github.com/Rodpad/SW2Tide",
+    "releases": "https://github.com/Rodpad/SW2Tide",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentazione del progetto verificata; release non accertata."
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/sw2tide.svg",
+    "coverAlt": "SW2Tide — Lettore musicale nativo"
   }
 ]

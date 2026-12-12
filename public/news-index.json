@@ -5095,6 +5095,27 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-12-sw2tide.md",
+      "slug": "sw2tide",
+      "title": "SW2Tide porta TIDAL su Switch 2 con un lettore musicale nativo",
+      "description": "Streaming FLAC, equalizzatore e visualizzatori in un progetto homebrew non ufficiale.",
+      "date": "2026-12-12",
+      "category": "homebrew",
+      "projects": [
+        "sw2tide"
+      ],
+      "sources": [
+        "https://github.com/Rodpad/SW2Tide",
+        "https://github.com/Rodpad/SW2Tide/blob/main/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/rodpad/sw2tide"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-sw2transfer-220.md",
       "slug": "sw2transfer-220",
       "title": "SW2Transfer 2.2.0: aggiornamenti automatici e trasferimenti in background",
