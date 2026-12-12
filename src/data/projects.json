@@ -4024,5 +4024,143 @@
     "checkedAt": "2026-12-12",
     "cover": "images/covers/projects/ns2xn64-enhanced.svg",
     "coverAlt": "NS2xN64-Enhanced — Emulatore Nintendo 64"
+  },
+  {
+    "slug": "nx2-local-updater-esp32",
+    "name": "NX2 Local Updater",
+    "author": "kazumogux",
+    "category": "modding",
+    "version": "23.0.1",
+    "checkedAt": "2026-12-12",
+    "status": "Progetto pubblico",
+    "description": "Aggiornamento offline da Windows",
+    "requirements": "Windows, ESP32-S3 N16R8 con USB nativa, dump propri.",
+    "details": "Il frontend Windows di NX2 Local Updater usa una scheda ESP32-S3 come interfaccia radio LDN, evitando Linux e la necessità di una Switch 1 durante il trasferimento. L'autore indica circa 30 minuti di trasferimento. Restano necessari i propri dump e il materiale PC_SERVER del progetto originale.",
+    "limits": "Non attiva exFAT, non è un downgrade né un nuovo exploit. Rischio brick e incompatibilità tra varianti firmware.",
+    "repository": "https://github.com/kazumogux/nx2-windows-esp32",
+    "releases": "https://github.com/kazumogux/nx2-windows-esp32/releases",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentazione del progetto esaminata: Aggiornamento offline da Windows."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-local-updater-esp32.svg",
+    "coverAlt": "NX2 Local Updater — Aggiornamento offline da Windows"
+  },
+  {
+    "slug": "cemu-nx2-nas",
+    "name": "Cemu-NX2 NAS",
+    "author": "Ltsmba",
+    "category": "emulatori",
+    "version": "Fork",
+    "checkedAt": "2026-12-12",
+    "status": "Progetto pubblico",
+    "description": "Wii U dal NAS",
+    "requirements": "Switch 2 con kaiHEN, NAS o PC con SMB.",
+    "details": "Il fork di Cemu-nx aggiunge caricamento da condivisioni SMB e integrazione Tailscale per accedere alla libreria anche da remoto. Include renderer Drako3D e Vulkan NVK. Il progetto è distinto dal Cemu ufficiale per PC.",
+    "limits": "Prestazioni dipendenti da gioco e rete; l'autore sconsiglia relay DERP e raccomanda almeno 100 Mbit/s in upload per accesso remoto.",
+    "repository": "https://github.com/Ltsmba/Cemu-NX2-NAS",
+    "releases": "https://github.com/Ltsmba/Cemu-NX2-NAS/releases",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentazione del progetto esaminata: Wii U dal NAS."
+      }
+    ],
+    "cover": "images/covers/projects/cemu-nx2-nas.svg",
+    "coverAlt": "Cemu-NX2 NAS — Wii U dal NAS"
+  },
+  {
+    "slug": "dozer",
+    "name": "Dozer 0.2.9",
+    "author": "Mvii7",
+    "category": "emulatori",
+    "version": "0.2.9",
+    "checkedAt": "2026-12-12",
+    "status": "Progetto pubblico",
+    "description": "Emulazione Switch 2 su PC",
+    "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
+    "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti.",
+    "limits": "Solo GPU NVIDIA provate secondo la documentazione; risultati non indipendenti e non generalizzabili.",
+    "repository": "https://github.com/Mvii7/Dozer",
+    "releases": "https://github.com/Mvii7/Dozer/releases",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentazione del progetto esaminata: Emulazione Switch 2 su PC."
+      }
+    ],
+    "cover": "images/covers/projects/dozer.svg",
+    "coverAlt": "Dozer 0.2.9 — Emulazione Switch 2 su PC"
+  },
+  {
+    "slug": "nup-studio",
+    "name": "NUP Studio",
+    "author": "darkuser89",
+    "category": "pc-accessori",
+    "version": "Progetto pubblico",
+    "checkedAt": "2026-12-12",
+    "status": "Progetto pubblico",
+    "description": "Gestione NUP su macOS",
+    "requirements": "Mac Apple Silicon, macOS 14 o successivo.",
+    "details": "Applicazione SwiftUI per contenitori NUP del progetto a55uka/nup. Permette di esplorare pacchetti, modificare metadati, verificare SHA-256 e diagnosticare errori. Le riparazioni non ricostruiscono contenuti danneggiati inventando dati.",
+    "limits": "App firmata ad hoc, non notarizzata; nessuna garanzia di recupero dei dati corrotti.",
+    "repository": "https://github.com/darkuser89/NUP-NX2",
+    "releases": "https://github.com/darkuser89/NUP-NX2/releases",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentazione del progetto esaminata: Gestione NUP su macOS."
+      }
+    ],
+    "cover": "images/covers/projects/nup-studio.svg",
+    "coverAlt": "NUP Studio — Gestione NUP su macOS"
+  },
+  {
+    "slug": "bully-nx2",
+    "name": "Bully NX2",
+    "author": "irolup",
+    "category": "porting",
+    "version": "WIP",
+    "checkedAt": "2026-12-12",
+    "status": "Progetto pubblico",
+    "description": "Bully su Switch 2",
+    "requirements": "kaiHEN, hbmenu con memoria completa, copia propria Android 1.4.311 ARM64.",
+    "details": "Il progetto adatta il wrapper Switch 1 per Bully Anniversary Edition Android ARM64. Carica la libreria originale e usa OpenGL ES su Mesa Zink e OunceVK. L'autore lo descrive come giocabile ma incompleto, con risoluzione predefinita 1080p e limite di 60 FPS.",
+    "limits": "Ombre medie molto lente nei test dell'autore; non è una ricompilazione completa né include il gioco.",
+    "repository": "https://github.com/irolup/bully-nx2",
+    "releases": "https://github.com/irolup/bully-nx2/releases",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentazione del progetto esaminata: Bully su Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/bully-nx2.svg",
+    "coverAlt": "Bully NX2 — Bully su Switch 2"
+  },
+  {
+    "slug": "switch2-linux-audio",
+    "name": "switch2-linux-audio",
+    "author": "JakeMartinezz",
+    "category": "pc-accessori",
+    "version": "Progetto pubblico",
+    "checkedAt": "2026-12-12",
+    "status": "Progetto pubblico",
+    "description": "Audio Bluetooth su Linux",
+    "requirements": "BlueZ, PipeWire, WirePlumber; adattatore compatibile per il risveglio.",
+    "details": "Il progetto permette a un PC Linux di ricevere l'audio Bluetooth di Switch 2, gestire il volume e, con hardware compatibile, risvegliare la console dalla sospensione. La documentazione descrive quattro comportamenti Bluetooth osservati tramite reverse engineering.",
+    "limits": "Codec SBC, latenza dichiarata 160–300 ms, test su una sola console e firmware; non risveglia una console spenta.",
+    "repository": "https://github.com/JakeMartinezz/switch2-linux-audio",
+    "releases": "https://github.com/JakeMartinezz/switch2-linux-audio/releases",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Documentazione del progetto esaminata: Audio Bluetooth su Linux."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-linux-audio.svg",
+    "coverAlt": "switch2-linux-audio — Audio Bluetooth su Linux"
   }
 ]

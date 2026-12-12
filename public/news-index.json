@@ -125,6 +125,46 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-12-bully-nx2.md",
+      "slug": "bully-nx2",
+      "title": "Bully NX2: Bully su Switch 2",
+      "description": "Bully su Switch 2. Il progetto adatta il wrapper Switch 1 per Bully Anniversary Edition Android ARM64.",
+      "date": "2026-12-12",
+      "category": "porting",
+      "projects": [
+        "bully-nx2"
+      ],
+      "sources": [
+        "https://github.com/irolup/bully-nx2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/irolup/bully-nx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-12-cemu-nx2-nas.md",
+      "slug": "cemu-nx2-nas",
+      "title": "Cemu-NX2 NAS: Wii U dal NAS",
+      "description": "Wii U dal NAS. Il fork di Cemu-nx aggiunge caricamento da condivisioni SMB e integrazione Tailscale per accedere alla libreria anche da remoto.",
+      "date": "2026-12-12",
+      "category": "emulatori",
+      "projects": [
+        "cemu-nx2-nas"
+      ],
+      "sources": [
+        "https://github.com/Ltsmba/Cemu-NX2-NAS"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ltsmba/cemu-nx2-nas"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-cheeky-nands-02-prodinfof.md",
       "slug": "cheeky-nands-02-prodinfof",
       "title": "cheeky-nands 0.2 amplia il backup della memoria interna di Switch 2",
@@ -309,6 +349,26 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/kuzan-dev/cyberpunk-switch2-android"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-12-dozer.md",
+      "slug": "dozer",
+      "title": "Dozer 0.2.9: Emulazione Switch 2 su PC",
+      "description": "Emulazione Switch 2 su PC. Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza.",
+      "date": "2026-12-12",
+      "category": "emulatori",
+      "projects": [
+        "dozer"
+      ],
+      "sources": [
+        "https://github.com/Mvii7/Dozer"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mvii7/dozer"
       ],
       "events": [],
       "versions": []
@@ -3147,6 +3207,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-12-nup-studio.md",
+      "slug": "nup-studio",
+      "title": "NUP Studio: Gestione NUP su macOS",
+      "description": "Gestione NUP su macOS. Applicazione SwiftUI per contenitori NUP del progetto a55uka/nup.",
+      "date": "2026-12-12",
+      "category": "pc-accessori",
+      "projects": [
+        "nup-studio"
+      ],
+      "sources": [
+        "https://github.com/darkuser89/NUP-NX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/darkuser89/nup-nx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-01-nx2-flow-050-compatibilita.md",
       "slug": "nx2-flow-050-compatibilita",
       "title": "nx2-flow e nx2-layered cambiano marcia: più compatibilità, mod e backup compressi",
@@ -3528,6 +3608,26 @@
         "v0.7.4-alpha",
         "v0.7.5"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-12-nx2-local-updater-esp32.md",
+      "slug": "nx2-local-updater-esp32",
+      "title": "NX2 Local Updater: Aggiornamento offline da Windows",
+      "description": "Aggiornamento offline da Windows. Il frontend Windows di NX2 Local Updater usa una scheda ESP32-S3 come interfaccia radio LDN, evitando Linux e la necessità di una Switch 1 durante il trasferimento.",
+      "date": "2026-12-12",
+      "category": "modding",
+      "projects": [
+        "nx2-local-updater-esp32"
+      ],
+      "sources": [
+        "https://github.com/kazumogux/nx2-windows-esp32"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kazumogux/nx2-windows-esp32"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-nx2-savekeeper.md",
@@ -5264,6 +5364,26 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/dialingspoon527/switch2-lab"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-12-switch2-linux-audio.md",
+      "slug": "switch2-linux-audio",
+      "title": "switch2-linux-audio: Audio Bluetooth su Linux",
+      "description": "Audio Bluetooth su Linux. Il progetto permette a un PC Linux di ricevere l'audio Bluetooth di Switch 2, gestire il volume e, con hardware compatibile, risvegliare la console dalla sospensione.",
+      "date": "2026-12-12",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-linux-audio"
+      ],
+      "sources": [
+        "https://github.com/JakeMartinezz/switch2-linux-audio"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jakemartinezz/switch2-linux-audio"
       ],
       "events": [],
       "versions": []
