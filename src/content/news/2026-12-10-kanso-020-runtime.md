@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -22,3 +22,7 @@ Le note della release elencano quattro titoli Switch 2 come giocabili, ma la tab
 La stessa tabella riporta Celeste, Pokémon Diamante Lucente e Super Mario Galaxy come giocabili; Octopath Traveler II raggiunge il gameplay e Smash Ultimate si ferma dopo l'avvio del combattimento. Sono risultati dichiarati dal progetto, non test indipendenti.
 
 La release include menu, loader e companion per Windows, Linux e macOS. Firmware numerico non specificato nella release; non prova supporto a 23.6.0. Usare dump propri e conservare backup dei salvataggi.
+
+## Aggiornamento del 12 dicembre — compatibilità rivista
+
+La tabella corrente del repository, ancora riferita alla versione 0.2.0, classifica ora Mario Kart World, Super Mario Bros. Wonder – Nintendo Switch 2 Edition, Zelda Tears of the Kingdom – Nintendo Switch 2 Edition e Fire Emblem Fortune's Weave come Playable. La precedente tabella al tag riportava invece semplici avvii. La revisione allinea la documentazione alle note di release, ma non aggiunge misurazioni dettagliate per questi quattro titoli. Non costituisce una nuova release né una verifica indipendente della giocabilità. [Tabella corrente](https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md).

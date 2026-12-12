@@ -1903,12 +1903,12 @@
     "author": "v0lumehi",
     "category": "loaders",
     "version": "0.2.0",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-12",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
     "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
     "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware.",
-    "limits": "Note release e tabella al tag discordanti sui giochi Switch 2: giocabilità non confermata. Firmware numerico e test indipendenti non verificati.",
+    "limits": "La tabella corrente classifica quattro giochi Switch 2 come Playable, diversamente dalla tabella al tag v0.2.0. Mancano misure dettagliate e test indipendenti; firmware numerico non verificato.",
     "repository": "https://github.com/v0lumehi/kanso",
     "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.0",
     "history": [
@@ -1919,6 +1919,10 @@
       {
         "date": "2026-12-10",
         "text": "0.2.0: runtime diretto, shader pack e driver dedicato; compatibilità Switch 2 da chiarire."
+      },
+      {
+        "date": "2026-12-12",
+        "text": "Tabella corrente rivista: quattro titoli Switch 2 indicati come Playable, senza nuova release verificata."
       }
     ],
     "cover": "images/covers/projects/kanso.svg",
