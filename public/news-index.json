@@ -3639,6 +3639,30 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-12-nx2-over-civ7.md",
+      "slug": "nx2-over-civ7",
+      "title": "nx2-over-civ7: Civilization VII come titolo host",
+      "description": "Il progetto combina fork di nx2-flow 0.7.3 e kaiHEN 20261202.1 per eseguire giochi Switch 2 nel processo di Civilization VII, con circa 6 GB anziché 9 GB di memoria.",
+      "date": "2026-12-12",
+      "category": "loaders",
+      "projects": [
+        "nx2-over-civ7"
+      ],
+      "sources": [
+        "https://github.com/superzeldalink/nx2-over-civ7",
+        "https://github.com/superzeldalink/nx2-flow/tree/nx2-over-civ7",
+        "https://github.com/superzeldalink/kaihen/tree/nx2-over-civ7"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/superzeldalink/kaihen",
+        "https://github.com/superzeldalink/nx2-flow",
+        "https://github.com/superzeldalink/nx2-over-civ7"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-nx2-savekeeper.md",
       "slug": "nx2-savekeeper",
       "title": "nx2-savekeeper: backup automatici dei salvataggi",
@@ -3725,6 +3749,37 @@
       "versions": [
         "cloud-builder-app",
         "nx2apple-shell"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-12-nx2linux.md",
+      "slug": "nx2linux",
+      "title": "NX2Linux: Arch Linux e KDE sulla console",
+      "description": "NX2Linux esegue localmente Arch Linux ARM tramite Linux Kernel Library adattata e runtime ARM64, senza sostituire il sistema della console.",
+      "date": "2026-12-12",
+      "category": "homebrew",
+      "projects": [
+        "nx2linux"
+      ],
+      "sources": [
+        "https://github.com/EreCore/NX2Linux",
+        "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1",
+        "https://github.com/EreCore/NX2Linux/blob/main/docs/HARDWARE-TESTS.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/erecore/nx2linux"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/erecore/nx2linux",
+          "type": "release",
+          "identifier": "v0.5.1-local-rc1",
+          "url": "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1"
+        }
+      ],
+      "versions": [
+        "v0.5.1-local-rc1"
       ]
     },
     {
@@ -4214,6 +4269,26 @@
       "versions": [
         "v0.5.2"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-12-pokoedit.md",
+      "slug": "pokoedit",
+      "title": "PokoEdit: Editor dei salvataggi di Pokopia",
+      "description": "PokoEdit modifica direttamente copie dei salvataggi di Pokémon Pokopia sulla microSD.",
+      "date": "2026-12-12",
+      "category": "homebrew",
+      "projects": [
+        "pokoedit"
+      ],
+      "sources": [
+        "https://github.com/mow20/pokopia-save-editor"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mow20/pokopia-save-editor"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-11-portal2-switch2.md",

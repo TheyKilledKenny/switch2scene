@@ -4170,5 +4170,74 @@
     ],
     "cover": "images/covers/projects/switch2-linux-audio.svg",
     "coverAlt": "switch2-linux-audio — Audio Bluetooth su Linux"
+  },
+  {
+    "slug": "nx2-over-civ7",
+    "name": "nx2-over-civ7",
+    "author": "superzeldalink",
+    "category": "loaders",
+    "version": "Sperimentale",
+    "status": "Sorgenti / WIP",
+    "description": "Civilization VII come titolo host",
+    "requirements": "Switch 2 con firmware 23.0.1, Civilization VII, fork compatibili e dump propri.",
+    "details": "Il progetto combina fork di nx2-flow 0.7.3 e kaiHEN 20261202.1 per eseguire giochi Switch 2 nel processo di Civilization VII, con circa 6 GB anziché 9 GB di memoria. Il loader adatta le allocazioni e gestisce i servizi mancanti. L'autore dichiara test positivi con Tears of the Kingdom Switch 2 Edition, Welcome Tour, Silksong e Bananza.",
+    "limits": "Test su una sola console; GameShare non funziona, possibili blocchi. Non è un nuovo jailbreak.",
+    "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+    "releases": "https://github.com/superzeldalink/nx2-over-civ7",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Civilization VII come titolo host"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/nx2-over-civ7.svg",
+    "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
+  },
+  {
+    "slug": "nx2linux",
+    "name": "NX2Linux",
+    "author": "EreCore",
+    "category": "homebrew",
+    "version": "0.5.1 Local RC1",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Arch Linux e KDE sulla console",
+    "requirements": "Ambiente homebrew compatibile, PC Arch Linux x86-64, 43 GiB liberi sul PC e 9 GiB su microSD.",
+    "details": "NX2Linux esegue localmente Arch Linux ARM tramite Linux Kernel Library adattata e runtime ARM64, senza sostituire il sistema della console. Le prove hardware del 10 dicembre mostrano KDE Plasma sotto Mario Kart World; il terminale funziona anche con Civilization VII. La RC1 pubblica richiede la preparazione del sistema su PC.",
+    "limits": "Rendering software lento; KDE completo non funziona con Civ VII. La RC1 esatta non è ancora validata su hardware; archivio offline precompilato in preparazione.",
+    "repository": "https://github.com/EreCore/NX2Linux",
+    "releases": "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Arch Linux e KDE sulla console"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/nx2linux.svg",
+    "coverAlt": "NX2Linux: Arch Linux e KDE sulla console"
+  },
+  {
+    "slug": "pokoedit",
+    "name": "PokoEdit",
+    "author": "mow20",
+    "category": "homebrew",
+    "version": "0.9.0",
+    "status": "Sorgenti / WIP",
+    "description": "Editor dei salvataggi di Pokopia",
+    "requirements": "kaiHEN 20261128.1, hbmenu, gioco chiuso, compilazione da sorgente.",
+    "details": "PokoEdit modifica direttamente copie dei salvataggi di Pokémon Pokopia sulla microSD. Supporta monete, inventario da 130 slot, amicizia, abilità, catalogo e backup verificati. Le versioni dei salvataggi 2.0.1 e 3.0.0 hanno supporto completo; 1.0.4 solo campi base.",
+    "limits": "Nessun binario pubblico confermato; tabelle derivate dal gioco escluse, alcune funzioni disabilitate senza di esse. Test hardware dichiarati su copia sacrificabile; conservare backup.",
+    "repository": "https://github.com/mow20/pokopia-save-editor",
+    "releases": "https://github.com/mow20/pokopia-save-editor",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Editor dei salvataggi di Pokopia"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/pokoedit.svg",
+    "coverAlt": "PokoEdit: Editor dei salvataggi di Pokopia"
   }
 ]
