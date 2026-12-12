@@ -213,15 +213,15 @@
     "name": "melonDS NX2",
     "category": "emulatori",
     "author": "Clutch0011",
-    "version": "1.1",
-    "checkedAt": "2026-12-06",
-    "status": "Beta",
+    "version": "2.0",
+    "checkedAt": "2026-12-12",
+    "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
-    "details": "JIT, rendering fino a 4×, touchscreen, FreeBIOS, save state compatibili con PC, server WFC alternativi, microfono reale e ROM ZIP.",
-    "limits": "DSi sperimentale; Wi-Fi in DSi non garantito; multiplayer locale e slot GBA assenti.",
+    "details": "JIT, rendering fino a 4×, touchscreen, FreeBIOS, save state compatibili con PC, server WFC alternativi, microfono reale e ROM ZIP. La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
+    "limits": "DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
     "repository": "https://github.com/Clutch0011/melonDS-NX2",
-    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases",
+    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0",
     "history": [
       {
         "date": "2026-11-27",
@@ -230,6 +230,10 @@
       {
         "date": "2026-12-04",
         "text": "Versione 1.1: server WFC alternativi, microfono anche in dock, ROM ZIP e correzione salvataggio impostazioni."
+      },
+      {
+        "date": "2026-12-12",
+        "text": "La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -678,15 +682,15 @@
     "name": "ounce-mtp",
     "category": "homebrew",
     "author": "asuasu",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "checkedAt": "2026-12-12",
-    "status": "Prima release",
+    "status": "Release pubblica",
     "description": "Server MTP USB per accedere a microSD e salvataggi da computer.",
     "requirements": "Switch 2 con kaiHEN, cavo dati USB; exFAT per file di almeno 4 GiB.",
-    "details": "Trasferimento, lettura parziale, gestione file e cartelle. L'autore misura con macOS/libmtp 105–116 MiB/s in download e 100–103 MiB/s in upload su USB 3; la cartella Nintendo è protetta. I sorgenti attuali documentano accesso diretto ai salvataggi e gestione cache; test Windows dichiarati fino a 25 GB in download e 6 GB in upload.",
-    "limits": "Linux non testato; nomi non ASCII rifiutati, un trasferimento per volta. Modifiche ai salvataggi immediate: fare backup e chiudere il gioco. Nuove funzioni non confermate nella release 0.0.3.",
+    "details": "Trasferimento, lettura parziale, gestione file e cartelle. L'autore misura con macOS/libmtp 105–116 MiB/s in download e 100–103 MiB/s in upload su USB 3; la cartella Nintendo è protetta. I sorgenti attuali documentano accesso diretto ai salvataggi e gestione cache; test Windows dichiarati fino a 25 GB in download e 6 GB in upload. La release 0.0.4 del 12 dicembre rende disponibile il NRO con gestione dei salvataggi e delle cache descritta sopra. Effettuare backup prima delle modifiche; Linux e firmware specifico non confermati.",
+    "limits": "Linux non testato; backup prima delle modifiche; firmware specifico non indicato.",
     "repository": "https://github.com/asuasu/ounce-mtp",
-    "releases": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3",
+    "releases": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4",
     "history": [
       {
         "date": "2026-12-12",
@@ -703,6 +707,10 @@
       {
         "date": "2026-12-03",
         "text": "0.0.2–0.0.3: prestazioni e upload di grandi dimensioni su Windows, pausa e annullamento."
+      },
+      {
+        "date": "2026-12-12",
+        "text": "La release 0.0.4 del 12 dicembre rende disponibile il NRO con gestione dei salvataggi e delle cache descritta sopra. Effettuare backup prima delle modifiche; Linux e firmware specifico non confermati."
       }
     ],
     "cover": "images/covers/projects/ounce-mtp.svg",
@@ -3992,18 +4000,22 @@
     "name": "SW2Tide",
     "author": "Rodpad",
     "category": "homebrew",
-    "version": "",
-    "status": "Sorgenti / WIP",
+    "version": "0.7",
+    "status": "Release pubblica",
     "description": "Lettore TIDAL non ufficiale per Switch 2 homebrew.",
     "requirements": "Ambiente homebrew Switch 2, rete e abbonamento TIDAL personale.",
-    "details": "Streaming FLAC, decodifica FFmpeg, login QR, EQ 15 bande, playlist e visualizzatori.",
-    "limits": "API non documentate, uscita audio 48 kHz/16 bit; firmware, binario e test indipendenti non confermati.",
+    "details": "Streaming FLAC, decodifica FFmpeg, login QR, EQ 15 bande, playlist e visualizzatori. La prima release pubblica 0.7, datata 11 dicembre UTC, distribuisce il NRO. Restano i limiti delle API non ufficiali e l'assenza di test indipendenti.",
+    "limits": "API non ufficiali; firmware e test indipendenti non confermati.",
     "repository": "https://github.com/Rodpad/SW2Tide",
-    "releases": "https://github.com/Rodpad/SW2Tide",
+    "releases": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7",
     "history": [
       {
         "date": "2026-12-12",
         "text": "Documentazione del progetto verificata; release non accertata."
+      },
+      {
+        "date": "2026-12-12",
+        "text": "La prima release pubblica 0.7, datata 11 dicembre UTC, distribuisce il NRO. Restano i limiti delle API non ufficiali e l'assenza di test indipendenti."
       }
     ],
     "checkedAt": "2026-12-12",

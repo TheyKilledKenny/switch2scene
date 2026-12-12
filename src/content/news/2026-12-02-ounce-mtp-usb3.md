@@ -6,7 +6,7 @@ date: "2026-12-02"
 category: homebrew
 featured: false
 projects: ["ounce-mtp"]
-sources: ["https://github.com/asuasu/ounce-mtp","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3"]
+sources: ["https://github.com/asuasu/ounce-mtp","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4"]
 cover: "images/covers/news/ounce-mtp-usb3.svg"
 coverAlt: "ounce-mtp Salvataggi via USB — Gestione diretta da computer"
 ---
@@ -34,3 +34,9 @@ La release contiene già il file NRO. Per chi sposta frequentemente grandi quant
 Il README attuale documenta una modalità dedicata ai salvataggi, separata dalla normale navigazione della microSD. I file sono organizzati per gioco e utente, con accesso anche ai salvataggi condivisi e alle cache. Si possono copiare, sostituire, rinominare e cancellare singoli file; le modifiche vengono registrate immediatamente. È possibile anche creare cache sulla SD. La cartella Nintendo resta protetta nella modalità normale.
 
 Prima di modificare un salvataggio, conservatene una copia e chiudete il gioco: una modifica errata può compromettere i progressi. L'autore riferisce inoltre test con Esplora file di Windows via USB 3, con download fino a 25 GB e upload fino a 6 GB a circa 105 MiB/s. Linux non è ancora testato. Il firmware preciso non è indicato e non è verificato che le nuove funzioni siano incluse nella release 0.0.3: sono documentate nei sorgenti attuali.
+
+## Aggiornamento del 12 dicembre 2026
+
+La release 0.0.4 del 12 dicembre rende disponibile il NRO con gestione dei salvataggi e delle cache descritta sopra. Effettuare backup prima delle modifiche; Linux e firmware specifico non confermati.
+
+[Release e download](https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4).

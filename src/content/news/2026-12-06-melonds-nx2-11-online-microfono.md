@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: emulatori
 featured: true
 projects: ["melonds-nx2"]
-sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1"]
+sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0"]
 cover: "images/covers/news/melonds-nx2-11-online-microfono.svg"
 coverAlt: "melonDS NX2 1.1 — Online WFC, microfono e ZIP"
 ---
@@ -24,3 +24,9 @@ Il microfono della console ora viene utilizzato dai giochi anche in dock. Per si
 Le ROM ZIP vengono riconosciute direttamente, anche con più giochi nello stesso archivio. La release corregge inoltre la persistenza delle impostazioni firmware e WFC e modifica il comportamento dei pulsanti quando si ruotano gli schermi.
 
 Serve un ambiente kaiHEN funzionante. La build usa libkaihen 20261117.1; il firmware 23.0.1 è il riferimento documentato per la beta precedente, non una nuova matrice di compatibilità. La modalità DSi resta sperimentale e richiede i relativi dump; lo slot GBA non è supportato. Conservate copie dei salvataggi prima di aggiornare.
+
+## Aggiornamento del 12 dicembre 2026
+
+La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.
+
+[Release e download](https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0).

@@ -2833,7 +2833,8 @@
         "melonds-nx2"
       ],
       "sources": [
-        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1"
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1",
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -2845,10 +2846,17 @@
           "type": "release",
           "identifier": "v1.1",
           "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "release",
+          "identifier": "v2.0",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0"
         }
       ],
       "versions": [
-        "v1.1"
+        "v1.1",
+        "v2.0"
       ]
     },
     {
@@ -3911,7 +3919,8 @@
         "https://github.com/asuasu/ounce-mtp",
         "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1",
         "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2",
-        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3"
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3",
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4"
       ],
       "eventIds": [],
       "repositories": [
@@ -3935,12 +3944,19 @@
           "type": "release",
           "identifier": "0.0.3",
           "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-mtp",
+          "type": "release",
+          "identifier": "0.0.4",
+          "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4"
         }
       ],
       "versions": [
         "0.0.1",
         "0.0.2",
-        "0.0.3"
+        "0.0.3",
+        "0.0.4"
       ]
     },
     {
@@ -5361,14 +5377,24 @@
       ],
       "sources": [
         "https://github.com/Rodpad/SW2Tide",
-        "https://github.com/Rodpad/SW2Tide/blob/main/README.md"
+        "https://github.com/Rodpad/SW2Tide/blob/main/README.md",
+        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/rodpad/sw2tide"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/rodpad/sw2tide",
+          "type": "release",
+          "identifier": "v0.7",
+          "url": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7"
+        }
+      ],
+      "versions": [
+        "v0.7"
+      ]
     },
     {
       "file": "src/content/news/2026-12-10-sw2transfer-220.md",
