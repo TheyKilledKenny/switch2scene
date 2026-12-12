@@ -281,6 +281,30 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-12-civswitchfs-kaihen-split.md",
+      "slug": "civswitchfs-kaihen-split",
+      "title": "CivSwitchFS Split: Salvataggio e payload separati",
+      "description": "Il fork di CivSwitchFS integra la catena kaiHEN derivata dal lavoro di s8n e separa il salvataggio persistente dal payload su microSD.",
+      "date": "2026-12-12",
+      "category": "jailbreak",
+      "projects": [
+        "civswitchfs-kaihen-split"
+      ],
+      "sources": [
+        "https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split",
+        "https://github.com/ItsNerisma/CivSwitchFS",
+        "https://github.com/s8n/CivSwitchFS-kaiHEN"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsnerisma/civswitchfs",
+        "https://github.com/lananahwp/civswitchfs-kaihen-split",
+        "https://github.com/s8n/civswitchfs-kaihen"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-civswitchfs-safe-edition-101.md",
       "slug": "civswitchfs-safe-edition-101",
       "title": "CivSwitchFS Safe Edition: un installer Windows con rete isolata",
@@ -369,6 +393,28 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/mvii7/dozer"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-12-dragons-crown-pro-nx2.md",
+      "slug": "dragons-crown-pro-nx2",
+      "title": "Dragon’s Crown Pro: Adattamento sperimentale PS4",
+      "description": "La documentazione del 12 dicembre descrive un adattamento di Dragon’s Crown Pro da PS4 con Box64, Mesa e libounce, basato sul progetto DevCrashDay.",
+      "date": "2026-12-12",
+      "category": "porting",
+      "projects": [
+        "dragons-crown-pro-nx2"
+      ],
+      "sources": [
+        "https://github.com/mikeydislog/dragons-crown-pro-nx2",
+        "https://github.com/DevCrashDay/dragons-crown-pro-nx"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/devcrashday/dragons-crown-pro-nx",
+        "https://github.com/mikeydislog/dragons-crown-pro-nx2"
       ],
       "events": [],
       "versions": []
@@ -2977,6 +3023,28 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-12-nfsmw-switch2.md",
+      "slug": "nfsmw-switch2",
+      "title": "Need for Speed Most Wanted: Ricompilazione Xbox 360",
+      "description": "Il fork Switch 2 del porting di Need for Speed Most Wanted (2005) descrive ricompilazione statica PowerPC tramite ReXGlue e rendering Vulkan NVK.",
+      "date": "2026-12-12",
+      "category": "porting",
+      "projects": [
+        "nfsmw-switch2"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/nfsmw-Switch2",
+        "https://github.com/StevensND/nfsmw-nx"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/nfsmw-switch2",
+        "https://github.com/stevensnd/nfsmw-nx"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-ns2mcp-040.md",
       "slug": "ns2mcp-040",
       "title": "NS2MCP 0.4.0: un server MCP per Switch 2",
@@ -3977,7 +4045,8 @@
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2",
         "https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50",
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3",
-        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4"
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4",
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -4013,13 +4082,20 @@
           "type": "release",
           "identifier": "v0.1.4",
           "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.4.1",
+          "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1"
         }
       ],
       "versions": [
         "v0.1.1",
         "v0.1.2",
         "v0.1.3",
-        "v0.1.4"
+        "v0.1.4",
+        "v0.1.4.1"
       ]
     },
     {
@@ -4251,6 +4327,26 @@
       "versions": [
         "v1.0.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-12-pikmin4-switch2-edition-60fps.md",
+      "slug": "pikmin4-switch2-edition-60fps",
+      "title": "Pikmin 4 Switch 2 Edition: Patch 60 FPS per la versione 2.0.0",
+      "description": "Una patch distinta da quella di Cristonimus interviene sui limiti di frame rate e sul clock del motore di Pikmin 4 Switch 2 Edition + Dandori Academy 2.0.0.",
+      "date": "2026-12-12",
+      "category": "modding",
+      "projects": [
+        "pikmin4-switch2-edition-60fps"
+      ],
+      "sources": [
+        "https://github.com/JokerDKha/pikmin4-60fps-switch2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jokerdkha/pikmin4-60fps-switch2"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-07-pkforge-switch2.md",

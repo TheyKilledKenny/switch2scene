@@ -2276,7 +2276,7 @@
     "name": "Ounce2NX",
     "author": "traumzip",
     "category": "porting",
-    "version": "0.1.4",
+    "version": "0.1.4.1",
     "checkedAt": "2026-12-12",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
@@ -2284,7 +2284,7 @@
     "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco. 0.1.4: Nuova regolazione del dettaglio delle texture per Pokopia, Fast Fusion e Mario Tennis Fever; estrazione shader RE Engine e Unreal Engine; ottimizzazioni di rendering e latenza per Mario Tennis Fever.",
     "limits": "Pokopia e Mario Tennis Fever indicati nella FAQ; Fast Fusion in sviluppo. Calo di frame rate, difetti grafici, dock non testato, nessuna verifica indipendente.",
     "repository": "https://github.com/traumzip/Ounce2NX",
-    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4",
+    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1",
     "history": [
       {
         "date": "2026-12-06",
@@ -2301,6 +2301,10 @@
       {
         "date": "2026-12-12",
         "text": "0.1.4: Nuova regolazione del dettaglio delle texture per Pokopia, Fast Fusion e Mario Tennis Fever; estrazione shader RE Engine e Unreal Engine; ottimizzazioni di rendering e latenza per Mario Tennis Fever."
+      },
+      {
+        "date": "2026-12-12",
+        "text": "La versione 0.1.4.1 disattiva il limitatore rielaborato a 30 FPS di Mario Tennis Fever per correggere un blocco nella modalità torre. È necessario ricostruire i titoli; nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
@@ -4251,5 +4255,97 @@
     "checkedAt": "2026-12-12",
     "cover": "images/covers/projects/pokoedit.svg",
     "coverAlt": "PokoEdit: Editor dei salvataggi di Pokopia"
+  },
+  {
+    "slug": "civswitchfs-kaihen-split",
+    "name": "CivSwitchFS Split",
+    "author": "LananaHWP",
+    "category": "jailbreak",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Salvataggio e payload separati",
+    "requirements": "Firmware 23.0.1, Civilization VII 1.0.0 fisico, kaiHEN 20261201/.1; accesso iniziale già funzionante.",
+    "details": "Il fork di CivSwitchFS integra la catena kaiHEN derivata dal lavoro di s8n e separa il salvataggio persistente dal payload su microSD. Introduce attesa del montaggio della scheda e correzioni dei buffer. Gli aggiornamenti del payload non richiedono la ricostruzione dell'intero salvataggio.",
+    "limits": "Catena in test, rischio brick esplicitamente dichiarato. Non è un nuovo exploit per firmware recenti né un CFW permanente.",
+    "repository": "https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split",
+    "releases": "https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Salvataggio e payload separati"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/civswitchfs-kaihen-split.svg",
+    "coverAlt": "CivSwitchFS Split: Salvataggio e payload separati"
+  },
+  {
+    "slug": "dragons-crown-pro-nx2",
+    "name": "Dragon’s Crown Pro",
+    "author": "mikeydislog",
+    "category": "porting",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Adattamento sperimentale PS4",
+    "requirements": "kaiHEN, title takeover, microSD FAT32 e copia legittima del gioco.",
+    "details": "La documentazione del 12 dicembre descrive un adattamento di Dragon’s Crown Pro da PS4 con Box64, Mesa e libounce, basato sul progetto DevCrashDay. Non è una ricompilazione statica pura. L'autore indica circa un minuto di avvio e scatti iniziali durante la compilazione degli shader, poi 60 FPS nelle azioni già in cache.",
+    "limits": "Binario e firmware preciso non confermati; prestazioni dichiarate, non verificate indipendentemente.",
+    "repository": "https://github.com/mikeydislog/dragons-crown-pro-nx2",
+    "releases": "https://github.com/mikeydislog/dragons-crown-pro-nx2",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Adattamento sperimentale PS4"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/dragons-crown-pro-nx2.svg",
+    "coverAlt": "Dragon’s Crown Pro: Adattamento sperimentale PS4"
+  },
+  {
+    "slug": "pikmin4-switch2-edition-60fps",
+    "name": "Pikmin 4 Switch 2 Edition",
+    "author": "JokerDKha",
+    "category": "modding",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Patch 60 FPS per la versione 2.0.0",
+    "requirements": "Versione 2.0.0 e BuildID D3A417650133546A11EDFB4EF0FE70B9.",
+    "details": "Una patch distinta da quella di Cristonimus interviene sui limiti di frame rate e sul clock del motore di Pikmin 4 Switch 2 Edition + Dandori Academy 2.0.0. L'autore documenta 60 FPS con risoluzione interna fino a 1080p nelle scene mostrate e 1% low di 49 FPS durante il gameplay.",
+    "limits": "Il README cita sia kaiHEN sia Atmosphère nelle istruzioni: compatibilità effettiva del loader e firmware non confermati. Nessun test indipendente.",
+    "repository": "https://github.com/JokerDKha/pikmin4-60fps-switch2",
+    "releases": "https://github.com/JokerDKha/pikmin4-60fps-switch2",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Patch 60 FPS per la versione 2.0.0"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/pikmin4-switch2-edition-60fps.svg",
+    "coverAlt": "Pikmin 4 Switch 2 Edition: Patch 60 FPS per la versione 2.0.0"
+  },
+  {
+    "slug": "nfsmw-switch2",
+    "name": "Need for Speed Most Wanted",
+    "author": "Pyro1992",
+    "category": "porting",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Ricompilazione Xbox 360",
+    "requirements": "Dump legittimo Xbox 360, ambiente homebrew e memoria sufficiente.",
+    "details": "Il fork Switch 2 del porting di Need for Speed Most Wanted (2005) descrive ricompilazione statica PowerPC tramite ReXGlue e rendering Vulkan NVK. Il target dichiarato è 30 FPS alle frequenze standard. La documentazione elenca diverse edizioni, ma le istruzioni Switch 2 citano specificamente USA e tedesca.",
+    "limits": "Non è confermata la disponibilità dei binari Switch 2 né il raggiungimento del target su hardware; l'installer collegato appartiene al progetto Switch 1.",
+    "repository": "https://github.com/Pyro1992/nfsmw-Switch2",
+    "releases": "https://github.com/Pyro1992/nfsmw-Switch2",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Ricompilazione Xbox 360"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/nfsmw-switch2.svg",
+    "coverAlt": "Need for Speed Most Wanted: Ricompilazione Xbox 360"
   }
 ]
