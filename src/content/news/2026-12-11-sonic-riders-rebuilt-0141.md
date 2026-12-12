@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: porting
 featured: false
 projects: ["sonic-riders-rebuilt"]
-sources: ["https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1"]
+sources: ["https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.4"]
 cover: "images/covers/news/sonic-riders-rebuilt-0141.svg"
 coverAlt: "Riders Rebuilt 0.14.1 — Shadow online"
 ---
@@ -20,3 +20,7 @@ Il menu è stato riorganizzato in un pannello laterale e si possono usare brani 
 È disponibile un pacchetto di setup dedicato a Switch 2, ancora sperimentale. La correzione musicale è stata provata su PC; le altre build sono state compilate ma non giocate per questa verifica. Non ci sono nuovi test hardware Switch 2 confermati né firmware numerico dichiarato. Serve una copia originale del gioco.
 
 [Release v0.14.1](https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1).
+
+## Aggiornamento del 12 dicembre — versione 0.14.4
+
+La release del 12 dicembre corregge la desincronizzazione online quando si selezionano Sonic's Shoes o Shadow's Shoes su dispositivi differenti. Gli aggiornamenti ricompilano solo le parti modificate su PC, Linux e setup Switch. Tutti i partecipanti devono usare la 0.14.4 (protocollo online 28). L'autore riferisce test PC/Linux e compilazione delle sette build, incluso il pacchetto sperimentale Switch 2, ma non nuovi test hardware sulla console.

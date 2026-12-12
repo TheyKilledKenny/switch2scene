@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: porting
 featured: false
 projects: ["ounce2nx"]
-sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3"]
+sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4"]
 cover: "images/covers/news/ounce2nx-giochi-switch2-su-switch1.svg"
 coverAlt: "Ounce2NX — Switch 2 su Switch 1"
 ---
@@ -32,3 +32,7 @@ La nuova release corregge un errore nella traduzione degli shader che, in Fast F
 ## Aggiornamento dell'8 dicembre — Ounce2NX 0.1.3
 
 La release del 7 dicembre introduce FXAA come alternativa per i giochi che usano DLSS, non disponibile sulla prima Switch. Aggiunge risoluzioni interne fino a 448 × 252, correzioni shader, ripresa delle compilazioni e gestione della disinstallazione. Occorre ricostruire i titoli per questa versione. Non dimostra piena giocabilità dei titoli in lavorazione o nuove compatibilità firmware.
+
+## Aggiornamento del 12 dicembre — versione 0.1.4
+
+La release del 12 dicembre aggiunge il controllo del dettaglio delle texture: ridurlo libera memoria, mentre Pokopia può ora usare anche il dettaglio massimo. Il nuovo estrattore legge shader di RE Engine e Unreal Engine. Il runtime evita di disegnare alcuni oggetti nascosti; Mario Tennis Fever beneficia di ombre più rapide, minore latenza dei comandi e velocità di gioco indipendente dal frame rate. Corrette anche le nuvole di Pokopia. Occorre ricostruire i titoli. AppImage e toolkit Linux sono disponibili; non sono documentati nuovi benchmark indipendenti o compatibilità firmware.
