@@ -4370,5 +4370,28 @@
     "checkedAt": "2026-12-12",
     "cover": "images/covers/projects/xc2-ns1-ns2-mod-converter.svg",
     "coverAlt": "XC2 Mod Converter"
+  },
+  {
+    "slug": "sw2rpgmgl",
+    "name": "SW2RPGMGL",
+    "author": "TEXI0N",
+    "category": "homebrew",
+    "version": "0.3.5",
+    "status": "Release pubblica / WIP",
+    "description": "Un launcher homebrew per RPG Maker e WOLF RPG Editor, con output 1080p e salvataggi condivisibili con PC.",
+    "requirements": "kaiHEN, giochi RPG Maker o WOLF propri.",
+    "details": "MV/MZ, XP/VX/VX Ace, WOLF; 1080p, menu rapido e salvataggi compatibili PC.",
+    "limits": "Compatibilità variabile, firmware non specificato, test indipendenti assenti.",
+    "repository": "https://github.com/TEXI0N/SW2RPGMGL",
+    "releases": "https://github.com/TEXI0N/SW2RPGMGL/releases/tag/v0.3.5",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "0.3.5: 1080p, miglioramenti e correzioni."
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/sw2rpgmgl.svg",
+    "coverAlt": "SW2RPGMGL 0.3.5: i giochi RPG Maker su Switch 2"
   }
 ]

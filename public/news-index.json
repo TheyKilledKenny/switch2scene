@@ -5462,6 +5462,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-12-sw2rpgmgl.md",
+      "slug": "sw2rpgmgl",
+      "title": "SW2RPGMGL 0.3.5: i giochi RPG Maker su Switch 2",
+      "description": "Un launcher homebrew per RPG Maker e WOLF RPG Editor, con output 1080p e salvataggi condivisibili con PC.",
+      "date": "2026-12-12",
+      "category": "homebrew",
+      "projects": [
+        "sw2rpgmgl"
+      ],
+      "sources": [
+        "https://github.com/TEXI0N/SW2RPGMGL",
+        "https://github.com/TEXI0N/SW2RPGMGL/releases/tag/v0.3.5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/texi0n/sw2rpgmgl"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/texi0n/sw2rpgmgl",
+          "type": "release",
+          "identifier": "v0.3.5",
+          "url": "https://github.com/TEXI0N/SW2RPGMGL/releases/tag/v0.3.5"
+        }
+      ],
+      "versions": [
+        "v0.3.5"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-12-sw2tide.md",
       "slug": "sw2tide",
       "title": "SW2Tide porta TIDAL su Switch 2 con un lettore musicale nativo",
