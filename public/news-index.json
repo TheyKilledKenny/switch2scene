@@ -1320,7 +1320,8 @@
       "sources": [
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116",
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208",
-        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035"
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035",
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"
       ],
       "eventIds": [],
       "repositories": [
@@ -1344,12 +1345,19 @@
           "type": "release",
           "identifier": "20261211-1035",
           "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "release",
+          "identifier": "20261212-1202",
+          "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"
         }
       ],
       "versions": [
         "20261208-1116",
         "20261210-1208",
-        "20261211-1035"
+        "20261211-1035",
+        "20261212-1202"
       ]
     },
     {
@@ -2919,6 +2927,46 @@
       ],
       "versions": [
         "v0.4.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-12-ns2xn64-enhanced.md",
+      "slug": "ns2xn64-enhanced",
+      "title": "NS2xN64-Enhanced 1.0.0: due core N64 e giochi da NAS",
+      "description": "Emulatore nativo con rendering fino a 1440×1080, salvataggi rapidi e multiplayer locale.",
+      "date": "2026-12-12",
+      "category": "emulatori",
+      "projects": [
+        "ns2xn64-enhanced"
+      ],
+      "sources": [
+        "https://github.com/blueshockz47/NS2xN64-Enhanced",
+        "https://github.com/blueshockz47/NS2xN64-Enhanced/releases/tag/v1.0.0-Stable",
+        "https://github.com/blueshockz47/NS2xN64-Enhanced/blob/main/VERIFICATION.md",
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blueshockz47/ns2xn64-enhanced",
+        "https://github.com/yyoossk/kaihen-installer"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blueshockz47/ns2xn64-enhanced",
+          "type": "release",
+          "identifier": "v1.0.0-Stable",
+          "url": "https://github.com/blueshockz47/NS2xN64-Enhanced/releases/tag/v1.0.0-Stable"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "release",
+          "identifier": "20261212-1202",
+          "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"
+        }
+      ],
+      "versions": [
+        "20261212-1202",
+        "v1.0.0-Stable"
       ]
     },
     {

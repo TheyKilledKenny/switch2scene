@@ -1811,15 +1811,15 @@
     "name": "kaiHEN Installer",
     "author": "yyoossk",
     "category": "pc-accessori",
-    "version": "20261211-1035",
-    "checkedAt": "2026-12-11",
+    "version": "20261212-1202",
+    "checkedAt": "2026-12-12",
     "status": "Release pubblica (sperimentale)",
     "description": "Strumento esterno per installare kaiHEN.",
     "requirements": "Windows o Android; firmware 23.0.1 e kaiHEN 20261201.1 indicati.",
     "details": "Distribuzione con build stock kaiHEN.",
     "limits": "Avvio Android non verificato; rischio brick. Non dimostra compatibilità con altri firmware.",
     "repository": "https://github.com/yyoossk/kaihen-installer",
-    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035",
+    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202",
     "history": [
       {
         "date": "2026-12-03",
@@ -1836,6 +1836,10 @@
       {
         "date": "2026-12-11",
         "text": "NS2xPCSX-Enhanced aggiunto al catalogo stock: 48 app."
+      },
+      {
+        "date": "2026-12-12",
+        "text": "NS2xN64-Enhanced aggiunto al catalogo stock: 49 app."
       }
     ],
     "cover": "images/covers/projects/kaihen-installer.svg",
@@ -3997,5 +4001,28 @@
     "checkedAt": "2026-12-12",
     "cover": "images/covers/projects/sw2tide.svg",
     "coverAlt": "SW2Tide — Lettore musicale nativo"
+  },
+  {
+    "slug": "ns2xn64-enhanced",
+    "name": "NS2xN64-Enhanced",
+    "author": "blueshockz47 / SwitchNest",
+    "category": "emulatori",
+    "version": "1.0.0-Stable",
+    "status": "Release pubblica",
+    "description": "Emulatore nativo con rendering fino a 1440×1080, salvataggi rapidi e multiplayer locale.",
+    "requirements": "Switch 2 con kaiHEN funzionante, microSD e dump propri; NAS SMB2/3 opzionale.",
+    "details": "ParaLLEl-N64 e Mupen64Plus-Next, cinque risoluzioni interne, dieci slot di stato per gioco e core, due Joy-Con per multiplayer locale.",
+    "limits": "Test automatici superati; verifica finale del kit su console, NAS e multiplayer ancora richiesta. Nessuna garanzia di 60 FPS universali.",
+    "repository": "https://github.com/blueshockz47/NS2xN64-Enhanced",
+    "releases": "https://github.com/blueshockz47/NS2xN64-Enhanced/releases/tag/v1.0.0-Stable",
+    "history": [
+      {
+        "date": "2026-12-11",
+        "text": "v1.0.0-Stable: rendering fino a 1440×1080, audio cubico e quattro temi."
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/ns2xn64-enhanced.svg",
+    "coverAlt": "NS2xN64-Enhanced — Emulatore Nintendo 64"
   }
 ]

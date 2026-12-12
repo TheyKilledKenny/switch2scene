@@ -6,7 +6,7 @@ date: "2026-12-08"
 category: homebrew
 featured: false
 projects: ["kaihen-installer"]
-sources: ["https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116","https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208","https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035"]
+sources: ["https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116","https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208","https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035","https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"]
 cover: "images/covers/news/kaihen-installer-46-app.svg"
 coverAlt: "kaiHEN Installer — 46 app nel catalogo"
 ---
@@ -21,3 +21,7 @@ L'installer distingue meglio gli ZIP di installazione dagli archivi dei sorgenti
 ## Aggiornamento dell’11 dicembre 2026
 
 La build 20261211-1035 aggiunge NS2xPCSX-Enhanced, emulatore PlayStation, al catalogo stock, che raggiunge 48 applicazioni. Serve il proprio BIOS PS1. Non è un nuovo jailbreak.
+
+## Aggiornamento del 12 dicembre
+
+La versione 20261212-1202 aggiunge NS2xN64-Enhanced al catalogo stock, che raggiunge 49 app. Non è un nuovo exploit. [Release](https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202).
