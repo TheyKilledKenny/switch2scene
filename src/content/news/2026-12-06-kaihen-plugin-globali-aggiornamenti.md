@@ -84,3 +84,9 @@ Il commit [3c14bf8](https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e
 ## Aggiornamento dell'11 dicembre
 
 La PR #71, aperta il 10 dicembre e aggiornata l'11, propone anche una correzione del blocco all'apertura di hbmenu tenendo premuto R. HEN rinvia la richiesta al servizio PM finché Loader non riprende, evitando l'attesa reciproca descritta dall'autore. La proposta introduce inoltre numerazione semantica per kaiHEN, mentre libkaihen conserva quella per data. La PR è aperta: non è una release né una correzione verificata indipendentemente.
+
+## Integrazione del 12 dicembre — numerazione semantica e fix di hbmenu
+
+La [PR #71](https://github.com/ouncebrew/kaihen/pull/71) è stata integrata nel ramo principale l'11 dicembre alle 21:42 italiane. Le future release di kaiHEN adotteranno versioni a tre componenti, come 1.0.0 e 1.0.1; le build manuali saranno identificate come `dev`, mentre libkaihen manterrà la numerazione per data. KaiHEN Updater è già predisposto nei sorgenti per riconoscere il nuovo formato.
+
+La modifica corregge inoltre una possibile attesa reciproca tra PM e Loader durante l'apertura di hbmenu con R: HEN rinvia la richiesta sull'applicazione attiva finché Loader non viene sbloccato. Il merge conferma l'integrazione del codice, non una nuova release binaria, test indipendenti o compatibilità con nuovi firmware. Il firmware dei test non è specificato nella PR.

@@ -5,15 +5,19 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-12",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
-    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria). Proposte aperte per ricarica HEN, CodeFS delle applet e stabilità dell'override. Dal 10 dicembre il ramo principale notifica ai plugin l'identificativo dell'applicazione attiva.",
+    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria). Proposte aperte per ricarica HEN, CodeFS delle applet e stabilità dell'override. Dal 10 dicembre il ramo principale notifica ai plugin l'identificativo dell'applicazione attiva. Dal giorno 11 dicembre, PR #71 integrata: versioni semantiche per kaiHEN e correzione del blocco di hbmenu con R.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build. Issue #68: alcune mod di codice Switch 1 richiedono adattamenti al layout dei moduli; soluzione generale non disponibile.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
     "history": [
+      {
+        "date": "2026-12-11",
+        "text": "PR #71 integrata: numerazione semantica, build manuali dev e correzione dell'attesa PM/Loader durante l'apertura di hbmenu. Non nuova release."
+      },
       {
         "date": "2026-12-02",
         "text": "PR #47 aggiornata: correzioni proposte per apertura hbmenu da Switch 2 Edition, riuso di oggetti CodeFS e cattura della policy Switch 1; non ancora integrata nella release ufficiale."
