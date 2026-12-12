@@ -4099,13 +4099,13 @@
     "slug": "dozer",
     "name": "Dozer 0.2.9",
     "author": "Mvii7",
-    "category": "emulatori",
+    "category": "pc-accessori",
     "version": "0.2.9",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-13",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
-    "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti.",
+    "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti. La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori.",
     "limits": "Solo GPU NVIDIA provate secondo la documentazione; risultati non indipendenti e non generalizzabili.",
     "repository": "https://github.com/Mvii7/Dozer",
     "releases": "https://github.com/Mvii7/Dozer/releases",
@@ -4113,6 +4113,10 @@
       {
         "date": "2026-12-12",
         "text": "Documentazione del progetto esaminata: Emulazione Switch 2 su PC."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori."
       }
     ],
     "cover": "images/covers/projects/dozer.svg",
@@ -4393,5 +4397,28 @@
     "checkedAt": "2026-12-12",
     "cover": "images/covers/projects/sw2rpgmgl.svg",
     "coverAlt": "SW2RPGMGL 0.3.5: i giochi RPG Maker su Switch 2"
+  },
+  {
+    "slug": "dadadush-iz2s-catalog",
+    "name": "Dadadush Homebrew Catalog",
+    "author": "dadadush",
+    "category": "homebrew",
+    "version": "IZSTORE4",
+    "status": "Catalogo pubblico",
+    "description": "Il feed IZSTORE4 di dadadush supporta risorse aggiuntive e file fino a 512 MiB.",
+    "requirements": "IZ2S Cheese 0.9.0 o successivo per IZSTORE4.",
+    "details": "Il catalogo community di dadadush per IZ2S Cheese 0.9.0 e successivi usa il formato IZSTORE4. Include applicazioni distribuite in ZIP con risorse e file fino a 512 MiB, contro 128 MiB dei feed precedenti. Il catalogo registra dimensioni e SHA-256 dei pacchetti e degli NRO. Per applicazioni con risorse in percorsi fissi sotto /switch/ l'autore raccomanda Cheese in formato NRO su kaiHEN. La data di introduzione del feed non è accertata; nessun test indipendente effettuato.",
+    "limits": "Data aggiornamento non accertata; verificare i pacchetti.",
+    "repository": "https://github.com/dadadush/switch2-homebrew-catalog",
+    "releases": "https://github.com/dadadush/switch2-homebrew-catalog",
+    "checkedAt": "2026-12-13",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Documentazione IZSTORE4 verificata."
+      }
+    ],
+    "cover": "images/covers/projects/dadadush-iz2s-catalog.svg",
+    "coverAlt": "IZ2S Cheese: un catalogo community con pacchetti ZIP"
   }
 ]

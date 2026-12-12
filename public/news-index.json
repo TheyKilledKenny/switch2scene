@@ -378,17 +378,40 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-13-dadadush-iz2s-catalog.md",
+      "slug": "dadadush-iz2s-catalog",
+      "title": "IZ2S Cheese: un catalogo community con pacchetti ZIP",
+      "description": "Il feed IZSTORE4 di dadadush supporta risorse aggiuntive e file fino a 512 MiB.",
+      "date": "2026-12-13",
+      "category": "homebrew",
+      "projects": [
+        "dadadush-iz2s-catalog",
+        "iz2s-cheese"
+      ],
+      "sources": [
+        "https://github.com/dadadush/switch2-homebrew-catalog"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/iz2s-cheese",
+        "https://github.com/dadadush/switch2-homebrew-catalog"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-dozer.md",
       "slug": "dozer",
       "title": "Dozer 0.2.9: Emulazione Switch 2 su PC",
       "description": "Emulazione Switch 2 su PC. Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza.",
       "date": "2026-12-12",
-      "category": "emulatori",
+      "category": "pc-accessori",
       "projects": [
         "dozer"
       ],
       "sources": [
-        "https://github.com/Mvii7/Dozer"
+        "https://github.com/Mvii7/Dozer",
+        "https://github.com/Mvii7/Dozer/blob/main/CHANGELOG_DOZER.md"
       ],
       "eventIds": [],
       "repositories": [
