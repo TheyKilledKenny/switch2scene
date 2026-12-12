@@ -6163,6 +6163,26 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-12-xc2-ns1-ns2-mod-converter.md",
+      "slug": "xc2-ns1-ns2-mod-converter",
+      "title": "Xenoblade Chronicles 2: un convertitore sperimentale per le mod",
+      "description": "Prototipo offline per adattare mod estetiche Switch 1 alla versione 3.0.1 in ambiente Recomp.",
+      "date": "2026-12-12",
+      "category": "modding",
+      "projects": [
+        "xc2-ns1-ns2-mod-converter"
+      ],
+      "sources": [
+        "https://github.com/hwakeyeTW/XC2-NS1-to-NS2-Mod-Converter"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hwakeyetw/xc2-ns1-to-ns2-mod-converter"
+      ],
+      "events": [],
+      "versions": []
     }
   ]
 }

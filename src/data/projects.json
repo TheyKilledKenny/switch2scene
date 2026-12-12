@@ -4347,5 +4347,28 @@
     "checkedAt": "2026-12-12",
     "cover": "images/covers/projects/nfsmw-switch2.svg",
     "coverAlt": "Need for Speed Most Wanted: Ricompilazione Xbox 360"
+  },
+  {
+    "slug": "xc2-ns1-ns2-mod-converter",
+    "name": "XC2 NS1 to NS2 Mod Converter",
+    "author": "hwakeyeTW",
+    "category": "modding",
+    "version": "0.1.0-alpha.1",
+    "status": "Sorgenti / WIP",
+    "description": "Prototipo offline per adattare mod estetiche Switch 1 alla versione 3.0.1 in ambiente Recomp.",
+    "requirements": "Dati propri di XC2 Switch 2 Edition 3.0.1, ambiente Recomp, Windows prioritario.",
+    "details": "Conversione WIMDO/WISMT, verifica statica shader, CLI e GUI Tkinter.",
+    "limits": "Non verificato su console fisica; nessuna release stabile; formati limitati.",
+    "repository": "https://github.com/hwakeyeTW/XC2-NS1-to-NS2-Mod-Converter",
+    "releases": "https://github.com/hwakeyeTW/XC2-NS1-to-NS2-Mod-Converter",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "Prototipo documentato; validazione statica, non test in gioco."
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "cover": "images/covers/projects/xc2-ns1-ns2-mod-converter.svg",
+    "coverAlt": "XC2 Mod Converter"
   }
 ]
