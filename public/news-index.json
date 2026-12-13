@@ -1708,7 +1708,8 @@
         "https://github.com/ouncebrew/kaihen/pull/64",
         "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa",
         "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328",
-        "https://github.com/ouncebrew/kaihen/pull/71"
+        "https://github.com/ouncebrew/kaihen/pull/71",
+        "https://github.com/ouncebrew/kaihen/pull/73"
       ],
       "eventIds": [],
       "repositories": [
@@ -1873,6 +1874,12 @@
           "type": "pull",
           "identifier": "71",
           "url": "https://github.com/ouncebrew/kaihen/pull/71"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "73",
+          "url": "https://github.com/ouncebrew/kaihen/pull/73"
         }
       ],
       "versions": [
