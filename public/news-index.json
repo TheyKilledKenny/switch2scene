@@ -1526,14 +1526,24 @@
         "kaihen-ftpd-plugin"
       ],
       "sources": [
-        "https://github.com/NerdsMcGee/kaihen-ftpd-plugin"
+        "https://github.com/NerdsMcGee/kaihen-ftpd-plugin",
+        "https://github.com/NerdsMcGee/kaihen-ftpd-plugin/releases/tag/v1.1.1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/nerdsmcgee/kaihen-ftpd-plugin"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/nerdsmcgee/kaihen-ftpd-plugin",
+          "type": "release",
+          "identifier": "v1.1.1",
+          "url": "https://github.com/NerdsMcGee/kaihen-ftpd-plugin/releases/tag/v1.1.1"
+        }
+      ],
+      "versions": [
+        "v1.1.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-08-kaihen-installer-46-app.md",
@@ -2027,7 +2037,8 @@
         "https://github.com/jasdhfafdsf-web/KaiMods",
         "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.2",
         "https://github.com/jasdhfafdsf-web/KaiMods/commit/7ff5931aebbb9de565eec68cd5aa392b24572528",
-        "https://github.com/jasdhfafdsf-web/KaiMods/blob/main/CHANGELOG.md"
+        "https://github.com/jasdhfafdsf-web/KaiMods/blob/main/CHANGELOG.md",
+        "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -2046,10 +2057,17 @@
           "type": "commit",
           "identifier": "7ff5931aebbb9de565eec68cd5aa392b24572528",
           "url": "https://github.com/jasdhfafdsf-web/KaiMods/commit/7ff5931aebbb9de565eec68cd5aa392b24572528"
+        },
+        {
+          "repository": "https://github.com/jasdhfafdsf-web/kaimods",
+          "type": "release",
+          "identifier": "v1.0.3",
+          "url": "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.3"
         }
       ],
       "versions": [
-        "v1.0.2"
+        "v1.0.2",
+        "v1.0.3"
       ]
     },
     {
@@ -6287,7 +6305,8 @@
       "sources": [
         "https://github.com/RAM-1EL/trishula",
         "https://github.com/RAM-1EL/trishula/commit/96d752aa38c6374fbd187833a63e4ecf9cb19620",
-        "https://github.com/PauloUbirajara/asuras-wrath-recomp"
+        "https://github.com/PauloUbirajara/asuras-wrath-recomp",
+        "https://github.com/RAM-1EL/trishula/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -6300,9 +6319,17 @@
           "type": "commit",
           "identifier": "96d752aa38c6374fbd187833a63e4ecf9cb19620",
           "url": "https://github.com/RAM-1EL/trishula/commit/96d752aa38c6374fbd187833a63e4ecf9cb19620"
+        },
+        {
+          "repository": "https://github.com/ram-1el/trishula",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/RAM-1EL/trishula/releases/tag/v1.0.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-02-ubuntu-firefox-homebrew.md",
