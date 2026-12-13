@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: porting
 featured: false
 projects: ["ounce2nx"]
-sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1"]
+sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1","https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/"]
 cover: "images/covers/news/ounce2nx-giochi-switch2-su-switch1.svg"
 coverAlt: "Ounce2NX — Switch 2 su Switch 1"
 ---
@@ -42,3 +42,9 @@ La release del 12 dicembre aggiunge il controllo del dettaglio delle texture: ri
 La versione 0.1.4.1 disattiva il limitatore rielaborato a 30 FPS di Mario Tennis Fever per correggere un blocco nella modalità torre. È necessario ricostruire i titoli; nessun test indipendente.
 
 [Release](https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1).
+
+## Aggiornamento del 13 dicembre 2026 — Bananza in fase di prototipo
+
+Il 10 dicembre, nella discussione GBAtemp, RadiantDelux ha riferito di aver avviato in-game un prototipo di Donkey Kong Bananza sulla prima Switch, dopo interventi sugli shader e sulle dimensioni dei salvataggi. È un risultato dichiarato da un contributore, non una release stabile né una prova di giocabilità completa. Non cambia i requisiti del runtime.
+
+- [Fonte](https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/)

@@ -3987,7 +3987,9 @@
       "sources": [
         "https://github.com/superzeldalink/nx2-over-civ7",
         "https://github.com/superzeldalink/nx2-flow/tree/nx2-over-civ7",
-        "https://github.com/superzeldalink/kaihen/tree/nx2-over-civ7"
+        "https://github.com/superzeldalink/kaihen/tree/nx2-over-civ7",
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/4e0b4d4b0b46d1a9eee0bd6ce85ff768ef117a19",
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/276257389fd9c8768a9fa8f967f8a4fb5bad3a73"
       ],
       "eventIds": [],
       "repositories": [
@@ -3995,7 +3997,20 @@
         "https://github.com/superzeldalink/nx2-flow",
         "https://github.com/superzeldalink/nx2-over-civ7"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "commit",
+          "identifier": "4e0b4d4b0b46d1a9eee0bd6ce85ff768ef117a19",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/4e0b4d4b0b46d1a9eee0bd6ce85ff768ef117a19"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "commit",
+          "identifier": "276257389fd9c8768a9fa8f967f8a4fb5bad3a73",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/276257389fd9c8768a9fa8f967f8a4fb5bad3a73"
+        }
+      ],
       "versions": []
     },
     {
@@ -4346,7 +4361,8 @@
         "https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50",
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3",
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4",
-        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1"
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1",
+        "https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/"
       ],
       "eventIds": [],
       "repositories": [
