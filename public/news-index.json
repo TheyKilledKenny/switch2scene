@@ -3993,7 +3993,9 @@
         "nx2apple"
       ],
       "sources": [
-        "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4"
+        "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4",
+        "https://github.com/LNPANDY/NX2Apple/commit/65e0076938f5d1f239f344e92358006cf0cad0b7",
+        "https://github.com/LNPANDY/NX2Apple/commit/e66506dc9fc445bb6357b769cd295639a5d2413e"
       ],
       "eventIds": [],
       "repositories": [
@@ -4005,6 +4007,18 @@
           "type": "release",
           "identifier": "v1.5.4",
           "url": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4"
+        },
+        {
+          "repository": "https://github.com/lnpandy/nx2apple",
+          "type": "commit",
+          "identifier": "65e0076938f5d1f239f344e92358006cf0cad0b7",
+          "url": "https://github.com/LNPANDY/NX2Apple/commit/65e0076938f5d1f239f344e92358006cf0cad0b7"
+        },
+        {
+          "repository": "https://github.com/lnpandy/nx2apple",
+          "type": "commit",
+          "identifier": "e66506dc9fc445bb6357b769cd295639a5d2413e",
+          "url": "https://github.com/LNPANDY/NX2Apple/commit/e66506dc9fc445bb6357b769cd295639a5d2413e"
         }
       ],
       "versions": [
