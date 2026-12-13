@@ -6,7 +6,7 @@ date: "2026-12-01"
 category: porting
 featured: false
 projects: ["slay-the-spire-2", "memkeeper"]
-sources: ["https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2", "https://github.com/asuasu/kaihen-memkeeper", "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1"]
+sources: ["https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2","https://github.com/asuasu/kaihen-memkeeper","https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1","https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3"]
 ---
 
 Il porting nativo di Slay the Spire 2 continua a migliorare. La versione 0.0.2, pubblicata il 30 novembre, interviene sui blocchi durante i combattimenti e sulle pause del runtime .NET.
@@ -22,3 +22,9 @@ Rimane necessario disporre dei file della specifica versione Steam macOS support
 Dallo stesso autore arriva un nuovo plugin kaiHEN, Memkeeper, con una prima release pubblica del 30 novembre. Permette a un'applicazione predisposta di registrare informazioni diagnostiche in memoria condivisa, che il plugin conserva e salva sulla microSD se il programma termina senza rilasciarle.
 
 Non è un sistema di recupero dei salvataggi e non risolve automaticamente i crash. È un aiuto per gli sviluppatori che vogliono capire cosa accade subito prima di un blocco, senza perdere le ultime tracce diagnostiche. Slay the Spire 2 è già predisposto per utilizzarlo facoltativamente.
+
+## Aggiornamento del 13 dicembre 2026 — versione 0.0.3
+
+La release corregge il crash al primo salvataggio della sessione e la gestione dei popup tutorial. Le sfide giornaliere usano la data della console e una classifica locale; le classifiche online restano indisponibili. Il port richiede ancora i file originali della versione Steam macOS supportata.
+
+[Release 0.0.3](https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3).

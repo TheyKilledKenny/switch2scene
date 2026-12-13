@@ -775,6 +775,24 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-13-fefw-fire-emblem.md",
+      "slug": "fefw-fire-emblem",
+      "title": "Fire Emblem Fortune’s Weave: progetto di ricostruzione",
+      "description": "Il progetto fefw verifica le funzioni ricostruite confrontandole con il gioco originale.",
+      "date": "2026-12-13",
+      "category": "modding",
+      "projects": [],
+      "sources": [
+        "https://github.com/vexcited/fefw"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/vexcited/fefw"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-04-firefox-ounce-prima-release.md",
       "slug": "firefox-ounce-prima-release",
       "title": "Firefox su Switch 2: arriva la prima release pubblica",
@@ -5418,7 +5436,8 @@
       "sources": [
         "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2",
         "https://github.com/asuasu/kaihen-memkeeper",
-        "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1"
+        "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1",
+        "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -5437,11 +5456,18 @@
           "type": "release",
           "identifier": "0.0.1",
           "url": "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-the-spire-2",
+          "type": "release",
+          "identifier": "0.0.3",
+          "url": "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3"
         }
       ],
       "versions": [
         "0.0.1",
-        "0.0.2"
+        "0.0.2",
+        "0.0.3"
       ]
     },
     {
