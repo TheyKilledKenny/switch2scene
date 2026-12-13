@@ -5771,7 +5771,9 @@
       "sources": [
         "https://github.com/Rodpad/SW2Tide",
         "https://github.com/Rodpad/SW2Tide/blob/main/README.md",
-        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7"
+        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7",
+        "https://github.com/Rodpad/SW2Tide/commit/fb8a946afbd8d061863b76c0480e4e0a4b593c78",
+        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.8"
       ],
       "eventIds": [],
       "repositories": [
@@ -5783,10 +5785,23 @@
           "type": "release",
           "identifier": "v0.7",
           "url": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2tide",
+          "type": "commit",
+          "identifier": "fb8a946afbd8d061863b76c0480e4e0a4b593c78",
+          "url": "https://github.com/Rodpad/SW2Tide/commit/fb8a946afbd8d061863b76c0480e4e0a4b593c78"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2tide",
+          "type": "release",
+          "identifier": "v0.8",
+          "url": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.8"
         }
       ],
       "versions": [
-        "v0.7"
+        "v0.7",
+        "v0.8"
       ]
     },
     {
