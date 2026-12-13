@@ -2684,7 +2684,10 @@
         "https://github.com/Olmectron/nx2-layered",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.3.2",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.24",
-        "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.8.14"
+        "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.8.14",
+        "https://github.com/ouncebrew/kaihen/issues/51",
+        "https://github.com/ouncebrew/kaihen/issues/72",
+        "https://github.com/ouncebrew/kaihen/pull/66"
       ],
       "eventIds": [],
       "repositories": [
@@ -2718,6 +2721,24 @@
           "type": "release",
           "identifier": "v0.8.14",
           "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.8.14"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "51",
+          "url": "https://github.com/ouncebrew/kaihen/issues/51"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "72",
+          "url": "https://github.com/ouncebrew/kaihen/issues/72"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "66",
+          "url": "https://github.com/ouncebrew/kaihen/pull/66"
         }
       ],
       "versions": [
@@ -6326,14 +6347,24 @@
       "category": "pc-accessori",
       "projects": [],
       "sources": [
-        "https://github.com/Luminoid/Tethersnap"
+        "https://github.com/Luminoid/Tethersnap",
+        "https://github.com/Luminoid/Tethersnap/releases/tag/0.3.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/luminoid/tethersnap"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/luminoid/tethersnap",
+          "type": "release",
+          "identifier": "0.3.0",
+          "url": "https://github.com/Luminoid/Tethersnap/releases/tag/0.3.0"
+        }
+      ],
+      "versions": [
+        "0.3.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-toontown-rewritten-nx-switch2.md",
