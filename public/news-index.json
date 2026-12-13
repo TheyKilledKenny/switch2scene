@@ -43,6 +43,25 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-13-afterglow.md",
+      "slug": "afterglow",
+      "title": "Afterglow: The Duskbloods punta al PC nativo",
+      "description": "Ricompilazione statica e Vulkan, con Linux come piattaforma principale.",
+      "date": "2026-12-13",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/ARandomFromFan/Afterglow",
+        "https://git.duskbluds.com/extremelysry/afterglow"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/arandomfromfan/afterglow"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-banana-native.md",
       "slug": "banana-native",
       "title": "Banana Native cambia manutentore: attenzione ai salvataggi",
@@ -4142,6 +4161,24 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-13-oot-switch2-reference.md",
+      "slug": "oot-switch2-reference",
+      "title": "Ocarina of Time: una mappa tecnica dei salvataggi",
+      "description": "Documentazione aperta di chiavi, strutture e memoria per il remake e i port.",
+      "date": "2026-12-13",
+      "category": "modding",
+      "projects": [],
+      "sources": [
+        "https://github.com/LucieTheFool/oot-switch2-reference"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/luciethefool/oot-switch2-reference"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-orchid-0143.md",
       "slug": "orchid-0143",
       "title": "Orchid 0.14.3: correzioni video e shader per Switch 2",
@@ -6115,6 +6152,24 @@
       "versions": [
         "v1.4.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-13-tethersnap.md",
+      "slug": "tethersnap",
+      "title": "Tethersnap: screenshot e video Switch 2 su Mac",
+      "description": "Un client PTP nativo per macOS, senza modifiche alla console.",
+      "date": "2026-12-13",
+      "category": "pc-accessori",
+      "projects": [],
+      "sources": [
+        "https://github.com/Luminoid/Tethersnap"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/luminoid/tethersnap"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-toontown-rewritten-nx-switch2.md",
