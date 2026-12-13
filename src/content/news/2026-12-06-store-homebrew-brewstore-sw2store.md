@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["brewstore","sw2store"]
-sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15","https://github.com/theeteempire/sw2store-backups","https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive"]
+sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15","https://github.com/theeteempire/sw2store-backups","https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive","https://github.com/HerXayah/brewstore/releases/tag/1.6.0","https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0"]
 cover: "images/covers/news/store-homebrew-brewstore-sw2store.svg"
 coverAlt: "Homebrew store — Download e aggiornamenti"
 ---
@@ -28,3 +28,9 @@ Sono strumenti per un ambiente homebrew funzionante, non exploit. Utilizzate cat
 Il progetto SW2 Store documenta un archivio separato per mantenere disponibili i file NRO anche quando i link originali smettono di funzionare. Il sistema descritto sincronizza il catalogo, calcola SHA-256 e conserva le due versioni più recenti di ogni app; i file oltre 32 MiB restano esclusi dal backup. Il catalogo può indicare un URL alternativo per il download. Si tratta di una misura di disponibilità, non di una garanzia di sicurezza o autenticità del software. Non abbiamo verificato indipendentemente il funzionamento della sincronizzazione né la disponibilità di tutti gli asset.
 
 [Repository dell'archivio](https://github.com/theeteempire/sw2store-backups).
+
+## Aggiornamento del 13 dicembre 2026 — Brewstore 1.6.0
+
+La nuova release introduce filtri per categoria e modifiche al sistema di ricaricamento dei plugin. Il confronto con 1.4.1 mostra inoltre interventi sulla gestione delle dipendenze, dei manifest e delle installazioni, con nuovi test dedicati. La release non documenta una verifica indipendente su hardware: non va interpretata come garanzia di compatibilità con ogni plugin.
+
+[Release 1.6.0](https://github.com/HerXayah/brewstore/releases/tag/1.6.0) · [Confronto delle modifiche](https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0).
