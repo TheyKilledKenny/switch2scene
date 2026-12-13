@@ -882,6 +882,33 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-14-funkin-switch2.md",
+      "slug": "funkin-switch2",
+      "title": "Friday Night Funkin' 1.2.0 arriva su Switch 2",
+      "description": "Build per kaiHEN e aggiornamenti automatici.",
+      "date": "2026-12-14",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/leleletus/Funkin/releases/tag/v1.2.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/leleletus/funkin"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/leleletus/funkin",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/leleletus/Funkin/releases/tag/v1.2.0"
+        }
+      ],
+      "versions": [
+        "v1.2.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-07-gr2port-nx2.md",
       "slug": "gr2port-nx2",
       "title": "Gravity Rush 2 su Switch 2: il porting nativo GR2Port-NX2",
@@ -3142,6 +3169,33 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-14-mkw-recomp.md",
+      "slug": "mkw-recomp",
+      "title": "Mario Kart World su PC: mkw-recomp 0.1.25",
+      "description": "FSR 4 e correzioni grafiche NVIDIA.",
+      "date": "2026-12-14",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/adriadam10/mkw-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/adriadam10/mkw-recomp",
+          "type": "release",
+          "identifier": "v0.1.25",
+          "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25"
+        }
+      ],
+      "versions": [
+        "v0.1.25"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-11-moonlight-nx2.md",
       "slug": "moonlight-nx2",
       "title": "Moonlight-nx2: streaming nativo su Switch 2",
@@ -5057,6 +5111,33 @@
       "versions": [
         "v0.2.0",
         "v0.3.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-14-recompia.md",
+      "slug": "recompia",
+      "title": "Recompia 0.25.4: mod per Pokopia 3.0.0",
+      "description": "Correzioni al launcher e alla diagnostica.",
+      "date": "2026-12-14",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/dittobyte/recompia"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/dittobyte/recompia",
+          "type": "release",
+          "identifier": "v0.25.4",
+          "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4"
+        }
+      ],
+      "versions": [
+        "v0.25.4"
       ]
     },
     {
