@@ -4617,5 +4617,28 @@
     "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/gsv6201-dock-flasher.svg",
     "coverAlt": "GSV Dock Flasher: Utility seriali per dock"
+  },
+  {
+    "slug": "pro2link",
+    "name": "Pro2Link",
+    "author": "westgarden008-glitch",
+    "category": "pc-accessori",
+    "version": "1.6.0",
+    "status": "Sorgenti verificati / pacchetto non verificato",
+    "description": "Utility non ufficiale per Windows 11 con XInput, vibrazione regolabile e modalità BLE a bassa latenza.",
+    "requirements": "Windows 11 x64, Bluetooth LE, ViGEmBus, Pro Controller Switch 2.",
+    "details": "XInput, vibrazione regolabile, ABXY configurabile e statistiche BLE.",
+    "limits": "ViGEmBus non mantenuto, EXE non firmato, niente gyro; un controller alla volta nei test dichiarati. Binario non verificato.",
+    "repository": "https://github.com/westgarden008-glitch/Pro2Link",
+    "releases": "https://github.com/westgarden008-glitch/Pro2Link",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Documentazione 1.6.0 verificata; data release non accertata."
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/pro2link.svg",
+    "coverAlt": "Pro2Link — Controller su Windows"
   }
 ]

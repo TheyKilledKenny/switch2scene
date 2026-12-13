@@ -4747,6 +4747,37 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-13-pro2link.md",
+      "slug": "pro2link",
+      "title": "Pro2Link 1.6.0: il Pro Controller 2 via Bluetooth su Windows",
+      "description": "Utility non ufficiale per Windows 11 con XInput, vibrazione regolabile e modalità BLE a bassa latenza.",
+      "date": "2026-12-13",
+      "category": "pc-accessori",
+      "projects": [
+        "pro2link"
+      ],
+      "sources": [
+        "https://github.com/westgarden008-glitch/Pro2Link",
+        "https://github.com/westgarden008-glitch/Pro2Link/releases/tag/v1.6.0",
+        "https://docs.nefarius.at/projects/ViGEm/End-of-Life/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/westgarden008-glitch/pro2link"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/westgarden008-glitch/pro2link",
+          "type": "release",
+          "identifier": "v1.6.0",
+          "url": "https://github.com/westgarden008-glitch/Pro2Link/releases/tag/v1.6.0"
+        }
+      ],
+      "versions": [
+        "v1.6.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-11-ps5-savesync.md",
       "slug": "ps5-savesync",
       "title": "PS5 SaveSync 0.9.1: i salvataggi viaggiano tra PS5 e Switch 2",
