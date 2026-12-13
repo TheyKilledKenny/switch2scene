@@ -5002,7 +5002,9 @@
       "sources": [
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.7.0",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.6.2",
-        "https://github.com/Hinoaaaaaf212/SeedSwap"
+        "https://github.com/Hinoaaaaaf212/SeedSwap",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.8.0",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -5020,11 +5022,25 @@
           "type": "release",
           "identifier": "v1.6.2",
           "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.6.2"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v1.8.0",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.8.0"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v1.9.0",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0"
         }
       ],
       "versions": [
         "v1.6.2",
-        "v1.7.0"
+        "v1.7.0",
+        "v1.8.0",
+        "v1.9.0"
       ]
     },
     {
@@ -6236,6 +6252,37 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-13-xc3-ns2-recomp.md",
+      "slug": "xc3-ns2-recomp",
+      "title": "Xenoblade Chronicles 3 su PC: Recomp 0.0.3",
+      "description": "Ricompilazione statica per Windows con shader migliorati, correzioni grafiche e frame generation.",
+      "date": "2026-12-13",
+      "category": "porting",
+      "projects": [
+        "xc3-ns2-recomp"
+      ],
+      "sources": [
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/blob/main/docs/COMPATIBILITY.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/morpheuscode117/xc3-ns2-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/morpheuscode117/xc3-ns2-recomp",
+          "type": "release",
+          "identifier": "0.0.3",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3"
+        }
+      ],
+      "versions": [
+        "0.0.3"
+      ]
     }
   ]
 }

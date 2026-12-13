@@ -3148,21 +3148,25 @@
     "name": "SeedSwap",
     "author": "Hinoaaaaaf212",
     "category": "loaders",
-    "version": "1.7.0",
+    "version": "1.9.0",
     "status": "Disponibile",
     "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
     "requirements": "Firmware 23.0.1 e kaiHEN 20261201.1 secondo README; giochi propri.",
-    "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition.",
+    "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC.",
     "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente.",
     "repository": "https://github.com/Hinoaaaaaf212/SeedSwap",
-    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.7.0",
+    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0",
     "history": [
       {
         "date": "2026-12-07",
         "text": "1.7.0: miglioramenti Switch 2 Edition, DLC e avvio."
+      },
+      {
+        "date": "2026-12-11",
+        "text": "Le versioni 1.8.0 e 1.9.0, entrambe dell’11 dicembre, migliorano la gestione dei servizi mancanti nei giochi a 64 bit (le funzioni che dipendono da tali servizi possono restare indisponibili), dei salvataggi condivisi e dei DLC. La 1.9.0 elimina diversi limiti numerici e corregge il riconoscimento dei contenuti aggiuntivi in titoli come Donkey Kong Bananza. Con numerazioni DLC molto discontinue rimane un limite indicativo di 120–160 elementi. Nessuna estensione del firmware o verifica indipendente confermata."
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/seedswap.svg",
     "coverAlt": "SeedSwap — Gestione dei giochi su Switch 2"
   },
@@ -4420,5 +4424,28 @@
     ],
     "cover": "images/covers/projects/dadadush-iz2s-catalog.svg",
     "coverAlt": "IZ2S Cheese: un catalogo community con pacchetti ZIP"
+  },
+  {
+    "slug": "xc3-ns2-recomp",
+    "name": "XC3 NS2 Recomp",
+    "author": "MorpheusCode117",
+    "category": "porting",
+    "version": "0.0.3",
+    "status": "Release pubblica sperimentale",
+    "description": "Ricompilazione statica per Windows con shader migliorati, correzioni grafiche e frame generation.",
+    "requirements": "Windows x64, Vulkan 1.3, copia propria di XC3 Switch 2 Edition 3.0.0.",
+    "details": "Ricompilazione statica con renderer Vulkan e traduzione shader.",
+    "limits": "Test dichiarati su RTX 2000 Ada; AMD/Intel non verificati, stutter e ultrawide.",
+    "repository": "https://github.com/MorpheusCode117/xc3-ns2-recomp",
+    "releases": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "0.0.3: shader, particelle, filmati e frame generation."
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/xc3-ns2-recomp.svg",
+    "coverAlt": "Xenoblade Chronicles 3 su PC: Recomp 0.0.3"
   }
 ]
