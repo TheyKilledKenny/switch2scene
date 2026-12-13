@@ -2296,7 +2296,10 @@
         "https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.3",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.4",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.5"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.5",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.6",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.7",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8"
       ],
       "eventIds": [],
       "repositories": [
@@ -2326,13 +2329,34 @@
           "type": "release",
           "identifier": "v0.2.5",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.5"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.6",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.6"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.7",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.7"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.8",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8"
         }
       ],
       "versions": [
         "v0.2.0",
         "v0.2.3",
         "v0.2.4",
-        "v0.2.5"
+        "v0.2.5",
+        "v0.2.6",
+        "v0.2.7",
+        "v0.2.8"
       ]
     },
     {

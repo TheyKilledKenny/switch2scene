@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -39,3 +39,11 @@ Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.
 
 - [Release 0.2.4](https://github.com/v0lumehi/kanso/releases/tag/v0.2.4)
 - [Release 0.2.5](https://github.com/v0lumehi/kanso/releases/tag/v0.2.5)
+
+## Aggiornamento del 13 dicembre — 0.2.6–0.2.8
+
+Le tre release del 13 dicembre correggono l'avvio di Ori and the Will of the Wisps (48–60 FPS dichiarati), la decodifica hardware H.264 e una perdita di memoria del runtime. Per Castlevania: Belmont’s Curse l'autore riferisce filmati corretti e gameplay del primo livello. La 0.2.8 amplia la memoria disponibile per le allocazioni grafiche; il primo capitolo di Celeste è dichiarato a 60 FPS. Sono test del progetto su Switch 2, non verifiche indipendenti né una garanzia per l'intero gioco. Nessuna nuova compatibilità firmware annunciata; i singoli asset non sono stati verificati.
+
+- [Release 0.2.6](https://github.com/v0lumehi/kanso/releases/tag/v0.2.6)
+- [Release 0.2.7](https://github.com/v0lumehi/kanso/releases/tag/v0.2.7)
+- [Release 0.2.8](https://github.com/v0lumehi/kanso/releases/tag/v0.2.8)
