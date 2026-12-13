@@ -1533,12 +1533,14 @@
         "kaihen"
       ],
       "sources": [
-        "https://github.com/nyathea/kaihen-ips-patches"
+        "https://github.com/nyathea/kaihen-ips-patches",
+        "https://github.com/pawchive/kaihen-ips-patches"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/nyathea/kaihen-ips-patches",
-        "https://github.com/ouncebrew/kaihen"
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/pawchive/kaihen-ips-patches"
       ],
       "events": [],
       "versions": []
@@ -1950,7 +1952,8 @@
       "sources": [
         "https://github.com/jasdhfafdsf-web/KaiMods",
         "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.2",
-        "https://github.com/jasdhfafdsf-web/KaiMods/commit/7ff5931aebbb9de565eec68cd5aa392b24572528"
+        "https://github.com/jasdhfafdsf-web/KaiMods/commit/7ff5931aebbb9de565eec68cd5aa392b24572528",
+        "https://github.com/jasdhfafdsf-web/KaiMods/blob/main/CHANGELOG.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -3344,7 +3347,7 @@
       "title": "NUP Loader: Loader NUP per kaiHEN personalizzato",
       "description": "Loader autonomo con plugin nupvfs e integrazione nel menu homebrew.",
       "date": "2026-12-13",
-      "category": "game-loader",
+      "category": "loaders",
       "projects": [
         "nup-loader"
       ],

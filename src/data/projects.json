@@ -2338,12 +2338,12 @@
     "name": "KaiMods",
     "author": "jasdhfafdsf-web",
     "category": "modding",
-    "version": "1.0.2",
-    "checkedAt": "2026-12-07",
+    "version": "1.0.3 (sorgenti)",
+    "checkedAt": "2026-12-13",
     "status": "Release sperimentale",
     "description": "Un gestore per cercare, installare e attivare mod compatibili con kaiHEN, con controlli sui file e trasferimento locale.",
     "requirements": "Switch 2 con kaiHEN e hbmenu. Firmware numerico non dichiarato.",
-    "details": "GameBanana, Nexus Mods, LayeredFS, controllo dei file e gestione dei conflitti, FTP e MTP.",
+    "details": "GameBanana, Nexus Mods, LayeredFS, controllo dei file e gestione dei conflitti, FTP e MTP. Il changelog del 12 dicembre documenta la versione 1.0.3: QR per trasferire mod dal telefono, catalogo verificato su PC per Tears of the Kingdom da 1.0.0 a 1.4.3, filtri per categoria, dump selettivo e correzioni dei trasferimenti. La disponibilità del binario e i test indipendenti non sono confermati.",
     "limits": "Compatibilità stimata, non garantita; download Nexus diretto riservato a Premium. FTP locale senza password. Nessun test indipendente.",
     "repository": "https://github.com/jasdhfafdsf-web/KaiMods",
     "releases": "https://github.com/jasdhfafdsf-web/KaiMods/releases/tag/v1.0.2",
@@ -2351,6 +2351,10 @@
       {
         "date": "2026-12-07",
         "text": "Release 1.0.2 pubblicata."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Il changelog del 12 dicembre documenta la versione 1.0.3: QR per trasferire mod dal telefono, catalogo verificato su PC per Tears of the Kingdom da 1.0.0 a 1.4.3, filtri per categoria, dump selettivo e correzioni dei trasferimenti. La disponibilità del binario e i test indipendenti non sono confermati."
       }
     ],
     "cover": "images/covers/projects/kaimods.svg",
@@ -2470,11 +2474,11 @@
     "author": "nyathea",
     "category": "modding",
     "version": "",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-13",
     "status": "Sorgenti / WIP",
     "description": "Una raccolta di patch per Persona 3 Reload, Persona 5 Royal e NieR:Automata modifica limiti di frame rate, risoluzione e avvio.",
     "requirements": "kaiHEN compatibile e versioni dei giochi indicate nel README. Firmware numerico non dichiarato.",
-    "details": "Patch IPS per frame rate, risoluzione dock e avvio rapido.",
+    "details": "Patch IPS per frame rate, risoluzione dock e avvio rapido. La raccolta di pawchive documenta anche una patch per rimuovere l'avviso di indisponibilità del browser Nintendo. Non è un nuovo exploit WebKit; firmware e test indipendenti non sono indicati.",
     "limits": "60 FPS non garantiti; test indipendenti assenti.",
     "repository": "https://github.com/nyathea/kaihen-ips-patches",
     "releases": "https://github.com/nyathea/kaihen-ips-patches",
@@ -2482,6 +2486,10 @@
       {
         "date": "2026-12-07",
         "text": "Documentate patch per Persona 3 Reload, Persona 5 Royal e NieR:Automata."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "La raccolta di pawchive documenta anche una patch per rimuovere l'avviso di indisponibilità del browser Nintendo. Non è un nuovo exploit WebKit; firmware e test indipendenti non sono indicati."
       }
     ],
     "cover": "images/covers/projects/kaihen-ips-patches.svg",
@@ -4510,7 +4518,7 @@
     "slug": "nup-loader",
     "name": "NUP Loader",
     "author": "HerXayah",
-    "category": "game-loader",
+    "category": "loaders",
     "version": "",
     "status": "Sorgenti / WIP",
     "description": "Loader NUP per kaiHEN personalizzato",

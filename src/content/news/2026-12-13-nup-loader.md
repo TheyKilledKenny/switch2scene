@@ -3,7 +3,7 @@ slug: "nup-loader"
 title: "NUP Loader: Loader NUP per kaiHEN personalizzato"
 description: "Loader autonomo con plugin nupvfs e integrazione nel menu homebrew."
 date: "2026-12-13"
-category: game-loader
+category: loaders
 featured: false
 projects: ["nup-loader"]
 sources: ["https://github.com/HerXayah/nup-loader","https://github.com/Doofenshmirtz-Homebrew-Incorporated/nup-loader","https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen"]
