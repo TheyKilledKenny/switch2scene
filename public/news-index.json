@@ -867,6 +867,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-13-gsv6201-dock-flasher.md",
+      "slug": "gsv6201-dock-flasher",
+      "title": "GSV Dock Flasher: Utility seriali per dock",
+      "description": "Due utility C per Windows permettono di interrogare e aggiornare via seriale USB dock con controller GScoolink GSV6201 o GSV2201 e memoria NOR da 512 KiB.",
+      "date": "2026-12-13",
+      "category": "pc-accessori",
+      "projects": [
+        "gsv6201-dock-flasher"
+      ],
+      "sources": [
+        "https://github.com/DigitalNikki/gsv6201-switch2-dock-flasher"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/digitalnikki/gsv6201-switch2-dock-flasher"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-hamidashi-creative-semi-untethered.md",
       "slug": "hamidashi-creative-semi-untethered",
       "title": "Hamidashi Creative: un nuovo percorso semi-untethered per kaiHEN",
@@ -1467,6 +1487,26 @@
       "versions": [
         "1.0.10"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-13-kaihen-ftpd-plugin.md",
+      "slug": "kaihen-ftpd-plugin",
+      "title": "kaiHEN FTPD: FTP fino a 113 MB/s dichiarati",
+      "description": "Il plugin FTP per la microSD gestisce fino a quattro client simultanei e trasferimenti riprendibili.",
+      "date": "2026-12-13",
+      "category": "homebrew",
+      "projects": [
+        "kaihen-ftpd-plugin"
+      ],
+      "sources": [
+        "https://github.com/NerdsMcGee/kaihen-ftpd-plugin"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nerdsmcgee/kaihen-ftpd-plugin"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-08-kaihen-installer-46-app.md",
@@ -2239,7 +2279,9 @@
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.0",
         "https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md",
         "https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.3"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.3",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.4",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -2257,11 +2299,25 @@
           "type": "release",
           "identifier": "v0.2.3",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.3"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.4",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.4"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.5",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.5"
         }
       ],
       "versions": [
         "v0.2.0",
-        "v0.2.3"
+        "v0.2.3",
+        "v0.2.4",
+        "v0.2.5"
       ]
     },
     {
@@ -2842,6 +2898,26 @@
       "versions": [
         "1.1.1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-13-lsm-nup-studio.md",
+      "slug": "lsm-nup-studio",
+      "title": "LSM NUP Studio: Gestione NUP su Windows",
+      "description": "Applicazione portatile Windows per verificare, estrarre e creare contenitori NUP da dump propri già decifrati.",
+      "date": "2026-12-13",
+      "category": "pc-accessori",
+      "projects": [
+        "lsm-nup-studio"
+      ],
+      "sources": [
+        "https://github.com/MakerLS/LSM-NUP-Studio"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/makerls/lsm-nup-studio"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-10-lunanx-420.md",

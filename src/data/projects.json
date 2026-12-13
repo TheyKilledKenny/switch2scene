@@ -1910,15 +1910,15 @@
     "name": "Kanso",
     "author": "v0lumehi",
     "category": "loaders",
-    "version": "0.2.3",
+    "version": "0.2.5",
     "checkedAt": "2026-12-13",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
     "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
-    "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware. La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi.",
+    "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware. La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi. Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.4 porta Super Smash Bros. Ultimate a 60 FPS stabili e corregge la sovraesposizione del castello di Dracula; la 0.2.5 porta Octopath Traveler II a 30 FPS fissi, correggendo cubemap, caching e margine di memoria. Sono risultati degli sviluppatori, non test indipendenti; la tabella di compatibilità non li conferma ancora autonomamente. Nessuna estensione firmware annunciata.",
     "limits": "La tabella corrente classifica quattro giochi Switch 2 come Playable, diversamente dalla tabella al tag v0.2.0. Mancano misure dettagliate e test indipendenti; firmware numerico non verificato.",
     "repository": "https://github.com/v0lumehi/kanso",
-    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.3",
+    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.5",
     "history": [
       {
         "date": "2026-12-05",
@@ -1935,6 +1935,10 @@
       {
         "date": "2026-12-10",
         "text": "La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.4 porta Super Smash Bros. Ultimate a 60 FPS stabili e corregge la sovraesposizione del castello di Dracula; la 0.2.5 porta Octopath Traveler II a 30 FPS fissi, correggendo cubemap, caching e margine di memoria. Sono risultati degli sviluppatori, non test indipendenti; la tabella di compatibilità non li conferma ancora autonomamente. Nessuna estensione firmware annunciata."
       }
     ],
     "cover": "images/covers/projects/kanso.svg",
@@ -4540,5 +4544,74 @@
     "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/nup-loader.svg",
     "coverAlt": "NUP Loader: Loader NUP per kaiHEN personalizzato"
+  },
+  {
+    "slug": "kaihen-ftpd-plugin",
+    "name": "kaiHEN FTPD",
+    "author": "NerdsMcGee",
+    "category": "homebrew",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "FTP fino a 113 MB/s dichiarati",
+    "requirements": "kaiHEN funzionante; build documentata con libkaihen 20261201.1-1.",
+    "details": "Il plugin FTP per la microSD gestisce fino a quattro client simultanei e trasferimenti riprendibili. Il README documenta la versione 1.1.1: trasferimenti in pipeline e risposte di controllo più rapide. L'autore misura circa 33 MB/s in upload e 36 MB/s in download via Wi-Fi, 107,8 e 113 MB/s via cavo. Non sono benchmark indipendenti.",
+    "limits": "Nessuna autenticazione: usare esclusivamente una rete fidata, senza esposizione Internet. Binari e data release non verificati; firmware numerico non indicato.",
+    "repository": "https://github.com/NerdsMcGee/kaihen-ftpd-plugin",
+    "releases": "https://github.com/NerdsMcGee/kaihen-ftpd-plugin",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Documentazione pubblica esaminata."
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/kaihen-ftpd-plugin.svg",
+    "coverAlt": "kaiHEN FTPD: FTP fino a 113 MB/s dichiarati"
+  },
+  {
+    "slug": "lsm-nup-studio",
+    "name": "LSM NUP Studio",
+    "author": "MakerLS",
+    "category": "pc-accessori",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Gestione NUP su Windows",
+    "requirements": "Windows 10/11 a 64 bit, dump propri già decifrati.",
+    "details": "Applicazione portatile Windows per verificare, estrarre e creare contenitori NUP da dump propri già decifrati. Il README indica versione 1.0, supporto RAW, Zstd e LZ4B, verifica SHA-256 e suddivisione FAT32. Produce cartelle per nx2-flow e contenitori per N Launcher. È un progetto distinto dall'omonimo strumento macOS.",
+    "limits": "Prima versione dichiarata, binari e data release non verificati. Non decifra contenuti; conservare backup, perché rigenera le cartelle di output.",
+    "repository": "https://github.com/MakerLS/LSM-NUP-Studio",
+    "releases": "https://github.com/MakerLS/LSM-NUP-Studio",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Documentazione pubblica esaminata."
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/lsm-nup-studio.svg",
+    "coverAlt": "LSM NUP Studio: Gestione NUP su Windows"
+  },
+  {
+    "slug": "gsv6201-dock-flasher",
+    "name": "GSV Dock Flasher",
+    "author": "DigitalNikki",
+    "category": "pc-accessori",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Utility seriali per dock",
+    "requirements": "Windows, compilatore MinGW-w64, dock con controller compatibile e immagine firmware propria.",
+    "details": "Due utility C per Windows permettono di interrogare e aggiornare via seriale USB dock con controller GScoolink GSV6201 o GSV2201 e memoria NOR da 512 KiB. La documentazione descrive verifica preliminare senza scrittura e gestione delle due partizioni firmware. Non è un aggiornamento della console.",
+    "limits": "Sorgenti, nessun binario o test indipendente verificato. Non è dimostrata compatibilità con tutti i dock Switch 2; una scrittura errata può rendere inutilizzabile il dock.",
+    "repository": "https://github.com/DigitalNikki/gsv6201-switch2-dock-flasher",
+    "releases": "https://github.com/DigitalNikki/gsv6201-switch2-dock-flasher",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Documentazione pubblica esaminata."
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/gsv6201-dock-flasher.svg",
+    "coverAlt": "GSV Dock Flasher: Utility seriali per dock"
   }
 ]

@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -32,3 +32,10 @@ La tabella corrente del repository, ancora riferita alla versione 0.2.0, classif
 La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi.
 
 [Release 0.2.3](https://github.com/v0lumehi/kanso/releases/tag/v0.2.3).
+
+## Aggiornamento del 13 dicembre — 0.2.4 e 0.2.5
+
+Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.4 porta Super Smash Bros. Ultimate a 60 FPS stabili e corregge la sovraesposizione del castello di Dracula; la 0.2.5 porta Octopath Traveler II a 30 FPS fissi, correggendo cubemap, caching e margine di memoria. Sono risultati degli sviluppatori, non test indipendenti; la tabella di compatibilità non li conferma ancora autonomamente. Nessuna estensione firmware annunciata.
+
+- [Release 0.2.4](https://github.com/v0lumehi/kanso/releases/tag/v0.2.4)
+- [Release 0.2.5](https://github.com/v0lumehi/kanso/releases/tag/v0.2.5)
