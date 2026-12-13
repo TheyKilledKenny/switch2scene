@@ -6,7 +6,7 @@ date: "2026-12-04"
 category: loaders
 featured: true
 projects: ["nx2-flow","n-launcher","nx2-brerun","nx2-relink"]
-sources: ["https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.5","https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.6","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30","https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0","https://github.com/Olmectron/nx2-flow/pull/81","https://github.com/Olmectron/nx2-flow/pull/96","https://github.com/Olmectron/nx2-relink/pull/37","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.37","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.38","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.39","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.43"]
+sources: ["https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.5","https://github.com/Olmectron/nx2-flow/releases/tag/v0.6.6","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.30","https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0","https://github.com/Olmectron/nx2-flow/pull/81","https://github.com/Olmectron/nx2-flow/pull/96","https://github.com/Olmectron/nx2-relink/pull/37","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.37","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.38","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.39","https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.43","https://github.com/byizmysh/nx2-brerun/releases/tag/v1.0.1"]
 cover: "images/covers/news/loader-file-suddivisi-memoria-gpu.svg"
 coverAlt: "Game loader — Memoria e salvataggi"
 ---
@@ -30,3 +30,9 @@ La release 0.0.39 include ZIP e NRO. Il README indica 19 titoli Switch 2 e 9 Swi
 ## Aggiornamento dell'8 dicembre — N Launcher 0.0.43
 
 La release del 7 dicembre aumenta dinamicamente lo spazio riservato agli adattamenti delle chiamate di sistema dei singoli moduli, evitando il precedente limite fisso. Secondo l'autore, questo consente l'avvio di Elden Ring Tarnished Edition e porta l'elenco delle combinazioni funzionanti a 27 titoli Switch 2 e 15 Switch 1. Si tratta di compatibilità dichiarata, non di test indipendenti né di supporto universale; rimangono i rischi per i salvataggi.
+
+## Aggiornamento del 13 dicembre 2026 — NX2 BreRun 1.0.1
+
+BreRun aggiunge LayeredFS come alternativa al Direct loader per titoli Switch 2 compatibili. Le due modalità mantengono salvataggi separati, con importazione non distruttiva e controlli più rigorosi dei registri di recupero. Migliorano inoltre la diagnostica della memoria e l'integrazione delle scorciatoie IZ2S. La compatibilità dipende dal titolo host e dal gioco; l'autore dichiara supporto alla coppia HEN/RO di nx2-flow 0.7.5. La release del 13 dicembre include NRO e ZIP e richiede IZ2S 0.6.0 o kaiHEN 20261208. Non sono disponibili test indipendenti per tutti i titoli.
+
+[Release 1.0.1 e changelog](https://github.com/byizmysh/nx2-brerun/releases/tag/v1.0.1).
