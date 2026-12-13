@@ -3832,9 +3832,13 @@
       {
         "date": "2026-12-11",
         "text": "Documentazione pubblica verificata; release non confermata."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Il commit remove temp limiter elimina il limite termico configurabile del plugin e il ritorno automatico alle frequenze di sistema quando viene superato. Il protocollo IPC passa a 4; la lettura delle temperature rimane. Non implica la rimozione delle protezioni hardware della console. È una modifica sperimentale, non una release verificata: evitare di affidarsi al plugin come protezione termica."
       }
     ],
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/ovrclock-tool.svg",
     "coverAlt": "ovrclock-tool — Profili di frequenza per gioco"
   },
@@ -3974,9 +3978,13 @@
       {
         "date": "2026-12-11",
         "text": "v0.9.1: NRO pubblico, backup e ripristino, interfaccia cinese/inglese."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "L'autore documenta ulteriori test con MandarinJuice 1.4.1 e ree-save-editor: entrambi non riescono a interpretare i campioni Switch 2 di PRAGMATA e Resident Evil Requiem. Rimane il blocco preventivo della scrittura; nessuna nuova soluzione o release."
       }
     ],
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/ps5-savesync.svg",
     "coverAlt": "PS5 SaveSync — Salvataggi tra console"
   },
@@ -4281,9 +4289,13 @@
       {
         "date": "2026-12-12",
         "text": "Salvataggio e payload separati"
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Il fork Civ-Autoloader-Split modifica esclusivamente l'installer NRO per Switch 1 affinché installi il salvataggio Split. Le varianti ESP32, Linux e Switch 2 restano quelle upstream. Il firmware di riferimento resta 23.0.1 con Civilization VII fisico 1.0.0; non è una nuova escalation."
       }
     ],
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/civswitchfs-kaihen-split.svg",
     "coverAlt": "CivSwitchFS Split: Salvataggio e payload separati"
   },
@@ -4447,5 +4459,74 @@
     "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/xc3-ns2-recomp.svg",
     "coverAlt": "Xenoblade Chronicles 3 su PC: Recomp 0.0.3"
+  },
+  {
+    "slug": "trishula",
+    "name": "Trishula",
+    "author": "RAM-1EL",
+    "category": "porting",
+    "version": "1.0",
+    "status": "Sorgenti / WIP",
+    "description": "Asura’s Wrath su Switch 2",
+    "requirements": "kaiHEN, hbmenu, copia propria Xbox 360, PC per preparare gli shader, microSD con 7 GB liberi (12 con DLC).",
+    "details": "Porting della ricompilazione statica Xbox 360 basata su ReXGlue, con renderer Vulkan su OunceVK e audio audren. Il README documenta la versione 1.0 e test sulla console nei primi episodi: 720p e 30 FPS in portatile, audio e salvataggi funzionanti secondo l'autore.",
+    "limits": "Brevi blocchi durante lo streaming; episodi successivi e DLC non testati integralmente. 1080p e 60 FPS sono sperimentali. Firmware preciso e asset release non verificati.",
+    "repository": "https://github.com/RAM-1EL/trishula",
+    "releases": "https://github.com/RAM-1EL/trishula",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Asura’s Wrath su Switch 2"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/trishula.svg",
+    "coverAlt": "Trishula: Asura’s Wrath su Switch 2"
+  },
+  {
+    "slug": "decky-switch2-pro-bt",
+    "name": "Switch 2 Pro BT",
+    "author": "kevinportella",
+    "category": "pc-accessori",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Il Pro Controller su Steam Deck via BLE",
+    "requirements": "Steam Deck, Decky Loader, Pro Controller Switch 2 e connessione Internet iniziale.",
+    "details": "Plugin Decky che gestisce la bridge Bluetooth LE di trevlars, senza incorporare un proprio driver. Il pannello permette installazione, pairing e avvio automatico; le dipendenze Python sono isolate nella cartella utente.",
+    "limits": "Riconnessione potenzialmente instabile; vibrazione, giroscopio e batteria dipendono dalla bridge. Release e test indipendenti non verificati.",
+    "repository": "https://github.com/kevinportella/decky-switch2-pro-bt",
+    "releases": "https://github.com/kevinportella/decky-switch2-pro-bt",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Il Pro Controller su Steam Deck via BLE"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/decky-switch2-pro-bt.svg",
+    "coverAlt": "Switch 2 Pro BT: Il Pro Controller su Steam Deck via BLE"
+  },
+  {
+    "slug": "nup-loader",
+    "name": "NUP Loader",
+    "author": "HerXayah",
+    "category": "game-loader",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Loader NUP per kaiHEN personalizzato",
+    "requirements": "Ambiente kaiHEN funzionante, build specifiche del progetto e copie legittime dei contenuti. Firmware numerico non dichiarato.",
+    "details": "Loader autonomo con plugin nupvfs e integrazione nel menu homebrew. Il README richiede build personalizzate di okaiHEN e ounce-hbmenu perché usa comandi HEN e servizi non presenti nell'upstream.",
+    "limits": "Supporto mod non testato; nessuna compatibilità universale o release specifica verificata.",
+    "repository": "https://github.com/HerXayah/nup-loader",
+    "releases": "https://github.com/HerXayah/nup-loader",
+    "history": [
+      {
+        "date": "2026-12-13",
+        "text": "Loader NUP per kaiHEN personalizzato"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "cover": "images/covers/projects/nup-loader.svg",
+    "coverAlt": "NUP Loader: Loader NUP per kaiHEN personalizzato"
   }
 ]

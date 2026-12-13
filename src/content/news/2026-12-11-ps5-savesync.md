@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: homebrew
 featured: false
 projects: ["ps5-savesync"]
-sources: ["https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d"]
+sources: ["https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db"]
 cover: "images/covers/news/ps5-savesync.svg"
 coverAlt: "PS5 SaveSync 0.9.1 — Salvataggi tra console"
 ---
@@ -26,3 +26,9 @@ L'autore dichiara test bidirezionali riusciti su Stellar Blade. PRAGMATA non è 
 ## Aggiornamento del 12 dicembre — Resident Evil Requiem
 
 La documentazione aggiornata del progetto segnala che anche Resident Evil Requiem (RE9) usa su Switch 2 un contenitore DSSS con dati cifrati, mentre il corrispondente salvataggio PS5 è in chiaro. Il limite già osservato in PRAGMATA si ripete quindi in un secondo gioco RE Engine. SaveSync riconosce questi contenitori e rifiuta la scrittura: non è stata annunciata una soluzione né una nuova release. [Documentazione del commit](https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d).
+
+## Aggiornamento del 13 dicembre 2026
+
+L'autore documenta ulteriori test con MandarinJuice 1.4.1 e ree-save-editor: entrambi non riescono a interpretare i campioni Switch 2 di PRAGMATA e Resident Evil Requiem. Rimane il blocco preventivo della scrittura; nessuna nuova soluzione o release.
+
+[Dettagli](https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db).

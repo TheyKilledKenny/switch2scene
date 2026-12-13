@@ -6,7 +6,7 @@ date: "2026-12-12"
 category: jailbreak
 featured: false
 projects: ["civswitchfs-kaihen-split"]
-sources: ["https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split","https://github.com/ItsNerisma/CivSwitchFS","https://github.com/s8n/CivSwitchFS-kaiHEN"]
+sources: ["https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split","https://github.com/ItsNerisma/CivSwitchFS","https://github.com/s8n/CivSwitchFS-kaiHEN","https://github.com/LananaHWP/Civ-Autoloader-Split"]
 cover: "images/covers/news/civswitchfs-kaihen-split.svg"
 coverAlt: "CivSwitchFS Split: Salvataggio e payload separati"
 ---
@@ -26,3 +26,9 @@ Catena in test, rischio brick esplicitamente dichiarato. Non è un nuovo exploit
 - [Repository e sorgenti](https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split)
 - [Progetto a monte](https://github.com/ItsNerisma/CivSwitchFS)
 - [Progetto a monte](https://github.com/s8n/CivSwitchFS-kaiHEN)
+
+## Aggiornamento del 13 dicembre 2026
+
+Il fork Civ-Autoloader-Split modifica esclusivamente l'installer NRO per Switch 1 affinché installi il salvataggio Split. Le varianti ESP32, Linux e Switch 2 restano quelle upstream. Il firmware di riferimento resta 23.0.1 con Civilization VII fisico 1.0.0; non è una nuova escalation.
+
+[Dettagli](https://github.com/LananaHWP/Civ-Autoloader-Split).

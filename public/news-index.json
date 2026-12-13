@@ -293,11 +293,13 @@
       "sources": [
         "https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split",
         "https://github.com/ItsNerisma/CivSwitchFS",
-        "https://github.com/s8n/CivSwitchFS-kaiHEN"
+        "https://github.com/s8n/CivSwitchFS-kaiHEN",
+        "https://github.com/LananaHWP/Civ-Autoloader-Split"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/itsnerisma/civswitchfs",
+        "https://github.com/lananahwp/civ-autoloader-split",
         "https://github.com/lananahwp/civswitchfs-kaihen-split",
         "https://github.com/s8n/civswitchfs-kaihen"
       ],
@@ -395,6 +397,28 @@
       "repositories": [
         "https://github.com/byizmysh/iz2s-cheese",
         "https://github.com/dadadush/switch2-homebrew-catalog"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-13-decky-switch2-pro-bt.md",
+      "slug": "decky-switch2-pro-bt",
+      "title": "Switch 2 Pro BT: Il Pro Controller su Steam Deck via BLE",
+      "description": "Plugin Decky che gestisce la bridge Bluetooth LE di trevlars, senza incorporare un proprio driver.",
+      "date": "2026-12-13",
+      "category": "pc-accessori",
+      "projects": [
+        "decky-switch2-pro-bt"
+      ],
+      "sources": [
+        "https://github.com/kevinportella/decky-switch2-pro-bt",
+        "https://github.com/trevlars/switch2-controllers-linux"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kevinportella/decky-switch2-pro-bt",
+        "https://github.com/trevlars/switch2-controllers-linux"
       ],
       "events": [],
       "versions": []
@@ -3315,6 +3339,30 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-13-nup-loader.md",
+      "slug": "nup-loader",
+      "title": "NUP Loader: Loader NUP per kaiHEN personalizzato",
+      "description": "Loader autonomo con plugin nupvfs e integrazione nel menu homebrew.",
+      "date": "2026-12-13",
+      "category": "game-loader",
+      "projects": [
+        "nup-loader"
+      ],
+      "sources": [
+        "https://github.com/HerXayah/nup-loader",
+        "https://github.com/Doofenshmirtz-Homebrew-Incorporated/nup-loader",
+        "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/doofenshmirtz-homebrew-incorporated/nup-loader",
+        "https://github.com/doofenshmirtz-homebrew-incorporated/okaihen",
+        "https://github.com/herxayah/nup-loader"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-nup-studio.md",
       "slug": "nup-studio",
       "title": "NUP Studio: Gestione NUP su macOS",
@@ -4310,13 +4358,21 @@
         "ovrclock-tool"
       ],
       "sources": [
-        "https://github.com/pawchive/ovrclock-tool"
+        "https://github.com/pawchive/ovrclock-tool",
+        "https://github.com/pawchive/ovrclock-tool/commit/25d0cb65fe30d46d85dcfa281593617fb1b2c30b"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/pawchive/ovrclock-tool"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/pawchive/ovrclock-tool",
+          "type": "commit",
+          "identifier": "25d0cb65fe30d46d85dcfa281593617fb1b2c30b",
+          "url": "https://github.com/pawchive/ovrclock-tool/commit/25d0cb65fe30d46d85dcfa281593617fb1b2c30b"
+        }
+      ],
       "versions": []
     },
     {
@@ -4609,7 +4665,8 @@
       "sources": [
         "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
         "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1",
-        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d"
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d",
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db"
       ],
       "eventIds": [],
       "repositories": [
@@ -4627,6 +4684,12 @@
           "type": "commit",
           "identifier": "013b28a637e8e7721cc33b5cc14c502f47e4482d",
           "url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d"
+        },
+        {
+          "repository": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
+          "type": "commit",
+          "identifier": "f412ed8d008c358b36aacc3016865aa7e30d57db",
+          "url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db"
         }
       ],
       "versions": [
@@ -5936,6 +5999,36 @@
       "versions": [
         "v0.5.2"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-13-trishula.md",
+      "slug": "trishula",
+      "title": "Trishula: Asura’s Wrath su Switch 2",
+      "description": "Porting della ricompilazione statica Xbox 360 basata su ReXGlue, con renderer Vulkan su OunceVK e audio audren.",
+      "date": "2026-12-13",
+      "category": "porting",
+      "projects": [
+        "trishula"
+      ],
+      "sources": [
+        "https://github.com/RAM-1EL/trishula",
+        "https://github.com/RAM-1EL/trishula/commit/96d752aa38c6374fbd187833a63e4ecf9cb19620",
+        "https://github.com/PauloUbirajara/asuras-wrath-recomp"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pauloubirajara/asuras-wrath-recomp",
+        "https://github.com/ram-1el/trishula"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ram-1el/trishula",
+          "type": "commit",
+          "identifier": "96d752aa38c6374fbd187833a63e4ecf9cb19620",
+          "url": "https://github.com/RAM-1EL/trishula/commit/96d752aa38c6374fbd187833a63e4ecf9cb19620"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-ubuntu-firefox-homebrew.md",
