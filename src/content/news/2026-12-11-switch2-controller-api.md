@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: pc-accessori
 featured: false
 projects: ["switch2-controller-api"]
-sources: ["https://github.com/msageha/switch2-controller-api","https://github.com/hannahbee91/nuxbt"]
+sources: ["https://github.com/msageha/switch2-controller-api","https://github.com/hannahbee91/nuxbt","https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9"]
 cover: "images/covers/news/switch2-controller-api.svg"
 coverAlt: "Switch 2 Controller API — Controller virtuale via HTTP"
 ---
@@ -18,3 +18,9 @@ Un progetto di msageha espone un controller virtuale per Switch 2 tramite API HT
 Il servizio non ha autenticazione: chiunque sulla LAN può inviare comandi. Va isolato su una rete fidata. La configurazione BlueZ richiede un host dedicato e non è compatibile con container LXC isolati. La risposta HTTP di accettazione indica soltanto che il comando è in coda, non che sia arrivato alla console. Non risultano test indipendenti o una release binaria verificata.
 
 [Repository e sorgenti](https://github.com/msageha/switch2-controller-api).
+
+## Aggiornamento del 13 dicembre 2026
+
+La PR #14, integrata il 13 dicembre, aggiunge una vera interfaccia web servita dall'API. Da smartphone o PC si possono usare pulsanti e stick virtuali, gestire la connessione e inviare macro senza scrivere richieste HTTP a mano. Il README documenta controlli su Host e Origin contro richieste provenienti da siti esterni, ma il servizio resta privo di autenticazione: non esporlo a Internet e utilizzarlo soltanto su una LAN fidata. Restano necessari Linux e l'adattatore Bluetooth; nessuna verifica indipendente su hardware.
+
+[Fonte originale](https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9).

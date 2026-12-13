@@ -520,7 +520,8 @@
       ],
       "sources": [
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/v0.1.0",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261213"
       ],
       "eventIds": [],
       "repositories": [
@@ -538,9 +539,16 @@
           "type": "release",
           "identifier": "v1.0.1",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261213",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261213"
         }
       ],
       "versions": [
+        "daily-20261213",
         "v0.1.0",
         "v1.0.1"
       ]
@@ -4034,13 +4042,21 @@
         "oboromi"
       ],
       "sources": [
-        "https://github.com/0xNikilite/oboromi"
+        "https://github.com/0xNikilite/oboromi",
+        "https://github.com/0xNikilite/oboromi/commit/64c0549620952407e28d307ddef0b7b1e9ff6ee1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/0xnikilite/oboromi"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/0xnikilite/oboromi",
+          "type": "commit",
+          "identifier": "64c0549620952407e28d307ddef0b7b1e9ff6ee1",
+          "url": "https://github.com/0xNikilite/oboromi/commit/64c0549620952407e28d307ddef0b7b1e9ff6ee1"
+        }
+      ],
       "versions": []
     },
     {
@@ -5798,14 +5814,22 @@
       ],
       "sources": [
         "https://github.com/msageha/switch2-controller-api",
-        "https://github.com/hannahbee91/nuxbt"
+        "https://github.com/hannahbee91/nuxbt",
+        "https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/hannahbee91/nuxbt",
         "https://github.com/msageha/switch2-controller-api"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/msageha/switch2-controller-api",
+          "type": "commit",
+          "identifier": "99638fdebd822db0db7b71c7b62ea538d84391c9",
+          "url": "https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9"
+        }
+      ],
       "versions": []
     },
     {

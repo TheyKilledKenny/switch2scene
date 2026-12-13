@@ -1671,11 +1671,11 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "v1.0.1",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-13",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
-    "details": "Percorso grafico NVN selezionabile per gioco, frontend shader Ampere, supporto aptico e build Android ARM64 dichiarata.",
+    "details": "Percorso NVN selezionabile, frontend Ampere; daily-20261213 introduce ScarletNX opzionale accanto a Dynarmic.",
     "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
     "repository": "https://github.com/Eglantine-Community/Eglantine",
     "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
@@ -1691,6 +1691,10 @@
       {
         "date": "2026-12-11",
         "text": "Prima stabile v0.1.0 secondo il team; v1.0.1 corregge distribuzione e aggiornamenti."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "daily-20261213: ScarletNX opzionale e ottimizzazioni NVN/Vulkan; prerelease."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -3430,11 +3434,11 @@
     "author": "0xNikilite",
     "category": "pc-accessori",
     "version": "Sorgenti",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-13",
     "status": "Sorgenti / WIP",
     "description": "Rust, Qt e primi test CPU e GPU: i giochi commerciali non si avviano.",
     "requirements": "Rust, Qt 6, CMake, Ninja e compilatore C++.",
-    "details": "Demo NRO, esecuzione AArch64 e copia texture; frontend di debug.",
+    "details": "Demo NRO, esecuzione AArch64, copia texture, sincronizzazione Horizon e lettura RomFS.",
     "limits": "Nessuna release verificata; servizi Horizon e shader ancora incompleti.",
     "repository": "https://github.com/0xNikilite/oboromi",
     "releases": "https://github.com/0xNikilite/oboromi",
@@ -3442,6 +3446,10 @@
       {
         "date": "2026-12-10",
         "text": "Sorgenti: Demo NRO, esecuzione AArch64 e copia texture; frontend di debug."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Implementate primitive Horizon e lettura RomFS; Welcome Tour si arresta all'inizializzazione grafica."
       }
     ],
     "cover": "images/covers/projects/oboromi.svg",
@@ -3871,7 +3879,7 @@
     "status": "Sorgenti / WIP",
     "description": "API REST per inviare pulsanti, stick e macro a Switch 2 tramite Bluetooth da Linux.",
     "requirements": "Debian 13, adattatore Bluetooth Classic, BlueZ e nuxbt.",
-    "details": "API REST per pairing, riconnessione, pulsanti, stick e macro; emulazione Pro Controller tramite nuxbt.",
+    "details": "API REST e interfaccia web per pairing, riconnessione, pulsanti, stick e macro tramite nuxbt.",
     "limits": "Nessuna autenticazione: usare solo una rete fidata. Test hardware e release binaria non verificati.",
     "repository": "https://github.com/msageha/switch2-controller-api",
     "releases": "https://github.com/msageha/switch2-controller-api",
@@ -3879,9 +3887,13 @@
       {
         "date": "2026-12-11",
         "text": "Documentazione pubblica verificata."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "PR #14 integrata: interfaccia browser per pulsanti, stick, connessione e macro."
       }
     ],
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-13",
     "cover": "images/covers/projects/switch2-controller-api.svg",
     "coverAlt": "Switch 2 Controller API — Controller virtuale via HTTP"
   },
