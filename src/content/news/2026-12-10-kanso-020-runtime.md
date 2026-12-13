@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -26,3 +26,9 @@ La release include menu, loader e companion per Windows, Linux e macOS. Firmware
 ## Aggiornamento del 12 dicembre — compatibilità rivista
 
 La tabella corrente del repository, ancora riferita alla versione 0.2.0, classifica ora Mario Kart World, Super Mario Bros. Wonder – Nintendo Switch 2 Edition, Zelda Tears of the Kingdom – Nintendo Switch 2 Edition e Fire Emblem Fortune's Weave come Playable. La precedente tabella al tag riportava invece semplici avvii. La revisione allinea la documentazione alle note di release, ma non aggiunge misurazioni dettagliate per questi quattro titoli. Non costituisce una nuova release né una verifica indipendente della giocabilità. [Tabella corrente](https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md).
+
+## Aggiornamento del 13 dicembre 2026
+
+La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi.
+
+[Release 0.2.3](https://github.com/v0lumehi/kanso/releases/tag/v0.2.3).

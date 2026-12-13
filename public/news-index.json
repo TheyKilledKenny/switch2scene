@@ -2238,7 +2238,8 @@
       "sources": [
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.0",
         "https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md",
-        "https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md"
+        "https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -2250,10 +2251,17 @@
           "type": "release",
           "identifier": "v0.2.0",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.3",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.3"
         }
       ],
       "versions": [
-        "v0.2.0"
+        "v0.2.0",
+        "v0.2.3"
       ]
     },
     {
