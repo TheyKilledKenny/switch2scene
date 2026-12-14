@@ -1417,14 +1417,23 @@
       ],
       "sources": [
         "https://github.com/C0D-3/Switch2-InfiniteFusion",
-        "https://github.com/C0D-3/Switch2-InfiniteFusion-InfiniteFusion2/blob/main/README.md"
+        "https://github.com/C0D-3/Switch2-InfiniteFusion-InfiniteFusion2/blob/main/README.md",
+        "https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/commit/79cdd112f7e40e0f7545a6542d5a0399d2aaa54e"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/c0d-3/switch-and-switch2-infinitefusion-infinitefusion2",
         "https://github.com/c0d-3/switch2-infinitefusion",
         "https://github.com/c0d-3/switch2-infinitefusion-infinitefusion2"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/c0d-3/switch-and-switch2-infinitefusion-infinitefusion2",
+          "type": "commit",
+          "identifier": "79cdd112f7e40e0f7545a6542d5a0399d2aaa54e",
+          "url": "https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/commit/79cdd112f7e40e0f7545a6542d5a0399d2aaa54e"
+        }
+      ],
       "versions": []
     },
     {

@@ -3608,7 +3608,7 @@
     "author": "C0D-3",
     "category": "porting",
     "version": "Sorgenti",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-14",
     "status": "Sorgenti / WIP",
     "description": "Adattamento di mkxp-z per eseguire il fangame RPG Maker sulla console.",
     "requirements": "Switch 2 con kaiHEN; microSD FAT32 o exFAT; file del fangame ottenuti legittimamente.",
@@ -3620,6 +3620,10 @@
       {
         "date": "2026-12-10",
         "text": "Sorgenti: Port mkxp-z con adattamenti FAT32 e indice sprite offline."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Commit v0.1.1 TB + Bugfix: aggiornati gli script deposito Pokémon e Transfer Box; test hardware non confermati."
       }
     ],
     "cover": "images/covers/projects/infinitefusion-switch2.svg",
