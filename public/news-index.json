@@ -1432,10 +1432,13 @@
         "nx2-brerun"
       ],
       "sources": [
-        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0"
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0",
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0",
+        "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/byizmysh/iz2s-cheese",
         "https://github.com/byizmysh/iz2s-platform",
         "https://github.com/byizmysh/nx2-brerun",
         "https://github.com/ouncebrew/kaihen"
@@ -1446,10 +1449,24 @@
           "type": "release",
           "identifier": "v0.5.0",
           "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-platform",
+          "type": "release",
+          "identifier": "v0.6.0",
+          "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-cheese",
+          "type": "release",
+          "identifier": "v0.9.6",
+          "url": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6"
         }
       ],
       "versions": [
-        "v0.5.0"
+        "v0.5.0",
+        "v0.6.0",
+        "v0.9.6"
       ]
     },
     {
@@ -2408,7 +2425,8 @@
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.5",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.6",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.7",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20"
       ],
       "eventIds": [],
       "repositories": [
@@ -2456,10 +2474,17 @@
           "type": "release",
           "identifier": "v0.2.8",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.20",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20"
         }
       ],
       "versions": [
         "v0.2.0",
+        "v0.2.20",
         "v0.2.3",
         "v0.2.4",
         "v0.2.5",
@@ -5070,7 +5095,8 @@
       "sources": [
         "https://github.com/westgarden008-glitch/Pro2Link",
         "https://github.com/westgarden008-glitch/Pro2Link/releases/tag/v1.6.0",
-        "https://docs.nefarius.at/projects/ViGEm/End-of-Life/"
+        "https://docs.nefarius.at/projects/ViGEm/End-of-Life/",
+        "https://github.com/westgarden008-glitch/Pro2Link/releases/tag/v1.7.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -5082,10 +5108,17 @@
           "type": "release",
           "identifier": "v1.6.0",
           "url": "https://github.com/westgarden008-glitch/Pro2Link/releases/tag/v1.6.0"
+        },
+        {
+          "repository": "https://github.com/westgarden008-glitch/pro2link",
+          "type": "release",
+          "identifier": "v1.7.0",
+          "url": "https://github.com/westgarden008-glitch/Pro2Link/releases/tag/v1.7.0"
         }
       ],
       "versions": [
-        "v1.6.0"
+        "v1.6.0",
+        "v1.7.0"
       ]
     },
     {

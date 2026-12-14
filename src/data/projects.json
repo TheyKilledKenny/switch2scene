@@ -637,12 +637,12 @@
   },
   {
     "slug": "iz2s",
-    "version": "0.5.0",
-    "checkedAt": "2026-12-04",
+    "version": "0.6.0",
+    "checkedAt": "2026-12-14",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con launcher e pannello di gestione PC.",
-    "requirements": "Percorso Civ VII/IZ2S compatibile. Firmware di riferimento 23.0.1; combinazione DualBoot verificata dall'autore con kaiHEN 20261201.1, protocollo 14.",
-    "details": "LayeredFS, app library, FTP, PC Link; include BreRun 0.9.0. Modalità IZ2S, kaiHEN o DualBoot; titoli Switch 1 e Switch 2 compatibili sulla Switch 2, avvio e rendering ottimizzati.",
+    "requirements": "Firmware 23.0.1, fork kaiHEN 20261208.1 di SeanHeuc; edizione Civ VII con cartuccia Switch 1 versione 1.0.0.",
+    "details": "LayeredFS, app library, FTP, PC Link; include BreRun 0.9.0. Modalità IZ2S, kaiHEN o DualBoot; titoli Switch 1 e Switch 2 compatibili sulla Switch 2, avvio e rendering ottimizzati. Launcher sopra il fork kaiHEN 20261208.1 di SeanHeuc; firmware 23.0.1, libreria rinnovata, Split/Float e companion Linux x64/ARM64. Migrazione pulita con backup.",
     "limits": "Il runtime integrato ha proprie versioni: non confondere con gli aggiornamenti autonomi di BreRun e kaiHEN.",
     "history": [
       {
@@ -652,13 +652,17 @@
       {
         "date": "2026-12-02",
         "text": "0.5.0: DualBoot con kaiHEN, avvio tramite titoli Switch 1 compatibili e BreRun 0.9.0."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Launcher sopra il fork kaiHEN 20261208.1 di SeanHeuc; firmware 23.0.1, libreria rinnovata, Split/Float e companion Linux x64/ARM64. Migrazione pulita con backup."
       }
     ],
     "name": "IZ2S Platform",
     "category": "homebrew",
     "author": "byizmysh",
     "repository": "https://github.com/byizmysh/IZ2S-Platform",
-    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0"
+    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0"
   },
   {
     "slug": "remanga-nxkit",
@@ -1454,19 +1458,23 @@
     "name": "IZ2S Cheese",
     "author": "byizmysh",
     "category": "homebrew",
-    "version": "0.9.0",
-    "checkedAt": "2026-12-04",
+    "version": "0.9.6",
+    "checkedAt": "2026-12-14",
     "status": "Release pubblica (sperimentale)",
     "description": "Hub per cataloghi homebrew IZ2S e kaiHEN.",
     "requirements": "Runtime IZ2S aggiornato o hbmenu/kaiHEN.",
-    "details": "ZIP con risorse, catalogo IZSTORE4, rilevamento rebuild, cache e verifica SHA.",
+    "details": "ZIP con risorse, catalogo IZSTORE4, rilevamento rebuild, cache e verifica SHA. Coda fino a 16 operazioni, riparazione ZIP, cache e verifica SHA-256.",
     "limits": "Limite 512 MiB per file; verificare sorgente dei pacchetti.",
     "repository": "https://github.com/byizmysh/iz2s-cheese",
-    "releases": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0",
+    "releases": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6",
     "history": [
       {
         "date": "2026-12-04",
         "text": "0.9.0: Hub per cataloghi homebrew IZ2S e kaiHEN."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Coda fino a 16 operazioni, riparazione ZIP, cache e verifica SHA-256."
       }
     ]
   },
@@ -1918,15 +1926,15 @@
     "name": "Kanso",
     "author": "v0lumehi",
     "category": "loaders",
-    "version": "0.2.8",
-    "checkedAt": "2026-12-13",
+    "version": "0.2.20",
+    "checkedAt": "2026-12-14",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
     "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
-    "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware. La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi. Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.4 porta Super Smash Bros. Ultimate a 60 FPS stabili e corregge la sovraesposizione del castello di Dracula; la 0.2.5 porta Octopath Traveler II a 30 FPS fissi, correggendo cubemap, caching e margine di memoria. Sono risultati degli sviluppatori, non test indipendenti; la tabella di compatibilità non li conferma ancora autonomamente. Nessuna estensione firmware annunciata. Le tre release del 13 dicembre correggono l'avvio di Ori and the Will of the Wisps (48–60 FPS dichiarati), la decodifica hardware H.264 e una perdita di memoria del runtime. Per Castlevania: Belmont’s Curse l'autore riferisce filmati corretti e gameplay del primo livello. La 0.2.8 amplia la memoria disponibile per le allocazioni grafiche; il primo capitolo di Celeste è dichiarato a 60 FPS. Sono test del progetto su Switch 2, non verifiche indipendenti né una garanzia per l'intero gioco. Nessuna nuova compatibilità firmware annunciata; i singoli asset non sono stati verificati.",
+    "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware. La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi. Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.4 porta Super Smash Bros. Ultimate a 60 FPS stabili e corregge la sovraesposizione del castello di Dracula; la 0.2.5 porta Octopath Traveler II a 30 FPS fissi, correggendo cubemap, caching e margine di memoria. Sono risultati degli sviluppatori, non test indipendenti; la tabella di compatibilità non li conferma ancora autonomamente. Nessuna estensione firmware annunciata. Le tre release del 13 dicembre correggono l'avvio di Ori and the Will of the Wisps (48–60 FPS dichiarati), la decodifica hardware H.264 e una perdita di memoria del runtime. Per Castlevania: Belmont’s Curse l'autore riferisce filmati corretti e gameplay del primo livello. La 0.2.8 amplia la memoria disponibile per le allocazioni grafiche; il primo capitolo di Celeste è dichiarato a 60 FPS. Sono test del progetto su Switch 2, non verifiche indipendenti né una garanzia per l'intero gioco. Nessuna nuova compatibilità firmware annunciata; i singoli asset non sono stati verificati. Asset companion Windows e Linux x64; nessuna nuova funzionalità console accertata.",
     "limits": "La tabella corrente classifica quattro giochi Switch 2 come Playable, diversamente dalla tabella al tag v0.2.0. Mancano misure dettagliate e test indipendenti; firmware numerico non verificato.",
     "repository": "https://github.com/v0lumehi/kanso",
-    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8",
+    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
     "history": [
       {
         "date": "2026-12-05",
@@ -1951,6 +1959,10 @@
       {
         "date": "2026-12-13",
         "text": "Le tre release del 13 dicembre correggono l'avvio di Ori and the Will of the Wisps (48–60 FPS dichiarati), la decodifica hardware H.264 e una perdita di memoria del runtime. Per Castlevania: Belmont’s Curse l'autore riferisce filmati corretti e gameplay del primo livello. La 0.2.8 amplia la memoria disponibile per le allocazioni grafiche; il primo capitolo di Celeste è dichiarato a 60 FPS. Sono test del progetto su Switch 2, non verifiche indipendenti né una garanzia per l'intero gioco. Nessuna nuova compatibilità firmware annunciata; i singoli asset non sono stati verificati."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Asset companion Windows e Linux x64; nessuna nuova funzionalità console accertata."
       }
     ],
     "cover": "images/covers/projects/kanso.svg",
@@ -4639,21 +4651,25 @@
     "name": "Pro2Link",
     "author": "westgarden008-glitch",
     "category": "pc-accessori",
-    "version": "1.6.0",
-    "status": "Sorgenti verificati / pacchetto non verificato",
+    "version": "1.7.0",
+    "status": "Release pubblica",
     "description": "Utility non ufficiale per Windows 11 con XInput, vibrazione regolabile e modalità BLE a bassa latenza.",
     "requirements": "Windows 11 x64, Bluetooth LE, ViGEmBus, Pro Controller Switch 2.",
-    "details": "XInput, vibrazione regolabile, ABXY configurabile e statistiche BLE.",
-    "limits": "ViGEmBus non mantenuto, EXE non firmato, niente gyro; un controller alla volta nei test dichiarati. Binario non verificato.",
+    "details": "XInput, vibrazione regolabile, ABXY configurabile e statistiche BLE. Pacchetto ZIP disponibile; profili per gioco, diagnostica BLE e curve di risposta. Un solo controller, Windows 11 x64, ViGEmBus non mantenuto; EXE non firmato.",
+    "limits": "ViGEmBus non mantenuto, EXE non firmato, un controller alla volta; nessun test indipendente.",
     "repository": "https://github.com/westgarden008-glitch/Pro2Link",
-    "releases": "https://github.com/westgarden008-glitch/Pro2Link",
+    "releases": "https://github.com/westgarden008-glitch/Pro2Link/releases/tag/v1.7.0",
     "history": [
       {
         "date": "2026-12-13",
         "text": "Documentazione 1.6.0 verificata; data release non accertata."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Pacchetto ZIP disponibile; profili per gioco, diagnostica BLE e curve di risposta. Un solo controller, Windows 11 x64, ViGEmBus non mantenuto; EXE non firmato."
       }
     ],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "cover": "images/covers/projects/pro2link.svg",
     "coverAlt": "Pro2Link — Controller su Windows"
   }
