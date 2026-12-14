@@ -6,7 +6,7 @@ date: "2026-12-01"
 category: porting
 featured: false
 projects: ["slay-the-spire-2", "memkeeper"]
-sources: ["https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2","https://github.com/asuasu/kaihen-memkeeper","https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1","https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3"]
+sources: ["https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2","https://github.com/asuasu/kaihen-memkeeper","https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1","https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3","https://github.com/asuasu/ounce-the-spire-2/commit/0c443272c02d93d9404234b0a1f7317433ad01d3","https://github.com/asuasu/ounce-the-spire-2/commit/539bb9fa3457e15329a46026327ebf6d599ed60a"]
 ---
 
 Il porting nativo di Slay the Spire 2 continua a migliorare. La versione 0.0.2, pubblicata il 30 novembre, interviene sui blocchi durante i combattimenti e sulle pause del runtime .NET.
@@ -28,3 +28,7 @@ Non è un sistema di recupero dei salvataggi e non risolve automaticamente i cra
 La release corregge il crash al primo salvataggio della sessione e la gestione dei popup tutorial. Le sfide giornaliere usano la data della console e una classifica locale; le classifiche online restano indisponibili. Il port richiede ancora i file originali della versione Steam macOS supportata.
 
 [Release 0.0.3](https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3).
+
+## Aggiornamento del 15 dicembre 2026 — sfide giornaliere offline
+
+Due commit del 13 dicembre correggono la gestione dei comandi nelle finestre del tutorial e consentono di avviare le sfide giornaliere senza connessione. La data viene ricavata dall'orologio della console e i punteggi restano nella classifica locale. L'avvio anticipato del pool di thread durante il caricamento mira inoltre a ridurre i crash al primo salvataggio: la causa sottostante non è ancora risolta. L'autore riferisce test su console per le sfide giornaliere e la chiusura del tutorial. Si tratta di aggiornamenti del codice, non di una nuova release verificata.

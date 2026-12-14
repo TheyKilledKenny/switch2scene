@@ -540,7 +540,7 @@
   {
     "slug": "slay-the-spire-2",
     "version": "0.0.2",
-    "checkedAt": "2026-12-01",
+    "checkedAt": "2026-12-15",
     "status": "Sperimentale",
     "description": "Porting nativo del gioco PC/macOS con Godot e .NET CoreCLR.",
     "requirements": "kaiHEN; file Steam macOS 0.111.1 di una copia posseduta.",
@@ -554,6 +554,10 @@
       {
         "date": "2026-11-28",
         "text": "0.0.1: prima release."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "Commit del 13 dicembre: daily offline, input tutorial e mitigazione crash al salvataggio."
       }
     ],
     "name": "Slay the Spire 2 – porting",

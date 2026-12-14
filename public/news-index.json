@@ -5714,7 +5714,9 @@
         "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.2",
         "https://github.com/asuasu/kaihen-memkeeper",
         "https://github.com/asuasu/kaihen-memkeeper/releases/tag/0.0.1",
-        "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3"
+        "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3",
+        "https://github.com/asuasu/ounce-the-spire-2/commit/0c443272c02d93d9404234b0a1f7317433ad01d3",
+        "https://github.com/asuasu/ounce-the-spire-2/commit/539bb9fa3457e15329a46026327ebf6d599ed60a"
       ],
       "eventIds": [],
       "repositories": [
@@ -5739,6 +5741,18 @@
           "type": "release",
           "identifier": "0.0.3",
           "url": "https://github.com/asuasu/ounce-the-spire-2/releases/tag/0.0.3"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-the-spire-2",
+          "type": "commit",
+          "identifier": "0c443272c02d93d9404234b0a1f7317433ad01d3",
+          "url": "https://github.com/asuasu/ounce-the-spire-2/commit/0c443272c02d93d9404234b0a1f7317433ad01d3"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-the-spire-2",
+          "type": "commit",
+          "identifier": "539bb9fa3457e15329a46026327ebf6d599ed60a",
+          "url": "https://github.com/asuasu/ounce-the-spire-2/commit/539bb9fa3457e15329a46026327ebf6d599ed60a"
         }
       ],
       "versions": [
