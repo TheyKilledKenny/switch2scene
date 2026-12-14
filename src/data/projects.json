@@ -2744,11 +2744,11 @@
     "category": "homebrew",
     "author": "kraibse (fork)",
     "version": "1.0.10",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-14",
     "status": "Release pubblica",
     "description": "Fork del dumper grafico per titoli Switch 2.",
     "requirements": "Ambiente kaiHEN compatibile; utilizzare esclusivamente i propri contenuti.",
-    "details": "Suddivisione NUP per FAT32, avanzamento della copia e normalizzazione dei nomi dei file.",
+    "details": "Suddivisione NUP per FAT32, avanzamento della copia e normalizzazione dei nomi dei file. Il fork Mindstormman06 sperimenta il formato DNSP su SD, distinto dalle release upstream.",
     "limits": "Firmware preciso e test indipendenti non documentati.",
     "repository": "https://github.com/kraibse/KaiDump",
     "releases": "https://github.com/kraibse/KaiDump/releases/tag/1.0.10",
@@ -2756,6 +2756,10 @@
       {
         "date": "2026-12-06",
         "text": "1.0.10: suddivisione FAT32 e correzione nomi."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Fork Mindstormman06: commit DNSP sperimentale, non release upstream."
       }
     ],
     "cover": "images/covers/projects/kaidump.svg",

@@ -1581,12 +1581,14 @@
         "https://github.com/kraibse/KaiDump/releases/tag/1.0.10",
         "https://github.com/kraibse/KaiDump/pull/2",
         "https://github.com/kraibse/KaiDump/pull/3",
-        "https://github.com/BlafKing/KaiDump"
+        "https://github.com/BlafKing/KaiDump",
+        "https://github.com/Mindstormman06/KaiDump/commit/ddc340ac0ef3982794b15987e5ce42f1cad0268c"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/blafking/kaidump",
-        "https://github.com/kraibse/kaidump"
+        "https://github.com/kraibse/kaidump",
+        "https://github.com/mindstormman06/kaidump"
       ],
       "events": [
         {
@@ -1606,6 +1608,12 @@
           "type": "pull",
           "identifier": "3",
           "url": "https://github.com/kraibse/KaiDump/pull/3"
+        },
+        {
+          "repository": "https://github.com/mindstormman06/kaidump",
+          "type": "commit",
+          "identifier": "ddc340ac0ef3982794b15987e5ce42f1cad0268c",
+          "url": "https://github.com/Mindstormman06/KaiDump/commit/ddc340ac0ef3982794b15987e5ce42f1cad0268c"
         }
       ],
       "versions": [
