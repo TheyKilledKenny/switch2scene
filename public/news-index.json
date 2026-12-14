@@ -3217,6 +3217,41 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-14-mkxp-z-nx2.md",
+      "slug": "mkxp-z-nx2",
+      "title": "mkxp-z NX2 0.2.1: RPG Maker e fangame Pokémon su Switch 2",
+      "description": "Prima beta nativa con Ruby 3.3, YJIT e cambi mappa più fluidi.",
+      "date": "2026-12-14",
+      "category": "homebrew",
+      "projects": [],
+      "sources": [
+        "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.0",
+        "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ram-1el/mkxp-z-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ram-1el/mkxp-z-nx2",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/ram-1el/mkxp-z-nx2",
+          "type": "release",
+          "identifier": "v0.2.1",
+          "url": "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.1"
+        }
+      ],
+      "versions": [
+        "v0.2.0",
+        "v0.2.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-11-moonlight-nx2.md",
       "slug": "moonlight-nx2",
       "title": "Moonlight-nx2: streaming nativo su Switch 2",
