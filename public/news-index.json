@@ -454,13 +454,21 @@
       ],
       "sources": [
         "https://github.com/Mvii7/Dozer",
-        "https://github.com/Mvii7/Dozer/blob/main/CHANGELOG_DOZER.md"
+        "https://github.com/Mvii7/Dozer/blob/main/CHANGELOG_DOZER.md",
+        "https://github.com/Mvii7/Dozer/commit/8029479d517225263ef0f5702007984428538167"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/mvii7/dozer"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "commit",
+          "identifier": "8029479d517225263ef0f5702007984428538167",
+          "url": "https://github.com/Mvii7/Dozer/commit/8029479d517225263ef0f5702007984428538167"
+        }
+      ],
       "versions": []
     },
     {
@@ -4159,7 +4167,8 @@
         "https://github.com/superzeldalink/nx2-flow/tree/nx2-over-civ7",
         "https://github.com/superzeldalink/kaihen/tree/nx2-over-civ7",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/4e0b4d4b0b46d1a9eee0bd6ce85ff768ef117a19",
-        "https://github.com/superzeldalink/nx2-over-civ7/commit/276257389fd9c8768a9fa8f967f8a4fb5bad3a73"
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/276257389fd9c8768a9fa8f967f8a4fb5bad3a73",
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/6a3bb0a70150e31e9c544e237e896f3433f3deb7"
       ],
       "eventIds": [],
       "repositories": [
@@ -4179,6 +4188,12 @@
           "type": "commit",
           "identifier": "276257389fd9c8768a9fa8f967f8a4fb5bad3a73",
           "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/276257389fd9c8768a9fa8f967f8a4fb5bad3a73"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "commit",
+          "identifier": "6a3bb0a70150e31e9c544e237e896f3433f3deb7",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/6a3bb0a70150e31e9c544e237e896f3433f3deb7"
         }
       ],
       "versions": []
@@ -6202,7 +6217,8 @@
       "sources": [
         "https://github.com/msageha/switch2-controller-api",
         "https://github.com/hannahbee91/nuxbt",
-        "https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9"
+        "https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9",
+        "https://github.com/msageha/switch2-controller-api/pull/19"
       ],
       "eventIds": [],
       "repositories": [
@@ -6215,6 +6231,12 @@
           "type": "commit",
           "identifier": "99638fdebd822db0db7b71c7b62ea538d84391c9",
           "url": "https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9"
+        },
+        {
+          "repository": "https://github.com/msageha/switch2-controller-api",
+          "type": "pull",
+          "identifier": "19",
+          "url": "https://github.com/msageha/switch2-controller-api/pull/19"
         }
       ],
       "versions": []

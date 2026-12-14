@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: pc-accessori
 featured: false
 projects: ["switch2-controller-api"]
-sources: ["https://github.com/msageha/switch2-controller-api","https://github.com/hannahbee91/nuxbt","https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9"]
+sources: ["https://github.com/msageha/switch2-controller-api","https://github.com/hannahbee91/nuxbt","https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9","https://github.com/msageha/switch2-controller-api/pull/19"]
 cover: "images/covers/news/switch2-controller-api.svg"
 coverAlt: "Switch 2 Controller API — Controller virtuale via HTTP"
 ---
@@ -24,3 +24,7 @@ Il servizio non ha autenticazione: chiunque sulla LAN può inviare comandi. Va i
 La PR #14, integrata il 13 dicembre, aggiunge una vera interfaccia web servita dall'API. Da smartphone o PC si possono usare pulsanti e stick virtuali, gestire la connessione e inviare macro senza scrivere richieste HTTP a mano. Il README documenta controlli su Host e Origin contro richieste provenienti da siti esterni, ma il servizio resta privo di autenticazione: non esporlo a Internet e utilizzarlo soltanto su una LAN fidata. Restano necessari Linux e l'adattatore Bluetooth; nessuna verifica indipendente su hardware.
 
 [Fonte originale](https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9).
+
+## Aggiornamento del 14 dicembre 2026
+
+La PR 19, integrata il 14 dicembre, separa la gestione delle connessioni dalla lettura dello stato e corregge la perdita di input quando il trasporto è occupato. L'autore riferisce 108 test superati in Debian, ma non ha ancora verificato il comportamento Bluetooth su hardware reale. L'API va mantenuta su una rete fidata.

@@ -3895,7 +3895,7 @@
     "status": "Sorgenti / WIP",
     "description": "API REST per inviare pulsanti, stick e macro a Switch 2 tramite Bluetooth da Linux.",
     "requirements": "Debian 13, adattatore Bluetooth Classic, BlueZ e nuxbt.",
-    "details": "API REST e interfaccia web per pairing, riconnessione, pulsanti, stick e macro tramite nuxbt.",
+    "details": "API REST e interfaccia web per pairing, riconnessione, pulsanti, stick e macro tramite nuxbt. La PR 19, integrata il 14 dicembre, separa la gestione delle connessioni dalla lettura dello stato e corregge la perdita di input quando il trasporto è occupato. L'autore riferisce 108 test superati in Debian, ma non ha ancora verificato il comportamento Bluetooth su hardware reale. L'API va mantenuta su una rete fidata.",
     "limits": "Nessuna autenticazione: usare solo una rete fidata. Test hardware e release binaria non verificati.",
     "repository": "https://github.com/msageha/switch2-controller-api",
     "releases": "https://github.com/msageha/switch2-controller-api",
@@ -3907,9 +3907,13 @@
       {
         "date": "2026-12-13",
         "text": "PR #14 integrata: interfaccia browser per pulsanti, stick, connessione e macro."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "La PR 19, integrata il 14 dicembre, separa la gestione delle connessioni dalla lettura dello stato e corregge la perdita di input quando il trasporto è occupato. L'autore riferisce 108 test superati in Debian, ma non ha ancora verificato il comportamento Bluetooth su hardware reale. L'API va mantenuta su una rete fidata."
       }
     ],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "cover": "images/covers/projects/switch2-controller-api.svg",
     "coverAlt": "Switch 2 Controller API — Controller virtuale via HTTP"
   },
@@ -4161,11 +4165,11 @@
     "author": "Mvii7",
     "category": "pc-accessori",
     "version": "0.2.9",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-14",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
-    "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti. La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori.",
+    "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti. La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori. La PR 238 integrata il 14 dicembre ottimizza le scritture brevi, la cache della memoria GPU e la sincronizzazione dei buffer. Non è disponibile un benchmark finale che quantifichi il beneficio nei giochi.",
     "limits": "Solo GPU NVIDIA provate secondo la documentazione; risultati non indipendenti e non generalizzabili.",
     "repository": "https://github.com/Mvii7/Dozer",
     "releases": "https://github.com/Mvii7/Dozer/releases",
@@ -4177,6 +4181,10 @@
       {
         "date": "2026-12-13",
         "text": "La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "La PR 238 integrata il 14 dicembre ottimizza le scritture brevi, la cache della memoria GPU e la sincronizzazione dei buffer. Non è disponibile un benchmark finale che quantifichi il beneficio nei giochi."
       }
     ],
     "cover": "images/covers/projects/dozer.svg",
@@ -4260,7 +4268,7 @@
     "status": "Sorgenti / WIP",
     "description": "Civilization VII come titolo host",
     "requirements": "Switch 2 con firmware 23.0.1, Civilization VII, fork compatibili e dump propri.",
-    "details": "Il progetto combina fork di nx2-flow 0.7.3 e kaiHEN 20261202.1 per eseguire giochi Switch 2 nel processo di Civilization VII, con circa 6 GB anziché 9 GB di memoria. Il loader adatta le allocazioni e gestisce i servizi mancanti. L'autore dichiara test positivi con Tears of the Kingdom Switch 2 Edition, Welcome Tour, Silksong e Bananza.",
+    "details": "Il progetto combina fork di nx2-flow 0.7.3 e kaiHEN 20261202.1 per eseguire giochi Switch 2 nel processo di Civilization VII, con circa 6 GB anziché 9 GB di memoria. Il loader adatta le allocazioni e gestisce i servizi mancanti. L'autore dichiara test positivi con Tears of the Kingdom Switch 2 Edition, Welcome Tour, Silksong e Bananza. Il commit del 14 dicembre documenta prove HDR su Zelda e Welcome Tour. La combinazione HDR e 120 Hz non è confermata per Welcome Tour; il profilo di memoria per Bananza richiede ancora validazione su hardware. Si tratta di ricerca sul codice, non di una nuova release.",
     "limits": "Test su una sola console; GameShare non funziona, possibili blocchi. Non è un nuovo jailbreak.",
     "repository": "https://github.com/superzeldalink/nx2-over-civ7",
     "releases": "https://github.com/superzeldalink/nx2-over-civ7",
@@ -4268,9 +4276,13 @@
       {
         "date": "2026-12-12",
         "text": "Civilization VII come titolo host"
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Il commit del 14 dicembre documenta prove HDR su Zelda e Welcome Tour. La combinazione HDR e 120 Hz non è confermata per Welcome Tour; il profilo di memoria per Bananza richiede ancora validazione su hardware. Si tratta di ricerca sul codice, non di una nuova release."
       }
     ],
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-14",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
