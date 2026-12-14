@@ -1048,6 +1048,33 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-14-hbmenu-pro-max.md",
+      "slug": "hbmenu-pro-max",
+      "title": "HBMenu-PRO MAX 1.0.0: menu Liquid Glass e trasferimenti integrati",
+      "description": "Nuovo menu homebrew per kaiHEN con categorie, temi, USBDirect e server FTP.",
+      "date": "2026-12-14",
+      "category": "homebrew",
+      "projects": [],
+      "sources": [
+        "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases/tag/v1.0.0-Stable"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/blueshockz47/hbmenu-pro-max"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blueshockz47/hbmenu-pro-max",
+          "type": "release",
+          "identifier": "v1.0.0-Stable",
+          "url": "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases/tag/v1.0.0-Stable"
+        }
+      ],
+      "versions": [
+        "v1.0.0-Stable"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-11-hearthlight.md",
       "slug": "hearthlight",
       "title": "Hearthlight: il motore colore di Fizeau arriva su Switch 2",
