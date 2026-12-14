@@ -4369,7 +4369,8 @@
       ],
       "sources": [
         "https://github.com/0xNikilite/oboromi",
-        "https://github.com/0xNikilite/oboromi/commit/64c0549620952407e28d307ddef0b7b1e9ff6ee1"
+        "https://github.com/0xNikilite/oboromi/commit/64c0549620952407e28d307ddef0b7b1e9ff6ee1",
+        "https://github.com/0xNikilite/oboromi/releases/tag/v0.0.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -4381,9 +4382,17 @@
           "type": "commit",
           "identifier": "64c0549620952407e28d307ddef0b7b1e9ff6ee1",
           "url": "https://github.com/0xNikilite/oboromi/commit/64c0549620952407e28d307ddef0b7b1e9ff6ee1"
+        },
+        {
+          "repository": "https://github.com/0xnikilite/oboromi",
+          "type": "release",
+          "identifier": "v0.0.2",
+          "url": "https://github.com/0xNikilite/oboromi/releases/tag/v0.0.2"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.0.2"
+      ]
     },
     {
       "file": "src/content/news/2026-12-06-okaihen-plugin-hot-reload.md",

@@ -3453,15 +3453,15 @@
     "name": "oboromi",
     "author": "0xNikilite",
     "category": "pc-accessori",
-    "version": "Sorgenti",
-    "checkedAt": "2026-12-13",
+    "version": "0.0.2",
+    "checkedAt": "2026-12-14",
     "status": "Sorgenti / WIP",
     "description": "Rust, Qt e primi test CPU e GPU: i giochi commerciali non si avviano.",
     "requirements": "Rust, Qt 6, CMake, Ninja e compilatore C++.",
     "details": "Demo NRO, esecuzione AArch64, copia texture, sincronizzazione Horizon e lettura RomFS.",
     "limits": "Nessuna release verificata; servizi Horizon e shader ancora incompleti.",
     "repository": "https://github.com/0xNikilite/oboromi",
-    "releases": "https://github.com/0xNikilite/oboromi",
+    "releases": "https://github.com/0xNikilite/oboromi/releases/tag/v0.0.2",
     "history": [
       {
         "date": "2026-12-10",
@@ -3470,6 +3470,10 @@
       {
         "date": "2026-12-13",
         "text": "Implementate primitive Horizon e lettura RomFS; Welcome Tour si arresta all'inizializzazione grafica."
+      },
+      {
+        "date": "2026-12-14",
+        "text": "Release sperimentale v0.0.2 per Windows, Linux e macOS; compatibilità giochi non dimostrata."
       }
     ],
     "cover": "images/covers/projects/oboromi.svg",
