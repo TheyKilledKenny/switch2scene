@@ -3615,7 +3615,8 @@
       "sources": [
         "https://github.com/HerXayah/nup-loader",
         "https://github.com/Doofenshmirtz-Homebrew-Incorporated/nup-loader",
-        "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen"
+        "https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen",
+        "https://github.com/HerXayah/nup-loader/commit/b83accb9"
       ],
       "eventIds": [],
       "repositories": [
@@ -3623,7 +3624,14 @@
         "https://github.com/doofenshmirtz-homebrew-incorporated/okaihen",
         "https://github.com/herxayah/nup-loader"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/herxayah/nup-loader",
+          "type": "commit",
+          "identifier": "b83accb9",
+          "url": "https://github.com/HerXayah/nup-loader/commit/b83accb9"
+        }
+      ],
       "versions": []
     },
     {
@@ -4815,7 +4823,8 @@
         "https://github.com/pirobut/portal2-switch2",
         "https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0",
         "https://github.com/kanapitsas/source-recomp",
-        "https://github.com/OverkillLabs3/halflife-switch2"
+        "https://github.com/OverkillLabs3/halflife-switch2",
+        "https://github.com/pirobut/portal2-switch2/commit/f5a1451a99437047c200c8ebed0c6ce47d2f51a6"
       ],
       "eventIds": [],
       "repositories": [
@@ -4829,6 +4838,12 @@
           "type": "release",
           "identifier": "v0.1.0",
           "url": "https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/pirobut/portal2-switch2",
+          "type": "commit",
+          "identifier": "f5a1451a99437047c200c8ebed0c6ce47d2f51a6",
+          "url": "https://github.com/pirobut/portal2-switch2/commit/f5a1451a99437047c200c8ebed0c6ce47d2f51a6"
         }
       ],
       "versions": [

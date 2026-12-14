@@ -6,7 +6,7 @@ date: "2026-12-13"
 category: loaders
 featured: false
 projects: ["nup-loader"]
-sources: ["https://github.com/HerXayah/nup-loader","https://github.com/Doofenshmirtz-Homebrew-Incorporated/nup-loader","https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen"]
+sources: ["https://github.com/HerXayah/nup-loader","https://github.com/Doofenshmirtz-Homebrew-Incorporated/nup-loader","https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen","https://github.com/HerXayah/nup-loader/commit/b83accb9"]
 cover: "images/covers/news/nup-loader.svg"
 coverAlt: "NUP Loader: Loader NUP per kaiHEN personalizzato"
 ---
@@ -26,3 +26,9 @@ Supporto mod non testato; nessuna compatibilità universale o release specifica 
 - [Repository e sorgenti](https://github.com/HerXayah/nup-loader)
 - [Riferimento tecnico](https://github.com/Doofenshmirtz-Homebrew-Incorporated/nup-loader)
 - [Riferimento tecnico](https://github.com/Doofenshmirtz-Homebrew-Incorporated/okaihen)
+
+## Aggiornamento del 14 dicembre 2026 — Compatibilità in sviluppo
+
+Il commit del 13 dicembre, dedicato a TizenTube, introduce una riserva di memoria per le viste del codice prima del passaggio al runtime del gioco, oltre a modifiche agli hook grafici e alla diagnostica. Sono interventi sperimentali nei sorgenti: non dimostrano che YouTube o TizenTube funzionino sulla console, né una nuova compatibilità firmware.
+
+[Commit originale](https://github.com/HerXayah/nup-loader/commit/b83accb9).

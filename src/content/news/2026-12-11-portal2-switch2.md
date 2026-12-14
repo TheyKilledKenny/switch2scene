@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: porting
 featured: false
 projects: ["portal2-switch2"]
-sources: ["https://github.com/pirobut/portal2-switch2","https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0","https://github.com/kanapitsas/source-recomp","https://github.com/OverkillLabs3/halflife-switch2"]
+sources: ["https://github.com/pirobut/portal2-switch2","https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0","https://github.com/kanapitsas/source-recomp","https://github.com/OverkillLabs3/halflife-switch2","https://github.com/pirobut/portal2-switch2/commit/f5a1451a99437047c200c8ebed0c6ce47d2f51a6"]
 cover: "images/covers/news/portal2-switch2.svg"
 coverAlt: "Portal 2 su Switch 2 — Prima release v0.1.0"
 ---
@@ -22,3 +22,9 @@ La release dichiara co-op locale a schermo condiviso con due controller, vibrazi
 L'installer Python genera localmente `portal2.nro` a partire da una copia Steam posseduta dall'utente e dai binari Linux. La release non contiene il NRO né i file del gioco. Occorrono kaiHEN e gli strumenti di compilazione; il firmware numerico non è specificato. L'autore dichiara di aver testato la procedura di build su macOS, mentre Linux e Windows restano non testati. Il README principale descrive ancora in gran parte il progetto upstream per Apple: le caratteristiche Switch 2 qui riportate provengono dalle note della release specifica.
 
 [Release v0.1.0](https://github.com/pirobut/portal2-switch2/releases/tag/v0.1.0).
+
+## Aggiornamento del 14 dicembre 2026 — Installer più semplice
+
+Il commit del 13 dicembre integra nel repository il kit SD: font, configurazione env.txt e argomenti di avvio vengono copiati dall'installer senza scaricare un archivio ZIP separato. È un miglioramento della preparazione dei file, non una nuova release o una prova di maggiore compatibilità.
+
+[Commit originale](https://github.com/pirobut/portal2-switch2/commit/f5a1451a99437047c200c8ebed0c6ce47d2f51a6).
