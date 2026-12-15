@@ -1148,7 +1148,8 @@
       ],
       "sources": [
         "https://github.com/azmasm/hermit/releases/tag/v0.5.1",
-        "https://github.com/azmasm/hermit"
+        "https://github.com/azmasm/hermit",
+        "https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1"
       ],
       "eventIds": [],
       "repositories": [
@@ -1160,6 +1161,12 @@
           "type": "release",
           "identifier": "v0.5.1",
           "url": "https://github.com/azmasm/hermit/releases/tag/v0.5.1"
+        },
+        {
+          "repository": "https://github.com/azmasm/hermit",
+          "type": "commit",
+          "identifier": "5680e663e91aa849bddfc4a48cfa6d5a629102b1",
+          "url": "https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1"
         }
       ],
       "versions": [
@@ -1901,7 +1908,8 @@
         "https://github.com/calbeeb/kaihen-dvr/commit/4b39a1a402088dfdb91f2ea5e0d673dfa39a4dfa",
         "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328",
         "https://github.com/ouncebrew/kaihen/pull/71",
-        "https://github.com/ouncebrew/kaihen/pull/73"
+        "https://github.com/ouncebrew/kaihen/pull/73",
+        "https://github.com/ouncebrew/kaihen/commit/4ca9fe75f0c78b7e466dde5873c30b976a9fd130"
       ],
       "eventIds": [],
       "repositories": [
@@ -2072,6 +2080,12 @@
           "type": "pull",
           "identifier": "73",
           "url": "https://github.com/ouncebrew/kaihen/pull/73"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "4ca9fe75f0c78b7e466dde5873c30b976a9fd130",
+          "url": "https://github.com/ouncebrew/kaihen/commit/4ca9fe75f0c78b7e466dde5873c30b976a9fd130"
         }
       ],
       "versions": [
@@ -3202,7 +3216,8 @@
         "https://github.com/kazar-root/LunaNX/releases/tag/v4.1.0",
         "https://github.com/kazar-root/LunaNX/releases/tag/v4.0.0",
         "https://github.com/kazar-root/LunaNX",
-        "https://github.com/kazar-root/LunaNX/pull/7"
+        "https://github.com/kazar-root/LunaNX/pull/7",
+        "https://github.com/kazar-root/LunaNX/commit/6151093655d14048eac61a0478d4533831324672"
       ],
       "eventIds": [],
       "repositories": [
@@ -3232,6 +3247,12 @@
           "type": "pull",
           "identifier": "7",
           "url": "https://github.com/kazar-root/LunaNX/pull/7"
+        },
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "commit",
+          "identifier": "6151093655d14048eac61a0478d4533831324672",
+          "url": "https://github.com/kazar-root/LunaNX/commit/6151093655d14048eac61a0478d4533831324672"
         }
       ],
       "versions": [
@@ -4226,7 +4247,8 @@
         "https://github.com/superzeldalink/kaihen/tree/nx2-over-civ7",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/4e0b4d4b0b46d1a9eee0bd6ce85ff768ef117a19",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/276257389fd9c8768a9fa8f967f8a4fb5bad3a73",
-        "https://github.com/superzeldalink/nx2-over-civ7/commit/6a3bb0a70150e31e9c544e237e896f3433f3deb7"
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/6a3bb0a70150e31e9c544e237e896f3433f3deb7",
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/e8ae796cab77614ff948ab4342bf022573193ba7"
       ],
       "eventIds": [],
       "repositories": [
@@ -4252,6 +4274,12 @@
           "type": "commit",
           "identifier": "6a3bb0a70150e31e9c544e237e896f3433f3deb7",
           "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/6a3bb0a70150e31e9c544e237e896f3433f3deb7"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "commit",
+          "identifier": "e8ae796cab77614ff948ab4342bf022573193ba7",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/e8ae796cab77614ff948ab4342bf022573193ba7"
         }
       ],
       "versions": []

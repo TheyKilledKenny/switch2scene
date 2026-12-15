@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-15",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -53,6 +53,10 @@
       {
         "date": "2026-12-10",
         "text": "Commit 3c14bf8: notifica ai plugin dell'applicazione attiva, presente nei sorgenti, non nuova release."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "La PR 73 è stata integrata nel codice: i plugin possono essere organizzati in cartelle individuali, con configurazione opzionale e controllo dell'avvio automatico. Non è ancora una nuova release verificata."
       }
     ]
   },
@@ -3276,6 +3280,10 @@
       {
         "date": "2026-12-10",
         "text": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "Il codice della versione 4.4.0 introduce nuove opzioni di gestione dei controller. Il commit non equivale alla disponibilità di una release binaria."
       }
     ],
     "version": "4.2.0",
@@ -3283,7 +3291,7 @@
     "details": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software.",
     "repository": "https://github.com/kazar-root/LunaNX",
     "releases": "https://github.com/kazar-root/LunaNX/releases/tag/v4.2.0",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-15",
     "cover": "images/covers/projects/lunanx.svg",
     "coverAlt": "LunaNX — Cloud gaming su Switch 2"
   },
@@ -3489,7 +3497,7 @@
     "author": "azmasm",
     "category": "porting",
     "version": "0.5.1",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-15",
     "status": "Release pubblica (sperimentale)",
     "description": "Il progetto precedentemente chiamato switch2mac punta alla compilazione locale su Apple Silicon.",
     "requirements": "Mac Apple Silicon, Xcode con Metal Toolchain, .NET 10 e dump propri.",
@@ -3501,6 +3509,10 @@
       {
         "date": "2026-12-10",
         "text": "0.5.1: Runtime Horizon nativo e traduzione anticipata della grafica verso Metal."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "Il progetto nxnative documenta Jamboree TV su Mac, con 60 fps dichiarati dall'autore su M4 Pro. È un risultato sperimentale, non una garanzia di compatibilità generale."
       }
     ],
     "cover": "images/covers/projects/hermit.svg",
@@ -4296,9 +4308,13 @@
       {
         "date": "2026-12-14",
         "text": "Il commit del 14 dicembre documenta prove HDR su Zelda e Welcome Tour. La combinazione HDR e 120 Hz non è confermata per Welcome Tour; il profilo di memoria per Bananza richiede ancora validazione su hardware. Si tratta di ricerca sul codice, non di una nuova release."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "Un nuovo intervento corregge un crash in Ocarina of Time, con test su console 23.0.1 dichiarato dall'autore. Non implica compatibilità generale con altri titoli."
       }
     ],
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-15",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
