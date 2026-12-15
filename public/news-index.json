@@ -62,6 +62,38 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-15-akira-109.md",
+      "slug": "akira-109",
+      "title": "Akira 1.0.9: Remote Play PlayStation su Switch 2",
+      "description": "Il client homebrew per PS4 e PS5 migliora la gestione degli indirizzi, delle immagini e della risoluzione richiesta alle PS4.",
+      "date": "2026-12-15",
+      "category": "homebrew",
+      "projects": [
+        "akira-ounce"
+      ],
+      "sources": [
+        "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.0.9",
+        "https://github.com/chiaki-ng/akira",
+        "https://github.com/chiaki-ng/akira/compare/v1.0.8...v1.0.9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/chiaki-ng/akira",
+        "https://github.com/chiaki-ng/akira-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/chiaki-ng/akira-ounce",
+          "type": "release",
+          "identifier": "v1.0.9",
+          "url": "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.0.9"
+        }
+      ],
+      "versions": [
+        "v1.0.9"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-11-banana-native.md",
       "slug": "banana-native",
       "title": "Banana Native cambia manutentore: attenzione ai salvataggi",

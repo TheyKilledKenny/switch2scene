@@ -4700,5 +4700,28 @@
     "checkedAt": "2026-12-14",
     "cover": "images/covers/projects/pro2link.svg",
     "coverAlt": "Pro2Link — Controller su Windows"
+  },
+  {
+    "slug": "akira-ounce",
+    "name": "Akira",
+    "author": "chiaki-ng",
+    "category": "homebrew",
+    "version": "1.0.9",
+    "status": "Release pubblica",
+    "description": "Client Remote Play per PS4 e PS5",
+    "requirements": "Switch 2 con ambiente homebrew compatibile, PS4 o PS5 propria e connessione di rete.",
+    "details": "Client non ufficiale basato sul core chiaki-ng, con build dedicata a Switch 2, renderer Vulkan o drako3d e opzioni di streaming.",
+    "limits": "Le build Switch 1 e Switch 2 non sono intercambiabili. Prestazioni e compatibilità dipendono dalla rete e dall'ambiente homebrew; nessun test indipendente effettuato.",
+    "repository": "https://github.com/chiaki-ng/akira-ounce",
+    "releases": "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.0.9",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "text": "Versione 1.0.9: indirizzi, cache immagini e richiesta 1080p per PS4."
+      }
+    ],
+    "checkedAt": "2026-12-15",
+    "cover": "images/covers/projects/akira-ounce.svg",
+    "coverAlt": "Akira — Remote Play PlayStation"
   }
 ]
