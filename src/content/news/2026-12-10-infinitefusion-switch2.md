@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: porting
 featured: false
 projects: ["infinitefusion-switch2"]
-sources: ["https://github.com/C0D-3/Switch2-InfiniteFusion","https://github.com/C0D-3/Switch2-InfiniteFusion-InfiniteFusion2/blob/main/README.md","https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/commit/79cdd112f7e40e0f7545a6542d5a0399d2aaa54e"]
+sources: ["https://github.com/C0D-3/Switch2-InfiniteFusion","https://github.com/C0D-3/Switch2-InfiniteFusion-InfiniteFusion2/blob/main/README.md","https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/commit/79cdd112f7e40e0f7545a6542d5a0399d2aaa54e","https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/releases/tag/Release"]
 cover: "images/covers/news/infinitefusion-switch2.svg"
 coverAlt: "Infinite Fusion — Sorgenti"
 ---
@@ -24,3 +24,9 @@ Il nuovo repository dello stesso autore include anche Infinite Fusion 2 - Hoenn.
 ## Aggiornamento del 14 dicembre 2026 — Transfer Box e correzioni
 
 Il commit denominato v0.1.1 TB + Bugfix interviene sugli script Ruby di entrambe le varianti Infinite Fusion e Infinite Fusion 2: gestione del deposito Pokémon, selezione multipla e Transfer Box. Si tratta di modifiche al codice, non di una nuova release binaria verificata. La compatibilità della regione Hoenn su Switch 2 resta da confermare con prove su hardware.
+
+## Aggiornamento del 15 dicembre 2026
+
+La release iniziale dichiara Infinite Fusion 1 giocabile su Switch 2 e test parziali per Infinite Fusion 2. Il README conferma launcher distinti per Atmosphère e kaiHEN, condivisione degli sprite e Transfer Box. Per Hoenn la validazione fisica completa rimane pendente. Nessun test indipendente; usare i canali ufficiali degli autori del fangame per i dati.
+
+- [Release originale](https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/releases/tag/Release)

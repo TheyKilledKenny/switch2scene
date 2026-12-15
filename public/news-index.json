@@ -1418,7 +1418,8 @@
       "sources": [
         "https://github.com/C0D-3/Switch2-InfiniteFusion",
         "https://github.com/C0D-3/Switch2-InfiniteFusion-InfiniteFusion2/blob/main/README.md",
-        "https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/commit/79cdd112f7e40e0f7545a6542d5a0399d2aaa54e"
+        "https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/commit/79cdd112f7e40e0f7545a6542d5a0399d2aaa54e",
+        "https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/releases/tag/Release"
       ],
       "eventIds": [],
       "repositories": [
@@ -1432,9 +1433,17 @@
           "type": "commit",
           "identifier": "79cdd112f7e40e0f7545a6542d5a0399d2aaa54e",
           "url": "https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/commit/79cdd112f7e40e0f7545a6542d5a0399d2aaa54e"
+        },
+        {
+          "repository": "https://github.com/c0d-3/switch-and-switch2-infinitefusion-infinitefusion2",
+          "type": "release",
+          "identifier": "Release",
+          "url": "https://github.com/C0D-3/Switch-and-Switch2-InfiniteFusion-InfiniteFusion2/releases/tag/Release"
         }
       ],
-      "versions": []
+      "versions": [
+        "Release"
+      ]
     },
     {
       "file": "src/content/news/2026-12-04-iz2s-dualboot-kaihen.md",
@@ -4319,6 +4328,24 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-15-nx2harmony.md",
+      "slug": "nx2harmony",
+      "title": "NX2Harmony: giochi Switch su HarmonyOS",
+      "description": "NX2Harmony prepara pacchetti HarmonyOS firmati usando backend specifici per gioco.",
+      "date": "2026-12-15",
+      "category": "pc-accessori",
+      "projects": [],
+      "sources": [
+        "https://github.com/riyuehui/NX2Harmony"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/riyuehui/nx2harmony"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-nx2linux.md",
       "slug": "nx2linux",
       "title": "NX2Linux: Arch Linux e KDE sulla console",
@@ -4506,6 +4533,24 @@
         "v0.14.2",
         "v0.14.3"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-15-osrsnx.md",
+      "slug": "osrsnx",
+      "title": "Old School RuneScape su Switch 2",
+      "description": "osrsnx carica il motore Android originale da APK propri e implementa le interfacce bionic, NDK e JNI necessarie su Switch 2 con kaiHEN.",
+      "date": "2026-12-15",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/ioneng/osrsnx"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ioneng/osrsnx"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-ounce-mtp-usb3.md",
@@ -6305,6 +6350,24 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-15-switch2-language-selector.md",
+      "slug": "switch2-language-selector",
+      "title": "Switch 2 Language Selector: 18 lingue",
+      "description": "Il progetto sostituisce i singoli NRO per lingua con un menu di 18 opzioni, italiano incluso, per console giapponesi.",
+      "date": "2026-12-15",
+      "category": "homebrew",
+      "projects": [],
+      "sources": [
+        "https://github.com/YadominJinta/switch2-language-nros"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yadominjinta/switch2-language-nros"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-switch2-linux-audio.md",
       "slug": "switch2-linux-audio",
       "title": "switch2-linux-audio: Audio Bluetooth su Linux",
@@ -6909,14 +6972,24 @@
       ],
       "sources": [
         "https://github.com/thedavidweng/warthog-switch2",
-        "https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md"
+        "https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md",
+        "https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/thedavidweng/warthog-switch2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/thedavidweng/warthog-switch2",
+          "type": "release",
+          "identifier": "switch2-v0.9.2-beta.1",
+          "url": "https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1"
+        }
+      ],
+      "versions": [
+        "switch2-v0.9.2-beta.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-wiliwili-plus-switch2.md",

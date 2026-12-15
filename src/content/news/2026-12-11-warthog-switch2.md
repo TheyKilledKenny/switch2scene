@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: porting
 featured: false
 projects: ["warthog-switch2"]
-sources: ["https://github.com/thedavidweng/warthog-switch2","https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md"]
+sources: ["https://github.com/thedavidweng/warthog-switch2","https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md","https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1"]
 cover: "images/covers/news/warthog-switch2.svg"
 coverAlt: "Warthog Switch 2 — Halo CE: porting nativo in sviluppo"
 ---
@@ -24,3 +24,9 @@ Il README dichiara build, controlli dei pacchetti, test host e trasferimento FTP
 Servono kaiHEN, hbmenu in modalità applicazione e i dati del proprio disco Xbox originale di Halo CE. Le mappe MCC non sono supportate; il repository non include i dati del gioco.
 
 [Repository e sorgenti](https://github.com/thedavidweng/warthog-switch2).
+
+## Aggiornamento del 15 dicembre 2026
+
+La preview scaricabile 0.9.2-beta.1 conferma il supporto al giroscopio, al mouse ottico Joy-Con 2 e miglioramenti Drako3D. Il giroscopio Pro Controller è stato provato su console dall'autore; il README principale conserva uno stato più prudente, con verifiche multiplayer e rendering ancora pendenti. Non è una release stabile. Richiede dati Halo originali e kaiHEN.
+
+- [Release originale](https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1)
