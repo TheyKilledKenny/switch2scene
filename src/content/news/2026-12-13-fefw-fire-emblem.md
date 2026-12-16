@@ -6,7 +6,7 @@ date: "2026-12-13"
 category: modding
 featured: false
 projects: []
-sources: ["https://github.com/vexcited/fefw"]
+sources: ["https://github.com/vexcited/fefw","https://github.com/XiONDiGiTaL/EmblemWeave/releases/tag/v0.1.47"]
 cover: "images/covers/news/fefw-fire-emblem.svg"
 coverAlt: "Fire Emblem Fortune’s Weave: progetto di ricostruzione — Verifica comportamentale del codice"
 ---
@@ -16,3 +16,7 @@ Il progetto fefw studia Fire Emblem Fortune’s Weave ricostruendo funzioni e co
 ## Fonti
 
 - [Repository fefw](https://github.com/vexcited/fefw)
+
+## Aggiornamento del 16 dicembre 2026
+
+EmblemWeave 0.1.47 è disponibile per Windows e Linux nativo. Corregge le richieste ripetute di ricompilazione per le mod di codice e definisce l'ordine di due mod sullo stesso hook. È un launcher di ricompilazione PC, non un port per console.

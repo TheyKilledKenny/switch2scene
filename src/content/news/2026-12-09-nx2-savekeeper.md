@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: homebrew
 featured: false
 projects: ["nx2-savekeeper"]
-sources: ["https://github.com/LeanoJ/nx2-savekeeper"]
+sources: ["https://github.com/LeanoJ/nx2-savekeeper","https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296"]
 cover: "images/covers/news/nx2-savekeeper.svg"
 coverAlt: "nx2-savekeeper — Backup versionati via rete"
 ---
@@ -22,3 +22,7 @@ I file vengono compressi e deduplicati tramite SHA-256; una politica di conserva
 Il servizio non può leggere direttamente i salvataggi nella memoria interna. Il ripristino richiede conferma e scrive sulla console; chiudere il gioco prima di ripristinare. L'interfaccia web non ha autenticazione predefinita: mantenerla su rete fidata o configurare una password. Il README documenta un'immagine Docker, ma non risulta una release GitHub; non abbiamo provato il servizio né verificato il firmware numerico.
 
 [Progetto originale](https://github.com/LeanoJ/nx2-savekeeper).
+
+## Aggiornamento del 16 dicembre 2026
+
+La PR 5 integrata migliora la ricerca automatica di nomi e immagini dopo upload da Switch OLED, senza attendere la Switch 2. Non implica sincronizzazione universale dei salvataggi.

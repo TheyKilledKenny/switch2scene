@@ -1938,8 +1938,8 @@
     "name": "Kanso",
     "author": "v0lumehi",
     "category": "loaders",
-    "version": "0.2.20",
-    "checkedAt": "2026-12-14",
+    "version": "0.2.27",
+    "checkedAt": "2026-12-16",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
     "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
@@ -1948,6 +1948,10 @@
     "repository": "https://github.com/v0lumehi/kanso",
     "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
     "history": [
+      {
+        "date": "2026-12-16",
+        "text": "È disponibile la release 0.2.27; non è accertato che includa un nuovo runtime NRO."
+      },
       {
         "date": "2026-12-05",
         "text": "0.1.0: prima release pubblica; 0.1.1: fix MTP oltre 4 GiB."
@@ -3245,11 +3249,15 @@
     "releases": "https://github.com/LeanoJ/nx2-savekeeper/releases",
     "history": [
       {
+        "date": "2026-12-16",
+        "text": "La PR 5 integrata migliora la ricerca automatica di nomi e immagini dopo upload da Switch OLED, senza attendere la Switch 2. Non implica sincronizzazione universale dei salvataggi."
+      },
+      {
         "date": "2026-12-09",
         "text": "Backup incrementali, deduplicazione SHA-256, retention e notifiche."
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-16",
     "cover": "images/covers/projects/nx2-savekeeper.svg",
     "coverAlt": "nx2-savekeeper — Backup versionati via rete"
   },
@@ -3378,7 +3386,7 @@
     "author": "Rodpad",
     "category": "homebrew",
     "version": "2.2.0",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-16",
     "status": "Release pubblica (sperimentale)",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
     "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato.",
@@ -3387,6 +3395,10 @@
     "repository": "https://github.com/Rodpad/SW2Transfer",
     "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
     "history": [
+      {
+        "date": "2026-12-16",
+        "text": "Il codice della 2.2.2 introduce ricerca ricorsiva di file e cartelle via web, wildcard, avanzamento e annullamento. Non è stata verificata una release binaria."
+      },
       {
         "date": "2026-12-10",
         "text": "2.2.0: aggiornamento automatico dell'app e del plugin, download ZIP e gestione file web."

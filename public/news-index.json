@@ -823,14 +823,25 @@
       "category": "modding",
       "projects": [],
       "sources": [
-        "https://github.com/vexcited/fefw"
+        "https://github.com/vexcited/fefw",
+        "https://github.com/XiONDiGiTaL/EmblemWeave/releases/tag/v0.1.47"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/vexcited/fefw"
+        "https://github.com/vexcited/fefw",
+        "https://github.com/xiondigital/emblemweave"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/xiondigital/emblemweave",
+          "type": "release",
+          "identifier": "v0.1.47",
+          "url": "https://github.com/XiONDiGiTaL/EmblemWeave/releases/tag/v0.1.47"
+        }
+      ],
+      "versions": [
+        "v0.1.47"
+      ]
     },
     {
       "file": "src/content/news/2026-12-04-firefox-ounce-prima-release.md",
@@ -2506,7 +2517,8 @@
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.6",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.7",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27"
       ],
       "eventIds": [],
       "repositories": [
@@ -2560,11 +2572,18 @@
           "type": "release",
           "identifier": "v0.2.20",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.27",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27"
         }
       ],
       "versions": [
         "v0.2.0",
         "v0.2.20",
+        "v0.2.27",
         "v0.2.3",
         "v0.2.4",
         "v0.2.5",
@@ -4333,13 +4352,21 @@
         "nx2-savekeeper"
       ],
       "sources": [
-        "https://github.com/LeanoJ/nx2-savekeeper"
+        "https://github.com/LeanoJ/nx2-savekeeper",
+        "https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/leanoj/nx2-savekeeper"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/leanoj/nx2-savekeeper",
+          "type": "commit",
+          "identifier": "c1835de4c76affb3f5e63928d69f03a74f98c296",
+          "url": "https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296"
+        }
+      ],
       "versions": []
     },
     {
@@ -6371,7 +6398,8 @@
       "sources": [
         "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
         "https://github.com/Rodpad/SW2Transfer",
-        "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6"
+        "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6",
+        "https://github.com/Rodpad/SW2Transfer/commit/a7f151c36c465c022682711f93cc267f4771f7cc"
       ],
       "eventIds": [],
       "repositories": [
@@ -6389,6 +6417,12 @@
           "type": "commit",
           "identifier": "7a8a4796e3331e3d8b4c820d360a501c512ac9a6",
           "url": "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "commit",
+          "identifier": "a7f151c36c465c022682711f93cc267f4771f7cc",
+          "url": "https://github.com/Rodpad/SW2Transfer/commit/a7f151c36c465c022682711f93cc267f4771f7cc"
         }
       ],
       "versions": [

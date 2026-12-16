@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20","https://github.com/v0lumehi/kanso/releases/tag/v0.2.27"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -51,3 +51,7 @@ Le tre release del 13 dicembre correggono l'avvio di Ori and the Will of the Wis
 ## Aggiornamento del 14 dicembre 2026 — companion 0.2.20
 
 La release pubblica contiene soltanto i pacchetti companion per Windows e Linux x86_64. Il changelog rimanda al confronto tra tag; non è una conferma di nuove funzionalità del runtime sulla console.
+
+## Aggiornamento del 16 dicembre 2026
+
+È disponibile la release 0.2.27; non è accertato che includa un nuovo runtime NRO.
