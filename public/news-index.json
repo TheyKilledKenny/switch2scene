@@ -2590,7 +2590,8 @@
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.30"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.30",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.31"
       ],
       "eventIds": [],
       "repositories": [
@@ -2656,6 +2657,12 @@
           "type": "release",
           "identifier": "v0.2.30",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.30"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.31",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.31"
         }
       ],
       "versions": [
@@ -2664,6 +2671,7 @@
         "v0.2.27",
         "v0.2.3",
         "v0.2.30",
+        "v0.2.31",
         "v0.2.4",
         "v0.2.5",
         "v0.2.6",

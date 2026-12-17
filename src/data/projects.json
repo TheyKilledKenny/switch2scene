@@ -1950,7 +1950,7 @@
     "name": "Kanso",
     "author": "v0lumehi",
     "category": "loaders",
-    "version": "0.2.30",
+    "version": "0.2.31",
     "checkedAt": "2026-12-17",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
@@ -1960,6 +1960,10 @@
     "repository": "https://github.com/v0lumehi/kanso",
     "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
     "history": [
+      {
+        "date": "2026-12-17",
+        "text": "La 0.2.31 introduce upscaling neurale 2x, cambio dock/portatile senza riavvio, gestione dinamica Joy-Con e mod per gioco. Le misure di 2,3 ms in Hades e 4,1 ms in Luminescent Platinum sono dichiarazioni dell'autore."
+      },
       {
         "date": "2026-12-17",
         "text": "La 0.2.30 ottimizza CPU e Vulkan, cache asincrona e upscaling adattivo. L'autore dichiara 60 FPS in Inkwater Marsh di Ori e 30 FPS nel test Pokémon Sword, non risultati universali."
