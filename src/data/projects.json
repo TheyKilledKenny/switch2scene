@@ -1447,15 +1447,15 @@
     "name": "Brewstore",
     "author": "HerXayah",
     "category": "homebrew",
-    "version": "1.4.1",
-    "checkedAt": "2026-12-06",
+    "version": "1.6.0",
+    "checkedAt": "2026-12-17",
     "status": "Release pubblica",
     "description": "Catalogo e gestore software homebrew.",
     "requirements": "kaiHEN, connessione Internet.",
     "details": "Cataloghi, gestione dipendenze NRO/librerie e aggiornamenti; 1.4.1 sposta download/estrazione su thread dedicato e introduce download paralleli.",
     "limits": "Le release non documentano un benchmark indipendente; verificare provenienza dei pacchetti.",
     "repository": "https://github.com/HerXayah/brewstore",
-    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.4.1",
+    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.6.0",
     "history": [
       {
         "date": "2026-12-02",
@@ -1464,6 +1464,10 @@
       {
         "date": "2026-12-05",
         "text": "1.4.1: download paralleli, lavoro in background e correzioni."
+      },
+      {
+        "date": "2026-12-17",
+        "text": "Scheda allineata alla release 1.6.0."
       }
     ],
     "cover": "images/covers/projects/brewstore.svg",
