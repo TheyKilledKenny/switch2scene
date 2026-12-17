@@ -5,7 +5,7 @@ description: "Port nativo sperimentale"
 date: "2026-12-17"
 category: porting
 featured: false
-projects: []
+projects: ["dusklight-nx2"]
 sources: ["https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1"]
 cover: "images/covers/news/dusklight-nx2.svg"
 coverAlt: "Dusklight NX2: Twilight Princess — Port nativo sperimentale"

@@ -5,7 +5,7 @@ description: "Gestione mod in sviluppo"
 date: "2026-12-17"
 category: modding
 featured: false
-projects: []
+projects: ["simplemodmanager-s2"]
 sources: ["https://github.com/thefriendlyhedgehog/SimpleModManager-S2"]
 cover: "images/covers/news/simplemodmanager-s2.svg"
 coverAlt: "SimpleModManager-S2 — Gestione mod in sviluppo"

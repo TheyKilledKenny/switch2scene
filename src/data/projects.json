@@ -4779,5 +4779,120 @@
     "checkedAt": "2026-12-15",
     "cover": "images/covers/projects/akira-ounce.svg",
     "coverAlt": "Akira — Remote Play PlayStation"
+  },
+  {
+    "slug": "xc2-ns2-recomp",
+    "name": "XC2 NS2 Recomp",
+    "author": "weile10000",
+    "category": "porting",
+    "version": "0.4.1",
+    "status": "Release",
+    "description": "Nuove texture, armi e grafica su PC",
+    "requirements": "Dump retail 3.0.1; Windows 11 x64",
+    "details": "XC2 NS2 Recomp 0.4.1",
+    "limits": "Linux e Windows 10 best effort",
+    "repository": "https://github.com/weile10000/xc2-ns2-recomp",
+    "releases": "https://github.com/weile10000/xc2-ns2-recomp/releases",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Nuove texture, armi e grafica su PC"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/xc2-ns2-recomp.svg",
+    "coverAlt": "XC2 NS2 Recomp — Nuove texture, armi e grafica su PC"
+  },
+  {
+    "slug": "dusklight-nx2",
+    "name": "Dusklight NX2",
+    "author": "Pyro1992",
+    "category": "porting",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Port nativo sperimentale",
+    "requirements": "kaiHEN, copia propria",
+    "details": "Dusklight NX2: Twilight Princess",
+    "limits": "Firmware e binario non verificati",
+    "repository": "https://github.com/pyro1992/dusklight-nx2",
+    "releases": "https://github.com/pyro1992/dusklight-nx2/releases",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Port nativo sperimentale"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/dusklight-nx2.svg",
+    "coverAlt": "Dusklight NX2 — Port nativo sperimentale"
+  },
+  {
+    "slug": "nx2android",
+    "name": "nx2android",
+    "author": "shirai91",
+    "category": "porting",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Ricompilazione sperimentale Switch 1",
+    "requirements": "Android, dump propri",
+    "details": "nx2android: Stacklands su Android",
+    "limits": "Giochi Switch 1; nessuna compatibilità Switch 2 accertata",
+    "repository": "https://github.com/shirai91/nx2android",
+    "releases": "https://github.com/shirai91/nx2android/releases",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Ricompilazione sperimentale Switch 1"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/nx2android.svg",
+    "coverAlt": "nx2android — Ricompilazione sperimentale Switch 1"
+  },
+  {
+    "slug": "timesplitters-future-perfect-nx2",
+    "name": "TimeSplitters Future Perfect",
+    "author": "Pyro1992",
+    "category": "porting",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Ricompilazione Xbox originale",
+    "requirements": "kaiHEN, disco originale",
+    "details": "TimeSplitters Future Perfect su Switch 2",
+    "limits": "WIP, binario non verificato",
+    "repository": "https://github.com/pyro1992/tsfp-xbox-nx2",
+    "releases": "https://github.com/pyro1992/tsfp-xbox-nx2/releases",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Ricompilazione Xbox originale"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/timesplitters-future-perfect-nx2.svg",
+    "coverAlt": "TimeSplitters Future Perfect — Ricompilazione Xbox originale"
+  },
+  {
+    "slug": "simplemodmanager-s2",
+    "name": "SimpleModManager-S2",
+    "author": "thefriendlyhedgehog",
+    "category": "modding",
+    "version": "",
+    "status": "Sorgenti / WIP",
+    "description": "Gestione mod in sviluppo",
+    "requirements": "libounce, OunceVK, kaiHEN",
+    "details": "SimpleModManager-S2",
+    "limits": "Firmware e test hardware non verificati",
+    "repository": "https://github.com/thefriendlyhedgehog/simplemodmanager-s2",
+    "releases": "https://github.com/thefriendlyhedgehog/simplemodmanager-s2/releases",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Gestione mod in sviluppo"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/simplemodmanager-s2.svg",
+    "coverAlt": "SimpleModManager-S2 — Gestione mod in sviluppo"
   }
 ]

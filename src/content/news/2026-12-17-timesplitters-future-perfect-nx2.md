@@ -5,7 +5,7 @@ description: "Ricompilazione Xbox originale"
 date: "2026-12-17"
 category: porting
 featured: false
-projects: []
+projects: ["timesplitters-future-perfect-nx2"]
 sources: ["https://github.com/Pyro1992/tsfp-xbox-nx2"]
 cover: "images/covers/news/timesplitters-future-perfect-nx2.svg"
 coverAlt: "TimeSplitters Future Perfect su Switch 2 — Ricompilazione Xbox originale"

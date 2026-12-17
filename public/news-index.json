@@ -581,7 +581,9 @@
       "description": "Port nativo sperimentale",
       "date": "2026-12-17",
       "category": "porting",
-      "projects": [],
+      "projects": [
+        "dusklight-nx2"
+      ],
       "sources": [
         "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1"
       ],
@@ -4451,7 +4453,9 @@
       "description": "Ricompilazione sperimentale Switch 1",
       "date": "2026-12-17",
       "category": "porting",
-      "projects": [],
+      "projects": [
+        "nx2android"
+      ],
       "sources": [
         "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489"
       ],
@@ -5978,7 +5982,9 @@
       "description": "Gestione mod in sviluppo",
       "date": "2026-12-17",
       "category": "modding",
-      "projects": [],
+      "projects": [
+        "simplemodmanager-s2"
+      ],
       "sources": [
         "https://github.com/thefriendlyhedgehog/SimpleModManager-S2"
       ],
@@ -6924,7 +6930,9 @@
       "description": "Ricompilazione Xbox originale",
       "date": "2026-12-17",
       "category": "porting",
-      "projects": [],
+      "projects": [
+        "timesplitters-future-perfect-nx2"
+      ],
       "sources": [
         "https://github.com/Pyro1992/tsfp-xbox-nx2"
       ],
@@ -7413,7 +7421,9 @@
       "description": "Nuove texture, armi e grafica su PC",
       "date": "2026-12-17",
       "category": "porting",
-      "projects": [],
+      "projects": [
+        "xc2-ns2-recomp"
+      ],
       "sources": [
         "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1"
       ],
