@@ -2971,6 +2971,35 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-17-lethal-company-switch2.md",
+      "slug": "lethal-company-switch2",
+      "title": "Lethal Company su Switch 2",
+      "description": "Port Unity sperimentale",
+      "date": "2026-12-17",
+      "category": "porting",
+      "projects": [
+        "lethal-company-switch2"
+      ],
+      "sources": [
+        "https://github.com/RobinVRL/LethalCompany-Switch2/releases/tag/v0.1.12"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/robinvrl/lethalcompany-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/robinvrl/lethalcompany-switch2",
+          "type": "release",
+          "identifier": "v0.1.12",
+          "url": "https://github.com/RobinVRL/LethalCompany-Switch2/releases/tag/v0.1.12"
+        }
+      ],
+      "versions": [
+        "v0.1.12"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-libounce-gestione-file-lingua-giroscopio.md",
       "slug": "libounce-gestione-file-lingua-giroscopio",
       "title": "libounce migliora le fondamenta dell'homebrew: file, lingue e giroscopio",
@@ -7155,6 +7184,35 @@
       ],
       "versions": [
         "v2.6.5"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-17-ultranx2.md",
+      "slug": "ultranx2",
+      "title": "UltraNX2 1.0 R1: raccolta homebrew",
+      "description": "Pacchetto per firmware 23.0.1",
+      "date": "2026-12-17",
+      "category": "homebrew",
+      "projects": [
+        "ultranx2"
+      ],
+      "sources": [
+        "https://github.com/Ultra-NX/UltraNX2/releases/tag/1.0-R1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ultra-nx/ultranx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ultra-nx/ultranx2",
+          "type": "release",
+          "identifier": "1.0-R1",
+          "url": "https://github.com/Ultra-NX/UltraNX2/releases/tag/1.0-R1"
+        }
+      ],
+      "versions": [
+        "1.0-R1"
       ]
     },
     {

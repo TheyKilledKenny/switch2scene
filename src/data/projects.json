@@ -4906,5 +4906,51 @@
     "checkedAt": "2026-12-17",
     "cover": "images/covers/projects/simplemodmanager-s2.svg",
     "coverAlt": "SimpleModManager-S2 — Gestione mod in sviluppo"
+  },
+  {
+    "slug": "lethal-company-switch2",
+    "name": "Lethal Company Switch 2",
+    "author": "RobinVRL",
+    "category": "porting",
+    "version": "0.1.12",
+    "status": "Release",
+    "description": "Port Unity sperimentale",
+    "requirements": "Copia Steam, Windows, Unity, libounce e kaiHEN",
+    "details": "Port sperimentale Unity: l'autore documenta menu LAN e audio, non gameplay completo. Multiplayer remoto e voce non disponibili. Richiede copia Steam originale e kaiHEN in modalità applicazione completa.",
+    "limits": "Firmware preciso e gameplay completo non verificati",
+    "repository": "https://github.com/RobinVRL/LethalCompany-Switch2",
+    "releases": "https://github.com/RobinVRL/LethalCompany-Switch2/releases",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Port Unity sperimentale"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/lethal-company-switch2.svg",
+    "coverAlt": "Lethal Company Switch 2 — Port Unity sperimentale"
+  },
+  {
+    "slug": "ultranx2",
+    "name": "UltraNX2",
+    "author": "Ultra-NX",
+    "category": "homebrew",
+    "version": "1.0 R1",
+    "status": "Release",
+    "description": "Pacchetto per firmware 23.0.1",
+    "requirements": "Firmware 23.0.1, ambiente kaiHEN",
+    "details": "Raccolta di componenti per Switch 2 modificata: fork kaiHEN, hbmenu grid, strumenti FTP, JKSV, SW2Transfer e NXGallery. Non è un CFW indipendente. Overclock non incluso.",
+    "limits": "Asset e test indipendenti non verificati",
+    "repository": "https://github.com/Ultra-NX/UltraNX2",
+    "releases": "https://github.com/Ultra-NX/UltraNX2/releases",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Pacchetto per firmware 23.0.1"
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/ultranx2.svg",
+    "coverAlt": "UltraNX2 — Pacchetto per firmware 23.0.1"
   }
 ]
