@@ -657,7 +657,8 @@
         "eglantine"
       ],
       "sources": [
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261216"
       ],
       "eventIds": [],
       "repositories": [
@@ -669,10 +670,17 @@
           "type": "release",
           "identifier": "daily-20261209",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261216",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261216"
         }
       ],
       "versions": [
-        "daily-20261209"
+        "daily-20261209",
+        "daily-20261216"
       ]
     },
     {
@@ -3019,7 +3027,8 @@
         "https://github.com/zortos293/Lichii/pull/3172",
         "https://github.com/zortos293/Lichii/pull/3179",
         "https://github.com/zortos293/Lichii/pull/3190",
-        "https://github.com/zortos293/Lichii/releases/tag/build-650"
+        "https://github.com/zortos293/Lichii/releases/tag/build-650",
+        "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7"
       ],
       "eventIds": [],
       "repositories": [
@@ -3055,6 +3064,12 @@
           "type": "release",
           "identifier": "build-650",
           "url": "https://github.com/zortos293/Lichii/releases/tag/build-650"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "36e2f4951b1735f89dacf722ea508f6e29190ae7",
+          "url": "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7"
         }
       ],
       "versions": [
@@ -3299,7 +3314,8 @@
         "https://github.com/kazar-root/LunaNX/releases/tag/v4.0.0",
         "https://github.com/kazar-root/LunaNX",
         "https://github.com/kazar-root/LunaNX/pull/7",
-        "https://github.com/kazar-root/LunaNX/commit/6151093655d14048eac61a0478d4533831324672"
+        "https://github.com/kazar-root/LunaNX/commit/6151093655d14048eac61a0478d4533831324672",
+        "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -3335,12 +3351,19 @@
           "type": "commit",
           "identifier": "6151093655d14048eac61a0478d4533831324672",
           "url": "https://github.com/kazar-root/LunaNX/commit/6151093655d14048eac61a0478d4533831324672"
+        },
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "release",
+          "identifier": "v5.0.0",
+          "url": "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.0"
         }
       ],
       "versions": [
         "v4.0.0",
         "v4.1.0",
-        "v4.2.0"
+        "v4.2.0",
+        "v5.0.0"
       ]
     },
     {

@@ -1695,7 +1695,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "v1.0.1",
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-17",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1704,6 +1704,10 @@
     "repository": "https://github.com/Eglantine-Community/Eglantine",
     "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
     "history": [
+      {
+        "date": "2026-12-17",
+        "text": "La daily del 16 dicembre include interventi NVN, shader e fullscreen. È una prerelease, non compatibilità garantita."
+      },
       {
         "date": "2026-12-03",
         "text": "daily-20261203: Emulatore sperimentale su PC e Android."
@@ -2904,6 +2908,10 @@
     "releases": "https://github.com/zortos293/Lichii/releases/tag/build-596",
     "history": [
       {
+        "date": "2026-12-17",
+        "text": "Interventi nel codice Vulkan PowerVR successivi alla nightly; non attribuirli alla build precedente."
+      },
+      {
         "date": "2026-12-08",
         "text": "Build 596: ottimizzazioni CPU/GPU e gestione contenuti."
       },
@@ -2912,7 +2920,7 @@
         "text": "Build 650 (4c0e80c), pre-release automatica; distinta dalla build stabile 596."
       }
     ],
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-17",
     "cover": "images/covers/projects/lichii.svg",
     "coverAlt": "Lichii — Emulazione su sistemi esterni"
   },
@@ -3310,6 +3318,10 @@
     "limits": "Servizio dipendente da paese e abbonamento; firmware e prestazioni non verificati indipendentemente.",
     "history": [
       {
+        "date": "2026-12-17",
+        "text": "La versione 5.0.0 rinnova l'interfaccia e la gestione della cache."
+      },
+      {
         "date": "2026-12-10",
         "text": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software."
       },
@@ -3318,12 +3330,12 @@
         "text": "Il codice della versione 4.4.0 introduce nuove opzioni di gestione dei controller. Il commit non equivale alla disponibilità di una release binaria."
       }
     ],
-    "version": "4.2.0",
+    "version": "5.0.0",
     "status": "Release pubblica (sperimentale)",
     "details": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software.",
     "repository": "https://github.com/kazar-root/LunaNX",
     "releases": "https://github.com/kazar-root/LunaNX/releases/tag/v4.2.0",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-17",
     "cover": "images/covers/projects/lunanx.svg",
     "coverAlt": "LunaNX — Cloud gaming su Switch 2"
   },
