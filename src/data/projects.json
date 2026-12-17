@@ -332,16 +332,20 @@
     "name": "NX2 BreRun",
     "category": "loaders",
     "author": "byizmysh",
-    "version": "0.9.0",
-    "checkedAt": "2026-12-04",
+    "version": "1.0.1",
+    "checkedAt": "2026-12-17",
     "status": "Release pubblica (sperimentale)",
     "description": "Salvataggi account su microSD per giochi compatibili LayeredFS.",
-    "requirements": "kaiHEN 20261128.1+ oppure IZ2S 0.4.0+ per LayeredFS Switch 1.",
-    "details": "Profili e slot separati, backup prima dell'avvio, confronto dei salvataggi del donor al ritorno.",
-    "limits": "Modulo SD diretto e loader sperimentale solo a 64 bit; device saves/cache possono raggiungere donor. Richiede kaiHEN 20261201.1 o IZ2S 0.5 dichiarato.",
+    "requirements": "IZ2S 0.6.0 o kaiHEN 20261208; host compatibile.",
+    "details": "LayeredFS sperimentale Switch 2, salvataggi separati da Direct loader e scorciatoie IZ2S.",
+    "limits": "Compatibilità variabile per host e gioco; backup raccomandati.",
     "repository": "https://github.com/byizmysh/nx2-brerun",
-    "releases": "https://github.com/byizmysh/nx2-brerun/releases/tag/v0.9.0",
+    "releases": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.0.1",
     "history": [
+      {
+        "date": "2026-12-13",
+        "text": "LayeredFS sperimentale Switch 2, salvataggi separati da Direct loader e scorciatoie IZ2S."
+      },
       {
         "date": "2026-12-01",
         "text": "0.8.18: recupero salvataggi dopo la verifica dei file, rilevazione conflitti e diagnostica esportabile."
@@ -4399,21 +4403,25 @@
     "name": "NX2Linux",
     "author": "EreCore",
     "category": "homebrew",
-    "version": "0.5.1 Local RC1",
+    "version": "0.5.1 Beta",
     "status": "Release pubblica (sperimentale)",
     "description": "Arch Linux e KDE sulla console",
-    "requirements": "Ambiente homebrew compatibile, PC Arch Linux x86-64, 43 GiB liberi sul PC e 9 GiB su microSD.",
-    "details": "NX2Linux esegue localmente Arch Linux ARM tramite Linux Kernel Library adattata e runtime ARM64, senza sostituire il sistema della console. Le prove hardware del 10 dicembre mostrano KDE Plasma sotto Mario Kart World; il terminale funziona anche con Civilization VII. La RC1 pubblica richiede la preparazione del sistema su PC.",
-    "limits": "Rendering software lento; KDE completo non funziona con Civ VII. La RC1 esatta non è ancora validata su hardware; archivio offline precompilato in preparazione.",
+    "requirements": "PC Arch Linux x86-64, 32 GiB liberi sul PC e 9 GiB su microSD; ambiente homebrew compatibile.",
+    "details": "NRO precompilato e installer online; disco ext4 persistente. KDE provato dall'autore su Mario Kart World; terminale anche su Civilization VII.",
+    "limits": "Installazione online esatta ancora da validare su hardware; rendering software lento.",
     "repository": "https://github.com/EreCore/NX2Linux",
-    "releases": "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1",
+    "releases": "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1",
     "history": [
+      {
+        "date": "2026-12-12",
+        "text": "NRO precompilato e installer online; disco ext4 persistente. KDE provato dall'autore su Mario Kart World; terminale anche su Civilization VII."
+      },
       {
         "date": "2026-12-12",
         "text": "Arch Linux e KDE sulla console"
       }
     ],
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-17",
     "cover": "images/covers/projects/nx2linux.svg",
     "coverAlt": "NX2Linux: Arch Linux e KDE sulla console"
   },
@@ -4976,5 +4984,51 @@
     "checkedAt": "2026-12-17",
     "cover": "images/covers/projects/ultranx2.svg",
     "coverAlt": "UltraNX2 — Pacchetto per firmware 23.0.1"
+  },
+  {
+    "slug": "3ds-nx",
+    "name": "3ds-nx",
+    "author": "Olmectron",
+    "category": "porting",
+    "version": "0.8.5-rc1",
+    "status": "Release pubblica (sperimentale)",
+    "description": "La release candidate introduce il secondo core e un renderer Drako3D per Switch 2.",
+    "requirements": "Dump personali, ambiente homebrew compatibile, Python e devkitPro; Windows, Linux e macOS sperimentale.",
+    "details": "Traduce il codice dei giochi 3DS in programmi nativi NRO. Secondo core attivo per default, interpolazione opzionale e renderer Drako3D con uam2.",
+    "limits": "Prerelease: ricompilare i port; possibili regressioni. Firmware specifico non dichiarato. Nessun test indipendente.",
+    "repository": "https://github.com/Olmectron/3ds-nx",
+    "releases": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "La release candidate introduce il secondo core e un renderer Drako3D per Switch 2."
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/3ds-nx.svg",
+    "coverAlt": "3ds-nx — Ricompilazione Nintendo 3DS"
+  },
+  {
+    "slug": "dkb-recomp",
+    "name": "DKB Recomp",
+    "author": "Lucas-blip-png",
+    "category": "porting",
+    "version": "0.7.0",
+    "status": "Release pubblica (sperimentale)",
+    "description": "La ricompilazione nativa aggiunge occlusione ambientale, XeSS, Reflex e frame generation su Linux.",
+    "requirements": "Dump personale 1.0.0 o 3.2.0, PC compatibile Vulkan; Windows o Linux, macOS sperimentale.",
+    "details": "Ricompilazione statica ARM64 verso PC con renderer Vulkan; DLSS su Linux e frame generation FSR4 su Linux.",
+    "limits": "Progetto sperimentale, crash ancora aperti e problemi grafici AMD. Nessun test indipendente.",
+    "repository": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
+    "releases": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0",
+    "history": [
+      {
+        "date": "2026-12-12",
+        "text": "La ricompilazione nativa aggiunge occlusione ambientale, XeSS, Reflex e frame generation su Linux."
+      }
+    ],
+    "checkedAt": "2026-12-17",
+    "cover": "images/covers/projects/dkb-recomp.svg",
+    "coverAlt": "DKB Recomp — Donkey Kong Bananza su PC"
   }
 ]

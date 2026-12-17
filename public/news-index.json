@@ -2,6 +2,36 @@
   "schema": 1,
   "articles": [
     {
+      "file": "src/content/news/2026-12-17-3ds-nx.md",
+      "slug": "3ds-nx",
+      "title": "3ds-nx: giochi 3DS ricompilati per Switch e Switch 2",
+      "description": "La release candidate introduce il secondo core e un renderer Drako3D per Switch 2.",
+      "date": "2026-12-17",
+      "category": "porting",
+      "projects": [
+        "3ds-nx"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/3ds-nx",
+        "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/3ds-nx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/3ds-nx",
+          "type": "release",
+          "identifier": "v0.8.5-rc1",
+          "url": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1"
+        }
+      ],
+      "versions": [
+        "v0.8.5-rc1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-10-8bitdo-ultimate-2c-linux.md",
       "slug": "8bitdo-ultimate-2c-linux",
       "title": "8BitDo Ultimate 2C su Switch 2: strumenti Linux",
@@ -482,6 +512,36 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-12-dkb-recomp.md",
+      "slug": "dkb-recomp",
+      "title": "DKB Recomp 0.7.0: Bananza su PC con nuove opzioni grafiche",
+      "description": "La ricompilazione nativa aggiunge occlusione ambientale, XeSS, Reflex e frame generation su Linux.",
+      "date": "2026-12-12",
+      "category": "porting",
+      "projects": [
+        "dkb-recomp"
+      ],
+      "sources": [
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp",
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/lucas-blip-png/dkb-pc-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/lucas-blip-png/dkb-pc-recomp",
+          "type": "release",
+          "identifier": "v0.7.0",
+          "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0"
+        }
+      ],
+      "versions": [
+        "v0.7.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-12-dozer.md",
