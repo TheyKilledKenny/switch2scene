@@ -568,6 +568,31 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-17-dusklight-nx2.md",
+      "slug": "dusklight-nx2",
+      "title": "Dusklight NX2: Twilight Princess",
+      "description": "Port nativo sperimentale",
+      "date": "2026-12-17",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/dusklight-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/dusklight-nx2",
+          "type": "commit",
+          "identifier": "bd3232cf7e545203d9873478494211055c22cfe1",
+          "url": "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-eglantine-101.md",
       "slug": "eglantine-101",
       "title": "Eglantine: prima stabile e aggiornamento 1.0.1",
@@ -4370,6 +4395,31 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-17-nx2android.md",
+      "slug": "nx2android",
+      "title": "nx2android: Stacklands su Android",
+      "description": "Ricompilazione sperimentale Switch 1",
+      "date": "2026-12-17",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/shirai91/nx2android"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/shirai91/nx2android",
+          "type": "commit",
+          "identifier": "a4b132f436054030d545785a88587ad5cfe02489",
+          "url": "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-nx2apple-154.md",
       "slug": "nx2apple-154",
       "title": "NX2Apple 1.5.4: più profili, multiutente e frame generation",
@@ -5822,6 +5872,24 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-17-simplemodmanager-s2.md",
+      "slug": "simplemodmanager-s2",
+      "title": "SimpleModManager-S2",
+      "description": "Gestione mod in sviluppo",
+      "date": "2026-12-17",
+      "category": "modding",
+      "projects": [],
+      "sources": [
+        "https://github.com/thefriendlyhedgehog/SimpleModManager-S2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/thefriendlyhedgehog/simplemodmanager-s2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-skyline-ounce-modding.md",
       "slug": "skyline-ounce-modding",
       "title": "Skyline-Ounce: un altro passo verso le mod avanzate su Switch 2",
@@ -6750,6 +6818,24 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-17-timesplitters-future-perfect-nx2.md",
+      "slug": "timesplitters-future-perfect-nx2",
+      "title": "TimeSplitters Future Perfect su Switch 2",
+      "description": "Ricompilazione Xbox originale",
+      "date": "2026-12-17",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/Pyro1992/tsfp-xbox-nx2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/tsfp-xbox-nx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-toontown-rewritten-nx-switch2.md",
       "slug": "toontown-rewritten-nx-switch2",
       "title": "Toontown Rewritten su Switch 2: primi test del launcher non ufficiale",
@@ -7219,6 +7305,33 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-17-xc2-ns2-recomp.md",
+      "slug": "xc2-ns2-recomp",
+      "title": "XC2 NS2 Recomp 0.4.1",
+      "description": "Nuove texture, armi e grafica su PC",
+      "date": "2026-12-17",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/weile10000/xc2-ns2-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/weile10000/xc2-ns2-recomp",
+          "type": "release",
+          "identifier": "v0.4.1",
+          "url": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1"
+        }
+      ],
+      "versions": [
+        "v0.4.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-13-xc3-ns2-recomp.md",
