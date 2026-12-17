@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: porting
 featured: false
 projects: ["ounce2nx"]
-sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1","https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5"]
+sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1","https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5","https://github.com/traumzip/Ounce2NX/pull/78","https://github.com/traumzip/Ounce2NX/pull/79","https://github.com/traumzip/Ounce2NX/pull/81","https://github.com/traumzip/Ounce2NX/pull/82","https://github.com/traumzip/Ounce2NX/pull/83","https://github.com/traumzip/Ounce2NX/pull/84"]
 cover: "images/covers/news/ounce2nx-giochi-switch2-su-switch1.svg"
 coverAlt: "Ounce2NX — Switch 2 su Switch 1"
 ---
@@ -52,3 +52,7 @@ Il 10 dicembre, nella discussione GBAtemp, RadiantDelux ha riferito di aver avvi
 ## Aggiornamento del 16 dicembre 2026
 
 La versione 0.1.5 aggiunge il supporto sperimentale a Donkey Kong Bananza, con overclock richiesto. Introduce compressione della RAM, uso opzionale del quarto core e miglioramenti allo streaming e alla risoluzione dinamica. Non è compatibilità universale; usare esclusivamente dump propri.
+
+## Aggiornamento del 17 dicembre 2026
+
+Sei proposte del 16 dicembre riguardano modalità handheld in dock, priorità thread, texture, sincronizzazione compute, timing e diagnostica GPU. Non costituiscono una release; il test di regressione della PR 78 non attiva la nuova opzione.

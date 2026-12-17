@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: homebrew
 featured: false
 projects: ["chlorine"]
-sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1","https://github.com/Ben216k/Chlorine","https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine","https://github.com/ouncebrew/kaihen/pull/66"]
+sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1","https://github.com/Ben216k/Chlorine","https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060"]
 cover: "images/covers/news/chlorine-crash-reporter.svg"
 coverAlt: "Chlorine — Diagnostica dei crash"
 ---
@@ -24,3 +24,7 @@ Il progetto scrive nella cronologia errori della console e avverte esplicitament
 ## Aggiornamento dell'11 dicembre
 
 La [PR #66](https://github.com/ouncebrew/kaihen/pull/66), ancora aperta, estende le modifiche CodeFS (codice eseguibile) ad alcuni programmi di sistema e applet. Non estende RomFS, non include i programmi dati e non modifica i processi già avviati prima di HEN, come il menu HOME. L'autore dichiara test su creport e Album, non verificati indipendentemente. Il fork richiesto è 20261207.chlorine, basato sul commit 28e3044: il firmware di riferimento della scena è 23.0.1, ma la documentazione di Chlorine non dichiara un test su una versione numerica specifica. Non è una nuova release upstream né un bypass per 23.6.0.
+
+## Aggiornamento del 17 dicembre 2026
+
+Il codice 1.2.1 riconosce il nuovo formato del crash reporter proposto in kaiHEN; binari non confermati.

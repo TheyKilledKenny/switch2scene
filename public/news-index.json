@@ -268,7 +268,8 @@
         "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1",
         "https://github.com/Ben216k/Chlorine",
         "https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine",
-        "https://github.com/ouncebrew/kaihen/pull/66"
+        "https://github.com/ouncebrew/kaihen/pull/66",
+        "https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060"
       ],
       "eventIds": [],
       "repositories": [
@@ -294,6 +295,12 @@
           "type": "pull",
           "identifier": "66",
           "url": "https://github.com/ouncebrew/kaihen/pull/66"
+        },
+        {
+          "repository": "https://github.com/ben216k/chlorine",
+          "type": "commit",
+          "identifier": "730e1ea9680c550ee756f6bff8b8f2038a95f060",
+          "url": "https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060"
         }
       ],
       "versions": [
@@ -1945,7 +1952,10 @@
         "https://github.com/ouncebrew/kaihen/commit/3c14bf87fb956201e6cf2150988db16d3a49f328",
         "https://github.com/ouncebrew/kaihen/pull/71",
         "https://github.com/ouncebrew/kaihen/pull/73",
-        "https://github.com/ouncebrew/kaihen/commit/4ca9fe75f0c78b7e466dde5873c30b976a9fd130"
+        "https://github.com/ouncebrew/kaihen/commit/4ca9fe75f0c78b7e466dde5873c30b976a9fd130",
+        "https://github.com/ouncebrew/kaihen/pull/77",
+        "https://github.com/ouncebrew/kaihen/pull/75",
+        "https://github.com/ouncebrew/kaihen/pull/76"
       ],
       "eventIds": [],
       "repositories": [
@@ -2122,6 +2132,24 @@
           "type": "commit",
           "identifier": "4ca9fe75f0c78b7e466dde5873c30b976a9fd130",
           "url": "https://github.com/ouncebrew/kaihen/commit/4ca9fe75f0c78b7e466dde5873c30b976a9fd130"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "77",
+          "url": "https://github.com/ouncebrew/kaihen/pull/77"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "75",
+          "url": "https://github.com/ouncebrew/kaihen/pull/75"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "76",
+          "url": "https://github.com/ouncebrew/kaihen/pull/76"
         }
       ],
       "versions": [
@@ -2543,7 +2571,8 @@
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.7",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.8",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.30"
       ],
       "eventIds": [],
       "repositories": [
@@ -2603,6 +2632,12 @@
           "type": "release",
           "identifier": "v0.2.27",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.30",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.30"
         }
       ],
       "versions": [
@@ -2610,6 +2645,7 @@
         "v0.2.20",
         "v0.2.27",
         "v0.2.3",
+        "v0.2.30",
         "v0.2.4",
         "v0.2.5",
         "v0.2.6",
@@ -3416,7 +3452,8 @@
       "projects": [],
       "sources": [
         "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.0",
-        "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.1"
+        "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.1",
+        "https://github.com/RAM-1EL/mkxp-z-nx2/commit/28f9ab26803d87528a1e099d1860ba77cbe6ae2a"
       ],
       "eventIds": [],
       "repositories": [
@@ -3434,6 +3471,12 @@
           "type": "release",
           "identifier": "v0.2.1",
           "url": "https://github.com/RAM-1EL/mkxp-z-nx2/releases/tag/v0.2.1"
+        },
+        {
+          "repository": "https://github.com/ram-1el/mkxp-z-nx2",
+          "type": "commit",
+          "identifier": "28f9ab26803d87528a1e099d1860ba77cbe6ae2a",
+          "url": "https://github.com/RAM-1EL/mkxp-z-nx2/commit/28f9ab26803d87528a1e099d1860ba77cbe6ae2a"
         }
       ],
       "versions": [
@@ -4809,7 +4852,13 @@
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4",
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1",
         "https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/",
-        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5"
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5",
+        "https://github.com/traumzip/Ounce2NX/pull/78",
+        "https://github.com/traumzip/Ounce2NX/pull/79",
+        "https://github.com/traumzip/Ounce2NX/pull/81",
+        "https://github.com/traumzip/Ounce2NX/pull/82",
+        "https://github.com/traumzip/Ounce2NX/pull/83",
+        "https://github.com/traumzip/Ounce2NX/pull/84"
       ],
       "eventIds": [],
       "repositories": [
@@ -4857,6 +4906,42 @@
           "type": "release",
           "identifier": "v0.1.5",
           "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "pull",
+          "identifier": "78",
+          "url": "https://github.com/traumzip/Ounce2NX/pull/78"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "pull",
+          "identifier": "79",
+          "url": "https://github.com/traumzip/Ounce2NX/pull/79"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "pull",
+          "identifier": "81",
+          "url": "https://github.com/traumzip/Ounce2NX/pull/81"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "pull",
+          "identifier": "82",
+          "url": "https://github.com/traumzip/Ounce2NX/pull/82"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "pull",
+          "identifier": "83",
+          "url": "https://github.com/traumzip/Ounce2NX/pull/83"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "pull",
+          "identifier": "84",
+          "url": "https://github.com/traumzip/Ounce2NX/pull/84"
         }
       ],
       "versions": [

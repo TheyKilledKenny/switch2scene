@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20","https://github.com/v0lumehi/kanso/releases/tag/v0.2.27"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20","https://github.com/v0lumehi/kanso/releases/tag/v0.2.27","https://github.com/v0lumehi/kanso/releases/tag/v0.2.30"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -55,3 +55,7 @@ La release pubblica contiene soltanto i pacchetti companion per Windows e Linux 
 ## Aggiornamento del 16 dicembre 2026
 
 È disponibile la release 0.2.27; non è accertato che includa un nuovo runtime NRO.
+
+## Aggiornamento del 17 dicembre 2026
+
+La 0.2.30 ottimizza CPU e Vulkan, cache asincrona e upscaling adattivo. L'autore dichiara 60 FPS in Inkwater Marsh di Ori e 30 FPS nel test Pokémon Sword, non risultati universali.
