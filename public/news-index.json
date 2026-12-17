@@ -658,7 +658,8 @@
       ],
       "sources": [
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261216"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261216",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261217"
       ],
       "eventIds": [],
       "repositories": [
@@ -676,11 +677,18 @@
           "type": "release",
           "identifier": "daily-20261216",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261216"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261217",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261217"
         }
       ],
       "versions": [
         "daily-20261209",
-        "daily-20261216"
+        "daily-20261216",
+        "daily-20261217"
       ]
     },
     {
@@ -3057,7 +3065,8 @@
         "https://github.com/zortos293/Lichii/pull/3179",
         "https://github.com/zortos293/Lichii/pull/3190",
         "https://github.com/zortos293/Lichii/releases/tag/build-650",
-        "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7"
+        "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7",
+        "https://github.com/zortos293/Lichii/releases/tag/build-715"
       ],
       "eventIds": [],
       "repositories": [
@@ -3099,11 +3108,18 @@
           "type": "commit",
           "identifier": "36e2f4951b1735f89dacf722ea508f6e29190ae7",
           "url": "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "build-715",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/build-715"
         }
       ],
       "versions": [
         "build-596",
-        "build-650"
+        "build-650",
+        "build-715"
       ]
     },
     {
@@ -4422,7 +4438,9 @@
         "https://github.com/superzeldalink/nx2-over-civ7/commit/6a3bb0a70150e31e9c544e237e896f3433f3deb7",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/e8ae796cab77614ff948ab4342bf022573193ba7",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/1562569e0111b1afe3c6ce5ea402d18accdc0562",
-        "https://github.com/superzeldalink/nx2-over-civ7/commit/9e989f69438b9068ac68ce6e459ca5d541b0b092"
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/9e989f69438b9068ac68ce6e459ca5d541b0b092",
+        "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-16c",
+        "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-16"
       ],
       "eventIds": [],
       "repositories": [
@@ -4466,9 +4484,24 @@
           "type": "commit",
           "identifier": "9e989f69438b9068ac68ce6e459ca5d541b0b092",
           "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/9e989f69438b9068ac68ce6e459ca5d541b0b092"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-flow",
+          "type": "release",
+          "identifier": "civ7-2026-12-16c",
+          "url": "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-16c"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "release",
+          "identifier": "2026-12-16",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-16"
         }
       ],
-      "versions": []
+      "versions": [
+        "2026-12-16",
+        "civ7-2026-12-16c"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-nx2-savekeeper.md",

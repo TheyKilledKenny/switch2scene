@@ -1706,6 +1706,10 @@
     "history": [
       {
         "date": "2026-12-17",
+        "text": "La daily del 17 dicembre interviene sui filmati di Mario Kart World, attese GPU, texture e preset Kirby Air Riders. Prerelease sperimentale."
+      },
+      {
+        "date": "2026-12-17",
         "text": "La daily del 16 dicembre include interventi NVN, shader e fullscreen. È una prerelease, non compatibilità garantita."
       },
       {
@@ -2898,7 +2902,7 @@
     "name": "Lichii",
     "category": "pc-accessori",
     "author": "zortos293 e contributori",
-    "version": "build 596",
+    "version": "2026.12.1",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale Switch e Switch 2 per sistemi esterni.",
     "requirements": "Sistema e GPU compatibili con la build; propri contenuti ottenuti legittimamente.",
@@ -2907,6 +2911,10 @@
     "repository": "https://github.com/zortos293/Lichii",
     "releases": "https://github.com/zortos293/Lichii/releases/tag/build-596",
     "history": [
+      {
+        "date": "2026-12-17",
+        "text": "La release 2026.12.1 (build 715) corregge il mirino di Metroid Prime 4, un deadlock di Mario Kart World e migliora HDR e shader Intel Arc B. Include uno sblocco FPS per una specifica build di TOTK. Windows, Linux e macOS; nessun APK Android verificato. Emulatore sperimentale."
+      },
       {
         "date": "2026-12-17",
         "text": "Interventi nel codice Vulkan PowerVR successivi alla nightly; non attribuirli alla build precedente."
@@ -4350,6 +4358,10 @@
     "releases": "https://github.com/superzeldalink/nx2-over-civ7",
     "history": [
       {
+        "date": "2026-12-17",
+        "text": "Il fork Civ VII 0.7.3 gestisce l'audio direttamente dal gioco. Test su console dichiarati per build di prova di Mario Kart World e Sports Resort; binario finale provato in emulatore. Gli strumenti PC per Splatoon Raiders correggono terreno e gestione memoria. GameShare non disponibile."
+      },
+      {
         "date": "2026-12-16",
         "text": "Nuovi profili per Mario Kart World e Nintendo Switch Sports Resort: interventi sulle tabelle di memoria, HDR e audio dei filmati. Il profilo Splatoon Raiders interviene su memoria e texture. I test dichiarati su 23.0.1 non dimostrano compatibilità completa."
       },
@@ -4366,7 +4378,7 @@
         "text": "Un nuovo intervento corregge un crash in Ocarina of Time, con test su console 23.0.1 dichiarato dall'autore. Non implica compatibilità generale con altri titoli."
       }
     ],
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-17",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
