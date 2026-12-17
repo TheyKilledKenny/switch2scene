@@ -125,11 +125,13 @@
       "sources": [
         "https://github.com/falsidge/bedROP",
         "https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/docs/status-2026-12-10.md",
-        "https://github.com/falsidge/bedROP/releases/tag/v1.1.0"
+        "https://github.com/falsidge/bedROP/releases/tag/v1.1.0",
+        "https://github.com/kayvzXD/bedropFS-kaihen"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/falsidge/bedrop",
+        "https://github.com/kayvzxd/bedropfs-kaihen",
         "https://github.com/tasenjo80/switch2-npdm-explorer"
       ],
       "events": [
