@@ -3381,7 +3381,8 @@
       "category": "porting",
       "projects": [],
       "sources": [
-        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25"
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25",
+        "https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622"
       ],
       "eventIds": [],
       "repositories": [
@@ -3393,6 +3394,12 @@
           "type": "release",
           "identifier": "v0.1.25",
           "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25"
+        },
+        {
+          "repository": "https://github.com/adriadam10/mkw-recomp",
+          "type": "commit",
+          "identifier": "d0d9ae2d6b79438ffb90cae7ba983941dd890622",
+          "url": "https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622"
         }
       ],
       "versions": [
@@ -5530,7 +5537,8 @@
       "category": "porting",
       "projects": [],
       "sources": [
-        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4"
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4",
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -5542,10 +5550,17 @@
           "type": "release",
           "identifier": "v0.25.4",
           "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4"
+        },
+        {
+          "repository": "https://github.com/dittobyte/recompia",
+          "type": "release",
+          "identifier": "v0.25.5",
+          "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.5"
         }
       ],
       "versions": [
-        "v0.25.4"
+        "v0.25.4",
+        "v0.25.5"
       ]
     },
     {

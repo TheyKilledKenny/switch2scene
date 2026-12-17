@@ -6,7 +6,7 @@ date: "2026-12-14"
 category: porting
 featured: false
 projects: []
-sources: ["https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25"]
+sources: ["https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25","https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622"]
 cover: "images/covers/news/mkw-recomp.svg"
 coverAlt: "Mario Kart World su PC: mkw-recomp 0.1.25 — FSR 4 e correzioni grafiche NVIDIA."
 ---
@@ -16,3 +16,7 @@ La ricompilazione statica di Mario Kart World per Windows e Linux traduce il cod
 ## Fonti
 
 - [Release e note originali](https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25)
+
+## Aggiornamento del 17 dicembre 2026
+
+Il codice della 0.1.26 aggiorna la gestione del mapping dei controller SDL; non è confermata una nuova distribuzione binaria.
