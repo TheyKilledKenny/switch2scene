@@ -2689,7 +2689,8 @@
       ],
       "sources": [
         "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0",
-        "https://github.com/thedavidweng/kaiupdater"
+        "https://github.com/thedavidweng/kaiupdater",
+        "https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8"
       ],
       "eventIds": [],
       "repositories": [
@@ -2701,6 +2702,12 @@
           "type": "release",
           "identifier": "v0.1.0",
           "url": "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/thedavidweng/kaiupdater",
+          "type": "commit",
+          "identifier": "3faebbdf7ea158d399ff161ff4c8403a789170e8",
+          "url": "https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8"
         }
       ],
       "versions": [

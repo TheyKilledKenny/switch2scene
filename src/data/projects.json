@@ -3848,7 +3848,7 @@
     "author": "thedavidweng",
     "category": "homebrew",
     "version": "0.1.0",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica (sperimentale)",
     "description": "Un gestore nativo per le applicazioni NRO, distinto da kaiHEN Updater.",
     "requirements": "Switch 2 con kaiHEN; test iniziali dichiarati su 23.0.1; Internet per aggiornamenti.",
@@ -3857,6 +3857,10 @@
     "repository": "https://github.com/thedavidweng/kaiupdater",
     "releases": "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La PR 37 separa la gestione dell'inventario dal thread di lavoro e introduce una cache dell'inventario delle sorgenti. È una riorganizzazione del codice, non una nuova release verificata."
+      },
       {
         "date": "2026-12-02",
         "text": "0.1.0: prima release pubblica."
