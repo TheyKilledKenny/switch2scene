@@ -7181,6 +7181,24 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-18-switch2-2350-research.md",
+      "slug": "switch2-2350-research",
+      "title": "Switch 2 23.5.0: nuove note di ricerca WebKit, non un jailbreak",
+      "description": "SakiUdon documenta risultati sperimentali nell'applet del browser e gli ostacoli ancora aperti.",
+      "date": "2026-12-18",
+      "category": "jailbreak",
+      "projects": [],
+      "sources": [
+        "https://github.com/SakiUdon/switch2-2350-research-notes"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/sakiudon/switch2-2350-research-notes"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-switch2-controller-api.md",
       "slug": "switch2-controller-api",
       "title": "Switch 2 Controller API: comandi via rete da Linux",
