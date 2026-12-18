@@ -5070,5 +5070,74 @@
     "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/dkb-recomp.svg",
     "coverAlt": "DKB Recomp — Donkey Kong Bananza su PC"
+  },
+  {
+    "slug": "switch2-display",
+    "name": "Switch 2 Display",
+    "author": "DarkEslariate",
+    "category": "pc-accessori",
+    "version": "1.0.1",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un secondo schermo esteso per Windows, via USB-C o Wi-Fi.",
+    "requirements": "Windows 10/11 x64, kaiHEN e ounce-hbmenu.",
+    "details": "Driver virtuale, audio e risoluzione fino a 1080p a 120 Hz dichiarati. La 1.0.1 corregge l'estrazione Brewstore, senza novità funzionali.",
+    "limits": "Prestazioni dichiarate dall'autore, non verificate indipendentemente; firmware esatto non specificato.",
+    "repository": "https://github.com/DarkEslariate/switch2-display",
+    "releases": "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Driver virtuale, audio e risoluzione fino a 1080p a 120 Hz dichiarati. La 1.0.1 corregge l'estrazione Brewstore, senza novità funzionali."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-display.svg",
+    "coverAlt": "Switch 2 Display — Secondo monitor Windows"
+  },
+  {
+    "slug": "ns2-savekit",
+    "name": "ns2-savekit",
+    "author": "cualquiercosa327",
+    "category": "homebrew",
+    "version": "Sorgenti",
+    "status": "Sorgenti / sperimentale",
+    "description": "Utility per inventario, backup e ripristino dei salvataggi su Switch 2.",
+    "requirements": "Firmware 23.0.1, SmileBASIC 4 retail, ns2jb modificato, sessione attiva e Node.",
+    "details": "Supporta inventario e verifica dei salvataggi, anche per titoli su cartuccia. Scrittura limitata ad allowlist e backup preventivo.",
+    "limits": "Test dichiarati dall'autore; nessuna verifica indipendente o release accertata. Non è un exploit nuovo.",
+    "repository": "https://github.com/cualquiercosa327/ns2-savekit",
+    "releases": "https://github.com/cualquiercosa327/ns2-savekit",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Supporta inventario e verifica dei salvataggi, anche per titoli su cartuccia. Scrittura limitata ad allowlist e backup preventivo."
+      }
+    ],
+    "cover": "images/covers/projects/ns2-savekit.svg",
+    "coverAlt": "ns2-savekit — Backup dei salvataggi"
+  },
+  {
+    "slug": "switch2pc",
+    "name": "switch2pc",
+    "author": "ctj01",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "status": "Sorgenti / sperimentale",
+    "description": "Un ambiente sperimentale per eseguire homebrew su host ARM64.",
+    "requirements": "Linux ARM64; compatibilità specifica Switch 2 non dimostrata.",
+    "details": "Shim dei servizi HOS e implementazione software GPU Maxwell/deko3d, con test automatici CI.",
+    "limits": "Non è un emulatore di giochi commerciali né un port Windows/x86. Nessuna release verificata.",
+    "repository": "https://github.com/ctj01/switch2pc",
+    "releases": "https://github.com/ctj01/switch2pc",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Shim dei servizi HOS e implementazione software GPU Maxwell/deko3d, con test automatici CI."
+      }
+    ],
+    "cover": "images/covers/projects/switch2pc.svg",
+    "coverAlt": "switch2pc — Homebrew su Linux ARM64"
   }
 ]

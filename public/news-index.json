@@ -3806,6 +3806,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-18-ns2-savekit.md",
+      "slug": "ns2-savekit",
+      "title": "ns2-savekit: backup e verifica dei salvataggi",
+      "description": "Utility per inventario, backup e ripristino dei salvataggi su Switch 2.",
+      "date": "2026-12-18",
+      "category": "homebrew",
+      "projects": [
+        "ns2-savekit"
+      ],
+      "sources": [
+        "https://github.com/cualquiercosa327/ns2-savekit"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cualquiercosa327/ns2-savekit"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-ns2mcp-040.md",
       "slug": "ns2mcp-040",
       "title": "NS2MCP 0.4.0: un server MCP per Switch 2",
@@ -6873,6 +6893,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-17-switch2-display.md",
+      "slug": "switch2-display",
+      "title": "Switch 2 Display: la console diventa un secondo monitor",
+      "description": "Un secondo schermo esteso per Windows, via USB-C o Wi-Fi.",
+      "date": "2026-12-17",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-display"
+      ],
+      "sources": [
+        "https://github.com/DarkEslariate/switch2-display",
+        "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/darkeslariate/switch2-display"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/darkeslariate/switch2-display",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1"
+        }
+      ],
+      "versions": [
+        "v1.0.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-09-switch2-lab.md",
       "slug": "switch2-lab",
       "title": "switch2-lab: tre esperimenti per sviluppatori kaiHEN",
@@ -7064,6 +7114,26 @@
       "versions": [
         "v0.1.0-preview.1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-18-switch2pc.md",
+      "slug": "switch2pc",
+      "title": "switch2pc: homebrew NRO e NSO su Linux ARM64",
+      "description": "Un ambiente sperimentale per eseguire homebrew su host ARM64.",
+      "date": "2026-12-18",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2pc"
+      ],
+      "sources": [
+        "https://github.com/ctj01/switch2pc"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ctj01/switch2pc"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-switch2probridge-xinput.md",
