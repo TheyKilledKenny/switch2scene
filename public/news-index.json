@@ -1854,6 +1854,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-hyrule-cheat-menu.md",
+      "slug": "hyrule-cheat-menu",
+      "title": "Hyrule Cheat Menu 1.2.1 ripristina la modalità ad alta frequenza in Fritchii",
+      "description": "Nel remake di Ocarina of Time su Windows la versione 1.2.1 risolve un conflitto fra il menu della mod e la gestione del frame rate.",
+      "date": "2026-12-19",
+      "category": "modding",
+      "projects": [
+        "hyrule-cheat-menu"
+      ],
+      "sources": [
+        "https://github.com/fxbiidev/hyrule-cheat-menu",
+        "https://github.com/fxbiidev/hyrule-cheat-menu/releases/tag/v1.2.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fxbiidev/hyrule-cheat-menu"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/fxbiidev/hyrule-cheat-menu",
+          "type": "release",
+          "identifier": "v1.2.1",
+          "url": "https://github.com/fxbiidev/hyrule-cheat-menu/releases/tag/v1.2.1"
+        }
+      ],
+      "versions": [
+        "v1.2.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-infamous2-ricompilazione-switch2.md",
       "slug": "infamous2-ricompilazione-switch2",
       "title": "inFAMOUS 2 su Switch 2: ricompilazione nativa dalla PS3",
@@ -4221,6 +4251,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-mtf-recomp.md",
+      "slug": "mtf-recomp",
+      "title": "Mario Tennis Fever su Linux, MTF Recomp 0.3.0 prepara gli shader prima del match",
+      "description": "FSR 3 e una nuova schermata iniziale per la ricompilazione su PC. L’autore riporta 60 fps in una partita libera, con difetti grafici ancora aperti.",
+      "date": "2026-12-19",
+      "category": "porting",
+      "projects": [
+        "mtf-recomp"
+      ],
+      "sources": [
+        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp",
+        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/angeloascheri/mario-tennis-fever-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/angeloascheri/mario-tennis-fever-recomp",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0"
+        }
+      ],
+      "versions": [
+        "v0.3.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-19-murasama.md",
       "slug": "murasama",
       "title": "Murasama porta Metal Gear Rising su Switch 2. La prova più dura è la Blade Mode",
@@ -4291,11 +4351,14 @@
       ],
       "sources": [
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.44",
-        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45"
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45",
+        "https://github.com/garza-eng/n-launcher-plus/commit/59db67007a89a56a97f153ac6f23b6a460cab739",
+        "https://github.com/garza-eng/n-launcher-plus/commit/4d8b7570b2b568eb047eefb721b5d2f678e77b3d"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/davidkalil10/n-launcher"
+        "https://github.com/davidkalil10/n-launcher",
+        "https://github.com/garza-eng/n-launcher-plus"
       ],
       "events": [
         {
@@ -4309,6 +4372,18 @@
           "type": "release",
           "identifier": "v0.0.45",
           "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45"
+        },
+        {
+          "repository": "https://github.com/garza-eng/n-launcher-plus",
+          "type": "commit",
+          "identifier": "59db67007a89a56a97f153ac6f23b6a460cab739",
+          "url": "https://github.com/garza-eng/n-launcher-plus/commit/59db67007a89a56a97f153ac6f23b6a460cab739"
+        },
+        {
+          "repository": "https://github.com/garza-eng/n-launcher-plus",
+          "type": "commit",
+          "identifier": "4d8b7570b2b568eb047eefb721b5d2f678e77b3d",
+          "url": "https://github.com/garza-eng/n-launcher-plus/commit/4d8b7570b2b568eb047eefb721b5d2f678e77b3d"
         }
       ],
       "versions": [
@@ -5735,6 +5810,34 @@
         "0.0.3",
         "0.0.4"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-ounce-rust.md",
+      "slug": "ounce-rust",
+      "title": "Ounce, una libreria Rust per chi sviluppa homebrew su Switch 2",
+      "description": "Il progetto di nonrg studia come far comunicare le applicazioni con i servizi di sistema. È un lavoro sperimentale distinto da libounce.",
+      "date": "2026-12-19",
+      "category": "homebrew",
+      "projects": [
+        "ounce-rust"
+      ],
+      "sources": [
+        "https://gitlab.com/nonrg/ounce",
+        "https://gitlab.com/nonrg/ounce/-/commit/2b0d31b6bef002e3ee5d89a3025dbea83aee88c6"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://gitlab.com/nonrg/ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://gitlab.com/nonrg/ounce",
+          "type": "commit",
+          "identifier": "2b0d31b6bef002e3ee5d89a3025dbea83aee88c6",
+          "url": "https://gitlab.com/nonrg/ounce/-/commit/2b0d31b6bef002e3ee5d89a3025dbea83aee88c6"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-07-ounce2nx-giochi-switch2-su-switch1.md",

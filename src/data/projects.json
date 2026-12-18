@@ -306,7 +306,7 @@
     "category": "loaders",
     "author": "davidkalil10",
     "version": "0.0.45",
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-19",
     "status": "Release pubblica (sperimentale)",
     "description": "Game manager sperimentale con gestione salvataggi SD, mod e profili memoria.",
     "requirements": "kaiHEN compatibile; 20261201.1+ raccomandato per LayeredFS Switch 1 (20261128.1 minimo). Firmware numerico non dichiarato.",
@@ -315,6 +315,10 @@
     "repository": "https://github.com/davidkalil10/n-launcher",
     "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Il fork N Launcher+ introduce la ricerca facoltativa degli aggiornamenti all’avvio. Versione 0.7.3 indicata nei commit del fork, distinta dalla release originale."
+      },
       {
         "date": "2026-12-01",
         "text": "0.0.28: lingua dei giochi NUP configurabile, incluso italiano; 0.0.27: memoria libera dinamica e ripristino migliorato."
@@ -6129,5 +6133,74 @@
     ],
     "cover": "images/covers/projects/longshot.svg",
     "coverAlt": "Longshot — Ocarina of Time su Windows e Linux"
+  },
+  {
+    "slug": "mtf-recomp",
+    "name": "MTF Recomp",
+    "category": "porting",
+    "author": "AngeloAscheri",
+    "version": "0.3.0",
+    "status": "Release pubblica",
+    "description": "FSR 3 e una nuova schermata iniziale per la ricompilazione su PC. L’autore riporta 60 fps in una partita libera, con difetti grafici ancora aperti.",
+    "requirements": "Linux x86-64, glibc 2.31 o successiva, Vulkan 1.3, circa 15 GB liberi e una copia personale del gioco base o con aggiornamento 327680.",
+    "details": "La versione 0.3.0 ripristina la preparazione anticipata degli shader e introduce FSR 3 con generazione dei fotogrammi su Linux.",
+    "limits": "Restano scene incomplete e shader generati durante la partita. Nessun pacchetto per Windows o ARM in questa versione.",
+    "repository": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp",
+    "releases": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La versione 0.3.0 ripristina la preparazione anticipata degli shader e introduce FSR 3 con generazione dei fotogrammi su Linux."
+      }
+    ],
+    "cover": "images/covers/projects/mtf-recomp.svg",
+    "coverAlt": "MTF Recomp — Shader e FSR 3 su Linux"
+  },
+  {
+    "slug": "hyrule-cheat-menu",
+    "name": "Hyrule Cheat Menu",
+    "category": "modding",
+    "author": "fxbiidev",
+    "version": "1.2.1",
+    "status": "Release pubblica",
+    "description": "Nel remake di Ocarina of Time su Windows la versione 1.2.1 risolve un conflitto fra il menu della mod e la gestione del frame rate.",
+    "requirements": "Windows, Fritchii 6.1 e versione di Ocarina of Time con aggiornamento visualizzato 2.0.0 per la prova descritta.",
+    "details": "Il menu riunisce modifiche di gioco, viaggio rapido e gestione dell’inventario. La 1.2.1 risolve il conflitto con High Refresh.",
+    "limits": "Il test della correzione riguarda una specifica configurazione Windows. Compatibilità su console non dimostrata.",
+    "repository": "https://github.com/fxbiidev/hyrule-cheat-menu",
+    "releases": "https://github.com/fxbiidev/hyrule-cheat-menu/releases/tag/v1.2.1",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-11-18",
+        "text": "Il menu riunisce modifiche di gioco, viaggio rapido e gestione dell’inventario. La 1.2.1 risolve il conflitto con High Refresh."
+      }
+    ],
+    "cover": "images/covers/projects/hyrule-cheat-menu.svg",
+    "coverAlt": "Hyrule Cheat Menu — Alta frequenza su PC"
+  },
+  {
+    "slug": "ounce-rust",
+    "name": "Ounce per Rust",
+    "category": "homebrew",
+    "author": "nonrg",
+    "version": "",
+    "status": "Sorgenti sperimentali",
+    "description": "Il progetto di nonrg studia come far comunicare le applicazioni con i servizi di sistema. È un lavoro sperimentale distinto da libounce.",
+    "requirements": "Sorgenti Rust per sviluppatori. Non è indicata una versione firmware supportata.",
+    "details": "Il 18 dicembre nonrg ha rivisto la struttura del codice e il progetto della comunicazione tra processi.",
+    "limits": "Progetto didattico in sviluppo. Nessun pacchetto per utenti finali o test di compatibilità confermato.",
+    "repository": "https://gitlab.com/nonrg/ounce",
+    "releases": "https://gitlab.com/nonrg/ounce",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il 18 dicembre nonrg ha rivisto la struttura del codice e il progetto della comunicazione tra processi."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-rust.svg",
+    "coverAlt": "Ounce per Rust — Libreria per sviluppatori"
   }
 ]
