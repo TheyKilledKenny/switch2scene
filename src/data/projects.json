@@ -3296,15 +3296,19 @@
     "name": "SeedSwap",
     "author": "Hinoaaaaaf212",
     "category": "loaders",
-    "version": "1.10.1",
+    "version": "1.11.0",
     "status": "Disponibile",
     "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
     "requirements": "Firmware 23.0.1 e kaiHEN 20261201.1 secondo README; giochi propri.",
     "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC.",
     "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente.",
     "repository": "https://github.com/Hinoaaaaaf212/SeedSwap",
-    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1",
+    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La versione 1.11.0 del 18 dicembre aggiunge il trasferimento USB dal PC verso la HOME di copie personali, oltre alla gestione locale già disponibile. Il README del tag conferma firmware 23.0.1 e kaiHEN 20261201.1. Restano i rischi dichiarati di brick e ban; nessuna verifica indipendente o nuova compatibilità firmware."
+      },
       {
         "date": "2026-12-18",
         "text": "La release del 13 dicembre corregge la gestione delle patch già presenti e delle voci HOME. Richiede firmware 23.0.1 e kaiHEN 20261201.1; l'autore segnala rischio brick e ban."
@@ -3417,6 +3421,10 @@
     "repository": "https://github.com/falsidge/bedROP",
     "releases": "https://github.com/falsidge/bedROP/releases/tag/v1.1.0",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il progetto Windows + ESP32-S2 Mini/S3, segnalato in versione 0.2.0 il 18 dicembre, sostituisce la seconda Switch modificata come host LDN. Il README riporta un test di Alberto Antonio Mariscal su firmware 23.0.1 e Minecraft 26.62, con un amico già memorizzato: 12 connessioni riuscite su 12 e avvio di kaiHEN e hbmenu. Sul 23.6.0 è documentata soltanto la consegna del pacchetto, non un jailbreak. La persistenza offline tramite ESP32 non è verificata su hardware; l'autore non ha riprodotto personalmente la catena completa. Rimangono i rischi per console e salvataggi."
+      },
       {
         "date": "2026-12-18",
         "text": "bedROPldn propone un server Minecraft Bedrock su rete wireless locale LDN, distinto dai progetti di escalation FS. Il README descrive un host Linux e un adattatore Wi-Fi compatibile con monitor mode e frame injection. Non dimostra una nuova escalation o compatibilità con firmware superiori; nessun test indipendente. Il fork adokitkat aggiunge la scelta della versione del server."
@@ -5070,21 +5078,25 @@
     "name": "3ds-nx",
     "author": "Olmectron",
     "category": "porting",
-    "version": "0.8.5-rc1",
+    "version": "0.9.0",
     "status": "Release pubblica (sperimentale)",
     "description": "La release candidate introduce il secondo core e un renderer Drako3D per Switch 2.",
     "requirements": "Dump personali, ambiente homebrew compatibile, Python e devkitPro; Windows, Linux e macOS sperimentale.",
     "details": "Traduce il codice dei giochi 3DS in programmi nativi NRO. Secondo core attivo per default, interpolazione opzionale e renderer Drako3D con uam2.",
     "limits": "Prerelease: ricompilare i port; possibili regressioni. Firmware specifico non dichiarato. Nessun test indipendente.",
     "repository": "https://github.com/Olmectron/3ds-nx",
-    "releases": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1",
+    "releases": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.0",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La prerelease 0.9.0 del 18 dicembre introduce traduzione diretta in codice macchina: secondo il README la preparazione richiede pochi secondi, senza un benchmark indipendente. Restano disponibili i metodi precedenti. Arrivano layout personalizzati, widescreen per i titoli con patch compatibili (possibili glitch), cheat e gestione delle texture. Serve un ambiente homebrew funzionante; non è una nuova compatibilità firmware. I port precedenti vanno ricostruiti secondo le note riportate per la prerelease."
+      },
       {
         "date": "2026-12-17",
         "text": "La release candidate introduce il secondo core e un renderer Drako3D per Switch 2."
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/3ds-nx.svg",
     "coverAlt": "3ds-nx — Ricompilazione Nintendo 3DS"
   },

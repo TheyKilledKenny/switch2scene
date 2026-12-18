@@ -13,7 +13,8 @@
       ],
       "sources": [
         "https://github.com/Olmectron/3ds-nx",
-        "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1"
+        "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1",
+        "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -25,10 +26,17 @@
           "type": "release",
           "identifier": "v0.8.5-rc1",
           "url": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1"
+        },
+        {
+          "repository": "https://github.com/olmectron/3ds-nx",
+          "type": "release",
+          "identifier": "v0.9.0",
+          "url": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.0"
         }
       ],
       "versions": [
-        "v0.8.5-rc1"
+        "v0.8.5-rc1",
+        "v0.9.0"
       ]
     },
     {
@@ -159,7 +167,8 @@
         "https://github.com/kayvzXD/bedropFS-kaihen",
         "https://github.com/CanadaBry/MCSwitchFS-kaiHEN",
         "https://github.com/Belopode/bedROPldn",
-        "https://github.com/adokitkat/bedROPldn"
+        "https://github.com/adokitkat/bedROPldn",
+        "https://github.com/kazumogux/bedropldn-windows-esp32"
       ],
       "eventIds": [],
       "repositories": [
@@ -168,6 +177,7 @@
         "https://github.com/canadabry/mcswitchfs-kaihen",
         "https://github.com/falsidge/bedrop",
         "https://github.com/kayvzxd/bedropfs-kaihen",
+        "https://github.com/kazumogux/bedropldn-windows-esp32",
         "https://github.com/tasenjo80/switch2-npdm-explorer"
       ],
       "events": [
@@ -6463,7 +6473,8 @@
         "https://github.com/Hinoaaaaaf212/SeedSwap",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.8.0",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0",
-        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1"
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -6499,10 +6510,17 @@
           "type": "release",
           "identifier": "v1.10.1",
           "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v1.11.0",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0"
         }
       ],
       "versions": [
         "v1.10.1",
+        "v1.11.0",
         "v1.6.2",
         "v1.7.0",
         "v1.8.0",
