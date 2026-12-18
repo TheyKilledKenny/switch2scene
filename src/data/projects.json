@@ -1645,8 +1645,8 @@
     "name": "KaiKart",
     "author": "6rimson",
     "category": "porting",
-    "version": "0.5.0",
-    "checkedAt": "2026-12-04",
+    "version": "0.5.3",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione statica di Mario Kart Wii per Switch 2.",
     "requirements": "Disco PAL originale, kaiHEN, spazio SD.",
@@ -1655,6 +1655,10 @@
     "repository": "https://github.com/6rimson/KaiKart",
     "releases": "https://github.com/6rimson/KaiKart/releases/tag/v0.5.0",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il commit del 16 dicembre porta il codice a 0.5.3: avvio più rapido e salvataggio delle impostazioni Config.toml sulla scheda, secondo il messaggio dell'autore. Retro Rewind 6.14.0; binari non verificati."
+      },
       {
         "date": "2026-11-26",
         "text": "0.5.0: Ricompilazione statica di Mario Kart Wii per Switch 2."
@@ -4371,7 +4375,7 @@
     "author": "irolup",
     "category": "porting",
     "version": "WIP",
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-18",
     "status": "Progetto pubblico",
     "description": "Bully su Switch 2",
     "requirements": "kaiHEN, hbmenu con memoria completa, copia propria Android 1.4.311 ARM64.",
@@ -4380,6 +4384,10 @@
     "repository": "https://github.com/irolup/bully-nx2",
     "releases": "https://github.com/irolup/bully-nx2/releases",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il README del 16 dicembre rimuove l'avvertenza sullo schermo nero iniziale e riporta 55–60 FPS a 1080p, con stalli shader e caricamento SD ancora presenti. Ombre medie circa 8 FPS. Non è una nuova release né un test indipendente."
+      },
       {
         "date": "2026-12-12",
         "text": "Documentazione del progetto esaminata: Bully su Switch 2."
@@ -5500,5 +5508,28 @@
     ],
     "cover": "images/covers/projects/blacklist-manager.svg",
     "coverAlt": "Blacklist Manager — Interfaccia grafica per blacklist-tool"
+  },
+  {
+    "slug": "gh-updater",
+    "name": "gh-updater",
+    "author": "Garnet0115",
+    "category": "homebrew",
+    "version": "1.0.3",
+    "status": "Sorgenti",
+    "description": "Aggiornamenti GitHub direttamente su Switch 2",
+    "requirements": "Richiede kaiHEN e rete. Binario non verificato; aggiornamenti e modifiche alla console comportano rischi.",
+    "details": "Il codice 1.0.3 del 16 dicembre aggiunge il preset HEN Switcher. L'app gestisce aggiornamenti da GitHub, backup e rollback, canali stabili e prerelease.",
+    "limits": "Richiede kaiHEN e rete. Binario non verificato; aggiornamenti e modifiche alla console comportano rischi.",
+    "repository": "https://github.com/Garnet0115/gh-updater",
+    "releases": "https://github.com/Garnet0115/gh-updater/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il codice 1.0.3 del 16 dicembre aggiunge il preset HEN Switcher. L'app gestisce aggiornamenti da GitHub, backup e rollback, canali stabili e prerelease."
+      }
+    ],
+    "cover": "images/covers/projects/gh-updater.svg",
+    "coverAlt": "gh-updater — Aggiornamenti GitHub direttamente su Switch 2"
   }
 ]

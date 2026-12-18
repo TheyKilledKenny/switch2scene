@@ -266,13 +266,21 @@
         "bully-nx2"
       ],
       "sources": [
-        "https://github.com/irolup/bully-nx2"
+        "https://github.com/irolup/bully-nx2",
+        "https://github.com/irolup/bully-nx2/commit/92909c9c8707cb3749d3d6d6c51d74049ffd2fe1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/irolup/bully-nx2"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/irolup/bully-nx2",
+          "type": "commit",
+          "identifier": "92909c9c8707cb3749d3d6d6c51d74049ffd2fe1",
+          "url": "https://github.com/irolup/bully-nx2/commit/92909c9c8707cb3749d3d6d6c51d74049ffd2fe1"
+        }
+      ],
       "versions": []
     },
     {
@@ -1155,6 +1163,33 @@
       "versions": [
         "v1.2.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-18-gh-updater.md",
+      "slug": "gh-updater",
+      "title": "gh-updater 1.0.3",
+      "description": "Aggiornamenti GitHub direttamente su Switch 2",
+      "date": "2026-12-18",
+      "category": "homebrew",
+      "projects": [
+        "gh-updater"
+      ],
+      "sources": [
+        "https://github.com/Garnet0115/gh-updater/commit/7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/garnet0115/gh-updater"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/garnet0115/gh-updater",
+          "type": "commit",
+          "identifier": "7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9",
+          "url": "https://github.com/Garnet0115/gh-updater/commit/7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-07-gr2port-nx2.md",
@@ -5711,7 +5746,8 @@
         "https://github.com/6rimson/KaiKart/releases/tag/v0.5.0",
         "https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0",
         "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92",
-        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1"
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1",
+        "https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc"
       ],
       "eventIds": [],
       "repositories": [
@@ -5752,6 +5788,12 @@
           "type": "release",
           "identifier": "v0.12.1",
           "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1"
+        },
+        {
+          "repository": "https://github.com/6rimson/kaikart",
+          "type": "commit",
+          "identifier": "a46f5e75c78cbfbad4f9feadbc85c5919de070dc",
+          "url": "https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc"
         }
       ],
       "versions": [

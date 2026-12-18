@@ -6,7 +6,7 @@ date: "2026-12-04"
 category: porting
 featured: false
 projects: ["terraria2nx2","emerald-nx","kaikart","izdoom","psp2i-switch2","sonic-riders-rebuilt"]
-sources: ["https://github.com/o-synapse/terrabuilder-nx2","https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2","https://github.com/6rimson/KaiKart/releases/tag/v0.5.0","https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0","https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1"]
+sources: ["https://github.com/o-synapse/terrabuilder-nx2","https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2","https://github.com/6rimson/KaiKart/releases/tag/v0.5.0","https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0","https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1","https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc"]
 ---
 
 ## 🎮 Terraria2NX2
@@ -18,3 +18,9 @@ Emerald NX 0.5.0-switch2 (2 dicembre) propone un mondo voxel e battaglie HD. Kai
 IZDOOM 0.2.0 passa a un NRO ARM64 autonomo, con nove mappe e audio OPL. Phantasy Star Portable 2 Infinity 0.9.92 (4 dicembre) aggiunge il supporto alla versione giapponese, oltre alla variante inglese e alla modalità Multi in solitaria introdotta nelle versioni precedenti.
 
 Sonic Riders Rebuilt 0.12.1 aggiorna chat e crossplay; tutti i dispositivi devono usare la stessa versione. I progetti non distribuiscono attraverso questo sito giochi o asset originali.
+
+## Aggiornamento del 18 dicembre 2026
+
+Il commit del 16 dicembre porta il codice a 0.5.3: avvio più rapido e salvataggio delle impostazioni Config.toml sulla scheda, secondo il messaggio dell'autore. Retro Rewind 6.14.0; binari non verificati.
+
+[Fonte](https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc).
