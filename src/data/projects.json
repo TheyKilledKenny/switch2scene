@@ -2357,7 +2357,7 @@
     "author": "traumzip",
     "category": "porting",
     "version": "0.1.5",
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
@@ -2366,6 +2366,10 @@
     "repository": "https://github.com/traumzip/Ounce2NX",
     "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "PKP2NX è un fork separato per Pokopia 3.0.0 e 2.0.1a su Switch 1. L'autore descrive Link Play via ldn_mitm e Cloud Islands su LAN privata, 55 sessioni e 5,8 ore di prova su V1 e Lite con firmware 22.5.0 e Atmosphère 1.12.3 emuMMC. OLED e dock non verificati, niente server ufficiali. Data release non accertata; non è una nuova versione upstream."
+      },
       {
         "date": "2026-12-17",
         "text": "Sei proposte del 16 dicembre riguardano modalità handheld in dock, priorità thread, texture, sincronizzazione compute, timing e diagnostica GPU. Non costituiscono una release; il test di regressione della PR 78 non attiva la nuova opzione."
@@ -3260,15 +3264,19 @@
     "name": "SeedSwap",
     "author": "Hinoaaaaaf212",
     "category": "loaders",
-    "version": "1.9.0",
+    "version": "1.10.1",
     "status": "Disponibile",
     "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
     "requirements": "Firmware 23.0.1 e kaiHEN 20261201.1 secondo README; giochi propri.",
     "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC.",
     "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente.",
     "repository": "https://github.com/Hinoaaaaaf212/SeedSwap",
-    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0",
+    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La release del 13 dicembre corregge la gestione delle patch già presenti e delle voci HOME. Richiede firmware 23.0.1 e kaiHEN 20261201.1; l'autore segnala rischio brick e ban."
+      },
       {
         "date": "2026-12-07",
         "text": "1.7.0: miglioramenti Switch 2 Edition, DLC e avvio."
@@ -3278,7 +3286,7 @@
         "text": "Le versioni 1.8.0 e 1.9.0, entrambe dell’11 dicembre, migliorano la gestione dei servizi mancanti nei giochi a 64 bit (le funzioni che dipendono da tali servizi possono restare indisponibili), dei salvataggi condivisi e dei DLC. La 1.9.0 elimina diversi limiti numerici e corregge il riconoscimento dei contenuti aggiuntivi in titoli come Donkey Kong Bananza. Con numerazioni DLC molto discontinue rimane un limite indicativo di 120–160 elementi. Nessuna estensione del firmware o verifica indipendente confermata."
       }
     ],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/seedswap.svg",
     "coverAlt": "SeedSwap — Gestione dei giochi su Switch 2"
   },
@@ -3859,6 +3867,10 @@
     "releases": "https://gitlab.com/rushinz/seedsow-semi-untethered",
     "history": [
       {
+        "date": "2026-12-18",
+        "text": "L'installer Seedsow FS-Kaihen 0.10.0 del 14 dicembre permette di scegliere il fork, separa le cache e genera launcher TUI o GUI. L'autore dichiara un test GUI dopo riavvio con SeanHeuc/kaihen 20261208.1; il launcher TUI non è stato testato in avvio con quel fork. Nessuna estensione firmware dimostrata."
+      },
+      {
         "date": "2026-12-11",
         "text": "Documentazione pubblica verificata; ultima release non confermata."
       },
@@ -3867,7 +3879,7 @@
         "text": "Verificato aggiornamento documentazione con avvertenza sullo stop non sicuro; release binaria più recente non confermata."
       }
     ],
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/seedsow-semi-untethered.svg",
     "coverAlt": "Seedsow semi-untethered — Avvio semi-untethered"
   },

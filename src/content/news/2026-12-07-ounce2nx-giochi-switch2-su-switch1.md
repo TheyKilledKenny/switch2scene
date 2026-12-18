@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: porting
 featured: false
 projects: ["ounce2nx"]
-sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1","https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5","https://github.com/traumzip/Ounce2NX/pull/78","https://github.com/traumzip/Ounce2NX/pull/79","https://github.com/traumzip/Ounce2NX/pull/81","https://github.com/traumzip/Ounce2NX/pull/82","https://github.com/traumzip/Ounce2NX/pull/83","https://github.com/traumzip/Ounce2NX/pull/84"]
+sources: ["https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/faq.md","https://github.com/traumzip/Ounce2NX/blob/v0.1.1/docs/profile.md","https://github.com/traumzip/Ounce2NX","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.2","https://github.com/traumzip/Ounce2NX/commit/90540279ccf594c7b6d7a1da196ee42b59fd1c50","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.3","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1","https://gbatemp.net/news/switch-2-games-are-now-running-on-the-original-switch.687333/","https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.5","https://github.com/traumzip/Ounce2NX/pull/78","https://github.com/traumzip/Ounce2NX/pull/79","https://github.com/traumzip/Ounce2NX/pull/81","https://github.com/traumzip/Ounce2NX/pull/82","https://github.com/traumzip/Ounce2NX/pull/83","https://github.com/traumzip/Ounce2NX/pull/84","https://github.com/jerbanpls/pkp2nx-rw"]
 cover: "images/covers/news/ounce2nx-giochi-switch2-su-switch1.svg"
 coverAlt: "Ounce2NX — Switch 2 su Switch 1"
 ---
@@ -56,3 +56,9 @@ La versione 0.1.5 aggiunge il supporto sperimentale a Donkey Kong Bananza, con o
 ## Aggiornamento del 17 dicembre 2026
 
 Sei proposte del 16 dicembre riguardano modalità handheld in dock, priorità thread, texture, sincronizzazione compute, timing e diagnostica GPU. Non costituiscono una release; il test di regressione della PR 78 non attiva la nuova opzione.
+
+## Aggiornamento del 18 dicembre 2026
+
+PKP2NX è un fork separato per Pokopia 3.0.0 e 2.0.1a su Switch 1. L'autore descrive Link Play via ldn_mitm e Cloud Islands su LAN privata, 55 sessioni e 5,8 ore di prova su V1 e Lite con firmware 22.5.0 e Atmosphère 1.12.3 emuMMC. OLED e dock non verificati, niente server ufficiali. Data release non accertata; non è una nuova versione upstream.
+
+[Fonte originale](https://github.com/jerbanpls/pkp2nx-rw).

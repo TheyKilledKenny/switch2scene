@@ -5043,10 +5043,12 @@
         "https://github.com/traumzip/Ounce2NX/pull/81",
         "https://github.com/traumzip/Ounce2NX/pull/82",
         "https://github.com/traumzip/Ounce2NX/pull/83",
-        "https://github.com/traumzip/Ounce2NX/pull/84"
+        "https://github.com/traumzip/Ounce2NX/pull/84",
+        "https://github.com/jerbanpls/pkp2nx-rw"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/jerbanpls/pkp2nx-rw",
         "https://github.com/traumzip/ounce2nx"
       ],
       "events": [
@@ -6100,7 +6102,8 @@
       ],
       "sources": [
         "https://gitlab.com/rushinz/seedsow-semi-untethered",
-        "https://github.com/Malev0/seedsow-fs-kaihen"
+        "https://github.com/Malev0/seedsow-fs-kaihen",
+        "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/"
       ],
       "eventIds": [],
       "repositories": [
@@ -6125,7 +6128,8 @@
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.6.2",
         "https://github.com/Hinoaaaaaf212/SeedSwap",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.8.0",
-        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0"
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -6155,9 +6159,16 @@
           "type": "release",
           "identifier": "v1.9.0",
           "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v1.10.1",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1"
         }
       ],
       "versions": [
+        "v1.10.1",
         "v1.6.2",
         "v1.7.0",
         "v1.8.0",
