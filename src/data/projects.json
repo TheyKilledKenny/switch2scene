@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -14,6 +14,10 @@
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La PR 78 aperta il 18 dicembre propone avvio dei plugin dopo bootstrap, telemetria FPS e CPU per Status Monitor, log SD opzionale e build senza Docker. Dipende dalla PR 47; l'autore riferisce test automatici e telemetria su hardware, ma restano da provare più avvii a freddo. Non integrata, non release né nuovo exploit; riferimento 23.0.1."
+      },
       {
         "date": "2026-12-17",
         "text": "Le PR 75–77 propongono permessi FS personalizzati, correzioni ai blocchi RomFS e integrazione del crash reporter Chlorine. Sono proposte, non una nuova release o estensione firmware."
@@ -70,7 +74,7 @@
     "category": "loaders",
     "author": "Olmectron",
     "version": "0.8.2",
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
@@ -79,6 +83,10 @@
     "repository": "https://github.com/Olmectron/nx2-flow",
     "releases": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.5",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La prerelease del 18 dicembre introduce plugin Dolphin e 3DS, nxflow per Switch 1 con Atmosphère, puntatore Joy-Con 2 e miglioramenti grafici e di avvio. Una correzione successiva riguarda dolphin.ini su Switch 1. La stabile resta 0.8.2; nessun test indipendente."
+      },
       {
         "date": "2026-12-16",
         "text": "La 0.8.2 corregge tre errori del menu introdotti nella 0.8.0: overlay, controllo file e mod potevano alterare rispettivamente lingua, DLC e prestazioni. Chi ha usato le versioni precedenti dovrebbe ricontrollare queste impostazioni. Test dichiarati su una sola console."
@@ -2356,7 +2364,7 @@
     "name": "Ounce2NX",
     "author": "traumzip",
     "category": "porting",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "checkedAt": "2026-12-18",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
@@ -2364,8 +2372,12 @@
     "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco. 0.1.4: Nuova regolazione del dettaglio delle texture per Pokopia, Fast Fusion e Mario Tennis Fever; estrazione shader RE Engine e Unreal Engine; ottimizzazioni di rendering e latenza per Mario Tennis Fever.",
     "limits": "Pokopia e Mario Tennis Fever indicati nella FAQ; Fast Fusion in sviluppo. Calo di frame rate, difetti grafici, dock non testato, nessuna verifica indipendente.",
     "repository": "https://github.com/traumzip/Ounce2NX",
-    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.4.1",
+    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La release del 18 dicembre aggiunge supporto a Pokopia 3.0.0, Mewgenics sperimentale, DLC da dump propri e profili prestazioni. Corregge caricamento livelli e memoria di Donkey Kong Bananza sulle console da 4 GB. Occorre ricostruire i giochi; target Switch 1 modificata, firmware esatto non verificato."
+      },
       {
         "date": "2026-12-18",
         "text": "PKP2NX è un fork separato per Pokopia 3.0.0 e 2.0.1a su Switch 1. L'autore descrive Link Play via ldn_mitm e Cloud Islands su LAN privata, 55 sessioni e 5,8 ore di prova su V1 e Lite con firmware 22.5.0 e Atmosphère 1.12.3 emuMMC. OLED e dock non verificati, niente server ufficiali. Data release non accertata; non è una nuova versione upstream."
@@ -4284,16 +4296,20 @@
     "name": "Dozer 0.2.9",
     "author": "Mvii7",
     "category": "pc-accessori",
-    "version": "0.2.9",
-    "checkedAt": "2026-12-14",
+    "version": "0.2.10",
+    "checkedAt": "2026-12-18",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
     "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti. La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori. La PR 238 integrata il 14 dicembre ottimizza le scritture brevi, la cache della memoria GPU e la sincronizzazione dei buffer. Non è disponibile un benchmark finale che quantifichi il beneficio nei giochi.",
     "limits": "Solo GPU NVIDIA provate secondo la documentazione; risultati non indipendenti e non generalizzabili.",
     "repository": "https://github.com/Mvii7/Dozer",
-    "releases": "https://github.com/Mvii7/Dozer/releases",
+    "releases": "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La release del 14 dicembre riduce le copie dei render target e aggiorna il preset predefinito. Windows e Linux; macOS sperimentale non testato. Nessuna nuova compatibilità firmware accertata."
+      },
       {
         "date": "2026-12-12",
         "text": "Documentazione del progetto esaminata: Emulazione Switch 2 su PC."

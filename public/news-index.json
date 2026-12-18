@@ -566,7 +566,8 @@
       "sources": [
         "https://github.com/Mvii7/Dozer",
         "https://github.com/Mvii7/Dozer/blob/main/CHANGELOG_DOZER.md",
-        "https://github.com/Mvii7/Dozer/commit/8029479d517225263ef0f5702007984428538167"
+        "https://github.com/Mvii7/Dozer/commit/8029479d517225263ef0f5702007984428538167",
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10"
       ],
       "eventIds": [],
       "repositories": [
@@ -578,9 +579,17 @@
           "type": "commit",
           "identifier": "8029479d517225263ef0f5702007984428538167",
           "url": "https://github.com/Mvii7/Dozer/commit/8029479d517225263ef0f5702007984428538167"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "release",
+          "identifier": "v0.2.10",
+          "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.2.10"
+      ]
     },
     {
       "file": "src/content/news/2026-12-12-dragons-crown-pro-nx2.md",
@@ -2045,7 +2054,8 @@
         "https://github.com/ouncebrew/kaihen/commit/4ca9fe75f0c78b7e466dde5873c30b976a9fd130",
         "https://github.com/ouncebrew/kaihen/pull/77",
         "https://github.com/ouncebrew/kaihen/pull/75",
-        "https://github.com/ouncebrew/kaihen/pull/76"
+        "https://github.com/ouncebrew/kaihen/pull/76",
+        "https://github.com/ouncebrew/kaihen/pull/78"
       ],
       "eventIds": [],
       "repositories": [
@@ -2240,6 +2250,12 @@
           "type": "pull",
           "identifier": "76",
           "url": "https://github.com/ouncebrew/kaihen/pull/76"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "78",
+          "url": "https://github.com/ouncebrew/kaihen/pull/78"
         }
       ],
       "versions": [
@@ -4404,7 +4420,8 @@
         "https://github.com/SeanHeuc/kaihen/releases/tag/20261208.1",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.0",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.1",
-        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.2"
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.2",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -4479,6 +4496,12 @@
           "type": "release",
           "identifier": "v0.8.2",
           "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.2"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.0",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.0"
         }
       ],
       "versions": [
@@ -4492,7 +4515,8 @@
         "v0.7.5",
         "v0.8.0",
         "v0.8.1",
-        "v0.8.2"
+        "v0.8.2",
+        "v0.9.0"
       ]
     },
     {
@@ -5044,7 +5068,8 @@
         "https://github.com/traumzip/Ounce2NX/pull/82",
         "https://github.com/traumzip/Ounce2NX/pull/83",
         "https://github.com/traumzip/Ounce2NX/pull/84",
-        "https://github.com/jerbanpls/pkp2nx-rw"
+        "https://github.com/jerbanpls/pkp2nx-rw",
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6"
       ],
       "eventIds": [],
       "repositories": [
@@ -5129,6 +5154,12 @@
           "type": "pull",
           "identifier": "84",
           "url": "https://github.com/traumzip/Ounce2NX/pull/84"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.6",
+          "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6"
         }
       ],
       "versions": [
@@ -5137,7 +5168,8 @@
         "v0.1.3",
         "v0.1.4",
         "v0.1.4.1",
-        "v0.1.5"
+        "v0.1.5",
+        "v0.1.6"
       ]
     },
     {
