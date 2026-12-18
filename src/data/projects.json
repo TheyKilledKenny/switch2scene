@@ -3403,6 +3403,10 @@
     "history": [
       {
         "date": "2026-12-18",
+        "text": "bedROPldn propone un server Minecraft Bedrock su rete wireless locale LDN, distinto dai progetti di escalation FS. Il README descrive un host Linux e un adattatore Wi-Fi compatibile con monitor mode e frame injection. Non dimostra una nuova escalation o compatibilità con firmware superiori; nessun test indipendente. Il fork adokitkat aggiunge la scelta della versione del server."
+      },
+      {
+        "date": "2026-12-18",
         "text": "MCSwitchFS-kaiHEN di CanadaBry, già bedROPfs-kaiHEN, propone un percorso semi-untethered tramite Minecraft 1.26.62 su firmware 23.0.1. L'autore riferisce 12 avvii riusciti su 13 su due console con kaiHEN 20261201. Non è il progetto di kayvzXD; non dimostra supporto ai firmware superiori. Rischio brick esplicito; tag e asset non verificati."
       },
       {

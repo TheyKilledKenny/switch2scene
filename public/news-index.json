@@ -157,10 +157,14 @@
         "https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/docs/status-2026-12-10.md",
         "https://github.com/falsidge/bedROP/releases/tag/v1.1.0",
         "https://github.com/kayvzXD/bedropFS-kaihen",
-        "https://github.com/CanadaBry/MCSwitchFS-kaiHEN"
+        "https://github.com/CanadaBry/MCSwitchFS-kaiHEN",
+        "https://github.com/Belopode/bedROPldn",
+        "https://github.com/adokitkat/bedROPldn"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/adokitkat/bedropldn",
+        "https://github.com/belopode/bedropldn",
         "https://github.com/canadabry/mcswitchfs-kaihen",
         "https://github.com/falsidge/bedrop",
         "https://github.com/kayvzxd/bedropfs-kaihen",
