@@ -5208,5 +5208,51 @@
     ],
     "cover": "images/covers/projects/totk-switch2-mods.svg",
     "coverAlt": "TOTK Switch 2 mods — Mod grafiche su Mac"
+  },
+  {
+    "slug": "savehub",
+    "name": "SaveHub",
+    "author": "RealRobertBrownieJr",
+    "category": "homebrew",
+    "version": "Non verificata",
+    "status": "Sorgenti / sperimentale",
+    "description": "Backup locali e condivisione comunitaria dei salvataggi direttamente dalla console.",
+    "requirements": "libounce/kaiHEN su Switch 2, libnx/Atmosphère su Switch 1.",
+    "details": "Il README descrive backup multipli, importazione Checkpoint, ripristino SysNAND o nx2-flow e accesso via browser locale. Il servizio comunitario usa un account automatico per profilo.",
+    "limits": "Versione e data della release non accertate; nessun test indipendente. Attenzione ai dati condivisi e ai salvataggi di terzi.",
+    "repository": "https://github.com/RealRobertBrownieJr/SaveHub",
+    "releases": "https://github.com/RealRobertBrownieJr/SaveHub/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il README descrive backup multipli, importazione Checkpoint, ripristino SysNAND o nx2-flow e accesso via browser locale. Il servizio comunitario usa un account automatico per profilo."
+      }
+    ],
+    "cover": "images/covers/projects/savehub.svg",
+    "coverAlt": "SaveHub — Backup e condivisione"
+  },
+  {
+    "slug": "joycon2android",
+    "name": "Joycon2Android",
+    "author": "JoeGeC",
+    "category": "pc-accessori",
+    "version": "Non verificata",
+    "status": "Sorgenti / sperimentale",
+    "description": "Joy-Con 2, Pro Controller e controller GameCube NSO come gamepad Android.",
+    "requirements": "Android 7 o successivo, BLE; Shizuku per gamepad virtuali.",
+    "details": "Il README descrive fino a otto giocatori, vibrazione HD, DSU per il movimento di quattro giocatori e configurazione Eden e Dolphin. Supporta anche il puntatore tramite Joy-Con 2.",
+    "limits": "Versione e data della release non accertate; nessun test indipendente. Richiede SYNC a ogni connessione.",
+    "repository": "https://github.com/JoeGeC/joycon2android",
+    "releases": "https://github.com/JoeGeC/joycon2android/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il README descrive fino a otto giocatori, vibrazione HD, DSU per il movimento di quattro giocatori e configurazione Eden e Dolphin. Supporta anche il puntatore tramite Joy-Con 2."
+      }
+    ],
+    "cover": "images/covers/projects/joycon2android.svg",
+    "coverAlt": "Joycon2Android — Controller su Android"
   }
 ]

@@ -1717,6 +1717,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-18-joycon2android.md",
+      "slug": "joycon2android",
+      "title": "Joycon2Android: controller Switch 2 su Android",
+      "description": "Joy-Con 2, Pro Controller e controller GameCube NSO come gamepad Android.",
+      "date": "2026-12-18",
+      "category": "pc-accessori",
+      "projects": [
+        "joycon2android"
+      ],
+      "sources": [
+        "https://github.com/JoeGeC/joycon2android"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/joegec/joycon2android"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-kaicheat.md",
       "slug": "kaicheat",
       "title": "KaiCheat 0.6.1: cheat, FPS e CPU boost per i giochi Switch 1 su Switch 2",
@@ -6123,6 +6143,26 @@
       "versions": [
         "v1.0.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-18-savehub.md",
+      "slug": "savehub",
+      "title": "SaveHub: salvataggi condivisi su Switch 1 e 2",
+      "description": "Backup locali e condivisione comunitaria dei salvataggi direttamente dalla console.",
+      "date": "2026-12-18",
+      "category": "homebrew",
+      "projects": [
+        "savehub"
+      ],
+      "sources": [
+        "https://github.com/RealRobertBrownieJr/SaveHub"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/realrobertbrowniejr/savehub"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-11-savetinker.md",
