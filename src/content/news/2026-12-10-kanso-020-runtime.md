@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20","https://github.com/v0lumehi/kanso/releases/tag/v0.2.27","https://github.com/v0lumehi/kanso/releases/tag/v0.2.30","https://github.com/v0lumehi/kanso/releases/tag/v0.2.31"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20","https://github.com/v0lumehi/kanso/releases/tag/v0.2.27","https://github.com/v0lumehi/kanso/releases/tag/v0.2.30","https://github.com/v0lumehi/kanso/releases/tag/v0.2.31","https://github.com/v0lumehi/kanso/releases/tag/v0.2.32"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -63,3 +63,9 @@ La 0.2.30 ottimizza CPU e Vulkan, cache asincrona e upscaling adattivo. L'autore
 ## Aggiornamento del 17 dicembre 2026
 
 La 0.2.31 introduce upscaling neurale 2x, cambio dock/portatile senza riavvio, gestione dinamica Joy-Con e mod per gioco. Le misure di 2,3 ms in Hades e 4,1 ms in Luminescent Platinum sono dichiarazioni dell'autore.
+
+## Aggiornamento del 18 dicembre 2026
+
+La release del 17 dicembre introduce compilazione asincrona delle pipeline Vulkan su due worker Cortex-A78C, riducendo i blocchi a freddo; alcuni draw possono essere saltati temporaneamente. Amplia gli stati dinamici e corregge il packaging degli shader. Nessun nuovo supporto firmware dimostrato.
+
+[Fonte originale](https://github.com/v0lumehi/kanso/releases/tag/v0.2.32).

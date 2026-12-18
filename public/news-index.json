@@ -156,10 +156,12 @@
         "https://github.com/falsidge/bedROP",
         "https://github.com/tasenjo80/switch2-npdm-explorer/blob/main/docs/status-2026-12-10.md",
         "https://github.com/falsidge/bedROP/releases/tag/v1.1.0",
-        "https://github.com/kayvzXD/bedropFS-kaihen"
+        "https://github.com/kayvzXD/bedropFS-kaihen",
+        "https://github.com/CanadaBry/MCSwitchFS-kaiHEN"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/canadabry/mcswitchfs-kaihen",
         "https://github.com/falsidge/bedrop",
         "https://github.com/kayvzxd/bedropfs-kaihen",
         "https://github.com/tasenjo80/switch2-npdm-explorer"
@@ -525,7 +527,8 @@
       ],
       "sources": [
         "https://github.com/Lucas-blip-png/dkb-pc-recomp",
-        "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0"
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0",
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -537,10 +540,17 @@
           "type": "release",
           "identifier": "v0.7.0",
           "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0"
+        },
+        {
+          "repository": "https://github.com/lucas-blip-png/dkb-pc-recomp",
+          "type": "release",
+          "identifier": "v0.7.1",
+          "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1"
         }
       ],
       "versions": [
-        "v0.7.0"
+        "v0.7.0",
+        "v0.7.1"
       ]
     },
     {
@@ -2653,7 +2663,8 @@
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.30",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.31"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.31",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.32"
       ],
       "eventIds": [],
       "repositories": [
@@ -2725,6 +2736,12 @@
           "type": "release",
           "identifier": "v0.2.31",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.31"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.32",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.32"
         }
       ],
       "versions": [
@@ -2734,6 +2751,7 @@
         "v0.2.3",
         "v0.2.30",
         "v0.2.31",
+        "v0.2.32",
         "v0.2.4",
         "v0.2.5",
         "v0.2.6",

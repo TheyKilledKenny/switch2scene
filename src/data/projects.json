@@ -1958,16 +1958,20 @@
     "name": "Kanso",
     "author": "v0lumehi",
     "category": "loaders",
-    "version": "0.2.31",
-    "checkedAt": "2026-12-17",
+    "version": "0.2.32",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
     "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
     "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware. La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi. Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.4 porta Super Smash Bros. Ultimate a 60 FPS stabili e corregge la sovraesposizione del castello di Dracula; la 0.2.5 porta Octopath Traveler II a 30 FPS fissi, correggendo cubemap, caching e margine di memoria. Sono risultati degli sviluppatori, non test indipendenti; la tabella di compatibilità non li conferma ancora autonomamente. Nessuna estensione firmware annunciata. Le tre release del 13 dicembre correggono l'avvio di Ori and the Will of the Wisps (48–60 FPS dichiarati), la decodifica hardware H.264 e una perdita di memoria del runtime. Per Castlevania: Belmont’s Curse l'autore riferisce filmati corretti e gameplay del primo livello. La 0.2.8 amplia la memoria disponibile per le allocazioni grafiche; il primo capitolo di Celeste è dichiarato a 60 FPS. Sono test del progetto su Switch 2, non verifiche indipendenti né una garanzia per l'intero gioco. Nessuna nuova compatibilità firmware annunciata; i singoli asset non sono stati verificati. Asset companion Windows e Linux x64; nessuna nuova funzionalità console accertata.",
     "limits": "La tabella corrente classifica quattro giochi Switch 2 come Playable, diversamente dalla tabella al tag v0.2.0. Mancano misure dettagliate e test indipendenti; firmware numerico non verificato.",
     "repository": "https://github.com/v0lumehi/kanso",
-    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.20",
+    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.32",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La release del 17 dicembre introduce compilazione asincrona delle pipeline Vulkan su due worker Cortex-A78C, riducendo i blocchi a freddo; alcuni draw possono essere saltati temporaneamente. Amplia gli stati dinamici e corregge il packaging degli shader. Nessun nuovo supporto firmware dimostrato."
+      },
       {
         "date": "2026-12-17",
         "text": "La 0.2.31 introduce upscaling neurale 2x, cambio dock/portatile senza riavvio, gestione dinamica Joy-Con e mod per gioco. Le misure di 2,3 ms in Hades e 4,1 ms in Luminescent Platinum sono dichiarazioni dell'autore."
@@ -3374,6 +3378,10 @@
     "releases": "https://github.com/falsidge/bedROP/releases/tag/v1.1.0",
     "history": [
       {
+        "date": "2026-12-18",
+        "text": "MCSwitchFS-kaiHEN di CanadaBry, già bedROPfs-kaiHEN, propone un percorso semi-untethered tramite Minecraft 1.26.62 su firmware 23.0.1. L'autore riferisce 12 avvii riusciti su 13 su due console con kaiHEN 20261201. Non è il progetto di kayvzXD; non dimostra supporto ai firmware superiori. Rischio brick esplicito; tag e asset non verificati."
+      },
+      {
         "date": "2026-12-17",
         "text": "bedropFS-kaihen: escalation FS e riattivazione di HEN da Minecraft, secondo test autore su 23.0.1."
       },
@@ -3382,7 +3390,7 @@
         "text": "Entrypoint a livello di gioco basato sul lavoro di Gezine."
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/bedrop.svg",
     "coverAlt": "BedROP — Entrypoint Minecraft Bedrock"
   },
@@ -5013,21 +5021,25 @@
     "name": "DKB Recomp",
     "author": "Lucas-blip-png",
     "category": "porting",
-    "version": "0.7.0",
+    "version": "0.7.1",
     "status": "Release pubblica (sperimentale)",
     "description": "La ricompilazione nativa aggiunge occlusione ambientale, XeSS, Reflex e frame generation su Linux.",
     "requirements": "Dump personale 1.0.0 o 3.2.0, PC compatibile Vulkan; Windows o Linux, macOS sperimentale.",
     "details": "Ricompilazione statica ARM64 verso PC con renderer Vulkan; DLSS su Linux e frame generation FSR4 su Linux.",
     "limits": "Progetto sperimentale, crash ancora aperti e problemi grafici AMD. Nessun test indipendente.",
     "repository": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
-    "releases": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0",
+    "releases": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La versione 0.7.1 introduce HUD dinamico e correzioni per schermi ultrawide. Non costituisce una nuova verifica indipendente della compatibilità."
+      },
       {
         "date": "2026-12-12",
         "text": "La ricompilazione nativa aggiunge occlusione ambientale, XeSS, Reflex e frame generation su Linux."
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/dkb-recomp.svg",
     "coverAlt": "DKB Recomp — Donkey Kong Bananza su PC"
   }
