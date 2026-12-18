@@ -3597,7 +3597,8 @@
       ],
       "sources": [
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1",
-        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0"
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0",
+        "https://github.com/Clutch0011/melonDS-NX2"
       ],
       "eventIds": [],
       "repositories": [
@@ -6905,7 +6906,8 @@
         "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
         "https://github.com/Rodpad/SW2Transfer",
         "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6",
-        "https://github.com/Rodpad/SW2Transfer/commit/a7f151c36c465c022682711f93cc267f4771f7cc"
+        "https://github.com/Rodpad/SW2Transfer/commit/a7f151c36c465c022682711f93cc267f4771f7cc",
+        "https://github.com/Rodpad/SW2Transfer/tree/v2.2.2"
       ],
       "eventIds": [],
       "repositories": [

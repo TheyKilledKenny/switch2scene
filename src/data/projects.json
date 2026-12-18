@@ -237,8 +237,8 @@
     "name": "melonDS NX2",
     "category": "emulatori",
     "author": "Clutch0011",
-    "version": "2.0",
-    "checkedAt": "2026-12-12",
+    "version": "3.0",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
@@ -247,6 +247,10 @@
     "repository": "https://github.com/Clutch0011/melonDS-NX2",
     "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il README indica la versione 3.0, basata sul commit upstream 068ef390 del 10 dicembre. L'autore riferisce test su Switch 2 firmware 23.0.1 in dock e portatile, con Pokémon Black a piena velocità. JIT libounce senza fastmem, OpenGL via Zink fino a 4× e modalità DSi sperimentale. Tag e asset non verificati."
+      },
       {
         "date": "2026-11-27",
         "text": "Prima beta pubblica con test dichiarati su hardware reale."
@@ -3465,8 +3469,8 @@
     "name": "SW2Transfer",
     "author": "Rodpad",
     "category": "homebrew",
-    "version": "2.2.0",
-    "checkedAt": "2026-12-16",
+    "version": "2.2.2",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica (sperimentale)",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
     "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato.",
@@ -3475,6 +3479,10 @@
     "repository": "https://github.com/Rodpad/SW2Transfer",
     "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il tag 2.2.2 documenta trasferimenti paralleli, SHA-256 calcolato sulla console e aggiornamento automatico. I benchmark dichiarati raggiungono 99 MB/s in upload e 90 MB/s in download con otto connessioni; non sono misure indipendenti. Il changelog specifico non è stato accertato."
+      },
       {
         "date": "2026-12-16",
         "text": "Il codice della 2.2.2 introduce ricerca ricorsiva di file e cartelle via web, wildcard, avanzamento e annullamento. Non è stata verificata una release binaria."

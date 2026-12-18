@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: emulatori
 featured: true
 projects: ["melonds-nx2"]
-sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0"]
+sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2"]
 cover: "images/covers/news/melonds-nx2-11-online-microfono.svg"
 coverAlt: "melonDS NX2 1.1 — Online WFC, microfono e ZIP"
 ---
@@ -30,3 +30,9 @@ Serve un ambiente kaiHEN funzionante. La build usa libkaihen 20261117.1; il firm
 La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.
 
 [Release e download](https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0).
+
+## Aggiornamento del 18 dicembre 2026
+
+Il README indica la versione 3.0, basata sul commit upstream 068ef390 del 10 dicembre. L'autore riferisce test su Switch 2 firmware 23.0.1 in dock e portatile, con Pokémon Black a piena velocità. JIT libounce senza fastmem, OpenGL via Zink fino a 4× e modalità DSi sperimentale. Tag e asset non verificati.
+
+[Fonte](https://github.com/Clutch0011/melonDS-NX2).
