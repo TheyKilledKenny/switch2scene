@@ -5262,5 +5262,166 @@
     ],
     "cover": "images/covers/projects/joycon2android.svg",
     "coverAlt": "Joycon2Android — Controller su Android"
+  },
+  {
+    "slug": "hbmenu-pro-max",
+    "name": "HBmenu-PRO MAX",
+    "author": "blueshockz47",
+    "category": "homebrew",
+    "version": "1.0.2",
+    "status": "Sperimentale",
+    "description": "Launcher alternativo per kaiHEN",
+    "requirements": "Switch 2 con kaiHEN; test indipendenti non eseguiti.",
+    "details": "La 1.0.2 migliora i comandi Pin/Unpin e rimuove la paginazione ZL/ZR in conflitto con le opzioni. USBDirect e Zilla FTP restano integrati.",
+    "limits": "Switch 2 con kaiHEN; test indipendenti non eseguiti.",
+    "repository": "https://github.com/blueshockz47/HBMenu-PRO-MAX",
+    "releases": "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La 1.0.2 migliora i comandi Pin/Unpin e rimuove la paginazione ZL/ZR in conflitto con le opzioni. USBDirect e Zilla FTP restano integrati."
+      }
+    ],
+    "cover": "images/covers/projects/hbmenu-pro-max.svg",
+    "coverAlt": "HBmenu-PRO MAX — Launcher alternativo per kaiHEN"
+  },
+  {
+    "slug": "switch2-remote",
+    "name": "switch2-remote",
+    "author": "seungwook0417",
+    "category": "pc-accessori",
+    "version": "Non verificata",
+    "status": "Sperimentale",
+    "description": "Streaming HDMI da browser o Moonlight",
+    "requirements": "Dock, acquisizione HDMI e Bluetooth; latenza non verificata.",
+    "details": "Host Linux acquisisce HDMI e simula un controller Bluetooth; nessuna installazione sulla console. Supporto a più giocatori con adattatori separati.",
+    "limits": "Dock, acquisizione HDMI e Bluetooth; latenza non verificata.",
+    "repository": "https://github.com/seungwook0417/switch2-remote",
+    "releases": "https://github.com/seungwook0417/switch2-remote/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Host Linux acquisisce HDMI e simula un controller Bluetooth; nessuna installazione sulla console. Supporto a più giocatori con adattatori separati."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-remote.svg",
+    "coverAlt": "switch2-remote — Streaming HDMI da browser o Moonlight"
+  },
+  {
+    "slug": "bl616-dualsense-switch2",
+    "name": "BL616 DualSense",
+    "author": "witsnail2025",
+    "category": "pc-accessori",
+    "version": "1.7.0",
+    "status": "Sperimentale",
+    "description": "Adattatore DualSense per Switch 2",
+    "requirements": "LC Tech BL616 o Sipeed M0S Dock; NFC e audio cuffie non implementati.",
+    "details": "Firmware per BL616 con movimento, mappatura tasti Edge e conversione vibrazione; configurazione WebHID.",
+    "limits": "LC Tech BL616 o Sipeed M0S Dock; NFC e audio cuffie non implementati.",
+    "repository": "https://github.com/witsnail2025/BL616-DualSense-Switch2",
+    "releases": "https://github.com/witsnail2025/BL616-DualSense-Switch2/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Firmware per BL616 con movimento, mappatura tasti Edge e conversione vibrazione; configurazione WebHID."
+      }
+    ],
+    "cover": "images/covers/projects/bl616-dualsense-switch2.svg",
+    "coverAlt": "BL616 DualSense — Adattatore DualSense per Switch 2"
+  },
+  {
+    "slug": "switch2-shield-hotspot",
+    "name": "Switch 2 Shield Hotspot",
+    "author": "r2d2pr",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "status": "Sperimentale",
+    "description": "Hotspot Linux con rete filtrata",
+    "requirements": "Debian/Ubuntu e Wi-Fi AP; non garantisce protezione da ban o aggiornamenti.",
+    "details": "Interfaccia Qt 6, firewall, DNS e isolamento locale opzionale.",
+    "limits": "Debian/Ubuntu e Wi-Fi AP; non garantisce protezione da ban o aggiornamenti.",
+    "repository": "https://github.com/r2d2pr/switch2-shield-hotspot",
+    "releases": "https://github.com/r2d2pr/switch2-shield-hotspot/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Interfaccia Qt 6, firewall, DNS e isolamento locale opzionale."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-shield-hotspot.svg",
+    "coverAlt": "Switch 2 Shield Hotspot — Hotspot Linux con rete filtrata"
+  },
+  {
+    "slug": "switch2play",
+    "name": "Switch2Play",
+    "author": "Crssz",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "status": "Sperimentale",
+    "description": "Elaborazione video HDMI",
+    "requirements": "Progettato per AVerMedia GC553G2 e Radeon AI PRO R9700; prestazioni non verificate.",
+    "details": "Player con upscaling neurale, antialiasing e interpolazione su Windows e Linux.",
+    "limits": "Progettato per AVerMedia GC553G2 e Radeon AI PRO R9700; prestazioni non verificate.",
+    "repository": "https://github.com/Crssz/Switch2Play",
+    "releases": "https://github.com/Crssz/Switch2Play/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Player con upscaling neurale, antialiasing e interpolazione su Windows e Linux."
+      }
+    ],
+    "cover": "images/covers/projects/switch2play.svg",
+    "coverAlt": "Switch2Play — Elaborazione video HDMI"
+  },
+  {
+    "slug": "pokohex",
+    "name": "PokoHex",
+    "author": "berichan",
+    "category": "pc-accessori",
+    "version": "PoC",
+    "status": "Sperimentale",
+    "description": "Editor salvataggi Pokopia",
+    "requirements": "Backup personale; compatibilità 3.0.0 non accertata.",
+    "details": "Editor Windows e web di salvataggi già estratti, non estrae dati dalla console.",
+    "limits": "Backup personale; compatibilità 3.0.0 non accertata.",
+    "repository": "https://github.com/berichan/PokoHex",
+    "releases": "https://github.com/berichan/PokoHex/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Editor Windows e web di salvataggi già estratti, non estrae dati dalla console."
+      }
+    ],
+    "cover": "images/covers/projects/pokohex.svg",
+    "coverAlt": "PokoHex — Editor salvataggi Pokopia"
+  },
+  {
+    "slug": "spaceanimalsrecomp",
+    "name": "SpaceAnimalsRecomp",
+    "author": "SerenityG4K",
+    "category": "porting",
+    "version": "Non verificata",
+    "status": "Sperimentale",
+    "description": "Star Fox ricompilato su PC",
+    "requirements": "Dump personale, x86-64 e Vulkan; 80 stadi shader non tradotti, 90/120 FPS instabili.",
+    "details": "Ricompilazione statica di Star Fox aggiornamento gioco 1.2.0; Windows e Linux sperimentale. L'autore riferisce partite complete a 60 FPS su hardware potente.",
+    "limits": "Dump personale, x86-64 e Vulkan; 80 stadi shader non tradotti, 90/120 FPS instabili.",
+    "repository": "https://github.com/SerenityG4K/SpaceAnimalsRecomp",
+    "releases": "https://github.com/SerenityG4K/SpaceAnimalsRecomp/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Ricompilazione statica di Star Fox aggiornamento gioco 1.2.0; Windows e Linux sperimentale. L'autore riferisce partite complete a 60 FPS su hardware potente."
+      }
+    ],
+    "cover": "images/covers/projects/spaceanimalsrecomp.svg",
+    "coverAlt": "SpaceAnimalsRecomp — Star Fox ricompilato su PC"
   }
 ]

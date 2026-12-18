@@ -179,6 +179,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-18-bl616-dualsense-switch2.md",
+      "slug": "bl616-dualsense-switch2",
+      "title": "BL616 DualSense: Adattatore DualSense per Switch 2",
+      "description": "Adattatore DualSense per Switch 2",
+      "date": "2026-12-18",
+      "category": "pc-accessori",
+      "projects": [
+        "bl616-dualsense-switch2"
+      ],
+      "sources": [
+        "https://github.com/witsnail2025/BL616-DualSense-Switch2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/witsnail2025/bl616-dualsense-switch2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-bloodborne-ounce.md",
       "slug": "bloodborne-ounce",
       "title": "Bloodborne su Switch 2: arriva la ricompilazione 0.1.0",
@@ -1256,9 +1276,12 @@
       "description": "Nuovo menu homebrew per kaiHEN con categorie, temi, USBDirect e server FTP.",
       "date": "2026-12-14",
       "category": "homebrew",
-      "projects": [],
+      "projects": [
+        "hbmenu-pro-max"
+      ],
       "sources": [
-        "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases/tag/v1.0.0-Stable"
+        "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases/tag/v1.0.0-Stable",
+        "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases/tag/v1.0.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -1270,10 +1293,17 @@
           "type": "release",
           "identifier": "v1.0.0-Stable",
           "url": "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases/tag/v1.0.0-Stable"
+        },
+        {
+          "repository": "https://github.com/blueshockz47/hbmenu-pro-max",
+          "type": "release",
+          "identifier": "v1.0.2",
+          "url": "https://github.com/blueshockz47/HBMenu-PRO-MAX/releases/tag/v1.0.2"
         }
       ],
       "versions": [
-        "v1.0.0-Stable"
+        "v1.0.0-Stable",
+        "v1.0.2"
       ]
     },
     {
@@ -5546,6 +5576,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-18-pokohex.md",
+      "slug": "pokohex",
+      "title": "PokoHex: Editor salvataggi Pokopia",
+      "description": "Editor salvataggi Pokopia",
+      "date": "2026-12-18",
+      "category": "pc-accessori",
+      "projects": [
+        "pokohex"
+      ],
+      "sources": [
+        "https://github.com/berichan/PokoHex"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/berichan/pokohex"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-portal2-switch2.md",
       "slug": "portal2-switch2",
       "title": "Portal 2 su Switch 2: arriva la prima release della ricompilazione",
@@ -6560,6 +6610,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-18-spaceanimalsrecomp.md",
+      "slug": "spaceanimalsrecomp",
+      "title": "SpaceAnimalsRecomp: Star Fox ricompilato su PC",
+      "description": "Star Fox ricompilato su PC",
+      "date": "2026-12-18",
+      "category": "porting",
+      "projects": [
+        "spaceanimalsrecomp"
+      ],
+      "sources": [
+        "https://github.com/SerenityG4K/SpaceAnimalsRecomp"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/serenityg4k/spaceanimalsrecomp"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-speed7-100.md",
       "slug": "speed7-100",
       "title": "Speed7 1.0.0: un nuovo fork di Seed7",
@@ -7087,6 +7157,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-18-switch2-remote.md",
+      "slug": "switch2-remote",
+      "title": "switch2-remote: Streaming HDMI da browser o Moonlight",
+      "description": "Streaming HDMI da browser o Moonlight",
+      "date": "2026-12-18",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-remote"
+      ],
+      "sources": [
+        "https://github.com/seungwook0417/switch2-remote"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/seungwook0417/switch2-remote"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-switch2-rete-locale-gatedwifi-switchnest.md",
       "slug": "switch2-rete-locale-gatedwifi-switchnest",
       "title": "Switch2GatedWifi e SwitchNest: gestire la console su una rete locale isolata",
@@ -7118,6 +7208,26 @@
       "versions": [
         "v1.0.0-Beta-stable"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-18-switch2-shield-hotspot.md",
+      "slug": "switch2-shield-hotspot",
+      "title": "Switch 2 Shield Hotspot: Hotspot Linux con rete filtrata",
+      "description": "Hotspot Linux con rete filtrata",
+      "date": "2026-12-18",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-shield-hotspot"
+      ],
+      "sources": [
+        "https://github.com/r2d2pr/switch2-shield-hotspot"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/r2d2pr/switch2-shield-hotspot"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-11-switch2-wake-from-pi.md",
@@ -7213,6 +7323,26 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/ctj01/switch2pc"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-18-switch2play.md",
+      "slug": "switch2play",
+      "title": "Switch2Play: Elaborazione video HDMI",
+      "description": "Elaborazione video HDMI",
+      "date": "2026-12-18",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2play"
+      ],
+      "sources": [
+        "https://github.com/Crssz/Switch2Play"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/crssz/switch2play"
       ],
       "events": [],
       "versions": []
