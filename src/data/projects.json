@@ -2083,8 +2083,8 @@
     "name": "NS2xZilla",
     "author": "blueshockz47",
     "category": "homebrew",
-    "version": "1.0.2-Stable",
-    "checkedAt": "2026-12-09",
+    "version": "1.0.5",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica",
     "description": "File manager Switch 2 con FTP e collegamento USBDirect per PC.",
     "requirements": "Ambiente homebrew kaiHEN; Windows e cavo USB dati per USBDirect.",
@@ -2093,6 +2093,10 @@
     "repository": "https://github.com/blueshockz47/NS2xZilla",
     "releases": "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La versione 1.0.5 SMB5, indicata nel README del ramo master, aggiunge accesso a storage di rete SMB accanto a USBDirect e FTP. Gli asset sono elencati dall'autore, non scaricati né verificati indipendentemente."
+      },
       {
         "date": "2026-11-27",
         "text": "1.0.0: prima release stabile."
@@ -5427,5 +5431,74 @@
     ],
     "cover": "images/covers/projects/spaceanimalsrecomp.svg",
     "coverAlt": "SpaceAnimalsRecomp — Star Fox ricompilato su PC"
+  },
+  {
+    "slug": "nx2-monitor",
+    "name": "NX2 Monitor",
+    "author": "Pyro1992",
+    "category": "homebrew",
+    "version": "0.8.0",
+    "status": "Sperimentale",
+    "description": "Overlay di monitoraggio per Switch 2",
+    "requirements": "Ultrahand nx2-develop compilato autonomamente; FPS e dati Sky OC richiedono componenti non pubblicati.",
+    "details": "La 0.8.0 corregge un blocco al riavvio del gioco rilasciando il relativo handle. Mostra frequenze, temperature e batteria.",
+    "limits": "Ultrahand nx2-develop compilato autonomamente; FPS e dati Sky OC richiedono componenti non pubblicati.",
+    "repository": "https://github.com/Pyro1992/nx2-monitor",
+    "releases": "https://github.com/Pyro1992/nx2-monitor/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La 0.8.0 corregge un blocco al riavvio del gioco rilasciando il relativo handle. Mostra frequenze, temperature e batteria."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-monitor.svg",
+    "coverAlt": "NX2 Monitor — Overlay di monitoraggio per Switch 2"
+  },
+  {
+    "slug": "swap2-native",
+    "name": "Swap2-Native",
+    "author": "mamcjr",
+    "category": "porting",
+    "version": "Non verificata",
+    "status": "Sperimentale",
+    "description": "Giochi Switch 2 nativi su Android",
+    "requirements": "Sperimentale, dump personale; prestazioni variabili, test dichiarati su due telefoni.",
+    "details": "Fork di Banana Native con esecuzione ARM64 e NVN2 su Vulkan. Il progetto Turnip associato offre un driver Adreno personalizzato.",
+    "limits": "Sperimentale, dump personale; prestazioni variabili, test dichiarati su due telefoni.",
+    "repository": "https://github.com/mamcjr/Swap2-Native",
+    "releases": "https://github.com/mamcjr/Swap2-Native/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Fork di Banana Native con esecuzione ARM64 e NVN2 su Vulkan. Il progetto Turnip associato offre un driver Adreno personalizzato."
+      }
+    ],
+    "cover": "images/covers/projects/swap2-native.svg",
+    "coverAlt": "Swap2-Native — Giochi Switch 2 nativi su Android"
+  },
+  {
+    "slug": "blacklist-manager",
+    "name": "Blacklist Manager",
+    "author": "WolfThatMoos",
+    "category": "homebrew",
+    "version": "Sorgenti",
+    "status": "Sperimentale",
+    "description": "Interfaccia grafica per blacklist-tool",
+    "requirements": "Switch 2 con kaiHEN; modifiche persistenti e rischio ban, binari e test indipendenti non verificati.",
+    "details": "Fork del progetto di ave con visualizzazione dei titoli bloccati, gestione individuale e backup/ripristino delle liste.",
+    "limits": "Switch 2 con kaiHEN; modifiche persistenti e rischio ban, binari e test indipendenti non verificati.",
+    "repository": "https://github.com/WolfThatMoos/blacklist-tool",
+    "releases": "https://github.com/WolfThatMoos/blacklist-tool/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Fork del progetto di ave con visualizzazione dei titoli bloccati, gestione individuale e backup/ripristino delle liste."
+      }
+    ],
+    "cover": "images/covers/projects/blacklist-manager.svg",
+    "coverAlt": "Blacklist Manager — Interfaccia grafica per blacklist-tool"
   }
 ]

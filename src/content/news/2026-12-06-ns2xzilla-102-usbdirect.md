@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["ns2xzilla"]
-sources: ["https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable","https://github.com/blueshockz47/NS2xZilla","https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1"]
+sources: ["https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable","https://github.com/blueshockz47/NS2xZilla","https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1","https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.5"]
 cover: "images/covers/news/ns2xzilla-102-usbdirect.svg"
 coverAlt: "NS2xZilla — File manager e USBDirect"
 ---
@@ -22,3 +22,9 @@ USBDirect richiede un cavo dati compatibile e non è una funzione di avvio dei g
 ## Aggiornamento del 9 dicembre — USBDirect 1.0.3 RC1
 
 La [release candidate del 7 dicembre](https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1) migliora i trasferimenti oltre 4 GiB su Windows e Linux, calcola l'avanzamento sulle scritture effettive e verifica che il file sia stato salvato integralmente prima di indicare il completamento. È possibile annullare il trasferimento dalla console; l'autore dichiara pulizia e riconnessione automatiche. FTP e file manager restano invariati. La 1.0.2 resta la release stabile; non abbiamo verificato indipendentemente l'affidabilità della RC.
+
+## Aggiornamento del 18 dicembre 2026
+
+La versione 1.0.5 SMB5, indicata nel README del ramo master, aggiunge accesso a storage di rete SMB accanto a USBDirect e FTP. Gli asset sono elencati dall'autore, non scaricati né verificati indipendentemente.
+
+[Fonte](https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.5).

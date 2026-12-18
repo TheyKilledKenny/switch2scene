@@ -203,6 +203,28 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-18-blacklist-manager.md",
+      "slug": "blacklist-manager",
+      "title": "Blacklist Manager: Interfaccia grafica per blacklist-tool",
+      "description": "Interfaccia grafica per blacklist-tool",
+      "date": "2026-12-18",
+      "category": "homebrew",
+      "projects": [
+        "blacklist-manager"
+      ],
+      "sources": [
+        "https://github.com/WolfThatMoos/blacklist-tool",
+        "https://github.com/s8n/blacklist-tool"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/s8n/blacklist-tool",
+        "https://github.com/wolfthatmoos/blacklist-tool"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-bloodborne-ounce.md",
       "slug": "bloodborne-ounce",
       "title": "Bloodborne su Switch 2: arriva la ricompilazione 0.1.0",
@@ -4090,7 +4112,8 @@
       "sources": [
         "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.2-Stable",
         "https://github.com/blueshockz47/NS2xZilla",
-        "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1"
+        "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1",
+        "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -4108,11 +4131,18 @@
           "type": "release",
           "identifier": "v1.0.3-RC1",
           "url": "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.3-RC1"
+        },
+        {
+          "repository": "https://github.com/blueshockz47/ns2xzilla",
+          "type": "release",
+          "identifier": "v1.0.5",
+          "url": "https://github.com/blueshockz47/NS2xZilla/releases/tag/v1.0.5"
         }
       ],
       "versions": [
         "v1.0.2-Stable",
-        "v1.0.3-RC1"
+        "v1.0.3-RC1",
+        "v1.0.5"
       ]
     },
     {
@@ -4630,6 +4660,26 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/kazumogux/nx2-windows-esp32"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-18-nx2-monitor.md",
+      "slug": "nx2-monitor",
+      "title": "NX2 Monitor: Overlay di monitoraggio per Switch 2",
+      "description": "Overlay di monitoraggio per Switch 2",
+      "date": "2026-12-18",
+      "category": "homebrew",
+      "projects": [
+        "nx2-monitor"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/nx2-monitor"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/nx2-monitor"
       ],
       "events": [],
       "versions": []
@@ -7010,6 +7060,28 @@
       "versions": [
         "v2.2.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-18-swap2-native.md",
+      "slug": "swap2-native",
+      "title": "Swap2-Native: Giochi Switch 2 nativi su Android",
+      "description": "Giochi Switch 2 nativi su Android",
+      "date": "2026-12-18",
+      "category": "porting",
+      "projects": [
+        "swap2-native"
+      ],
+      "sources": [
+        "https://github.com/mamcjr/Swap2-Native",
+        "https://github.com/mamcjr/Swap2-Turnip"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mamcjr/swap2-native",
+        "https://github.com/mamcjr/swap2-turnip"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-11-switch2-controller-api.md",
