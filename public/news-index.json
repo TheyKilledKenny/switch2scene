@@ -720,7 +720,8 @@
         "dusklight-nx2"
       ],
       "sources": [
-        "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1"
+        "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1",
+        "https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4"
       ],
       "eventIds": [],
       "repositories": [
@@ -732,6 +733,12 @@
           "type": "commit",
           "identifier": "bd3232cf7e545203d9873478494211055c22cfe1",
           "url": "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1"
+        },
+        {
+          "repository": "https://github.com/pyro1992/dusklight-nx2",
+          "type": "commit",
+          "identifier": "42d488121e0745acf89a9da80da24b8e17c5cfd4",
+          "url": "https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4"
         }
       ],
       "versions": []
@@ -5051,7 +5058,8 @@
         "https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5",
         "https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md",
         "https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842",
-        "https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938"
+        "https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938",
+        "https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4"
       ],
       "eventIds": [],
       "repositories": [
@@ -5081,6 +5089,12 @@
           "type": "commit",
           "identifier": "d9a93e3fbf1db9566ee5f9e7a1b12def1f391938",
           "url": "https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938"
+        },
+        {
+          "repository": "https://github.com/herxayah/okaihen",
+          "type": "commit",
+          "identifier": "3ffd000e2def423a9f20146547536d8664e0cbc4",
+          "url": "https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4"
         }
       ],
       "versions": []

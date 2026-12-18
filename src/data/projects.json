@@ -2154,6 +2154,10 @@
     "repository": "https://github.com/HerXayah/okaihen",
     "history": [
       {
+        "date": "2026-12-18",
+        "text": "Il fork aggiunge nel codice CodeFS compatibilità con patch IPS per contenuti ZBIC, integrando un decoder e ampliando lo spazio riservato al codice residente. Non è una release ufficiale kaiHEN né una nuova escalation; test su console non accertati."
+      },
+      {
         "date": "2026-12-05",
         "text": "Correzioni a regressioni, loader e runtime plugin."
       },
@@ -2162,7 +2166,7 @@
         "text": "Sperimentazione overlay e notifiche nei giochi."
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/okaihen.svg",
     "coverAlt": "okaihen — Fork sperimentale",
     "releases": "https://github.com/HerXayah/okaihen"
@@ -4922,11 +4926,15 @@
     "releases": "https://github.com/pyro1992/dusklight-nx2/releases",
     "history": [
       {
+        "date": "2026-12-18",
+        "text": "Una correzione successiva alla 1.2.0 mantiene visibile il pannello prestazioni e impedisce il riutilizzo di un livello grafico con dati congelati. Modifica ai sorgenti, binario non verificato."
+      },
+      {
         "date": "2026-12-17",
         "text": "Port nativo sperimentale"
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/dusklight-nx2.svg",
     "coverAlt": "Dusklight NX2 — Port nativo sperimentale"
   },

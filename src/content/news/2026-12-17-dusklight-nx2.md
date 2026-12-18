@@ -6,7 +6,7 @@ date: "2026-12-17"
 category: porting
 featured: false
 projects: ["dusklight-nx2"]
-sources: ["https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1"]
+sources: ["https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1","https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4"]
 cover: "images/covers/news/dusklight-nx2.svg"
 coverAlt: "Dusklight NX2: Twilight Princess — Port nativo sperimentale"
 ---
@@ -16,3 +16,9 @@ Il port nativo sperimentale di Twilight Princess per Switch 2 corregge la destin
 ## Fonti
 
 - [Fonte originale](https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1)
+
+## Aggiornamento del 18 dicembre 2026
+
+Una correzione successiva alla 1.2.0 mantiene visibile il pannello prestazioni e impedisce il riutilizzo di un livello grafico con dati congelati. Modifica ai sorgenti, binario non verificato.
+
+[Fonte originale](https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4).

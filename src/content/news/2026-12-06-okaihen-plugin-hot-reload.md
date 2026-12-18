@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["okaihen"]
-sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938"]
+sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938","https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4"]
 cover: "images/covers/news/okaihen-plugin-hot-reload.svg"
 coverAlt: "okaihen — Plugin senza riavvio"
 ---
@@ -32,3 +32,9 @@ okaihen non è kaiHEN ufficiale, non è un nuovo exploit e non dimostra supporto
 I commit dell'8 dicembre aggiungono al fork un pannello di notifiche disegnato tramite l'hook del gioco, una modalità sperimentale per notifiche globali e la persistenza delle impostazioni dell'overlay. L'obiettivo è ridurre le interferenze con i servizi video del sistema quando il menu non è aperto. Non è un port ufficiale di Ultrahand né una nuova release kaiHEN.
 
 Le notifiche, il menu Ultrahand e le notifiche globali sono disattivati per impostazione predefinita: il codice avverte esplicitamente del rischio di crash. Non risultano prove indipendenti, compatibilità firmware aggiuntiva o una release binaria verificata. I [sorgenti del commit](https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842) documentano il lavoro in corso.
+
+## Aggiornamento del 18 dicembre 2026
+
+Il fork aggiunge nel codice CodeFS compatibilità con patch IPS per contenuti ZBIC, integrando un decoder e ampliando lo spazio riservato al codice residente. Non è una release ufficiale kaiHEN né una nuova escalation; test su console non accertati.
+
+[Fonte originale](https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4).
