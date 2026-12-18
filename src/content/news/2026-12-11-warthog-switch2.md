@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: porting
 featured: false
 projects: ["warthog-switch2"]
-sources: ["https://github.com/thedavidweng/warthog-switch2","https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md","https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1"]
+sources: ["https://github.com/thedavidweng/warthog-switch2","https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md","https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1","https://github.com/thedavidweng/warthog-switch2/commit/d179525e436dc67b3138beea423995d24beae009"]
 cover: "images/covers/news/warthog-switch2.svg"
 coverAlt: "Warthog Switch 2 — Halo CE: porting nativo in sviluppo"
 ---
@@ -30,3 +30,9 @@ Servono kaiHEN, hbmenu in modalità applicazione e i dati del proprio disco Xbox
 La preview scaricabile 0.9.2-beta.1 conferma il supporto al giroscopio, al mouse ottico Joy-Con 2 e miglioramenti Drako3D. Il giroscopio Pro Controller è stato provato su console dall'autore; il README principale conserva uno stato più prudente, con verifiche multiplayer e rendering ancora pendenti. Non è una release stabile. Richiede dati Halo originali e kaiHEN.
 
 - [Release originale](https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1)
+
+## Aggiornamento del 18 dicembre 2026
+
+Il commit corregge l'offset del menu per la build nightly guest e aggiunge un mirror musl in caso di errore di trasporto, senza ignorare la verifica dell'impronta. Non è una nuova release.
+
+[Fonte](https://github.com/thedavidweng/warthog-switch2/commit/d179525e436dc67b3138beea423995d24beae009).

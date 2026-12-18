@@ -1495,7 +1495,7 @@
     "author": "byizmysh",
     "category": "homebrew",
     "version": "0.9.6",
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-18",
     "status": "Release pubblica (sperimentale)",
     "description": "Hub per cataloghi homebrew IZ2S e kaiHEN.",
     "requirements": "Runtime IZ2S aggiornato o hbmenu/kaiHEN.",
@@ -1504,6 +1504,10 @@
     "repository": "https://github.com/byizmysh/iz2s-cheese",
     "releases": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6",
     "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il codice corregge crash IZA durante l'ordinamento dei membri ZIP e delle risorse, sostituendo il confronto dei nomi con una routine che non richiama import SDK. Release binaria non verificata."
+      },
       {
         "date": "2026-12-04",
         "text": "0.9.0: Hub per cataloghi homebrew IZ2S e kaiHEN."
@@ -3965,11 +3969,15 @@
     "releases": "https://github.com/thedavidweng/warthog-switch2",
     "history": [
       {
+        "date": "2026-12-18",
+        "text": "Il commit corregge l'offset del menu per la build nightly guest e aggiunge un mirror musl in caso di errore di trasporto, senza ignorare la verifica dell'impronta. Non è una nuova release."
+      },
+      {
         "date": "2026-12-11",
         "text": "Documentazione del porting e stato pre-release verificati."
       }
     ],
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-18",
     "cover": "images/covers/projects/warthog-switch2.svg",
     "coverAlt": "Warthog Switch 2 — Porting nativo di Halo CE"
   },
@@ -5543,5 +5551,28 @@
     ],
     "cover": "images/covers/projects/gh-updater.svg",
     "coverAlt": "gh-updater — Aggiornamenti GitHub direttamente su Switch 2"
+  },
+  {
+    "slug": "fex-nx2",
+    "name": "FEX-nx2",
+    "author": "LimoDerEchte",
+    "category": "homebrew",
+    "version": "M11",
+    "status": "Sperimentale",
+    "description": "Runtime sperimentale per programmi Linux x86 su Switch 2",
+    "requirements": "Sorgenti sperimentali; nessuna release binaria o compatibilità generale dei giochi verificata. Non è un nuovo exploit.",
+    "details": "La milestone M11 introduce cache dei file e dei nomi, code di attesa mirate, tabelle delle pagine concorrenti e fork copy-on-write. Il commit riporta 25 suite superate su console 0.24.10, oltre a miglioramenti nei benchmark glmark2 e nelle letture da cache. Sono risultati dichiarati dall'autore, non velocità fisiche della microSD.",
+    "limits": "Sorgenti sperimentali; nessuna release binaria o compatibilità generale dei giochi verificata. Non è un nuovo exploit.",
+    "repository": "https://github.com/LimoDerEchte/FEX-nx2",
+    "releases": "https://github.com/LimoDerEchte/FEX-nx2/releases",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La milestone M11 introduce cache dei file e dei nomi, code di attesa mirate, tabelle delle pagine concorrenti e fork copy-on-write. Il commit riporta 25 suite superate su console 0.24.10, oltre a miglioramenti nei benchmark glmark2 e nelle letture da cache. Sono risultati dichiarati dall'autore, non velocità fisiche della microSD."
+      }
+    ],
+    "cover": "images/covers/projects/fex-nx2.svg",
+    "coverAlt": "FEX-nx2 — Runtime sperimentale per programmi Linux x86 su Switch 2"
   }
 ]
