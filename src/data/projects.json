@@ -5139,5 +5139,74 @@
     ],
     "cover": "images/covers/projects/switch2pc.svg",
     "coverAlt": "switch2pc — Homebrew su Linux ARM64"
+  },
+  {
+    "slug": "seedfusion",
+    "name": "SeedFusion",
+    "author": "yunwo-newbee",
+    "category": "loaders",
+    "version": "1.0.2",
+    "status": "Sorgenti / sperimentale",
+    "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
+    "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
+    "details": "Il README indica backend allineato a SeedSwap 1.11.0 e una correzione separata per letture exFAT frammentate: da circa 3 a 59 MiB/s nel test dichiarato dall'autore. La modifica dipende da fork specifici di kaiHEN e nx2-flow.",
+    "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
+    "repository": "https://github.com/yunwo-newbee/SeedFusion",
+    "releases": "https://github.com/yunwo-newbee/SeedFusion",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il README indica backend allineato a SeedSwap 1.11.0 e una correzione separata per letture exFAT frammentate: da circa 3 a 59 MiB/s nel test dichiarato dall'autore. La modifica dipende da fork specifici di kaiHEN e nx2-flow."
+      }
+    ],
+    "cover": "images/covers/projects/seedfusion.svg",
+    "coverAlt": "SeedFusion — Gestione libreria e USB"
+  },
+  {
+    "slug": "emblemweave",
+    "name": "EmblemWeave",
+    "author": "XiONDiGiTaL",
+    "category": "porting",
+    "version": "0.1.47",
+    "status": "Sorgenti / sperimentale",
+    "description": "Launcher di ricompilazione statica per Fire Emblem: Fortune's Weave con gestione mod e salvataggi.",
+    "requirements": "Windows o Linux x64, dump personale.",
+    "details": "Il README indica pacchetti 0.1.47 per entrambi i sistemi, correzioni agli hook delle mod e ordine di applicazione. Il 14 dicembre è stato dichiarato un test di avvio Linux; gameplay verificato dagli autori su revisioni precedenti.",
+    "limits": "Nessun test indipendente della revisione corrente; non è un emulatore.",
+    "repository": "https://github.com/XiONDiGiTaL/EmblemWeave",
+    "releases": "https://github.com/XiONDiGiTaL/EmblemWeave",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Il README indica pacchetti 0.1.47 per entrambi i sistemi, correzioni agli hook delle mod e ordine di applicazione. Il 14 dicembre è stato dichiarato un test di avvio Linux; gameplay verificato dagli autori su revisioni precedenti."
+      }
+    ],
+    "cover": "images/covers/projects/emblemweave.svg",
+    "coverAlt": "EmblemWeave — Ricompilazione su PC"
+  },
+  {
+    "slug": "totk-switch2-mods",
+    "name": "TOTK Switch 2 mods",
+    "author": "cocoman93",
+    "category": "modding",
+    "version": "Sorgenti",
+    "status": "Sorgenti / sperimentale",
+    "description": "Risoluzione fissa, ultrawide, ombre e texture per la versione 1.4.3.",
+    "requirements": "nxnative, Python 3 e dump personale per alcune mod.",
+    "details": "Test dichiarati su Mac M4 Max in modalità docked: generalmente 60 FPS, con cali in 4K. Sono disponibili modifiche a distanza ombre, erba e proporzioni dello schermo.",
+    "limits": "Non testato su Switch 2 reale, iPhone, iPad o modalità portatile; nessuna release binaria accertata.",
+    "repository": "https://github.com/cocoman93/totk-switch2-mods",
+    "releases": "https://github.com/cocoman93/totk-switch2-mods",
+    "checkedAt": "2026-12-18",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Test dichiarati su Mac M4 Max in modalità docked: generalmente 60 FPS, con cali in 4K. Sono disponibili modifiche a distanza ombre, erba e proporzioni dello schermo."
+      }
+    ],
+    "cover": "images/covers/projects/totk-switch2-mods.svg",
+    "coverAlt": "TOTK Switch 2 mods — Mod grafiche su Mac"
   }
 ]

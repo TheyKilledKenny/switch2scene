@@ -828,6 +828,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-18-emblemweave.md",
+      "slug": "emblemweave",
+      "title": "EmblemWeave: Fire Emblem ricompilato su PC",
+      "description": "Launcher di ricompilazione statica per Fire Emblem: Fortune's Weave con gestione mod e salvataggi.",
+      "date": "2026-12-18",
+      "category": "porting",
+      "projects": [
+        "emblemweave"
+      ],
+      "sources": [
+        "https://github.com/XiONDiGiTaL/EmblemWeave"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/xiondigital/emblemweave"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-emulatori-rodpad-120hz.md",
       "slug": "emulatori-rodpad-120hz",
       "title": "SW2PS2, SW2SNES e SW2NES: emulazione più fluida a 120 Hz",
@@ -6143,6 +6163,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-18-seedfusion.md",
+      "slug": "seedfusion",
+      "title": "SeedFusion: libreria giochi e supporto USB",
+      "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
+      "date": "2026-12-18",
+      "category": "loaders",
+      "projects": [
+        "seedfusion"
+      ],
+      "sources": [
+        "https://github.com/yunwo-newbee/SeedFusion"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yunwo-newbee/seedfusion"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-seedsow-semi-untethered.md",
       "slug": "seedsow-semi-untethered",
       "title": "Seedsow: kaiHEN senza PC dopo la configurazione",
@@ -7293,6 +7333,26 @@
       "versions": [
         "transfer-v1.2.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-18-totk-switch2-mods.md",
+      "slug": "totk-switch2-mods",
+      "title": "TOTK Switch 2 Edition: mod grafiche per nxnative",
+      "description": "Risoluzione fissa, ultrawide, ombre e texture per la versione 1.4.3.",
+      "date": "2026-12-18",
+      "category": "modding",
+      "projects": [
+        "totk-switch2-mods"
+      ],
+      "sources": [
+        "https://github.com/cocoman93/totk-switch2-mods"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cocoman93/totk-switch2-mods"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-10-totk-switch2pro-gyro.md",
