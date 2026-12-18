@@ -1731,7 +1731,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "v1.0.1",
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-19",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1740,6 +1740,10 @@
     "repository": "https://github.com/Eglantine-Community/Eglantine",
     "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "La build sperimentale **daily-20261218**, pubblicata il 18 dicembre, interviene sui caratteri di sistema e sulle icone di Kirby, corregge una lettura a lunghezza zero della cache grafica NVN e avvisa quando un’impostazione richiede il riavvio. La pagina include anche un APK Android ARM64. La presenza del pacchetto da sola non conferma la giocabilità su telefono."
+      },
       {
         "date": "2026-12-17",
         "text": "La daily del 17 dicembre interviene sui filmati di Mario Kart World, attese GPU, texture e preset Kirby Air Riders. Prerelease sperimentale."
@@ -3518,15 +3522,19 @@
     "author": "Rodpad",
     "category": "homebrew",
     "version": "2.2.2",
-    "checkedAt": "2026-12-18",
-    "status": "Release pubblica (sperimentale)",
+    "checkedAt": "2026-12-19",
+    "status": "Release pubblica",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
     "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato.",
     "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile.",
     "limits": "Traffico non cifrato, password disattivata di default; prestazioni dichiarate dall'autore.",
     "repository": "https://github.com/Rodpad/SW2Transfer",
-    "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.0",
+    "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Le note della **2.2.2 del 16 dicembre** chiariscono la novità più utile per chi ha una scheda piena. La ricerca web trova file e cartelle anche nelle sottocartelle. I risultati si possono selezionare insieme e scaricare in un unico ZIP che conserva la struttura originale. La release include sia il programma NRO sia il client Python."
+      },
       {
         "date": "2026-12-18",
         "text": "Il tag 2.2.2 documenta trasferimenti paralleli, SHA-256 calcolato sulla console e aggiornamento automatico. I benchmark dichiarati raggiungono 99 MB/s in upload e 90 MB/s in download con otto connessioni; non sono misure indipendenti. Il changelog specifico non è stato accertato."
@@ -3622,15 +3630,19 @@
     "author": "0xNikilite",
     "category": "pc-accessori",
     "version": "0.0.2",
-    "checkedAt": "2026-12-14",
-    "status": "Sorgenti / WIP",
+    "checkedAt": "2026-12-19",
+    "status": "Prerelease sperimentale",
     "description": "Rust, Qt e primi test CPU e GPU: i giochi commerciali non si avviano.",
     "requirements": "Rust, Qt 6, CMake, Ninja e compilatore C++.",
     "details": "Demo NRO, esecuzione AArch64, copia texture, sincronizzazione Horizon e lettura RomFS.",
-    "limits": "Nessuna release verificata; servizi Horizon e shader ancora incompleti.",
+    "limits": "Compatibilità con i giochi commerciali e prestazioni giocabili non dimostrate.",
     "repository": "https://github.com/0xNikilite/oboromi",
     "releases": "https://github.com/0xNikilite/oboromi/releases/tag/v0.0.2",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Il confronto tra i sorgenti della 0.0.1 e della **0.0.2** chiarisce cosa è cambiato nella prerelease del 14 dicembre. La libreria grafica dell’app ora apre direttamente i file NUP e mostra le proprietà dei giochi. Il lavoro sui servizi di sistema riguarda lettura dei dati, sincronizzazione e avvio della grafica. Vedere un titolo nella libreria non significa ancora riuscire a giocarci."
+      },
       {
         "date": "2026-12-10",
         "text": "Sorgenti: Demo NRO, esecuzione AArch64 e copia texture; frontend di debug."
@@ -3811,15 +3823,19 @@
     "author": "MythosOfs",
     "category": "pc-accessori",
     "version": "0.14.3",
-    "checkedAt": "2026-12-10",
-    "status": "Release pubblica (sperimentale)",
+    "checkedAt": "2026-12-19",
+    "status": "Repository non raggiungibile",
     "description": "Il fork di Eden migliora il caricamento su Linux AMD e corregge gli shader delle cutscene di Zelda.",
     "requirements": "Windows, Linux o macOS; Vulkan; dump propri.",
     "details": "Fork Eden; correzioni shader, cache e stabilità.",
-    "limits": "Android e OpenGL rimossi nella serie 0.14; Kirby può bloccare la GPU; fix cutscene non provato nel gioco.",
+    "limits": "Pagina ufficiale e release 0.14.3 non raggiungibili il 19 dicembre. La versione di Loquat è indipendente.",
     "repository": "https://github.com/MythosOfs/Orchid",
     "releases": "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.3",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Durante la verifica del 19 dicembre, il repository di MythosOfs e la pagina della versione 0.14.3 hanno restituito errore 404. La data e il motivo dell’indisponibilità restano sconosciuti. La versione descritta qui è un riferimento storico. I pacchetti di Loquat che conservano la parola “orchid” nel nome appartengono a un progetto indipendente."
+      },
       {
         "date": "2026-12-09",
         "text": "0.14.3: shader cutscene, cache Mesa e stabilità."
@@ -3929,15 +3945,19 @@
     "name": "Seedsow semi-untethered",
     "author": "rushinz",
     "category": "jailbreak",
-    "version": "",
-    "status": "Sorgenti / WIP",
+    "version": "1.0.2",
+    "status": "Release sperimentale",
     "description": "Un percorso sperimentale semi-untethered su firmware 23.0.1.",
     "requirements": "Firmware 23.0.1, Seedsow Lullaby e configurazione iniziale compatibile.",
     "details": "Avvio senza PC o rete dopo la preparazione iniziale.",
     "limits": "Sviluppo sperimentale, rischio blocchi e perdita salvataggi; l'autore avverte di non uscire dal gioco dopo un arresto non sicuro e consiglia spegnimento forzato (15 s). Non è coldboot né CFW persistente; nessuna prova firmware 23.6.0.",
     "repository": "https://gitlab.com/rushinz/seedsow-semi-untethered",
-    "releases": "https://gitlab.com/rushinz/seedsow-semi-untethered",
+    "releases": "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "La cronologia pubblica di rushinz conferma la versione **1.0.2 del 5 dicembre**. Il numero 0.10.0 citato sopra riguarda invece l’installer di Malev0. I due progetti hanno versioni indipendenti. Il riferimento rimane il firmware 23.0.1 e restano validi gli avvisi sulla possibile perdita dei salvataggi. Nessuna estensione del supporto al 23.6.0 è documentata da questa release."
+      },
       {
         "date": "2026-12-18",
         "text": "L'installer Seedsow FS-Kaihen 0.10.0 del 14 dicembre permette di scegliere il fork, separa le cache e genera launcher TUI o GUI. L'autore dichiara un test GUI dopo riavvio con SeanHeuc/kaihen 20261208.1; il launcher TUI non è stato testato in avvio con quel fork. Nessuna estensione firmware dimostrata."
@@ -3951,7 +3971,7 @@
         "text": "Verificato aggiornamento documentazione con avvertenza sullo stop non sicuro; release binaria più recente non confermata."
       }
     ],
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/seedsow-semi-untethered.svg",
     "coverAlt": "Seedsow semi-untethered — Avvio semi-untethered"
   },
@@ -5994,5 +6014,120 @@
     ],
     "cover": "images/covers/projects/ludoport-switch2.svg",
     "coverAlt": "Ludoport — Motore Switch 2 per Windows"
+  },
+  {
+    "slug": "kairadio",
+    "name": "KaiRadio",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "version": "1.7.0",
+    "status": "Release pubblica",
+    "description": "Radio via Internet su Switch 2 con mappa delle stazioni e cronologia dei Paesi ascoltati.",
+    "requirements": "Switch 2 con kaiHEN e connessione Internet.",
+    "details": "La 1.7.0 mostra giorno e notte sul globo e tiene traccia dei Paesi ascoltati.",
+    "limits": "La disponibilità delle emittenti dipende dagli stream esterni. Firmware numerico non indicato.",
+    "repository": "https://github.com/mizuiroame/kairadio",
+    "releases": "https://github.com/mizuiroame/kairadio/releases/tag/v1.7.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-11-25",
+        "text": "La 1.7.0 mostra giorno e notte sul globo e tiene traccia dei Paesi ascoltati."
+      }
+    ],
+    "cover": "images/covers/projects/kairadio.svg",
+    "coverAlt": "KaiRadio — Radio dal mondo"
+  },
+  {
+    "slug": "kaireader",
+    "name": "KaiReader",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "version": "1.3.0",
+    "status": "Release pubblica",
+    "description": "Lettore per EPUB, PDF, fumetti e fonti RSS o Atom.",
+    "requirements": "Switch 2 con kaiHEN, libri privi di DRM e rete per le fonti remote.",
+    "details": "La versione 1.3.0 presenta una pagina delle notizie e importa le iscrizioni OPML.",
+    "limits": "Compatibilità dei documenti e servizi esterni da verificare.",
+    "repository": "https://github.com/mizuiroame/kaireader",
+    "releases": "https://github.com/mizuiroame/kaireader/releases/tag/v1.3.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-11-27",
+        "text": "La versione 1.3.0 presenta una pagina delle notizie e importa le iscrizioni OPML."
+      }
+    ],
+    "cover": "images/covers/projects/kaireader.svg",
+    "coverAlt": "KaiReader — Libri, fumetti e notizie"
+  },
+  {
+    "slug": "kaivideo",
+    "name": "KaiVideo",
+    "category": "homebrew",
+    "author": "mizuiroame",
+    "version": "1.18.0",
+    "status": "Release pubblica",
+    "description": "KaiVideo, KaiRadio e KaiReader coprono tre usi diversi della console tra una partita e l’altra.",
+    "requirements": "Switch 2 con kaiHEN e accesso alla rete per i contenuti remoti.",
+    "details": "KaiVideo 1.18.0 aggiunge una home con locandine, profili Plex Home e registrazioni tramite Jellyfin DVR.",
+    "limits": "Le registrazioni richiedono un server configurato. Firmware preciso e compatibilità di ogni formato non verificati.",
+    "repository": "https://github.com/mizuiroame/kaivideo",
+    "releases": "https://github.com/mizuiroame/kaivideo/releases/tag/v1.18.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-11-26",
+        "text": "KaiVideo 1.18.0 aggiunge una home con locandine, profili Plex Home e registrazioni tramite Jellyfin DVR."
+      }
+    ],
+    "cover": "images/covers/projects/kaivideo.svg",
+    "coverAlt": "KaiVideo — Video dalla microSD e dal NAS"
+  },
+  {
+    "slug": "heylisten",
+    "name": "HeyListen",
+    "category": "porting",
+    "author": "Sacrappy",
+    "version": "0.4.4",
+    "status": "Release pubblica",
+    "description": "Strumento per ricompilare su Windows e Linux una copia personale di Ocarina of Time per Switch 2.",
+    "requirements": "Copia personale compatibile e computer Windows o Linux x64.",
+    "details": "La 0.4.4 aggiunge un profilo per le GPU integrate.",
+    "limits": "Generazione dei fotogrammi FSR 4 non provata su hardware reale nelle note della versione.",
+    "repository": "https://github.com/Sacrappy/HeyListen",
+    "releases": "https://github.com/Sacrappy/HeyListen/releases/tag/v0.4.4",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-11-29",
+        "text": "La 0.4.4 aggiunge un profilo per le GPU integrate."
+      }
+    ],
+    "cover": "images/covers/projects/heylisten.svg",
+    "coverAlt": "HeyListen — Ocarina of Time su PC"
+  },
+  {
+    "slug": "longshot",
+    "name": "Longshot",
+    "category": "porting",
+    "author": "MagicBeanDev",
+    "version": "nightly-1693-2843429f",
+    "status": "Prerelease",
+    "description": "La nightly 1693 ottimizza il codice ricompilato. Un test sul mercato di Hyrule spiega perché gli FPS possono restare quasi uguali.",
+    "requirements": "Copia personale della versione supportata, Windows o Linux a 64 bit, Vulkan 1.3, 6 GB di memoria video e 12 GB di RAM.",
+    "details": "Prosecuzione di Hookshot con ricompilazione locale e grafica Vulkan. La nightly 1693 ottimizza le scritture del codice tradotto.",
+    "limits": "Build di prova. I dati pubblicati riguardano configurazioni e scene specifiche.",
+    "repository": "https://git.magicbean.dev/MagicBeanDev/Longshot",
+    "releases": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Prosecuzione di Hookshot con ricompilazione locale e grafica Vulkan. La nightly 1693 ottimizza le scritture del codice tradotto."
+      }
+    ],
+    "cover": "images/covers/projects/longshot.svg",
+    "coverAlt": "Longshot — Ocarina of Time su Windows e Linux"
   }
 ]

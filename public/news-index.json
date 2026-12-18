@@ -879,7 +879,8 @@
       "sources": [
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261216",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261217"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261217",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261218"
       ],
       "eventIds": [],
       "repositories": [
@@ -903,12 +904,19 @@
           "type": "release",
           "identifier": "daily-20261217",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261217"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261218",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261218"
         }
       ],
       "versions": [
         "daily-20261209",
         "daily-20261216",
-        "daily-20261217"
+        "daily-20261217",
+        "daily-20261218"
       ]
     },
     {
@@ -2972,6 +2980,56 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-kaivideo.md",
+      "slug": "kaivideo",
+      "title": "Film sul NAS, radio e fumetti su Switch 2 con le app di Mizuiroame",
+      "description": "KaiVideo, KaiRadio e KaiReader coprono tre usi diversi della console tra una partita e l’altra.",
+      "date": "2026-12-19",
+      "category": "homebrew",
+      "projects": [
+        "kaivideo",
+        "kairadio",
+        "kaireader"
+      ],
+      "sources": [
+        "https://github.com/mizuiroame/kaivideo",
+        "https://github.com/mizuiroame/kaivideo/releases/tag/v1.18.0",
+        "https://github.com/mizuiroame/kairadio/releases/tag/v1.7.0",
+        "https://github.com/mizuiroame/kaireader/releases/tag/v1.3.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mizuiroame/kairadio",
+        "https://github.com/mizuiroame/kaireader",
+        "https://github.com/mizuiroame/kaivideo"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mizuiroame/kaivideo",
+          "type": "release",
+          "identifier": "v1.18.0",
+          "url": "https://github.com/mizuiroame/kaivideo/releases/tag/v1.18.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kairadio",
+          "type": "release",
+          "identifier": "v1.7.0",
+          "url": "https://github.com/mizuiroame/kairadio/releases/tag/v1.7.0"
+        },
+        {
+          "repository": "https://github.com/mizuiroame/kaireader",
+          "type": "release",
+          "identifier": "v1.3.0",
+          "url": "https://github.com/mizuiroame/kaireader/releases/tag/v1.3.0"
+        }
+      ],
+      "versions": [
+        "v1.18.0",
+        "v1.3.0",
+        "v1.7.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-07-kaizhar-3ds-multiplayer-switch2.md",
       "slug": "kaizhar-3ds-multiplayer-switch2",
       "title": "Kaizhar: Nintendo 3DS su Switch 2, anche in multiplayer",
@@ -3787,6 +3845,38 @@
       ],
       "versions": [
         "1.1.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-longshot.md",
+      "slug": "longshot",
+      "title": "Longshot riduce il lavoro della CPU in Ocarina of Time su PC",
+      "description": "La nightly 1693 ottimizza il codice ricompilato. Un test sul mercato di Hyrule spiega perché gli FPS possono restare quasi uguali.",
+      "date": "2026-12-19",
+      "category": "porting",
+      "projects": [
+        "longshot",
+        "heylisten"
+      ],
+      "sources": [
+        "https://git.magicbean.dev/MagicBeanDev/Longshot",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases",
+        "https://github.com/Sacrappy/HeyListen/releases/tag/v0.4.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/sacrappy/heylisten"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/sacrappy/heylisten",
+          "type": "release",
+          "identifier": "v0.4.4",
+          "url": "https://github.com/Sacrappy/HeyListen/releases/tag/v0.4.4"
+        }
+      ],
+      "versions": [
+        "v0.4.4"
       ]
     },
     {
@@ -5428,7 +5518,8 @@
       "sources": [
         "https://github.com/0xNikilite/oboromi",
         "https://github.com/0xNikilite/oboromi/commit/64c0549620952407e28d307ddef0b7b1e9ff6ee1",
-        "https://github.com/0xNikilite/oboromi/releases/tag/v0.0.2"
+        "https://github.com/0xNikilite/oboromi/releases/tag/v0.0.2",
+        "https://github.com/0xNikilite/oboromi/compare/v0.0.1-unicorn...v0.0.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -5540,7 +5631,8 @@
       "sources": [
         "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.3",
         "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.2",
-        "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.0"
+        "https://github.com/MythosOfs/Orchid/releases/tag/v0.14.0",
+        "https://github.com/MythosOfs/Orchid"
       ],
       "eventIds": [],
       "repositories": [
@@ -6832,15 +6924,25 @@
       "sources": [
         "https://gitlab.com/rushinz/seedsow-semi-untethered",
         "https://github.com/Malev0/seedsow-fs-kaihen",
-        "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/"
+        "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
+        "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/malev0/seedsow-fs-kaihen",
         "https://gitlab.com/rushinz/seedsow-semi-untethered"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://gitlab.com/rushinz/seedsow-semi-untethered",
+          "type": "release",
+          "identifier": "v1.0.2",
+          "url": "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2"
+        }
+      ],
+      "versions": [
+        "v1.0.2"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-seedswap-170.md",
@@ -7569,7 +7671,8 @@
         "https://github.com/Rodpad/SW2Transfer",
         "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6",
         "https://github.com/Rodpad/SW2Transfer/commit/a7f151c36c465c022682711f93cc267f4771f7cc",
-        "https://github.com/Rodpad/SW2Transfer/tree/v2.2.2"
+        "https://github.com/Rodpad/SW2Transfer/tree/v2.2.2",
+        "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -7593,10 +7696,17 @@
           "type": "commit",
           "identifier": "a7f151c36c465c022682711f93cc267f4771f7cc",
           "url": "https://github.com/Rodpad/SW2Transfer/commit/a7f151c36c465c022682711f93cc267f4771f7cc"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "release",
+          "identifier": "v2.2.2",
+          "url": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2"
         }
       ],
       "versions": [
-        "v2.2.0"
+        "v2.2.0",
+        "v2.2.2"
       ]
     },
     {

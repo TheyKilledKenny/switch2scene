@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: jailbreak
 featured: false
 projects: ["seedsow-semi-untethered"]
-sources: ["https://gitlab.com/rushinz/seedsow-semi-untethered","https://github.com/Malev0/seedsow-fs-kaihen","https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/"]
+sources: ["https://gitlab.com/rushinz/seedsow-semi-untethered","https://github.com/Malev0/seedsow-fs-kaihen","https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/","https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2"]
 cover: "images/covers/news/seedsow-semi-untethered.svg"
 coverAlt: "Seedsow semi-untethered — Avvio semi-untethered"
 ---
@@ -19,7 +19,7 @@ Il riferimento è il firmware 23.0.1. Non è un coldboot né un CFW persistente.
 
 ## Aggiornamento dell'11 dicembre: avviso sulla sicurezza
 
-Il README originale ora avverte che, in caso di un arresto in stato non sicuro durante i tentativi dell'exploit, non bisogna chiudere normalmente il gioco. L'autore raccomanda di tenere premuto **Power per 15 secondi** per forzare lo spegnimento. È una precauzione dichiarata dal progetto, **non una garanzia contro danni o corruzione dei salvataggi**. Il backup preventivo resta indispensabile. La pubblicazione delle release più recenti non è stata confermata.
+Il README originale ora avverte che, in caso di un arresto in stato non sicuro durante i tentativi dell'exploit, non bisogna chiudere normalmente il gioco. L'autore raccomanda di tenere premuto **Power per 15 secondi** per forzare lo spegnimento. È una precauzione dichiarata dal progetto, **non una garanzia contro danni o corruzione dei salvataggi**. Il backup preventivo resta indispensabile. Le versioni del progetto e del relativo installer seguono due cronologie separate.
 
 [Repository e sorgenti](https://gitlab.com/rushinz/seedsow-semi-untethered).
 
@@ -28,3 +28,7 @@ Il README originale ora avverte che, in caso di un arresto in stato non sicuro d
 L'installer Seedsow FS-Kaihen 0.10.0 del 14 dicembre permette di scegliere il fork, separa le cache e genera launcher TUI o GUI. L'autore dichiara un test GUI dopo riavvio con SeanHeuc/kaihen 20261208.1; il launcher TUI non è stato testato in avvio con quel fork. Nessuna estensione firmware dimostrata.
 
 [Fonte originale](https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/).
+
+## Aggiornamento del 19 dicembre 2026
+
+La cronologia pubblica di rushinz conferma la versione **1.0.2 del 5 dicembre**. Il numero 0.10.0 citato sopra riguarda invece l’installer di Malev0. I due progetti hanno versioni indipendenti. Il riferimento rimane il firmware 23.0.1 e restano validi gli avvisi sulla possibile perdita dei salvataggi. Nessuna estensione del supporto al 23.6.0 è documentata da questa release.
