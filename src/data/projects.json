@@ -1263,7 +1263,7 @@
     "author": "ouncebrew",
     "category": "modding",
     "version": "",
-    "checkedAt": "2026-12-06",
+    "checkedAt": "2026-12-19",
     "status": "Sorgenti / WIP",
     "description": "SDK per homebrew Switch 2 e accesso ai servizi della console.",
     "requirements": "Toolchain ounce-devkit, ambiente compatibile.",
@@ -1272,6 +1272,10 @@
     "repository": "https://github.com/ouncebrew/libounce",
     "releases": "https://github.com/ouncebrew/libounce",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "La PR #25 propone il conteggio dei fotogrammi degli homebrew insieme a kaiHEN #78. Entrambe aperte."
+      },
       {
         "date": "2026-12-03",
         "text": "SDK per homebrew Switch 2 e accesso ai servizi della console."
@@ -3422,6 +3426,10 @@
     "releases": "https://github.com/falsidge/bedROP/releases/tag/v1.1.0",
     "history": [
       {
+        "date": "2026-12-19",
+        "text": "Release sperimentale 0.1.0 di CanadaBry del 18 dicembre confermata. Prova dichiarata su 23.0.1, rischio di brick."
+      },
+      {
         "date": "2026-12-18",
         "text": "Il progetto Windows + ESP32-S2 Mini/S3, segnalato in versione 0.2.0 il 18 dicembre, sostituisce la seconda Switch modificata come host LDN. Il README riporta un test di Alberto Antonio Mariscal su firmware 23.0.1 e Minecraft 26.62, con un amico già memorizzato: 12 connessioni riuscite su 12 e avvio di kaiHEN e hbmenu. Sul 23.6.0 è documentata soltanto la consegna del pacchetto, non un jailbreak. La persistenza offline tramite ESP32 non è verificata su hardware; l'autore non ha riprodotto personalmente la catena completa. Rimangono i rischi per console e salvataggi."
       },
@@ -3442,7 +3450,7 @@
         "text": "Entrypoint a livello di gioco basato sul lavoro di Gezine."
       }
     ],
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/bedrop.svg",
     "coverAlt": "BedROP — Entrypoint Minecraft Bedrock"
   },
@@ -5477,16 +5485,20 @@
     "name": "NX2 Monitor",
     "author": "Pyro1992",
     "category": "homebrew",
-    "version": "0.8.0",
+    "version": "0.9.2",
     "status": "Sperimentale",
     "description": "Overlay di monitoraggio per Switch 2",
-    "requirements": "Ultrahand nx2-develop compilato autonomamente; FPS e dati Sky OC richiedono componenti non pubblicati.",
-    "details": "La 0.8.0 corregge un blocco al riavvio del gioco rilasciando il relativo handle. Mostra frequenze, temperature e batteria.",
-    "limits": "Ultrahand nx2-develop compilato autonomamente; FPS e dati Sky OC richiedono componenti non pubblicati.",
+    "requirements": "kaiHEN con modulo attach compatibile e Ultrahand nx2-develop.",
+    "details": "Carico per core, frequenze, temperature e batteria nel pannello completo o compatto.",
+    "limits": "FPS e carico dipendono dal modulo attach. Nessun test indipendente sulla configurazione.",
     "repository": "https://github.com/Pyro1992/nx2-monitor",
-    "releases": "https://github.com/Pyro1992/nx2-monitor/releases",
-    "checkedAt": "2026-12-18",
+    "releases": "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.2",
+    "checkedAt": "2026-12-19",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "0.9.2 del 18 dicembre con carico dei core e pannello visibile durante il gioco."
+      },
       {
         "date": "2026-12-18",
         "text": "La 0.8.0 corregge un blocco al riavvio del gioco rilasciando il relativo handle. Mostra frequenze, temperature e batteria."
@@ -5590,5 +5602,28 @@
     ],
     "cover": "images/covers/projects/fex-nx2.svg",
     "coverAlt": "FEX-nx2 — Runtime sperimentale per programmi Linux x86 su Switch 2"
+  },
+  {
+    "slug": "toronja-loader",
+    "name": "Toronja Loader",
+    "category": "emulatori",
+    "author": "Olmectron",
+    "version": "0.2.1",
+    "status": "Prima release pubblica",
+    "description": "La prima versione usa il motore di 3ds-nx e condivide salvataggi, mod e shader con le conversioni create sul computer.",
+    "requirements": "Switch o Switch 2 con ambiente homebrew a memoria piena e copie personali dei giochi 3DS.",
+    "details": "La 0.2.1 sposta la traduzione sulla console e aggiunge l’integrazione con nx2-flow.",
+    "limits": "Possibili scatti durante la compilazione degli shader. Firmware e prestazioni per gioco da verificare.",
+    "repository": "https://github.com/Olmectron/toronja-loader",
+    "releases": "https://github.com/Olmectron/toronja-loader/releases/tag/v0.2.1",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La 0.2.1 sposta la traduzione sulla console e aggiunge l’integrazione con nx2-flow."
+      }
+    ],
+    "cover": "images/covers/projects/toronja-loader.svg",
+    "coverAlt": "Toronja Loader — Giochi 3DS senza passare dal PC"
   }
 ]

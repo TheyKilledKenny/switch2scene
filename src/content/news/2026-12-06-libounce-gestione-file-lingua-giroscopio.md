@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["libounce"]
-sources: ["https://github.com/ouncebrew/libounce/pull/19","https://github.com/ouncebrew/libounce/pull/22","https://github.com/ouncebrew/libounce/pull/8","https://github.com/ouncebrew/libounce"]
+sources: ["https://github.com/ouncebrew/libounce/pull/19","https://github.com/ouncebrew/libounce/pull/22","https://github.com/ouncebrew/libounce/pull/8","https://github.com/ouncebrew/libounce","https://github.com/ouncebrew/libounce/pull/25","https://github.com/ouncebrew/kaihen/pull/78"]
 cover: "images/covers/news/libounce-gestione-file-lingua-giroscopio.svg"
 coverAlt: "libounce — File, lingue e giroscopio"
 ---
@@ -28,3 +28,9 @@ La PR #22 modifica il confronto dei codici lingua, ignorando i byte che seguono 
 La PR #8 integra un helper che usa il giroscopio per individuare l'uso di PadPointer. È uno strumento per gli sviluppatori, non una nuova interfaccia disponibile automaticamente in tutti gli homebrew.
 
 Le tre PR risultano integrate nel repository. Questo non significa che le applicazioni già installate includano le correzioni: occorre attendere le build che adottano la libreria aggiornata.
+
+## Aggiornamento del 19 dicembre 2026
+
+Quanti fotogrammi mostra davvero un homebrew? La proposta **libounce #25**, aperta il 18 dicembre, completa la [PR #78 di kaiHEN](https://github.com/ouncebrew/kaihen/pull/78). Il problema è che diverse app condividono il processo del launcher. Con la modifica, la libreria può contare i fotogrammi presentati dalla singola app e un pannello come Status Monitor può leggerli.
+
+L’autore riferisce prove con homebrew e N Launcher. Senza il componente corrispondente in kaiHEN, il contatore rimane inattivo. Entrambe le proposte sono ancora aperte.

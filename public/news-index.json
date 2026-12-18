@@ -168,7 +168,8 @@
         "https://github.com/CanadaBry/MCSwitchFS-kaiHEN",
         "https://github.com/Belopode/bedROPldn",
         "https://github.com/adokitkat/bedROPldn",
-        "https://github.com/kazumogux/bedropldn-windows-esp32"
+        "https://github.com/kazumogux/bedropldn-windows-esp32",
+        "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -186,9 +187,16 @@
           "type": "release",
           "identifier": "v1.1.0",
           "url": "https://github.com/falsidge/bedROP/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/canadabry/mcswitchfs-kaihen",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0"
         }
       ],
       "versions": [
+        "v0.1.0",
         "v1.1.0"
       ]
     },
@@ -3314,10 +3322,13 @@
         "https://github.com/ouncebrew/libounce/pull/19",
         "https://github.com/ouncebrew/libounce/pull/22",
         "https://github.com/ouncebrew/libounce/pull/8",
-        "https://github.com/ouncebrew/libounce"
+        "https://github.com/ouncebrew/libounce",
+        "https://github.com/ouncebrew/libounce/pull/25",
+        "https://github.com/ouncebrew/kaihen/pull/78"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/ouncebrew/kaihen",
         "https://github.com/ouncebrew/libounce"
       ],
       "events": [
@@ -3338,6 +3349,18 @@
           "type": "pull",
           "identifier": "8",
           "url": "https://github.com/ouncebrew/libounce/pull/8"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/libounce",
+          "type": "pull",
+          "identifier": "25",
+          "url": "https://github.com/ouncebrew/libounce/pull/25"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "78",
+          "url": "https://github.com/ouncebrew/kaihen/pull/78"
         }
       ],
       "versions": []
@@ -4768,14 +4791,24 @@
         "nx2-monitor"
       ],
       "sources": [
-        "https://github.com/Pyro1992/nx2-monitor"
+        "https://github.com/Pyro1992/nx2-monitor",
+        "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.2"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/pyro1992/nx2-monitor"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/nx2-monitor",
+          "type": "release",
+          "identifier": "v0.9.2",
+          "url": "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.2"
+        }
+      ],
+      "versions": [
+        "v0.9.2"
+      ]
     },
     {
       "file": "src/content/news/2026-12-12-nx2-over-civ7.md",
@@ -7695,6 +7728,36 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-19-toronja-loader.md",
+      "slug": "toronja-loader",
+      "title": "Toronja Loader prepara i giochi 3DS direttamente su Switch 2",
+      "description": "La prima versione usa il motore di 3ds-nx e condivide salvataggi, mod e shader con le conversioni create sul computer.",
+      "date": "2026-12-19",
+      "category": "emulatori",
+      "projects": [
+        "toronja-loader"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/toronja-loader",
+        "https://github.com/Olmectron/toronja-loader/releases/tag/v0.2.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/toronja-loader"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/toronja-loader",
+          "type": "release",
+          "identifier": "v0.2.1",
+          "url": "https://github.com/Olmectron/toronja-loader/releases/tag/v0.2.1"
+        }
+      ],
+      "versions": [
+        "v0.2.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-toronja-transfer-120.md",
