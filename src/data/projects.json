@@ -5500,12 +5500,12 @@
     "name": "Swap2-Native",
     "author": "mamcjr",
     "category": "porting",
-    "version": "Non verificata",
+    "version": "0.2.7-beta",
     "status": "Sperimentale",
     "description": "Giochi Switch 2 nativi su Android",
-    "requirements": "Sperimentale, dump personale; prestazioni variabili, test dichiarati su due telefoni.",
+    "requirements": "Android 13+, ARM64, dump personale compatibile; requisiti GPU e RAM variabili.",
     "details": "Fork di Banana Native con esecuzione ARM64 e NVN2 su Vulkan. Il progetto Turnip associato offre un driver Adreno personalizzato.",
-    "limits": "Sperimentale, dump personale; prestazioni variabili, test dichiarati su due telefoni.",
+    "limits": "Beta sperimentale; test Mali dichiarato dall'autore, compatibilità non generalizzabile.",
     "repository": "https://github.com/mamcjr/Swap2-Native",
     "releases": "https://github.com/mamcjr/Swap2-Native/releases",
     "checkedAt": "2026-12-18",
@@ -5513,6 +5513,10 @@
       {
         "date": "2026-12-18",
         "text": "Fork di Banana Native con esecuzione ARM64 e NVN2 su Vulkan. Il progetto Turnip associato offre un driver Adreno personalizzato."
+      },
+      {
+        "date": "2026-12-18",
+        "text": "Beta 0.2.7: conversione texture per Mali/Xclipse e riduzione memoria dichiarata per Pokopia 3.0.0."
       }
     ],
     "cover": "images/covers/projects/swap2-native.svg",

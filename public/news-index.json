@@ -7188,15 +7188,25 @@
       ],
       "sources": [
         "https://github.com/mamcjr/Swap2-Native",
-        "https://github.com/mamcjr/Swap2-Turnip"
+        "https://github.com/mamcjr/Swap2-Turnip",
+        "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/mamcjr/swap2-native",
         "https://github.com/mamcjr/swap2-turnip"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/mamcjr/swap2-native",
+          "type": "release",
+          "identifier": "v0.2.7-beta",
+          "url": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta"
+        }
+      ],
+      "versions": [
+        "v0.2.7-beta"
+      ]
     },
     {
       "file": "src/content/news/2026-12-18-switch2-2350-research.md",
