@@ -5424,7 +5424,8 @@
         "nx2android"
       ],
       "sources": [
-        "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489"
+        "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489",
+        "https://github.com/shirai91/nx2android/commit/f600f8e20924e9ab265ece928085c8dc26fc02b3"
       ],
       "eventIds": [],
       "repositories": [
@@ -5436,6 +5437,12 @@
           "type": "commit",
           "identifier": "a4b132f436054030d545785a88587ad5cfe02489",
           "url": "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489"
+        },
+        {
+          "repository": "https://github.com/shirai91/nx2android",
+          "type": "commit",
+          "identifier": "f600f8e20924e9ab265ece928085c8dc26fc02b3",
+          "url": "https://github.com/shirai91/nx2android/commit/f600f8e20924e9ab265ece928085c8dc26fc02b3"
         }
       ],
       "versions": []
@@ -7158,13 +7165,21 @@
         "simplemodmanager-s2"
       ],
       "sources": [
-        "https://github.com/thefriendlyhedgehog/SimpleModManager-S2"
+        "https://github.com/thefriendlyhedgehog/SimpleModManager-S2",
+        "https://github.com/thefriendlyhedgehog/SimpleModManager-S2/commit/2d68b06f6b14bb135c6037b5b3ee12f1da4c32ae"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/thefriendlyhedgehog/simplemodmanager-s2"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/thefriendlyhedgehog/simplemodmanager-s2",
+          "type": "commit",
+          "identifier": "2d68b06f6b14bb135c6037b5b3ee12f1da4c32ae",
+          "url": "https://github.com/thefriendlyhedgehog/SimpleModManager-S2/commit/2d68b06f6b14bb135c6037b5b3ee12f1da4c32ae"
+        }
+      ],
       "versions": []
     },
     {
@@ -8353,13 +8368,22 @@
         "timesplitters-future-perfect-nx2"
       ],
       "sources": [
-        "https://github.com/Pyro1992/tsfp-xbox-nx2"
+        "https://github.com/Pyro1992/tsfp-xbox-nx2",
+        "https://github.com/Pyro1992/tsfp-xbox-nx2/commit/c1ab250398c7aad6ee5a968f11594708eeb6486b",
+        "https://github.com/Pyro1992/tsfp-xbox-nx2/blob/c1ab250398c7aad6ee5a968f11594708eeb6486b/docs/switch2.md"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/pyro1992/tsfp-xbox-nx2"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/tsfp-xbox-nx2",
+          "type": "commit",
+          "identifier": "c1ab250398c7aad6ee5a968f11594708eeb6486b",
+          "url": "https://github.com/Pyro1992/tsfp-xbox-nx2/commit/c1ab250398c7aad6ee5a968f11594708eeb6486b"
+        }
+      ],
       "versions": []
     },
     {

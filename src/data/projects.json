@@ -5019,17 +5019,21 @@
     "status": "Sorgenti / WIP",
     "description": "Ricompilazione sperimentale Switch 1",
     "requirements": "Android, dump propri",
-    "details": "nx2android: Stacklands su Android",
+    "details": "Profili sperimentali per Stacklands e Hades II su Android. Corretta la sincronizzazione delle luci in Hades II.",
     "limits": "Giochi Switch 1; nessuna compatibilità Switch 2 accertata",
     "repository": "https://github.com/shirai91/nx2android",
     "releases": "https://github.com/shirai91/nx2android/releases",
     "history": [
       {
+        "date": "2026-12-19",
+        "text": "Hades II riceve una correzione grafica. L’autore riporta circa 150 calcoli di illuminazione senza difetti sullo Y700."
+      },
+      {
         "date": "2026-12-17",
         "text": "Ricompilazione sperimentale Switch 1"
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/nx2android.svg",
     "coverAlt": "nx2android — Ricompilazione sperimentale Switch 1"
   },
@@ -5042,17 +5046,21 @@
     "status": "Sorgenti / WIP",
     "description": "Ricompilazione Xbox originale",
     "requirements": "kaiHEN, disco originale",
-    "details": "TimeSplitters Future Perfect su Switch 2",
+    "details": "Il porting adatta la risoluzione al dock e affida alla GPU il ridimensionamento dei filmati.",
     "limits": "WIP, binario non verificato",
     "repository": "https://github.com/pyro1992/tsfp-xbox-nx2",
     "releases": "https://github.com/pyro1992/tsfp-xbox-nx2/releases",
     "history": [
       {
+        "date": "2026-12-19",
+        "text": "Passaggio portatile/TV corretto. L’autore riporta 60 fps in partita con risoluzione dinamica e uscita 4K."
+      },
+      {
         "date": "2026-12-17",
         "text": "Ricompilazione Xbox originale"
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/timesplitters-future-perfect-nx2.svg",
     "coverAlt": "TimeSplitters Future Perfect — Ricompilazione Xbox originale"
   },
@@ -5065,17 +5073,21 @@
     "status": "Sorgenti / WIP",
     "description": "Gestione mod in sviluppo",
     "requirements": "libounce, OunceVK, kaiHEN",
-    "details": "SimpleModManager-S2",
+    "details": "Gestione delle mod con cancellazione della cartella previa conferma nel browser.",
     "limits": "Firmware e test hardware non verificati",
     "repository": "https://github.com/thefriendlyhedgehog/simplemodmanager-s2",
     "releases": "https://github.com/thefriendlyhedgehog/simplemodmanager-s2/releases",
     "history": [
       {
+        "date": "2026-12-19",
+        "text": "Nei sorgenti compare la cancellazione con conferma. Viene rimossa anche la cartella della mod."
+      },
+      {
         "date": "2026-12-17",
         "text": "Gestione mod in sviluppo"
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/simplemodmanager-s2.svg",
     "coverAlt": "SimpleModManager-S2 — Gestione mod in sviluppo"
   },
