@@ -5833,5 +5833,166 @@
     ],
     "cover": "images/covers/projects/wavebird-macos.svg",
     "coverAlt": "WaveBird — Controller Switch 2 su Mac"
+  },
+  {
+    "slug": "murasama",
+    "name": "Murasama",
+    "category": "porting",
+    "author": "RAM-1EL",
+    "version": "1.0.0",
+    "status": "Release sperimentale",
+    "description": "La ricompilazione della versione Xbox 360 arriva alla 1.0.0. L’autore riporta 60 FPS per buona parte delle prove in portatile.",
+    "requirements": "Switch 2 con kaiHEN e copia personale Xbox 360 USA o europea.",
+    "details": "Ricompilazione statica basata su mgr-nx-deko, con rendering Vulkan tramite OunceVK.",
+    "limits": "Prestazioni dichiarate dall’autore. I tagli più complessi possono provocare cali. Firmware esatto non specificato.",
+    "repository": "https://github.com/RAM-1EL/murasama",
+    "releases": "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Ricompilazione statica basata su mgr-nx-deko, con rendering Vulkan tramite OunceVK."
+      }
+    ],
+    "cover": "images/covers/projects/murasama.svg",
+    "coverAlt": "Murasama — Metal Gear Rising su Switch 2"
+  },
+  {
+    "slug": "mw2sw2",
+    "name": "MW2SW2",
+    "category": "porting",
+    "author": "brendongl",
+    "version": "",
+    "status": "Sorgenti sperimentali",
+    "description": "Il fork per Switch 2 arriva a una partita su Afghan. Campagna e collegamento fra console aspettano ancora una prova.",
+    "requirements": "Switch 2 con kaiHEN, disco personale Xbox 360 e Title Update 6.",
+    "details": "Adattamento di MW2NX con libounce e OunceVK. Multiplayer locale e bot documentati dal progetto.",
+    "limits": "Nessuna misura degli FPS. Campagna soltanto compilata e System Link da verificare.",
+    "repository": "https://github.com/brendongl/mw2sw2",
+    "releases": "https://github.com/brendongl/mw2sw2",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Adattamento di MW2NX con libounce e OunceVK. Multiplayer locale e bot documentati dal progetto."
+      }
+    ],
+    "cover": "images/covers/projects/mw2sw2.svg",
+    "coverAlt": "MW2SW2 — Multiplayer a schermo diviso"
+  },
+  {
+    "slug": "horizon-nx2",
+    "name": "Horizon NX2",
+    "category": "porting",
+    "author": "OverkillLabs3",
+    "version": "0.1.0",
+    "status": "Release pubblica",
+    "description": "Il porting di OverkillLabs3 punta alla Java Edition 26.3 e richiede una licenza personale e un PC Windows.",
+    "requirements": "Switch 2 con ambiente homebrew, PC Windows e account titolare di Minecraft Java Edition.",
+    "details": "La versione 0.1.0 prepara i file sul PC e avvia il gioco dalla microSD della console.",
+    "limits": "Software di terze parti. Funzioni online, sicurezza del programma e prestazioni non verificate indipendentemente.",
+    "repository": "https://github.com/OverkillLabs3/horizon-nx2",
+    "releases": "https://github.com/OverkillLabs3/horizon-nx2/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-11-23",
+        "text": "La versione 0.1.0 prepara i file sul PC e avvia il gioco dalla microSD della console."
+      }
+    ],
+    "cover": "images/covers/projects/horizon-nx2.svg",
+    "coverAlt": "Horizon NX2 — Minecraft Java Edition"
+  },
+  {
+    "slug": "3decker-nx",
+    "name": "3decker-NX",
+    "category": "pc-accessori",
+    "author": "3decker",
+    "version": "1.3.9",
+    "status": "Release pubblica",
+    "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
+    "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
+    "details": "La 1.3.9 suggerisce driver e impostazioni grafiche per gioco e GPU.",
+    "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
+    "repository": "https://github.com/3decker/3decker-NX",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "La 1.3.9 suggerisce driver e impostazioni grafiche per gioco e GPU."
+      }
+    ],
+    "cover": "images/covers/projects/3decker-nx.svg",
+    "coverAlt": "3decker-NX — Profili grafici per Android"
+  },
+  {
+    "slug": "eden-nx2-android",
+    "name": "Eden NX2 Android",
+    "category": "pc-accessori",
+    "author": "Bluesguitartravis-droid",
+    "version": "build-386",
+    "status": "Build sperimentale",
+    "description": "La build 386 è un esperimento della community. Le prove pubblicate distinguono menu, gameplay e difetti di rendering.",
+    "requirements": "Dispositivo Android ARM64. Prove del progetto su Odin 3 e Odin 3 Ultra con GPU Adreno 830.",
+    "details": "APK sperimentale basato su codice NX2 di Lichii, con modifiche specifiche per Android.",
+    "limits": "Build non ufficiale. Prestazioni molto variabili, difetti grafici e alto consumo di memoria in alcuni titoli.",
+    "repository": "https://github.com/Bluesguitartravis-droid/eden-nx2-android",
+    "releases": "https://github.com/Bluesguitartravis-droid/eden-nx2-android/releases/tag/build-386",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-14",
+        "text": "APK sperimentale basato su codice NX2 di Lichii, con modifiche specifiche per Android."
+      }
+    ],
+    "cover": "images/covers/projects/eden-nx2-android.svg",
+    "coverAlt": "Eden NX2 Android — Una build ARM64 indipendente"
+  },
+  {
+    "slug": "loquat",
+    "name": "Loquat",
+    "category": "pc-accessori",
+    "author": "7some",
+    "version": "3.0.0",
+    "status": "Release sperimentale",
+    "description": "La nuova Save Bank distingue i backup automatici da quelli manuali e permette di segnare una copia come funzionante.",
+    "requirements": "PC compatibile con le build Windows o Linux e copie personali dei giochi.",
+    "details": "Emulatore sperimentale derivato da Eglantine e Orchid. Gestisce metadati separati per gli archivi dei salvataggi e delle mod.",
+    "limits": "I contrassegni sono assegnati dall’utente. Il progetto ha uno sviluppo autonomo rispetto a Orchid.",
+    "repository": "https://github.com/7some/Loquat",
+    "releases": "https://github.com/7some/Loquat/releases/tag/3.0.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Emulatore sperimentale derivato da Eglantine e Orchid. Gestisce metadati separati per gli archivi dei salvataggi e delle mod."
+      }
+    ],
+    "cover": "images/covers/projects/loquat.svg",
+    "coverAlt": "Loquat — Backup con etichette e note"
+  },
+  {
+    "slug": "ludoport-switch2",
+    "name": "Ludoport",
+    "category": "pc-accessori",
+    "author": "Ludoport",
+    "version": "2026.12.17.2",
+    "status": "Build sperimentale",
+    "description": "La build sperimentale basata su Eglantine interviene sullo schermo nero in Kirby e sulle attese di Mario Kart World.",
+    "requirements": "Launcher Ludoport su Windows, GPU recente, 16 GB di RAM e copie personali.",
+    "details": "Motore distribuito separatamente dal launcher. Il pacchetto del 17 dicembre corregge la visualizzazione di Kirby.",
+    "limits": "Compatibilità parziale. Possibili crash, cali di velocità e artefatti.",
+    "repository": "https://github.com/Ludoport/moteur-switch2",
+    "releases": "https://github.com/Ludoport/moteur-switch2/releases/tag/v2026.12.17.2",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-17",
+        "text": "Motore distribuito separatamente dal launcher. Il pacchetto del 17 dicembre corregge la visualizzazione di Kirby."
+      }
+    ],
+    "cover": "images/covers/projects/ludoport-switch2.svg",
+    "coverAlt": "Ludoport — Motore Switch 2 per Windows"
   }
 ]

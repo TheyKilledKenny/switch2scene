@@ -2,6 +2,36 @@
   "schema": 1,
   "articles": [
     {
+      "file": "src/content/news/2026-12-19-3decker-nx.md",
+      "slug": "3decker-nx",
+      "title": "3decker-NX 1.3.9 suggerisce i driver per il telefono. Quale APK supporta Switch 2?",
+      "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "3decker-nx"
+      ],
+      "sources": [
+        "https://github.com/3decker/3decker-NX",
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/3decker/3decker-nx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v1.3.9",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9"
+        }
+      ],
+      "versions": [
+        "v1.3.9"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-17-3ds-nx.md",
       "slug": "3ds-nx",
       "title": "3ds-nx: giochi 3DS ricompilati per Switch e Switch 2",
@@ -760,6 +790,36 @@
         }
       ],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-19-eden-nx2-android.md",
+      "slug": "eden-nx2-android",
+      "title": "Eden NX2 Android, cosa gira davvero su Odin 3",
+      "description": "La build 386 è un esperimento della community. Le prove pubblicate distinguono menu, gameplay e difetti di rendering.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "eden-nx2-android"
+      ],
+      "sources": [
+        "https://github.com/Bluesguitartravis-droid/eden-nx2-android",
+        "https://github.com/Bluesguitartravis-droid/eden-nx2-android/releases/tag/build-386"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bluesguitartravis-droid/eden-nx2-android"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/bluesguitartravis-droid/eden-nx2-android",
+          "type": "release",
+          "identifier": "build-386",
+          "url": "https://github.com/Bluesguitartravis-droid/eden-nx2-android/releases/tag/build-386"
+        }
+      ],
+      "versions": [
+        "build-386"
+      ]
     },
     {
       "file": "src/content/news/2026-12-11-eglantine-101.md",
@@ -1591,6 +1651,36 @@
         "1.4.0",
         "v0.9.0",
         "v2.1.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-horizon-nx2.md",
+      "slug": "horizon-nx2",
+      "title": "Horizon NX2 porta Minecraft Java Edition su Switch 2",
+      "description": "Il porting di OverkillLabs3 punta alla Java Edition 26.3 e richiede una licenza personale e un PC Windows.",
+      "date": "2026-12-19",
+      "category": "porting",
+      "projects": [
+        "horizon-nx2"
+      ],
+      "sources": [
+        "https://github.com/OverkillLabs3/horizon-nx2",
+        "https://github.com/OverkillLabs3/horizon-nx2/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/overkilllabs3/horizon-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/overkilllabs3/horizon-nx2",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/OverkillLabs3/horizon-nx2/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
       ]
     },
     {
@@ -3700,6 +3790,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-loquat.md",
+      "slug": "loquat",
+      "title": "Loquat 3.0 aiuta a ritrovare il salvataggio giusto prima di un ripristino",
+      "description": "La nuova Save Bank distingue i backup automatici da quelli manuali e permette di segnare una copia come funzionante.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "loquat"
+      ],
+      "sources": [
+        "https://github.com/7some/Loquat",
+        "https://github.com/7some/Loquat/releases/tag/3.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/7some/loquat"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/7some/loquat",
+          "type": "release",
+          "identifier": "3.0.0",
+          "url": "https://github.com/7some/Loquat/releases/tag/3.0.0"
+        }
+      ],
+      "versions": [
+        "3.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-13-lsm-nup-studio.md",
       "slug": "lsm-nup-studio",
       "title": "LSM NUP Studio: Gestione NUP su Windows",
@@ -3718,6 +3838,36 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-19-ludoport-switch2.md",
+      "slug": "ludoport-switch2",
+      "title": "Ludoport aggiorna il motore Switch 2 per Windows, con correzioni per Kirby",
+      "description": "La build sperimentale basata su Eglantine interviene sullo schermo nero in Kirby e sulle attese di Mario Kart World.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "ludoport-switch2"
+      ],
+      "sources": [
+        "https://github.com/Ludoport/moteur-switch2",
+        "https://github.com/Ludoport/moteur-switch2/releases/tag/v2026.12.17.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ludoport/moteur-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ludoport/moteur-switch2",
+          "type": "release",
+          "identifier": "v2026.12.17.2",
+          "url": "https://github.com/Ludoport/moteur-switch2/releases/tag/v2026.12.17.2"
+        }
+      ],
+      "versions": [
+        "v2026.12.17.2"
+      ]
     },
     {
       "file": "src/content/news/2026-12-10-lunanx-420.md",
@@ -3979,6 +4129,65 @@
       "versions": [
         "v1.2.3"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-murasama.md",
+      "slug": "murasama",
+      "title": "Murasama porta Metal Gear Rising su Switch 2. La prova più dura è la Blade Mode",
+      "description": "La ricompilazione della versione Xbox 360 arriva alla 1.0.0. L’autore riporta 60 FPS per buona parte delle prove in portatile.",
+      "date": "2026-12-19",
+      "category": "porting",
+      "projects": [
+        "murasama"
+      ],
+      "sources": [
+        "https://github.com/RAM-1EL/murasama",
+        "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ram-1el/murasama"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ram-1el/murasama",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-mw2sw2.md",
+      "slug": "mw2sw2",
+      "title": "MW2SW2 mostra Modern Warfare 2 in split screen con 13 bot",
+      "description": "Il fork per Switch 2 arriva a una partita su Afghan. Campagna e collegamento fra console aspettano ancora una prova.",
+      "date": "2026-12-19",
+      "category": "porting",
+      "projects": [
+        "mw2sw2"
+      ],
+      "sources": [
+        "https://github.com/brendongl/mw2sw2",
+        "https://github.com/brendongl/mw2sw2/blob/mw2sw2/docs/switch2.md",
+        "https://github.com/brendongl/mw2sw2/commit/17bbd44dd7a85f0691e448b0f87e4c11160aaeee"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/brendongl/mw2sw2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/brendongl/mw2sw2",
+          "type": "commit",
+          "identifier": "17bbd44dd7a85f0691e448b0f87e4c11160aaeee",
+          "url": "https://github.com/brendongl/mw2sw2/commit/17bbd44dd7a85f0691e448b0f87e4c11160aaeee"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-10-n-launcher-045.md",
