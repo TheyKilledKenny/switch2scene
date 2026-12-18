@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: homebrew
 featured: false
 projects: ["nx2-savekeeper"]
-sources: ["https://github.com/LeanoJ/nx2-savekeeper","https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296"]
+sources: ["https://github.com/LeanoJ/nx2-savekeeper","https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296","https://github.com/LeanoJ/nx2-savekeeper/pull/3"]
 cover: "images/covers/news/nx2-savekeeper.svg"
 coverAlt: "nx2-savekeeper — Backup versionati via rete"
 ---
@@ -26,3 +26,7 @@ Il servizio non può leggere direttamente i salvataggi nella memoria interna. Il
 ## Aggiornamento del 16 dicembre 2026
 
 La PR 5 integrata migliora la ricerca automatica di nomi e immagini dopo upload da Switch OLED, senza attendere la Switch 2. Non implica sincronizzazione universale dei salvataggi.
+
+## Aggiornamento del 19 dicembre 2026
+
+Con la PR #3, integrata il 15 dicembre, la versione OLED può sincronizzare più profili in un solo passaggio e inviare il primo salvataggio di un gioco anche senza uNSS. È utile quando il titolo non ha ancora una cartella sulla Switch 2. Lo sviluppatore riporta 246 test superati su Linux. Al momento della proposta restava da provare il flusso su una OLED reale.

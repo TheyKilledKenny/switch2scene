@@ -1442,6 +1442,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-19-hen-switcher.md",
+      "slug": "hen-switcher",
+      "title": "HEN Switcher separa i profili di kaiHEN, okaihen e nx2-flow",
+      "description": "Il prototipo conserva una copia della configurazione precedente e controlla i file prima del cambio.",
+      "date": "2026-12-19",
+      "category": "modding",
+      "projects": [
+        "hen-switcher"
+      ],
+      "sources": [
+        "https://github.com/Garnet0115/hen-switcher",
+        "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/garnet0115/hen-switcher"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/garnet0115/hen-switcher",
+          "type": "release",
+          "identifier": "v0.1.2",
+          "url": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2"
+        }
+      ],
+      "versions": [
+        "v0.1.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-10-hermit-macos.md",
       "slug": "hermit-macos",
       "title": "Hermit: giochi Switch e Switch 2 nativi su Mac",
@@ -2451,6 +2481,36 @@
       "versions": [
         "20261201.1",
         "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-kaihen-tools.md",
+      "slug": "kaihen-tools",
+      "title": "kaiHEN Tools porta i comandi dei plugin nel pannello di gioco",
+      "description": "La prima versione pubblica dell’overlay di Pyro1992 gestisce il trasferimento USB e il riavvio dei singoli plugin.",
+      "date": "2026-12-19",
+      "category": "homebrew",
+      "projects": [
+        "kaihen-tools"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/kaihen-tools",
+        "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/kaihen-tools"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/kaihen-tools",
+          "type": "release",
+          "identifier": "v0.2.2",
+          "url": "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.2"
+        }
+      ],
+      "versions": [
+        "v0.2.2"
       ]
     },
     {
@@ -3770,11 +3830,14 @@
       "sources": [
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1",
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0",
-        "https://github.com/Clutch0011/melonDS-NX2"
+        "https://github.com/Clutch0011/melonDS-NX2",
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0",
+        "https://github.com/kiv9393/melonDS-NX2"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/clutch0011/melonds-nx2"
+        "https://github.com/clutch0011/melonds-nx2",
+        "https://github.com/kiv9393/melonds-nx2"
       ],
       "events": [
         {
@@ -3788,11 +3851,18 @@
           "type": "release",
           "identifier": "v2.0",
           "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "release",
+          "identifier": "v3.0",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0"
         }
       ],
       "versions": [
         "v1.1",
-        "v2.0"
+        "v2.0",
+        "v3.0"
       ]
     },
     {
@@ -4906,7 +4976,8 @@
       ],
       "sources": [
         "https://github.com/LeanoJ/nx2-savekeeper",
-        "https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296"
+        "https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296",
+        "https://github.com/LeanoJ/nx2-savekeeper/pull/3"
       ],
       "eventIds": [],
       "repositories": [
@@ -4918,6 +4989,12 @@
           "type": "commit",
           "identifier": "c1835de4c76affb3f5e63928d69f03a74f98c296",
           "url": "https://github.com/LeanoJ/nx2-savekeeper/commit/c1835de4c76affb3f5e63928d69f03a74f98c296"
+        },
+        {
+          "repository": "https://github.com/leanoj/nx2-savekeeper",
+          "type": "pull",
+          "identifier": "3",
+          "url": "https://github.com/LeanoJ/nx2-savekeeper/pull/3"
         }
       ],
       "versions": []
@@ -5347,7 +5424,8 @@
         "https://github.com/traumzip/Ounce2NX/pull/83",
         "https://github.com/traumzip/Ounce2NX/pull/84",
         "https://github.com/jerbanpls/pkp2nx-rw",
-        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6"
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6",
+        "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -5438,6 +5516,12 @@
           "type": "release",
           "identifier": "v0.1.6",
           "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6"
+        },
+        {
+          "repository": "https://github.com/jerbanpls/pkp2nx-rw",
+          "type": "release",
+          "identifier": "vPKP1.1",
+          "url": "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.1"
         }
       ],
       "versions": [
@@ -5447,7 +5531,8 @@
         "v0.1.4",
         "v0.1.4.1",
         "v0.1.5",
-        "v0.1.6"
+        "v0.1.6",
+        "vPKP1.1"
       ]
     },
     {
@@ -6400,14 +6485,24 @@
         "savehub"
       ],
       "sources": [
-        "https://github.com/RealRobertBrownieJr/SaveHub"
+        "https://github.com/RealRobertBrownieJr/SaveHub",
+        "https://github.com/RealRobertBrownieJr/SaveHub/releases/tag/v0.1.5"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/realrobertbrowniejr/savehub"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/realrobertbrowniejr/savehub",
+          "type": "release",
+          "identifier": "v0.1.5",
+          "url": "https://github.com/RealRobertBrownieJr/SaveHub/releases/tag/v0.1.5"
+        }
+      ],
+      "versions": [
+        "v0.1.5"
+      ]
     },
     {
       "file": "src/content/news/2026-12-11-savetinker.md",
@@ -6422,7 +6517,8 @@
       "sources": [
         "https://github.com/mrissaoussama/SaveTinker",
         "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0",
-        "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1"
+        "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1",
+        "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -6440,11 +6536,18 @@
           "type": "release",
           "identifier": "v0.2.1",
           "url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1"
+        },
+        {
+          "repository": "https://github.com/mrissaoussama/savetinker",
+          "type": "release",
+          "identifier": "v0.6.0",
+          "url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
         }
       ],
       "versions": [
         "v0.2.0",
-        "v0.2.1"
+        "v0.2.1",
+        "v0.6.0"
       ]
     },
     {
@@ -7133,7 +7236,8 @@
         "https://github.com/Rodpad/SW2Tide/blob/main/README.md",
         "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7",
         "https://github.com/Rodpad/SW2Tide/commit/fb8a946afbd8d061863b76c0480e4e0a4b593c78",
-        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.8"
+        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.8",
+        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.81"
       ],
       "eventIds": [],
       "repositories": [
@@ -7157,11 +7261,18 @@
           "type": "release",
           "identifier": "v0.8",
           "url": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.8"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2tide",
+          "type": "release",
+          "identifier": "v0.81",
+          "url": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.81"
         }
       ],
       "versions": [
         "v0.7",
-        "v0.8"
+        "v0.8",
+        "v0.81"
       ]
     },
     {

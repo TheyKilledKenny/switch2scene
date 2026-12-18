@@ -238,15 +238,19 @@
     "category": "emulatori",
     "author": "Clutch0011",
     "version": "3.0",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
     "details": "JIT, rendering fino a 4×, touchscreen, FreeBIOS, save state compatibili con PC, server WFC alternativi, microfono reale e ROM ZIP. La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
     "limits": "DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
     "repository": "https://github.com/Clutch0011/melonDS-NX2",
-    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0",
+    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Il 13 dicembre Clutch0011 ha pubblicato **melonDS NX2 3.0** con il file NRO. Ruotando la console, immagine, comandi tattili e menu seguono l’orientamento. In verticale ciascuno dei due schermi DS sfrutta tutta la larghezza disponibile. La mappatura dei pulsanti si può personalizzare per gioco. La release corregge inoltre un problema Wi-Fi. Il fork di kiv9393 riporta la stessa versione nel README, senza una release propria verificata."
+      },
       {
         "date": "2026-12-18",
         "text": "Il README indica la versione 3.0, basata sul commit upstream 068ef390 del 10 dicembre. L'autore riferisce test su Switch 2 firmware 23.0.1 in dock e portatile, con Pokémon Black a piena velocità. JIT libounce senza fastmem, OpenGL via Zink fino a 4× e modalità DSi sperimentale. Tag e asset non verificati."
@@ -2389,7 +2393,7 @@
     "author": "traumzip",
     "category": "porting",
     "version": "0.1.6",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
@@ -2398,6 +2402,10 @@
     "repository": "https://github.com/traumzip/Ounce2NX",
     "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Il 18 dicembre è uscita **PKP2NX vPKP1.1**, una release del fork di jerbanpls dedicato a Pokopia sulla prima Switch. La nuova opzione LSFG crea immagini intermedie e richiede una licenza personale di Lossless Scaling. È disattivata di default e può introdurre ritardo nei comandi, difetti grafici o crash. Il contatore dei fotogrammi visualizzati va quindi distinto dalla velocità effettiva del gioco."
+      },
       {
         "date": "2026-12-18",
         "text": "La release del 18 dicembre aggiunge supporto a Pokopia 3.0.0, Mewgenics sperimentale, DLC da dump propri e profili prestazioni. Corregge caricamento livelli e memoria di Donkey Kong Bananza sulle console da 4 GB. Occorre ricostruire i giochi; target Switch 1 modificata, firmware esatto non verificato."
@@ -3345,6 +3353,10 @@
     "releases": "https://github.com/LeanoJ/nx2-savekeeper/releases",
     "history": [
       {
+        "date": "2026-12-19",
+        "text": "Con la PR #3, integrata il 15 dicembre, la versione OLED può sincronizzare più profili in un solo passaggio e inviare il primo salvataggio di un gioco anche senza uNSS. È utile quando il titolo non ha ancora una cartella sulla Switch 2. Lo sviluppatore riporta 246 test superati su Linux. Al momento della proposta restava da provare il flusso su una OLED reale."
+      },
+      {
         "date": "2026-12-16",
         "text": "La PR 5 integrata migliora la ricerca automatica di nomi e immagini dopo upload da Switch OLED, senza attendere la Switch 2. Non implica sincronizzazione universale dei salvataggi."
       },
@@ -3353,7 +3365,7 @@
         "text": "Backup incrementali, deduplicazione SHA-256, retention e notifiche."
       }
     ],
-    "checkedAt": "2026-12-16",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/nx2-savekeeper.svg",
     "coverAlt": "nx2-savekeeper — Backup versionati via rete"
   },
@@ -4229,21 +4241,25 @@
     "name": "SaveTinker",
     "author": "mrissaoussama",
     "category": "modding",
-    "version": "0.2.1",
+    "version": "0.6.0",
     "status": "Release pubblica",
     "description": "Editor modulare di salvataggi con script Lua e backup.",
     "requirements": "Ambiente homebrew compatibile; NRO dedicato Switch 2. Firmware numerico non confermato.",
     "details": "Editor specifici per gioco, undo/redo, ricerca, editor esadecimale e revisione modifiche prima della scrittura.",
     "limits": "Compatibilità dipendente dagli editor; nessun test hardware indipendente verificato.",
     "repository": "https://github.com/mrissaoussama/SaveTinker",
-    "releases": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1",
+    "releases": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "**SaveTinker 0.6.0**, pubblicato il 18 dicembre anche come NRO dedicato a Switch 2, corregge la perdita di pressioni sui tasti Indietro e Installa durante la revisione degli editor più pesanti. Le liste caricano le icone mentre scorri e il confronto tra dati originali e modificati evita calcoli ripetuti a ogni fotogramma. Gli editor Lua possono leggere porzioni di file di grandi dimensioni. Prima di scrivere modifiche conviene conservare un backup separato."
+      },
       {
         "date": "2026-12-05",
         "text": "0.2.0–0.2.1: controller, ordinamento, nomi compressi firmware 21 e pacchetto Windows."
       }
     ],
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/savetinker.svg",
     "coverAlt": "SaveTinker — Editor Lua e backup"
   },
@@ -4252,15 +4268,19 @@
     "name": "SW2Tide",
     "author": "Rodpad",
     "category": "homebrew",
-    "version": "0.7",
+    "version": "0.81",
     "status": "Release pubblica",
     "description": "Lettore TIDAL non ufficiale per Switch 2 homebrew.",
     "requirements": "Ambiente homebrew Switch 2, rete e abbonamento TIDAL personale.",
     "details": "Streaming FLAC, decodifica FFmpeg, login QR, EQ 15 bande, playlist e visualizzatori. La prima release pubblica 0.7, datata 11 dicembre UTC, distribuisce il NRO. Restano i limiti delle API non ufficiali e l'assenza di test indipendenti.",
     "limits": "API non ufficiali; firmware e test indipendenti non confermati.",
     "repository": "https://github.com/Rodpad/SW2Tide",
-    "releases": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7",
+    "releases": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.81",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Nella **0.81 del 13 dicembre**, durante un visualizzatore puoi tenere premuto il pulsante meno per mostrare o nascondere il testo della canzone senza uscire dalla schermata. La release contiene il programma in formato NRO. Restano necessari l’abbonamento TIDAL e la connessione di rete."
+      },
       {
         "date": "2026-12-12",
         "text": "Documentazione del progetto verificata; release non accertata."
@@ -4270,7 +4290,7 @@
         "text": "La prima release pubblica 0.7, datata 11 dicembre UTC, distribuisce il NRO. Restano i limiti delle API non ufficiali e l'assenza di test indipendenti."
       }
     ],
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/sw2tide.svg",
     "coverAlt": "SW2Tide — Lettore musicale nativo"
   },
@@ -5278,16 +5298,20 @@
     "name": "SaveHub",
     "author": "RealRobertBrownieJr",
     "category": "homebrew",
-    "version": "Non verificata",
-    "status": "Sorgenti / sperimentale",
+    "version": "0.1.5",
+    "status": "Release pubblica",
     "description": "Backup locali e condivisione comunitaria dei salvataggi direttamente dalla console.",
     "requirements": "libounce/kaiHEN su Switch 2, libnx/Atmosphère su Switch 1.",
     "details": "Il README descrive backup multipli, importazione Checkpoint, ripristino SysNAND o nx2-flow e accesso via browser locale. Il servizio comunitario usa un account automatico per profilo.",
-    "limits": "Versione e data della release non accertate; nessun test indipendente. Attenzione ai dati condivisi e ai salvataggi di terzi.",
+    "limits": "Nessun test indipendente. Verificare i dati condivisi e conservare una copia locale prima di un ripristino.",
     "repository": "https://github.com/RealRobertBrownieJr/SaveHub",
-    "releases": "https://github.com/RealRobertBrownieJr/SaveHub/releases",
-    "checkedAt": "2026-12-18",
+    "releases": "https://github.com/RealRobertBrownieJr/SaveHub/releases/tag/v0.1.5",
+    "checkedAt": "2026-12-19",
     "history": [
+      {
+        "date": "2026-12-19",
+        "text": "La release **0.1.5 del 17 dicembre** contiene due pacchetti NRO distinti per Switch e Switch 2. Corregge la selezione delle opzioni nelle impostazioni e nasconde l’indirizzo predefinito del server nella finestra di modifica. Quest’ultima è una modifica dell’interfaccia e non offre garanzie sulla riservatezza dei dati caricati."
+      },
       {
         "date": "2026-12-18",
         "text": "Il README descrive backup multipli, importazione Checkpoint, ripristino SysNAND o nx2-flow e accesso via browser locale. Il servizio comunitario usa un account automatico per profilo."
@@ -5625,5 +5649,51 @@
     ],
     "cover": "images/covers/projects/toronja-loader.svg",
     "coverAlt": "Toronja Loader — Giochi 3DS senza passare dal PC"
+  },
+  {
+    "slug": "hen-switcher",
+    "name": "HEN Switcher",
+    "category": "modding",
+    "author": "Muse feat.Garnet",
+    "version": "0.1.2",
+    "status": "Prototipo pubblico",
+    "description": "Il prototipo conserva una copia della configurazione precedente e controlla i file prima del cambio.",
+    "requirements": "Ambiente homebrew già funzionante. Riferimento dichiarato 23.0.1 con autoloader Civ VII.",
+    "details": "Profili separati, gestione plugin, copie di sicurezza e controllo di integrità.",
+    "limits": "Test su hardware ancora limitati. Un profilo errato può impedire il riavvio dell’ambiente.",
+    "repository": "https://github.com/Garnet0115/hen-switcher",
+    "releases": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Profili separati, gestione plugin, copie di sicurezza e controllo di integrità."
+      }
+    ],
+    "cover": "images/covers/projects/hen-switcher.svg",
+    "coverAlt": "HEN Switcher — Profili e plugin su Switch 2"
+  },
+  {
+    "slug": "kaihen-tools",
+    "name": "kaiHEN Tools",
+    "category": "homebrew",
+    "author": "Pyro1992",
+    "version": "0.2.2",
+    "status": "Release sperimentale",
+    "description": "La prima versione pubblica dell’overlay di Pyro1992 gestisce il trasferimento USB e il riavvio dei singoli plugin.",
+    "requirements": "Ultrahand per Switch 2 in sviluppo e build di kaiHEN con gestione dei plugin.",
+    "details": "Mostra lo stato dei plugin, controlla MTP e permette il riavvio dei componenti compatibili.",
+    "limits": "Interfaccia tedesca. Compatibilità legata alle build sperimentali, firmware numerico non indicato.",
+    "repository": "https://github.com/Pyro1992/kaihen-tools",
+    "releases": "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.2",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Mostra lo stato dei plugin, controlla MTP e permette il riavvio dei componenti compatibili."
+      }
+    ],
+    "cover": "images/covers/projects/kaihen-tools.svg",
+    "coverAlt": "kaiHEN Tools — Controllo dei plugin da Ultrahand"
   }
 ]

@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: modding
 featured: false
 projects: ["savetinker"]
-sources: ["https://github.com/mrissaoussama/SaveTinker","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1"]
+sources: ["https://github.com/mrissaoussama/SaveTinker","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"]
 cover: "images/covers/news/savetinker.svg"
 coverAlt: "SaveTinker — Editor Lua e backup"
 ---
@@ -20,3 +20,7 @@ L'app crea un backup prima della prima scrittura, permette di annullare e ripete
 La presenza del binario Switch 2 non dimostra compatibilità con ogni firmware o gioco. Non risultano prove hardware indipendenti; mantenere backup separati e installare solo editor di provenienza affidabile.
 
 [Release v0.2.1](https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1).
+
+## Aggiornamento del 19 dicembre 2026
+
+**SaveTinker 0.6.0**, pubblicato il 18 dicembre anche come NRO dedicato a Switch 2, corregge la perdita di pressioni sui tasti Indietro e Installa durante la revisione degli editor più pesanti. Le liste caricano le icone mentre scorri e il confronto tra dati originali e modificati evita calcoli ripetuti a ogni fotogramma. Gli editor Lua possono leggere porzioni di file di grandi dimensioni. Prima di scrivere modifiche conviene conservare un backup separato.
