@@ -5695,5 +5695,143 @@
     ],
     "cover": "images/covers/projects/kaihen-tools.svg",
     "coverAlt": "kaiHEN Tools — Controllo dei plugin da Ultrahand"
+  },
+  {
+    "slug": "nas-game-shelf",
+    "name": "NAS Game Shelf",
+    "category": "loaders",
+    "author": "bawanag",
+    "version": "0.1.0 preview",
+    "status": "Sorgenti sperimentali",
+    "description": "La preview permette di liberare spazio sulla scheda e tenere una copia verificata dei salvataggi sul NAS.",
+    "requirements": "Switch 2 homebrew, libreria nx2-relink, NAS SMB2 o SMB3 e rete locale isolata.",
+    "details": "Il catalogo riunisce i titoli presenti in locale e sul NAS. I giochi si copiano sulla microSD prima di giocare.",
+    "limits": "Preview nei sorgenti. Nessuna release GitHub verificata o prova indipendente dei ripristini.",
+    "repository": "https://github.com/bawanag/nas-game-shelf-switch2",
+    "releases": "https://github.com/bawanag/nas-game-shelf-switch2",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Il catalogo riunisce i titoli presenti in locale e sul NAS. I giochi si copiano sulla microSD prima di giocare."
+      }
+    ],
+    "cover": "images/covers/projects/nas-game-shelf.svg",
+    "coverAlt": "NAS Game Shelf — Libreria tra NAS e microSD"
+  },
+  {
+    "slug": "simpleftp-ounce",
+    "name": "SimpleFTP-Ounce",
+    "category": "homebrew",
+    "author": "Nm12-GH",
+    "version": "1.0.0",
+    "status": "Release pubblica",
+    "description": "La versione 1.0.0 trasferisce file senza estrarre la scheda. L’accesso anonimo permette anche di sostituirli.",
+    "requirements": "Switch 2 con kaiHEN e rete locale privata e fidata.",
+    "details": "Server FTP in primo piano con un massimo di quattro sessioni.",
+    "limits": "Accesso anonimo a tutta la scheda e traffico in chiaro. Firmware numerico e test hardware indipendenti non confermati.",
+    "repository": "https://github.com/Nm12-GH/SimpleFTP-Ounce",
+    "releases": "https://github.com/Nm12-GH/SimpleFTP-Ounce/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Server FTP in primo piano con un massimo di quattro sessioni."
+      }
+    ],
+    "cover": "images/covers/projects/simpleftp-ounce.svg",
+    "coverAlt": "SimpleFTP-Ounce — File tra PC e microSD"
+  },
+  {
+    "slug": "switch2-ethernet-offline",
+    "name": "Switch 2 Offline Ethernet",
+    "category": "pc-accessori",
+    "author": "Loki491",
+    "version": "2",
+    "status": "Release pubblica",
+    "description": "Lo strumento per Windows controlla l’isolamento della rete e segnala se il computer rischia di inoltrare il traffico.",
+    "requirements": "Windows 10 o 11, Python 3.9 o successivo e collegamento Ethernet dedicato.",
+    "details": "Gestisce localmente il test di connessione della console e controlla periodicamente la configurazione di rete.",
+    "limits": "Nessuna garanzia contro ban o aggiornamenti. L’esito del test di rete non dimostra l’isolamento.",
+    "repository": "https://github.com/Loki491/switch2-ethernet-offline",
+    "releases": "https://github.com/Loki491/switch2-ethernet-offline/releases/tag/v2",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-18",
+        "text": "Gestisce localmente il test di connessione della console e controlla periodicamente la configurazione di rete."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-ethernet-offline.svg",
+    "coverAlt": "Switch 2 Offline Ethernet — Rete locale via cavo"
+  },
+  {
+    "slug": "switch2-ble-con",
+    "name": "switch2-ble-con",
+    "category": "pc-accessori",
+    "author": "dodgedoge-dev",
+    "version": "",
+    "status": "Sorgenti sperimentali",
+    "description": "Con un adattatore USB, l’autore ha provato associazione, risveglio della console e invio dei comandi da Windows.",
+    "requirements": "Windows 10 o 11 x64 e dongle Bluetooth USB compatibile.",
+    "details": "Libreria C e servizio locale HTTP e WebSocket per integrare un controller virtuale in altre applicazioni.",
+    "limits": "Test dichiarati con TP-Link UB500. Log di vibrazione e sensori di movimento ancora incompleti.",
+    "repository": "https://github.com/dodgedoge-dev/switch2-ble-con",
+    "releases": "https://github.com/dodgedoge-dev/switch2-ble-con",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Libreria C e servizio locale HTTP e WebSocket per integrare un controller virtuale in altre applicazioni."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-ble-con.svg",
+    "coverAlt": "switch2-ble-con — Un Pro Controller virtuale dal PC"
+  },
+  {
+    "slug": "nx2-virtual-pad",
+    "name": "nx2-virtual-pad",
+    "category": "pc-accessori",
+    "author": "capibawa",
+    "version": "",
+    "status": "Sorgenti sperimentali",
+    "description": "Una coppia di Joy-Con 2 può diventare un solo controller virtuale, con profili Xbox, PlayStation e Switch.",
+    "requirements": "Windows, Rust per la compilazione e driver compatibile con il profilo scelto.",
+    "details": "Pro Controller 2 tramite USB o Bluetooth e Joy-Con 2 tramite Bluetooth, da soli o in coppia.",
+    "limits": "Rumble e movimento dichiarati dall’autore. Supporto effettivo dipendente dal gioco e dai driver.",
+    "repository": "https://github.com/capibawa/nx2-virtual-pad",
+    "releases": "https://github.com/capibawa/nx2-virtual-pad",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Pro Controller 2 tramite USB o Bluetooth e Joy-Con 2 tramite Bluetooth, da soli o in coppia."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-virtual-pad.svg",
+    "coverAlt": "nx2-virtual-pad — Joy-Con 2 e Pro Controller su Windows"
+  },
+  {
+    "slug": "wavebird-macos",
+    "name": "WaveBird",
+    "category": "pc-accessori",
+    "author": "murphyjt",
+    "version": "0.9.0",
+    "status": "Release pubblica",
+    "description": "L’app traduce i comandi Bluetooth in un controller virtuale per macOS e supporta anche il pad GameCube di Nintendo Switch Online.",
+    "requirements": "macOS 26 o successivo e Bluetooth LE.",
+    "details": "Collega Joy-Con 2, Pro Controller 2 e GameCube NSO. La versione 0.9.0 migliora i grilletti analogici e il movimento.",
+    "limits": "Progetto in sviluppo. Collegamento USB non supportato e compatibilità variabile per applicazione.",
+    "repository": "https://github.com/murphyjt/wavebird",
+    "releases": "https://github.com/murphyjt/wavebird/releases/tag/v0.9.0",
+    "checkedAt": "2026-12-19",
+    "history": [
+      {
+        "date": "2026-08-31",
+        "text": "Collega Joy-Con 2, Pro Controller 2 e GameCube NSO. La versione 0.9.0 migliora i grilletti analogici e il movimento."
+      }
+    ],
+    "cover": "images/covers/projects/wavebird-macos.svg",
+    "coverAlt": "WaveBird — Controller Switch 2 su Mac"
   }
 ]

@@ -4018,6 +4018,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-nas-game-shelf.md",
+      "slug": "nas-game-shelf",
+      "title": "NAS Game Shelf sposta la libreria di nx2-relink tra NAS e microSD",
+      "description": "La preview permette di liberare spazio sulla scheda e tenere una copia verificata dei salvataggi sul NAS.",
+      "date": "2026-12-19",
+      "category": "loaders",
+      "projects": [
+        "nas-game-shelf"
+      ],
+      "sources": [
+        "https://github.com/bawanag/nas-game-shelf-switch2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bawanag/nas-game-shelf-switch2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-08-need-for-speed-underground-switch2.md",
       "slug": "need-for-speed-underground-switch2",
       "title": "Need for Speed Underground 1 e 2: prime build per Switch 2",
@@ -4997,6 +5017,26 @@
           "url": "https://github.com/LeanoJ/nx2-savekeeper/pull/3"
         }
       ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-19-nx2-virtual-pad.md",
+      "slug": "nx2-virtual-pad",
+      "title": "nx2-virtual-pad fa riconoscere i Joy-Con 2 ai giochi Windows",
+      "description": "Una coppia di Joy-Con 2 può diventare un solo controller virtuale, con profili Xbox, PlayStation e Switch.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2-virtual-pad"
+      ],
+      "sources": [
+        "https://github.com/capibawa/nx2-virtual-pad"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/capibawa/nx2-virtual-pad"
+      ],
+      "events": [],
       "versions": []
     },
     {
@@ -6664,6 +6704,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-simpleftp-ounce.md",
+      "slug": "simpleftp-ounce",
+      "title": "SimpleFTP-Ounce apre la microSD al PC via FTP. Occhio a chi è in rete",
+      "description": "La versione 1.0.0 trasferisce file senza estrarre la scheda. L’accesso anonimo permette anche di sostituirli.",
+      "date": "2026-12-19",
+      "category": "homebrew",
+      "projects": [
+        "simpleftp-ounce"
+      ],
+      "sources": [
+        "https://github.com/Nm12-GH/SimpleFTP-Ounce",
+        "https://github.com/Nm12-GH/SimpleFTP-Ounce/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nm12-gh/simpleftp-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nm12-gh/simpleftp-ounce",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Nm12-GH/SimpleFTP-Ounce/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-17-simplemodmanager-s2.md",
       "slug": "simplemodmanager-s2",
       "title": "SimpleModManager-S2",
@@ -7371,6 +7441,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-19-switch2-ble-con.md",
+      "slug": "switch2-ble-con",
+      "title": "Il PC si presenta a Switch 2 come un Pro Controller via Bluetooth",
+      "description": "Con un adattatore USB, l’autore ha provato associazione, risveglio della console e invio dei comandi da Windows.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-ble-con"
+      ],
+      "sources": [
+        "https://github.com/dodgedoge-dev/switch2-ble-con"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/dodgedoge-dev/switch2-ble-con"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-switch2-controller-api.md",
       "slug": "switch2-controller-api",
       "title": "Switch 2 Controller API: comandi via rete da Linux",
@@ -7435,6 +7525,36 @@
       ],
       "versions": [
         "v1.0.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-switch2-ethernet-offline.md",
+      "slug": "switch2-ethernet-offline",
+      "title": "Switch 2 Offline Ethernet collega console e PC senza uscire su Internet",
+      "description": "Lo strumento per Windows controlla l’isolamento della rete e segnala se il computer rischia di inoltrare il traffico.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-ethernet-offline"
+      ],
+      "sources": [
+        "https://github.com/Loki491/switch2-ethernet-offline",
+        "https://github.com/Loki491/switch2-ethernet-offline/releases/tag/v2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/loki491/switch2-ethernet-offline"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/loki491/switch2-ethernet-offline",
+          "type": "release",
+          "identifier": "v2",
+          "url": "https://github.com/Loki491/switch2-ethernet-offline/releases/tag/v2"
+        }
+      ],
+      "versions": [
+        "v2"
       ]
     },
     {
@@ -8286,6 +8406,36 @@
       ],
       "versions": [
         "switch2-v0.9.2-beta.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-19-wavebird-macos.md",
+      "slug": "wavebird-macos",
+      "title": "WaveBird riunisce i Joy-Con 2 in un unico gamepad su Mac",
+      "description": "L’app traduce i comandi Bluetooth in un controller virtuale per macOS e supporta anche il pad GameCube di Nintendo Switch Online.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "wavebird-macos"
+      ],
+      "sources": [
+        "https://github.com/murphyjt/wavebird",
+        "https://github.com/murphyjt/wavebird/releases/tag/v0.9.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/murphyjt/wavebird"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/murphyjt/wavebird",
+          "type": "release",
+          "identifier": "v0.9.0",
+          "url": "https://github.com/murphyjt/wavebird/releases/tag/v0.9.0"
+        }
+      ],
+      "versions": [
+        "v0.9.0"
       ]
     },
     {
