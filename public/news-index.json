@@ -199,7 +199,9 @@
         "https://github.com/Belopode/bedROPldn",
         "https://github.com/adokitkat/bedROPldn",
         "https://github.com/kazumogux/bedropldn-windows-esp32",
-        "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0"
+        "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0",
+        "https://github.com/kazumogux/bedropldn-windows-esp32/releases/tag/v0.2.1-pre",
+        "https://www.reddit.com/r/switch2hacks/comments/1yn80vy/finally_got_semiuntethered_bedrop_working_my/"
       ],
       "eventIds": [],
       "repositories": [
@@ -223,10 +225,17 @@
           "type": "release",
           "identifier": "v0.1.0",
           "url": "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/kazumogux/bedropldn-windows-esp32",
+          "type": "release",
+          "identifier": "v0.2.1-pre",
+          "url": "https://github.com/kazumogux/bedropldn-windows-esp32/releases/tag/v0.2.1-pre"
         }
       ],
       "versions": [
         "v0.1.0",
+        "v0.2.1-pre",
         "v1.1.0"
       ]
     },
@@ -1516,6 +1525,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-headchii-zelda.md",
+      "slug": "headchii-zelda",
+      "title": "Headchii 1.1 prova a sistemare le texture di Ocarina of Time su PC",
+      "description": "Il fork di Fritchii dedicato a Zelda documenta prove su Radeon RX 570. Alcuni dettagli continuano a tremolare.",
+      "date": "2026-12-19",
+      "category": "pc-accessori",
+      "projects": [
+        "headchii"
+      ],
+      "sources": [
+        "https://github.com/NNHeadPOV/Headchii",
+        "https://github.com/NNHeadPOV/Headchii/commit/2d2533758d5b064204c3d87baaea72fe8f89e0db"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nnheadpov/headchii"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nnheadpov/headchii",
+          "type": "commit",
+          "identifier": "2d2533758d5b064204c3d87baaea72fe8f89e0db",
+          "url": "https://github.com/NNHeadPOV/Headchii/commit/2d2533758d5b064204c3d87baaea72fe8f89e0db"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-hearthlight.md",
       "slug": "hearthlight",
       "title": "Hearthlight: il motore colore di Fizeau arriva su Switch 2",
@@ -2429,7 +2466,7 @@
       "file": "src/content/news/2026-12-06-kaihen-plugin-globali-aggiornamenti.md",
       "slug": "kaihen-plugin-globali-aggiornamenti",
       "title": "kaiHEN: moduli globali, gestione dei plugin e ricerca sugli aggiornamenti",
-      "description": "Le proposte di dicembre puntano a semplificare le mod e a studiare gli avvisi di aggiornamento; non sono ancora una nuova release.",
+      "description": "Il 19 dicembre sono state integrate le correzioni per il menu homebrew e l’avvio dei plugin. La versione di SeanHeuc segue un percorso separato.",
       "date": "2026-12-06",
       "category": "jailbreak",
       "projects": [
@@ -2467,14 +2504,17 @@
         "https://github.com/ouncebrew/kaihen/pull/77",
         "https://github.com/ouncebrew/kaihen/pull/75",
         "https://github.com/ouncebrew/kaihen/pull/76",
-        "https://github.com/ouncebrew/kaihen/pull/78"
+        "https://github.com/ouncebrew/kaihen/pull/78",
+        "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1",
+        "https://github.com/ouncebrew/kaihen/releases"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/calbeeb/kaihen-dvr",
         "https://github.com/ouncebrew/kaihen",
         "https://github.com/ouncebrew/kaihen-plugin-manager",
-        "https://github.com/panic0916/lumi-switch2-fix"
+        "https://github.com/panic0916/lumi-switch2-fix",
+        "https://github.com/seanheuc/kaihen"
       ],
       "events": [
         {
@@ -2668,10 +2708,17 @@
           "type": "pull",
           "identifier": "78",
           "url": "https://github.com/ouncebrew/kaihen/pull/78"
+        },
+        {
+          "repository": "https://github.com/seanheuc/kaihen",
+          "type": "release",
+          "identifier": "20261219.1",
+          "url": "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1"
         }
       ],
       "versions": [
         "20261201.1",
+        "20261219.1",
         "v1.0.0"
       ]
     },
@@ -3945,7 +3992,7 @@
       "file": "src/content/news/2026-12-19-longshot.md",
       "slug": "longshot",
       "title": "Longshot riduce il lavoro della CPU in Ocarina of Time su PC",
-      "description": "La nightly 1693 ottimizza il codice ricompilato. Un test sul mercato di Hyrule spiega perché gli FPS possono restare quasi uguali.",
+      "description": "La stabile 4.2.0 aggiunge un benchmark e nuove opzioni video. Ecco perché alleggerire la CPU può lasciare invariati gli FPS.",
       "date": "2026-12-19",
       "category": "porting",
       "projects": [
@@ -3955,7 +4002,9 @@
       "sources": [
         "https://git.magicbean.dev/MagicBeanDev/Longshot",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases",
-        "https://github.com/Sacrappy/HeyListen/releases/tag/v0.4.4"
+        "https://github.com/Sacrappy/HeyListen/releases/tag/v0.4.4",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
+        "https://longshot.magicbean.dev/"
       ],
       "eventIds": [],
       "repositories": [
@@ -5225,7 +5274,11 @@
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.0",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.1",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.8.2",
-        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.0"
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.0",
+        "https://github.com/Olmectron/nx2-flow/commit/810a96109d7e410aa279bdbf21ae617078418c21",
+        "https://github.com/Olmectron/nx2-flow/commit/eacd22abf3896f08ab518539fcf1b83118a38507",
+        "https://github.com/Olmectron/nx2-flow/issues/155",
+        "https://github.com/Olmectron/nx2-flow/issues/156"
       ],
       "eventIds": [],
       "repositories": [
@@ -5306,6 +5359,30 @@
           "type": "release",
           "identifier": "v0.9.0",
           "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.0"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "commit",
+          "identifier": "810a96109d7e410aa279bdbf21ae617078418c21",
+          "url": "https://github.com/Olmectron/nx2-flow/commit/810a96109d7e410aa279bdbf21ae617078418c21"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "commit",
+          "identifier": "eacd22abf3896f08ab518539fcf1b83118a38507",
+          "url": "https://github.com/Olmectron/nx2-flow/commit/eacd22abf3896f08ab518539fcf1b83118a38507"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "issue",
+          "identifier": "155",
+          "url": "https://github.com/Olmectron/nx2-flow/issues/155"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "issue",
+          "identifier": "156",
+          "url": "https://github.com/Olmectron/nx2-flow/issues/156"
         }
       ],
       "versions": [

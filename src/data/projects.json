@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -65,8 +65,14 @@
       {
         "date": "2026-12-15",
         "text": "La PR 73 è stata integrata nel codice: i plugin possono essere organizzati in cartelle individuali, con configurazione opzionale e controllo dell'avvio automatico. Non è ancora una nuova release verificata."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Integrate le PR 47 e 78 su menu homebrew e plugin. Ultima release ufficiale 20261201.1."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/kaihen.svg",
+    "coverAlt": "kaiHEN — Ambiente homebrew"
   },
   {
     "slug": "nx2-flow",
@@ -74,7 +80,7 @@
     "category": "loaders",
     "author": "Olmectron",
     "version": "0.8.2",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
@@ -138,6 +144,10 @@
       {
         "date": "2026-12-11",
         "text": "Proposta sperimentale community per cache LayeredFS di Cyberpunk 2077; non integrata in una release verificata."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Correzioni nei sorgenti per tastiera e salvataggi condivisi. La 0.9.0 resta una prerelease."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -3478,6 +3488,10 @@
       {
         "date": "2026-12-10",
         "text": "Entrypoint a livello di gioco basato sul lavoro di Gezine."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Il progetto Windows separato aggiunge nella 0.2.1-pre la Super Mini, non testata su hardware dall’autore."
       }
     ],
     "checkedAt": "2026-12-19",
@@ -6142,19 +6156,23 @@
     "name": "Longshot",
     "category": "porting",
     "author": "MagicBeanDev",
-    "version": "nightly-1693-2843429f",
-    "status": "Prerelease",
-    "description": "La nightly 1693 ottimizza il codice ricompilato. Un test sul mercato di Hyrule spiega perché gli FPS possono restare quasi uguali.",
+    "version": "4.2.0",
+    "status": "Stabile",
+    "description": "Ricompilazione di Ocarina of Time per PC con benchmark integrato.",
     "requirements": "Copia personale della versione supportata, Windows o Linux a 64 bit, Vulkan 1.3, 6 GB di memoria video e 12 GB di RAM.",
-    "details": "Prosecuzione di Hookshot con ricompilazione locale e grafica Vulkan. La nightly 1693 ottimizza le scritture del codice tradotto.",
-    "limits": "Build di prova. I dati pubblicati riguardano configurazioni e scene specifiche.",
+    "details": "Prosegue Hookshot con grafica Vulkan e funzioni per le mod.",
+    "limits": "Le prestazioni dipendono da hardware e scena. Le nightly sono sperimentali.",
     "repository": "https://git.magicbean.dev/MagicBeanDev/Longshot",
-    "releases": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases",
+    "releases": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
     "checkedAt": "2026-12-19",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Prosecuzione di Hookshot con ricompilazione locale e grafica Vulkan. La nightly 1693 ottimizza le scritture del codice tradotto."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Stabile 4.2.0 con benchmark, opzioni video e API per le mod."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
@@ -6274,5 +6292,28 @@
     ],
     "cover": "images/covers/projects/belthasar-ounce.svg",
     "coverAlt": "Belthasar — Chrono Trigger su Switch 2"
+  },
+  {
+    "slug": "headchii",
+    "name": "Headchii",
+    "category": "pc-accessori",
+    "author": "NNHeadPOV",
+    "version": "1.1",
+    "status": "Sperimentale",
+    "description": "Variante indipendente di Fritchii 6.5 dedicata a Ocarina of Time.",
+    "requirements": "Windows x64 e copia personale del gioco.",
+    "details": "Preparazione degli shader in base alla GPU e correzioni delle texture.",
+    "limits": "Tremolio ancora visibile su alcune superfici. Nessun benchmark indipendente.",
+    "repository": "https://github.com/NNHeadPOV/Headchii",
+    "releases": "https://github.com/NNHeadPOV/Headchii/releases",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Documentate correzioni alle texture e prove su RX 570."
+      }
+    ],
+    "checkedAt": "2026-12-19",
+    "cover": "images/covers/projects/headchii.svg",
+    "coverAlt": "Headchii — Ocarina of Time su PC"
   }
 ]
