@@ -4417,7 +4417,7 @@
     "author": "Mvii7",
     "category": "pc-accessori",
     "version": "0.2.10",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
@@ -4441,6 +4441,10 @@
       {
         "date": "2026-12-14",
         "text": "La PR 238 integrata il 14 dicembre ottimizza le scritture brevi, la cache della memoria GPU e la sincronizzazione dei buffer. Non è disponibile un benchmark finale che quantifichi il beneficio nei giochi."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Nei sorgenti arrivano correzioni grafiche per Yoshi and the Mysterious Book."
       }
     ],
     "cover": "images/covers/projects/dozer.svg",
@@ -5324,11 +5328,15 @@
     "limits": "Nessun test indipendente della revisione corrente; non è un emulatore.",
     "repository": "https://github.com/XiONDiGiTaL/EmblemWeave",
     "releases": "https://github.com/XiONDiGiTaL/EmblemWeave",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Il README indica pacchetti 0.1.47 per entrambi i sistemi, correzioni agli hook delle mod e ordine di applicazione. Il 14 dicembre è stato dichiarato un test di avvio Linux; gameplay verificato dagli autori su revisioni precedenti."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "La beta 0.1.48-beta.1 gestisce le dipendenze su Linux x86-64. La versione stabile resta la 0.1.47."
       }
     ],
     "cover": "images/covers/projects/emblemweave.svg",
@@ -5512,11 +5520,15 @@
     "limits": "Progettato per AVerMedia GC553G2 e Radeon AI PRO R9700; prestazioni non verificate.",
     "repository": "https://github.com/Crssz/Switch2Play",
     "releases": "https://github.com/Crssz/Switch2Play/releases",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Player con upscaling neurale, antialiasing e interpolazione su Windows e Linux."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Correzioni nel codice per un crash intermittente e per i disturbi audio Bluetooth con PulseAudio."
       }
     ],
     "cover": "images/covers/projects/switch2play.svg",
@@ -5838,7 +5850,7 @@
     "status": "Sorgenti sperimentali",
     "description": "Con un adattatore USB, l’autore ha provato associazione, risveglio della console e invio dei comandi da Windows.",
     "requirements": "Windows 10 o 11 x64 e dongle Bluetooth USB compatibile.",
-    "details": "Libreria C e servizio locale HTTP e WebSocket per integrare un controller virtuale in altre applicazioni.",
+    "details": "Il test di dieci minuti con TP-Link UB500 registra 184,4 notifiche al secondo senza disconnessioni.",
     "limits": "Test dichiarati con TP-Link UB500. Log di vibrazione e sensori di movimento ancora incompleti.",
     "repository": "https://github.com/dodgedoge-dev/switch2-ble-con",
     "releases": "https://github.com/dodgedoge-dev/switch2-ble-con",
@@ -5847,6 +5859,10 @@
       {
         "date": "2026-12-19",
         "text": "Libreria C e servizio locale HTTP e WebSocket per integrare un controller virtuale in altre applicazioni."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Il test di dieci minuti con TP-Link UB500 registra 184,4 notifiche al secondo senza disconnessioni."
       }
     ],
     "cover": "images/covers/projects/switch2-ble-con.svg",
@@ -5972,19 +5988,23 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "1.3.9",
+    "version": "1.4.9",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
-    "details": "La 1.3.9 suggerisce driver e impostazioni grafiche per gioco e GPU.",
+    "details": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch. Solo la variante standard su Snapdragon include il supporto Switch 2.",
     "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.4.9",
     "checkedAt": "2026-12-19",
     "history": [
       {
         "date": "2026-12-18",
         "text": "La 1.3.9 suggerisce driver e impostazioni grafiche per gioco e GPU."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -6183,19 +6203,23 @@
     "name": "MTF Recomp",
     "category": "porting",
     "author": "AngeloAscheri",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "status": "Release pubblica",
-    "description": "FSR 3 e una nuova schermata iniziale per la ricompilazione su PC. L’autore riporta 60 fps in una partita libera, con difetti grafici ancora aperti.",
+    "description": "La 0.4.0 avvia anche il gioco base senza aggiornamento 327680. Lo sviluppatore riporta 60 FPS nelle partite libere.",
     "requirements": "Linux x86-64, glibc 2.31 o successiva, Vulkan 1.3, circa 15 GB liberi e una copia personale del gioco base o con aggiornamento 327680.",
-    "details": "La versione 0.3.0 ripristina la preparazione anticipata degli shader e introduce FSR 3 con generazione dei fotogrammi su Linux.",
-    "limits": "Restano scene incomplete e shader generati durante la partita. Nessun pacchetto per Windows o ARM in questa versione.",
+    "details": "La 0.4.0 avvia anche il gioco base senza aggiornamento 327680. Lo sviluppatore riporta 60 FPS nelle partite libere.",
+    "limits": "Prove dello sviluppatore in partite libere. Alcune scene restano incomplete.",
     "repository": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp",
-    "releases": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0",
+    "releases": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0",
     "checkedAt": "2026-12-19",
     "history": [
       {
         "date": "2026-12-18",
         "text": "La versione 0.3.0 ripristina la preparazione anticipata degli shader e introduce FSR 3 con generazione dei fotogrammi su Linux."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "La 0.4.0 avvia anche il gioco base senza aggiornamento 327680. Lo sviluppatore riporta 60 FPS nelle partite libere."
       }
     ],
     "cover": "images/covers/projects/mtf-recomp.svg",

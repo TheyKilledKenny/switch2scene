@@ -4,8 +4,8 @@
     {
       "file": "src/content/news/2026-12-19-3decker-nx.md",
       "slug": "3decker-nx",
-      "title": "3decker-NX 1.3.9 suggerisce i driver per il telefono. Quale APK supporta Switch 2?",
-      "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
+      "title": "3decker-NX 1.4.9 permette di controllare quali giochi hanno un profilo",
+      "description": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch.",
       "date": "2026-12-19",
       "category": "pc-accessori",
       "projects": [
@@ -13,7 +13,9 @@
       ],
       "sources": [
         "https://github.com/3decker/3decker-NX",
-        "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9"
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9",
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.4.9",
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.4.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -25,10 +27,24 @@
           "type": "release",
           "identifier": "v1.3.9",
           "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v1.4.9",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.4.9"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v1.4.5",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.4.5"
         }
       ],
       "versions": [
-        "v1.3.9"
+        "v1.3.9",
+        "v1.4.5",
+        "v1.4.9"
       ]
     },
     {
@@ -695,8 +711,8 @@
     {
       "file": "src/content/news/2026-12-12-dozer.md",
       "slug": "dozer",
-      "title": "Dozer 0.2.9: Emulazione Switch 2 su PC",
-      "description": "Emulazione Switch 2 su PC. Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza.",
+      "title": "Dozer lavora alla compatibilità con Yoshi and the Mysterious Book",
+      "description": "Nei sorgenti arrivano correzioni grafiche per Yoshi and the Mysterious Book.",
       "date": "2026-12-12",
       "category": "pc-accessori",
       "projects": [
@@ -706,7 +722,8 @@
         "https://github.com/Mvii7/Dozer",
         "https://github.com/Mvii7/Dozer/blob/main/CHANGELOG_DOZER.md",
         "https://github.com/Mvii7/Dozer/commit/8029479d517225263ef0f5702007984428538167",
-        "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10"
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10",
+        "https://github.com/mvii7/dozer/commit/2ff8756415453a609f02c631e1be6f187a4b2a22"
       ],
       "eventIds": [],
       "repositories": [
@@ -724,6 +741,12 @@
           "type": "release",
           "identifier": "v0.2.10",
           "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "commit",
+          "identifier": "2ff8756415453a609f02c631e1be6f187a4b2a22",
+          "url": "https://github.com/mvii7/dozer/commit/2ff8756415453a609f02c631e1be6f187a4b2a22"
         }
       ],
       "versions": [
@@ -1022,14 +1045,24 @@
         "emblemweave"
       ],
       "sources": [
-        "https://github.com/XiONDiGiTaL/EmblemWeave"
+        "https://github.com/XiONDiGiTaL/EmblemWeave",
+        "https://github.com/XiONDiGiTaL/EmblemWeave/releases/tag/v0.1.48-beta.1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/xiondigital/emblemweave"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/xiondigital/emblemweave",
+          "type": "release",
+          "identifier": "v0.1.48-beta.1",
+          "url": "https://github.com/XiONDiGiTaL/EmblemWeave/releases/tag/v0.1.48-beta.1"
+        }
+      ],
+      "versions": [
+        "v0.1.48-beta.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-07-emulatori-rodpad-120hz.md",
@@ -4401,8 +4434,8 @@
     {
       "file": "src/content/news/2026-12-19-mtf-recomp.md",
       "slug": "mtf-recomp",
-      "title": "Mario Tennis Fever su Linux, MTF Recomp 0.3.0 prepara gli shader prima del match",
-      "description": "FSR 3 e una nuova schermata iniziale per la ricompilazione su PC. L’autore riporta 60 fps in una partita libera, con difetti grafici ancora aperti.",
+      "title": "Mario Tennis Fever su Linux, MTF Recomp 0.4.0 avvia anche il gioco base",
+      "description": "La 0.4.0 avvia anche il gioco base senza aggiornamento 327680. Lo sviluppatore riporta 60 FPS nelle partite libere.",
       "date": "2026-12-19",
       "category": "porting",
       "projects": [
@@ -4410,7 +4443,8 @@
       ],
       "sources": [
         "https://github.com/AngeloAscheri/mario-tennis-fever-recomp",
-        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0"
+        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0",
+        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -4422,10 +4456,17 @@
           "type": "release",
           "identifier": "v0.3.0",
           "url": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/angeloascheri/mario-tennis-fever-recomp",
+          "type": "release",
+          "identifier": "v0.4.0",
+          "url": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0"
         }
       ],
       "versions": [
-        "v0.3.0"
+        "v0.3.0",
+        "v0.4.0"
       ]
     },
     {
@@ -8095,13 +8136,21 @@
         "switch2-ble-con"
       ],
       "sources": [
-        "https://github.com/dodgedoge-dev/switch2-ble-con"
+        "https://github.com/dodgedoge-dev/switch2-ble-con",
+        "https://github.com/dodgedoge-dev/switch2-ble-con/commit/a663d5a6a8d82a51c6cc22e8f50a8fae7f7711a3"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/dodgedoge-dev/switch2-ble-con"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/dodgedoge-dev/switch2-ble-con",
+          "type": "commit",
+          "identifier": "a663d5a6a8d82a51c6cc22e8f50a8fae7f7711a3",
+          "url": "https://github.com/dodgedoge-dev/switch2-ble-con/commit/a663d5a6a8d82a51c6cc22e8f50a8fae7f7711a3"
+        }
+      ],
       "versions": []
     },
     {
@@ -8465,13 +8514,21 @@
         "switch2play"
       ],
       "sources": [
-        "https://github.com/Crssz/Switch2Play"
+        "https://github.com/Crssz/Switch2Play",
+        "https://github.com/Crssz/Switch2Play/commit/da98c7814720d1bee38bf97df5df031cb9385ff9"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/crssz/switch2play"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/crssz/switch2play",
+          "type": "commit",
+          "identifier": "da98c7814720d1bee38bf97df5df031cb9385ff9",
+          "url": "https://github.com/Crssz/Switch2Play/commit/da98c7814720d1bee38bf97df5df031cb9385ff9"
+        }
+      ],
       "versions": []
     },
     {
