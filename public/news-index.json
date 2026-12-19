@@ -2025,6 +2025,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-19-jinnxd-mods-zelda.md",
+      "slug": "jinnxd-mods-zelda",
+      "title": "Ocarina of Time su jinnxd, due mod per luci, ombre e risoluzione",
+      "description": "Una mod riscrive 14 passaggi grafici, l’altra sfrutta le unità Intel XMX per ricostruire l’immagine. Entrambe puntano alla versione 1.1.1.",
+      "date": "2026-12-19",
+      "category": "modding",
+      "projects": [
+        "jinnxd-mods"
+      ],
+      "sources": [
+        "https://github.com/kuxuflito/jinnxd-mods",
+        "https://github.com/kuxuflito/jinnxd-mods/commit/04f5ca92f068635ea88c7acad20e5b7dbcc88057"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kuxuflito/jinnxd-mods"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kuxuflito/jinnxd-mods",
+          "type": "commit",
+          "identifier": "04f5ca92f068635ea88c7acad20e5b7dbcc88057",
+          "url": "https://github.com/kuxuflito/jinnxd-mods/commit/04f5ca92f068635ea88c7acad20e5b7dbcc88057"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-18-joycon2android.md",
       "slug": "joycon2android",
       "title": "Joycon2Android: controller Switch 2 su Android",
@@ -2295,7 +2323,8 @@
         "https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5",
         "https://github.com/ouncebrew/kaihen/pull/47",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta",
-        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta"
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta",
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta"
       ],
       "eventIds": [],
       "repositories": [
@@ -2351,6 +2380,12 @@
           "type": "release",
           "identifier": "v1.6.0-beta",
           "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "release",
+          "identifier": "v1.7.0-beta",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta"
         }
       ],
       "versions": [
@@ -2358,7 +2393,8 @@
         "20261201.1",
         "v1.5",
         "v1.6.0-beta",
-        "v1.6.1-beta"
+        "v1.6.1-beta",
+        "v1.7.0-beta"
       ]
     },
     {
@@ -6381,7 +6417,8 @@
         "https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0",
         "https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92",
         "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1",
-        "https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc"
+        "https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc",
+        "https://github.com/6rimson/KaiKart/commit/ed4a133dd9a6580d1a9653996f44e488ce15c96c"
       ],
       "eventIds": [],
       "repositories": [
@@ -6428,6 +6465,12 @@
           "type": "commit",
           "identifier": "a46f5e75c78cbfbad4f9feadbc85c5919de070dc",
           "url": "https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc"
+        },
+        {
+          "repository": "https://github.com/6rimson/kaikart",
+          "type": "commit",
+          "identifier": "ed4a133dd9a6580d1a9653996f44e488ce15c96c",
+          "url": "https://github.com/6rimson/KaiKart/commit/ed4a133dd9a6580d1a9653996f44e488ce15c96c"
         }
       ],
       "versions": [

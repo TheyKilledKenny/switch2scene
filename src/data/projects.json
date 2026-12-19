@@ -604,13 +604,13 @@
   },
   {
     "slug": "civ-autoloader",
-    "version": "1.6.1-beta",
-    "checkedAt": "2026-12-08",
+    "version": "1.7.0-beta",
+    "checkedAt": "2026-12-19",
     "status": "Sperimentale",
     "description": "Strumento per riattivare kaiHEN attraverso Civilization VII dopo la preparazione iniziale.",
-    "requirements": "Configurazione iniziale compatibile; kaiHEN 20261127.1+ secondo la release.",
-    "details": "Versione 1.5 con distribuzione kaiHEN separata; fork consigliato 20261201.2 con fix R-launch e log su SD.",
-    "limits": "Non è un nuovo exploit. Il fork raccomandato non è ufficiale; la PR #47 upstream è aperta. Verificare firmware e componenti.",
+    "requirements": "Switch 2 su firmware 23.0.1 e Civilization VII su cartuccia 1.0.0. kaiHEN è separato.",
+    "details": "SeanHeuc misura circa 14 secondi per la seconda fase di un avvio riuscito, contro i 35 precedenti.",
+    "limits": "Beta. I tempi dipendono dalla configurazione. Restano rischi per la memoria interna e i salvataggi. Nessuna nuova compatibilità firmware dimostrata.",
     "history": [
       {
         "date": "2026-12-01",
@@ -619,13 +619,17 @@
       {
         "date": "2026-12-08",
         "text": "Gestore salvataggi grafico; rollback CivSwitchFS nella 1.6.1-beta."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "1.7.0 beta del 19 dicembre. Ridotte le attese nella seconda fase e corretti alcuni blocchi in avvio."
       }
     ],
     "name": "Civ-Autoloader",
     "category": "jailbreak",
     "author": "SeanHeuc",
     "repository": "https://github.com/SeanHeuc/civ-autoloader",
-    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta",
+    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta",
     "cover": "images/covers/projects/civ-autoloader.svg",
     "coverAlt": "Civ-Autoloader — Gestore salvataggi"
   },
@@ -1661,15 +1665,15 @@
     "name": "KaiKart",
     "author": "6rimson",
     "category": "porting",
-    "version": "0.5.3",
-    "checkedAt": "2026-12-18",
+    "version": "0.5.4",
+    "checkedAt": "2026-12-19",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione statica di Mario Kart Wii per Switch 2.",
     "requirements": "Disco PAL originale, kaiHEN, spazio SD.",
-    "details": "Launcher gioco e Retro Rewind, output fino a 4K e split screen.",
+    "details": "Il tag 0.5.4 ripristina l’audio durante le gare e aggiorna il supporto opzionale a Retro Rewind 6.14.3.",
     "limits": "Prestazioni dichiarate, risoluzioni/clock elevati richiedono risorse; non emulatore generico.",
     "repository": "https://github.com/6rimson/KaiKart",
-    "releases": "https://github.com/6rimson/KaiKart/releases/tag/v0.5.0",
+    "releases": "https://github.com/6rimson/KaiKart/releases/tag/v0.5.4",
     "history": [
       {
         "date": "2026-12-18",
@@ -1678,8 +1682,14 @@
       {
         "date": "2026-11-26",
         "text": "0.5.0: Ricompilazione statica di Mario Kart Wii per Switch 2."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Tag 0.5.4 del 18 dicembre. Audio in gara, passaggi tra le corse e Retro Rewind 6.14.3."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/kaikart.svg",
+    "coverAlt": "KaiKart — Mario Kart Wii su Switch 2"
   },
   {
     "slug": "izdoom",
@@ -6214,5 +6224,28 @@
     ],
     "cover": "images/covers/projects/ounce-rust.svg",
     "coverAlt": "Ounce per Rust — Libreria per sviluppatori"
+  },
+  {
+    "slug": "jinnxd-mods",
+    "name": "jinnxd mods",
+    "author": "kuxuflito",
+    "category": "modding",
+    "version": "04f5ca9",
+    "checkedAt": "2026-12-19",
+    "status": "Sorgenti e mod",
+    "description": "Raccolta di mod per i giochi di Zelda eseguiti con jinnxd.",
+    "requirements": "Emulatore jinnxd compatibile e copia personale del gioco nella versione indicata dalla mod. Per le due nuove mod di Ocarina of Time serve la versione 1.1.1.",
+    "details": "Faster shaders modifica 14 fasi grafiche. Network on matrix units usa le unità Intel XMX per la ricostruzione dell’immagine.",
+    "limits": "Nessuna misura indipendente delle prestazioni. La compatibilità con Switch 2 fisica non è documentata.",
+    "repository": "https://github.com/kuxuflito/jinnxd-mods",
+    "releases": "https://github.com/kuxuflito/jinnxd-mods",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Due mod grafiche per Ocarina of Time 1.1.1."
+      }
+    ],
+    "cover": "images/covers/projects/jinnxd-mods.svg",
+    "coverAlt": "jinnxd mods — Mod grafiche per Zelda"
   }
 ]

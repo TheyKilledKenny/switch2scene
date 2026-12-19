@@ -6,7 +6,9 @@ date: "2026-12-04"
 category: porting
 featured: false
 projects: ["terraria2nx2","emerald-nx","kaikart","izdoom","psp2i-switch2","sonic-riders-rebuilt"]
-sources: ["https://github.com/o-synapse/terrabuilder-nx2","https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2","https://github.com/6rimson/KaiKart/releases/tag/v0.5.0","https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0","https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1","https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc"]
+sources: ["https://github.com/o-synapse/terrabuilder-nx2","https://github.com/WolfThatMoos/emerald-nx/releases/tag/v0.5.0-switch2","https://github.com/6rimson/KaiKart/releases/tag/v0.5.0","https://github.com/byizmysh/IZDOOM/releases/tag/v0.2.0","https://github.com/Prlxd/psp2i-switch2-port/releases/tag/v0.9.92","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.12.1","https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc","https://github.com/6rimson/KaiKart/commit/ed4a133dd9a6580d1a9653996f44e488ce15c96c"]
+cover: "images/covers/news/porting-terraria-emerald-kaikart-doom.svg"
+coverAlt: "Porting nativi — Terraria, Mario Kart Wii e DOOM"
 ---
 
 ## 🎮 Terraria2NX2
@@ -24,3 +26,9 @@ Sonic Riders Rebuilt 0.12.1 aggiorna chat e crossplay; tutti i dispositivi devon
 Il commit del 16 dicembre porta il codice a 0.5.3: avvio più rapido e salvataggio delle impostazioni Config.toml sulla scheda, secondo il messaggio dell'autore. Retro Rewind 6.14.0; binari non verificati.
 
 [Fonte](https://github.com/6rimson/KaiKart/commit/a46f5e75c78cbfbad4f9feadbc85c5919de070dc).
+
+## Aggiornamento del 19 dicembre 2026 — KaiKart ritrova l’audio in gara
+
+Con la [versione 0.5.4](https://github.com/6rimson/KaiKart/commit/ed4a133dd9a6580d1a9653996f44e488ce15c96c) del 18 dicembre torna il sonoro durante le corse di Mario Kart Wii. Lo sviluppatore segnala anche passaggi più fluidi tra una gara e l’altra. Per chi usa la mod Retro Rewind, la versione indicata ora è la **6.14.3**. Chi gioca con il solo Mario Kart Wii può farne a meno.
+
+Il tag è pubblico. Non abbiamo provato il porting su console né misurato i tempi di caricamento.
