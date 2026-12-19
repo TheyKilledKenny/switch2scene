@@ -475,6 +475,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-chrono-trigger-belthasar.md",
+      "slug": "chrono-trigger-belthasar",
+      "title": "Chrono Trigger su Switch 2, Belthasar supera la schermata iniziale",
+      "description": "Lo sviluppatore ha iniziato una partita sulla console. Restano da verificare le sessioni lunghe e le prestazioni con le mod.",
+      "date": "2026-12-19",
+      "category": "porting",
+      "projects": [
+        "belthasar-ounce"
+      ],
+      "sources": [
+        "https://github.com/syboxez/BelthasarProject-Ounce/commit/85c3bb52bfb0b3d759e4099b02e3058a674576fa",
+        "https://github.com/syboxez/BelthasarProject-Ounce/blob/ounce/docs/SWITCH2.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/syboxez/belthasarproject-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/syboxez/belthasarproject-ounce",
+          "type": "commit",
+          "identifier": "85c3bb52bfb0b3d759e4099b02e3058a674576fa",
+          "url": "https://github.com/syboxez/BelthasarProject-Ounce/commit/85c3bb52bfb0b3d759e4099b02e3058a674576fa"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-civswitchfs-kaihen-split.md",
       "slug": "civswitchfs-kaihen-split",
       "title": "CivSwitchFS Split: Salvataggio e payload separati",
@@ -4172,6 +4200,41 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-19-minecraft-bedrop-prove.md",
+      "slug": "minecraft-bedrop-prove",
+      "title": "Minecraft su Switch 2, quanto è affidabile BedROP?",
+      "description": "Tre prove diverse, due console e un equivoco sul firmware 23.6.0. Cosa dicono davvero i numeri degli sviluppatori.",
+      "date": "2026-12-19",
+      "category": "jailbreak",
+      "projects": [
+        "bedrop"
+      ],
+      "sources": [
+        "https://github.com/falsidge/bedROP",
+        "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0",
+        "https://www.reddit.com/r/switch2hacks/comments/1ynlazm/github_canadabrymcswitchfskaihen_semiuntethered/",
+        "https://www.reddit.com/r/homebrew/comments/1ymk4uy/switch_2_bedropfskaihen_release_yes_bedrop/",
+        "https://github.com/kazumogux/bedropldn-windows-esp32"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/canadabry/mcswitchfs-kaihen",
+        "https://github.com/falsidge/bedrop",
+        "https://github.com/kazumogux/bedropldn-windows-esp32"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/canadabry/mcswitchfs-kaihen",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-14-mkw-recomp.md",
       "slug": "mkw-recomp",
       "title": "Mario Kart World su PC: mkw-recomp 0.1.25",
@@ -5912,11 +5975,15 @@
         "https://github.com/traumzip/Ounce2NX/pull/84",
         "https://github.com/jerbanpls/pkp2nx-rw",
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6",
-        "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.1"
+        "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.1",
+        "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/2894931f648104742cc79d87f424de06521a6cfc",
+        "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/69e8db868fcb3242af15f3aa307902727b6add89",
+        "https://github.com/jerbanpls/pkp2nx-rw/releases"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/jerbanpls/pkp2nx-rw",
+        "https://github.com/ralphelmurr/ounce2nx-lsfg",
         "https://github.com/traumzip/ounce2nx"
       ],
       "events": [
@@ -6009,6 +6076,18 @@
           "type": "release",
           "identifier": "vPKP1.1",
           "url": "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.1"
+        },
+        {
+          "repository": "https://github.com/ralphelmurr/ounce2nx-lsfg",
+          "type": "commit",
+          "identifier": "2894931f648104742cc79d87f424de06521a6cfc",
+          "url": "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/2894931f648104742cc79d87f424de06521a6cfc"
+        },
+        {
+          "repository": "https://github.com/ralphelmurr/ounce2nx-lsfg",
+          "type": "commit",
+          "identifier": "69e8db868fcb3242af15f3aa307902727b6add89",
+          "url": "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/69e8db868fcb3242af15f3aa307902727b6add89"
         }
       ],
       "versions": [
@@ -7055,13 +7134,21 @@
         "seedfusion"
       ],
       "sources": [
-        "https://github.com/yunwo-newbee/SeedFusion"
+        "https://github.com/yunwo-newbee/SeedFusion",
+        "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/yunwo-newbee/seedfusion"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "commit",
+          "identifier": "9e6623b98d8a1efbbd8289ba279924694fb50af9",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9"
+        }
+      ],
       "versions": []
     },
     {

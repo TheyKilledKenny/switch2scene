@@ -5275,7 +5275,7 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.0.2",
+    "version": "1.0.3 (sorgenti)",
     "status": "Sorgenti / sperimentale",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
@@ -5283,11 +5283,15 @@
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
     "releases": "https://github.com/yunwo-newbee/SeedFusion",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Il README indica backend allineato a SeedSwap 1.11.0 e una correzione separata per letture exFAT frammentate: da circa 3 a 59 MiB/s nel test dichiarato dall'autore. La modifica dipende da fork specifici di kaiHEN e nx2-flow."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Convertitore PC 1.4 autonomo e componente basato su un fork di nx2-flow 0.9.0."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -6247,5 +6251,28 @@
     ],
     "cover": "images/covers/projects/jinnxd-mods.svg",
     "coverAlt": "jinnxd mods — Mod grafiche per Zelda"
+  },
+  {
+    "slug": "belthasar-ounce",
+    "name": "BelthasarProject-Ounce",
+    "author": "syboxez",
+    "category": "porting",
+    "version": "85c3bb5",
+    "status": "Sorgenti sperimentali",
+    "checkedAt": "2026-12-19",
+    "description": "Porting di Chrono Trigger per Switch 2.",
+    "requirements": "kaiHEN, PC e copia personale di Chrono Trigger. Firmware esatto non dichiarato.",
+    "details": "Il programma non incorpora dati del gioco. Lo sviluppatore ha avviato una nuova partita sulla console.",
+    "limits": "Sessioni lunghe e prestazioni con le mod da verificare.",
+    "repository": "https://github.com/syboxez/BelthasarProject-Ounce",
+    "releases": "https://github.com/syboxez/BelthasarProject-Ounce",
+    "history": [
+      {
+        "date": "2026-12-19",
+        "text": "Prima prova documentata su console."
+      }
+    ],
+    "cover": "images/covers/projects/belthasar-ounce.svg",
+    "coverAlt": "Belthasar — Chrono Trigger su Switch 2"
   }
 ]
