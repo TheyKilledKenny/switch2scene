@@ -6564,19 +6564,23 @@
     "name": "Recompia",
     "category": "porting",
     "author": "Dittobyte",
-    "version": "0.25.9 (sorgenti)",
+    "version": "0.25.9",
     "status": "In sviluppo",
     "description": "Ricompilazione di Pokémon Pokopia per PC e Android.",
     "requirements": "Dati della propria copia di Pokopia per Switch 2.",
     "details": "Supporto per mod e obiettivi.",
     "limits": "La compatibilità multiplayer dipende dalle versioni usate.",
     "repository": "https://github.com/Dittobyte/Recompia",
-    "releases": "https://github.com/Dittobyte/Recompia",
+    "releases": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9",
     "checkedAt": "2026-12-20",
     "history": [
       {
         "date": "2026-12-20",
         "text": "I sorgenti della 0.25.9 aggiornano le mod ufficiali e la gestione degli obiettivi. Chi segue il progetto per il multiplayer deve tenere separate le due novità dal supporto alle sessioni cooperative, per cui questo aggiornamento non dà conferme."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Release 0.25.9 confermata. Controllo delle mod ufficiali all’avvio e progressi degli obiettivi separati per giocatore."
       }
     ],
     "cover": "images/covers/projects/recompia.svg",
@@ -6834,5 +6838,74 @@
     "coverAlt": "PKP2NX — Pokopia sulla prima Switch",
     "version": "PKP1.3 (sorgenti)",
     "checkedAt": "2026-12-20"
+  },
+  {
+    "slug": "wondershot",
+    "name": "Wondershot",
+    "category": "porting",
+    "author": "Kendoismebutmaybenot",
+    "version": "0.1.4-alpha.5",
+    "status": "Alpha",
+    "description": "Il programma che prepara Super Mario Bros. Wonder per PC ora si controlla anche con il pad. La nuova alpha riguarda Windows e Linux.",
+    "requirements": "PC con Vulkan e dati della propria copia di Super Mario Bros. Wonder per Switch 2.",
+    "details": "Con la 0.1.4-alpha.5 del 20 dicembre puoi scorrere i menu del Builder con la croce direzionale o la levetta sinistra. Quando chiudi una finestra, la selezione torna sul pulsante da cui eri partito. Su Windows e Linux sono supportati sia DualSense sia i controller Xbox.",
+    "limits": "La versione Windows è in alpha. Il supporto Linux e le partite online sono sperimentali.",
+    "repository": "https://github.com/Kendoismebutmaybenot/wondershot",
+    "releases": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il programma che prepara Super Mario Bros. Wonder per PC ora si controlla anche con il pad. La nuova alpha riguarda Windows e Linux."
+      }
+    ],
+    "cover": "images/covers/projects/wondershot.svg",
+    "coverAlt": "Wondershot — Super Mario Bros. Wonder su PC"
+  },
+  {
+    "slug": "botw-vietnamese",
+    "name": "BotW Vietnamese Mod",
+    "category": "modding",
+    "author": "JokerDKha",
+    "version": "1.0 Switch 2",
+    "status": "In sviluppo",
+    "description": "JokerDKha ha adattato la traduzione di DevilCatTeam alla Switch 2 Edition. Restano in inglese alcune voci di Zelda Notes e altre funzioni recenti.",
+    "requirements": "Copia personale di Breath of the Wild per Switch 2 e ambiente kaiHEN con LayeredFS. Firmware preciso non dichiarato.",
+    "details": "Il progetto riprende i dialoghi tradotti per la prima Switch e li adatta alle varianti americana ed europea del testo inglese. Il lavoro comprende i caratteri necessari per i segni diacritici vietnamiti e i loghi dei contenuti aggiuntivi, ridisegnati per la nuova risoluzione.",
+    "limits": "I caratteri conservano la risoluzione della prima Switch e in 4K possono apparire meno nitidi. La traduzione è un progetto amatoriale.",
+    "repository": "https://github.com/JokerDKha/BotW-Vietnamese-mod",
+    "releases": "https://github.com/JokerDKha/BotW-Vietnamese-mod",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "JokerDKha ha adattato la traduzione di DevilCatTeam alla Switch 2 Edition. Restano in inglese alcune voci di Zelda Notes e altre funzioni recenti."
+      }
+    ],
+    "cover": "images/covers/projects/botw-vietnamese.svg",
+    "coverAlt": "BotW Vietnamese Mod — Breath of the Wild in vietnamita"
+  },
+  {
+    "slug": "space-rangers-hd",
+    "name": "Space Rangers HD",
+    "category": "porting",
+    "author": "byizmysh",
+    "version": "0.5 (indicata dall’autore)",
+    "status": "In sviluppo",
+    "description": "Il port di A War Apart ha avviato una campagna su console. La nuova gestione dei salvataggi ha superato le prime prove su PC.",
+    "requirements": "Switch 2 con menu homebrew compatibile con libounce e copia personale Steam della versione HD, build 20648864.",
+    "details": "Nelle prove descritte da byizmysh, una prima build per Switch 2 ha raggiunto il menu principale, creato una campagna e avviato la battaglia di addestramento. Il port ARM64 usa libounce e OunceVK per portare sulla console il gioco per PC.",
+    "limits": "Restano da verificare su console la tenuta dei salvataggi nelle sessioni lunghe, la ripresa dopo la sospensione, l’audio e il gioco nel dock.",
+    "repository": "https://github.com/byizmysh/NX2-SpaceRangersHD",
+    "releases": "https://github.com/byizmysh/NX2-SpaceRangersHD",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il port di A War Apart ha avviato una campagna su console. La nuova gestione dei salvataggi ha superato le prime prove su PC."
+      }
+    ],
+    "cover": "images/covers/projects/space-rangers-hd.svg",
+    "coverAlt": "Space Rangers HD — La campagna su Switch 2"
   }
 ]

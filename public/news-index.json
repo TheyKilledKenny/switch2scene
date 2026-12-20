@@ -330,6 +330,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-20-botw-vietnamese.md",
+      "slug": "botw-vietnamese",
+      "title": "Breath of the Wild su Switch 2 ritrova i dialoghi in vietnamita",
+      "description": "JokerDKha ha adattato la traduzione di DevilCatTeam alla Switch 2 Edition. Restano in inglese alcune voci di Zelda Notes e altre funzioni recenti.",
+      "date": "2026-12-20",
+      "category": "modding",
+      "projects": [
+        "botw-vietnamese"
+      ],
+      "sources": [
+        "https://github.com/JokerDKha/BotW-Vietnamese-mod"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jokerdkha/botw-vietnamese-mod"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-bully-nx2.md",
       "slug": "bully-nx2",
       "title": "Bully NX2: Bully su Switch 2",
@@ -7420,7 +7440,8 @@
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4",
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.5",
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.6",
-        "https://github.com/Dittobyte/Recompia/commit/a4cc2203a1b3ef3100e58c79a8076a3a6055ede1"
+        "https://github.com/Dittobyte/Recompia/commit/a4cc2203a1b3ef3100e58c79a8076a3a6055ede1",
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9"
       ],
       "eventIds": [],
       "repositories": [
@@ -7450,12 +7471,19 @@
           "type": "commit",
           "identifier": "a4cc2203a1b3ef3100e58c79a8076a3a6055ede1",
           "url": "https://github.com/Dittobyte/Recompia/commit/a4cc2203a1b3ef3100e58c79a8076a3a6055ede1"
+        },
+        {
+          "repository": "https://github.com/dittobyte/recompia",
+          "type": "release",
+          "identifier": "v0.25.9",
+          "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9"
         }
       ],
       "versions": [
         "v0.25.4",
         "v0.25.5",
-        "v0.25.6"
+        "v0.25.6",
+        "v0.25.9"
       ]
     },
     {
@@ -8172,6 +8200,26 @@
         "v0.11.0",
         "v0.12.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-20-space-rangers-hd.md",
+      "slug": "space-rangers-hd",
+      "title": "Space Rangers HD su Switch 2 arriva alla battaglia di addestramento",
+      "description": "Il port di A War Apart ha avviato una campagna su console. La nuova gestione dei salvataggi ha superato le prime prove su PC.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "space-rangers-hd"
+      ],
+      "sources": [
+        "https://github.com/byizmysh/NX2-SpaceRangersHD"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/nx2-spacerangershd"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-18-spaceanimalsrecomp.md",
@@ -9803,6 +9851,37 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-20-wondershot.md",
+      "slug": "wondershot",
+      "title": "Wondershot si aggiorna dal divano con DualSense e controller Xbox",
+      "description": "Il programma che prepara Super Mario Bros. Wonder per PC ora si controlla anche con il pad. La nuova alpha riguarda Windows e Linux.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "wondershot"
+      ],
+      "sources": [
+        "https://github.com/Kendoismebutmaybenot/wondershot",
+        "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5",
+        "https://recomplauncher.com/game/wondershot"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kendoismebutmaybenot/wondershot"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kendoismebutmaybenot/wondershot",
+          "type": "release",
+          "identifier": "v0.1.4-alpha.5",
+          "url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5"
+        }
+      ],
+      "versions": [
+        "v0.1.4-alpha.5"
+      ]
     },
     {
       "file": "src/content/news/2026-12-07-wwhd-040-wind-waker-switch2.md",
