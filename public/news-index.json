@@ -217,7 +217,8 @@
         "https://github.com/kazumogux/bedropldn-windows-esp32",
         "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0",
         "https://github.com/kazumogux/bedropldn-windows-esp32/releases/tag/v0.2.1-pre",
-        "https://www.reddit.com/r/switch2hacks/comments/1yn80vy/finally_got_semiuntethered_bedrop_working_my/"
+        "https://www.reddit.com/r/switch2hacks/comments/1yn80vy/finally_got_semiuntethered_bedrop_working_my/",
+        "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/"
       ],
       "eventIds": [],
       "repositories": [
@@ -1432,6 +1433,48 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-20-gungnir.md",
+      "slug": "gungnir",
+      "title": "Gungnir è il nome del port di Final Fantasy XIII per Switch 2",
+      "description": "RAM-1EL distingue il progetto dalla versione per la prima Switch. Le prime misure in portatile favoriscono i 720p.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "gungnir"
+      ],
+      "sources": [
+        "https://github.com/RAM-1EL/gungnir",
+        "https://github.com/RAM-1EL/gungnir/commit/87d66e92497173803e02e62d96ccefc4422411d9",
+        "https://github.com/RAM-1EL/gungnir/commit/4ac26a1c5bc2170f16b15598516acc59195e3427",
+        "https://github.com/RAM-1EL/gungnir/commit/928396f6f013e3311039399f49fcc02e0cb8f1b7"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ram-1el/gungnir"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ram-1el/gungnir",
+          "type": "commit",
+          "identifier": "87d66e92497173803e02e62d96ccefc4422411d9",
+          "url": "https://github.com/RAM-1EL/gungnir/commit/87d66e92497173803e02e62d96ccefc4422411d9"
+        },
+        {
+          "repository": "https://github.com/ram-1el/gungnir",
+          "type": "commit",
+          "identifier": "4ac26a1c5bc2170f16b15598516acc59195e3427",
+          "url": "https://github.com/RAM-1EL/gungnir/commit/4ac26a1c5bc2170f16b15598516acc59195e3427"
+        },
+        {
+          "repository": "https://github.com/ram-1el/gungnir",
+          "type": "commit",
+          "identifier": "928396f6f013e3311039399f49fcc02e0cb8f1b7",
+          "url": "https://github.com/RAM-1EL/gungnir/commit/928396f6f013e3311039399f49fcc02e0cb8f1b7"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-hamidashi-creative-semi-untethered.md",
       "slug": "hamidashi-creative-semi-untethered",
       "title": "Hamidashi Creative: un nuovo percorso semi-untethered per kaiHEN",
@@ -2239,6 +2282,35 @@
       "versions": [
         "v0.1.0-beta"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-20-kaidockperf-bokalmaga.md",
+      "slug": "kaidockperf-bokalmaga",
+      "title": "kaiDockPerf spinge le frequenze oltre il profilo dock in portatile",
+      "description": "Il fork di bokalmaga aggiunge profili sperimentali per CPU, GPU e memoria. La prova con Final Fantasy VII Rebirth copre solo una combinazione.",
+      "date": "2026-12-20",
+      "category": "modding",
+      "projects": [
+        "kaidockperf-bokalmaga"
+      ],
+      "sources": [
+        "https://github.com/bokalmaga/kaiDockPerf",
+        "https://github.com/bokalmaga/kaiDockPerf/commit/55b1e47dd734e467d7b7cc809c37b36bc6800476",
+        "https://www.reddit.com/r/switch2hacks/comments/1yonnvi/release_kaidockperf_fork_unlocked_switch_2/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bokalmaga/kaidockperf"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/bokalmaga/kaidockperf",
+          "type": "commit",
+          "identifier": "55b1e47dd734e467d7b7cc809c37b36bc6800476",
+          "url": "https://github.com/bokalmaga/kaiDockPerf/commit/55b1e47dd734e467d7b7cc809c37b36bc6800476"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-kaidump-110-fat32.md",
@@ -3764,7 +3836,8 @@
         "https://github.com/zortos293/Lichii/pull/3190",
         "https://github.com/zortos293/Lichii/releases/tag/build-650",
         "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7",
-        "https://github.com/zortos293/Lichii/releases/tag/build-715"
+        "https://github.com/zortos293/Lichii/releases/tag/build-715",
+        "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be"
       ],
       "eventIds": [],
       "repositories": [
@@ -3812,6 +3885,12 @@
           "type": "release",
           "identifier": "build-715",
           "url": "https://github.com/zortos293/Lichii/releases/tag/build-715"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "d89cdbc72de4ea5e1dba822d5be209fc692a79be",
+          "url": "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be"
         }
       ],
       "versions": [
@@ -4152,7 +4231,8 @@
         "https://github.com/kazar-root/LunaNX",
         "https://github.com/kazar-root/LunaNX/pull/7",
         "https://github.com/kazar-root/LunaNX/commit/6151093655d14048eac61a0478d4533831324672",
-        "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.0"
+        "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.0",
+        "https://github.com/kazar-root/LunaNX/commit/e94ae50fa6dc94e67b8327699742397336622452"
       ],
       "eventIds": [],
       "repositories": [
@@ -4194,6 +4274,12 @@
           "type": "release",
           "identifier": "v5.0.0",
           "url": "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.0"
+        },
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "commit",
+          "identifier": "e94ae50fa6dc94e67b8327699742397336622452",
+          "url": "https://github.com/kazar-root/LunaNX/commit/e94ae50fa6dc94e67b8327699742397336622452"
         }
       ],
       "versions": [
@@ -4481,7 +4567,8 @@
       ],
       "sources": [
         "https://github.com/RAM-1EL/murasama",
-        "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0"
+        "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0",
+        "https://github.com/RAM-1EL/murasama/commit/94bd2a07c9647390ee4008020f27a1da8e8ad2f1"
       ],
       "eventIds": [],
       "repositories": [
@@ -4493,6 +4580,12 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/ram-1el/murasama",
+          "type": "commit",
+          "identifier": "94bd2a07c9647390ee4008020f27a1da8e8ad2f1",
+          "url": "https://github.com/RAM-1EL/murasama/commit/94bd2a07c9647390ee4008020f27a1da8e8ad2f1"
         }
       ],
       "versions": [
@@ -5319,7 +5412,8 @@
         "https://github.com/Olmectron/nx2-flow/commit/810a96109d7e410aa279bdbf21ae617078418c21",
         "https://github.com/Olmectron/nx2-flow/commit/eacd22abf3896f08ab518539fcf1b83118a38507",
         "https://github.com/Olmectron/nx2-flow/issues/155",
-        "https://github.com/Olmectron/nx2-flow/issues/156"
+        "https://github.com/Olmectron/nx2-flow/issues/156",
+        "https://github.com/Olmectron/nx2-flow/commit/0ed2574d29201d25871f5cb5e028d317a158c180"
       ],
       "eventIds": [],
       "repositories": [
@@ -5424,6 +5518,12 @@
           "type": "issue",
           "identifier": "156",
           "url": "https://github.com/Olmectron/nx2-flow/issues/156"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "commit",
+          "identifier": "0ed2574d29201d25871f5cb5e028d317a158c180",
+          "url": "https://github.com/Olmectron/nx2-flow/commit/0ed2574d29201d25871f5cb5e028d317a158c180"
         }
       ],
       "versions": [
@@ -6096,7 +6196,9 @@
         "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.1",
         "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/2894931f648104742cc79d87f424de06521a6cfc",
         "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/69e8db868fcb3242af15f3aa307902727b6add89",
-        "https://github.com/jerbanpls/pkp2nx-rw/releases"
+        "https://github.com/jerbanpls/pkp2nx-rw/releases",
+        "https://github.com/traumzip/Ounce2NX/commit/61aaa691c87f34bd940b708667a2b52ea0f2db83",
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -6206,6 +6308,18 @@
           "type": "commit",
           "identifier": "69e8db868fcb3242af15f3aa307902727b6add89",
           "url": "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/69e8db868fcb3242af15f3aa307902727b6add89"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "commit",
+          "identifier": "61aaa691c87f34bd940b708667a2b52ea0f2db83",
+          "url": "https://github.com/traumzip/Ounce2NX/commit/61aaa691c87f34bd940b708667a2b52ea0f2db83"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.6.3",
+          "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3"
         }
       ],
       "versions": [
@@ -6216,8 +6330,44 @@
         "v0.1.4.1",
         "v0.1.5",
         "v0.1.6",
+        "v0.1.6.3",
         "vPKP1.1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-20-ouncecord.md",
+      "slug": "ouncecord",
+      "title": "OunceCord corregge la chat vocale di Discord e aggiunge le risposte ai messaggi",
+      "description": "La beta 0.2.1 interviene su un errore che bloccava il collegamento ai canali vocali. Arrivano reazioni e thread.",
+      "date": "2026-12-20",
+      "category": "homebrew",
+      "projects": [
+        "ouncecord"
+      ],
+      "sources": [
+        "https://github.com/nyathea/OunceCord",
+        "https://github.com/nyathea/OunceCord/commit/ef9a8f92dabe1c5c01c7f7499fa1c75830a2326e",
+        "https://github.com/nyathea/OunceCord/commit/5b1ebc4d6c23e5ec5bf3f91adb9b7c498c45df27"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nyathea/ouncecord"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nyathea/ouncecord",
+          "type": "commit",
+          "identifier": "ef9a8f92dabe1c5c01c7f7499fa1c75830a2326e",
+          "url": "https://github.com/nyathea/OunceCord/commit/ef9a8f92dabe1c5c01c7f7499fa1c75830a2326e"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncecord",
+          "type": "commit",
+          "identifier": "5b1ebc4d6c23e5ec5bf3f91adb9b7c498c45df27",
+          "url": "https://github.com/nyathea/OunceCord/commit/5b1ebc4d6c23e5ec5bf3f91adb9b7c498c45df27"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-07-ouncedew-valley-stardew-mod-switch2.md",
@@ -6421,6 +6571,34 @@
           "type": "commit",
           "identifier": "25d0cb65fe30d46d85dcfa281593617fb1b2c30b",
           "url": "https://github.com/pawchive/ovrclock-tool/commit/25d0cb65fe30d46d85dcfa281593617fb1b2c30b"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-20-ozone.md",
+      "slug": "ozone",
+      "title": "Ozone lavora al port di alcuni componenti di Atmosphère su Switch 2",
+      "description": "Il progetto punta a rendere utilizzabili librerie per homebrew e singoli moduli di sistema. Lo sviluppo comprende una piattaforma virtuale per i test.",
+      "date": "2026-12-20",
+      "category": "modding",
+      "projects": [
+        "ozone"
+      ],
+      "sources": [
+        "https://github.com/Malev0/Ozone",
+        "https://github.com/Malev0/Ozone/commit/5a1139843e205ce0478c35059f0c728087650aac"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/malev0/ozone"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/malev0/ozone",
+          "type": "commit",
+          "identifier": "5a1139843e205ce0478c35059f0c728087650aac",
+          "url": "https://github.com/Malev0/Ozone/commit/5a1139843e205ce0478c35059f0c728087650aac"
         }
       ],
       "versions": []
@@ -7984,7 +8162,8 @@
         "https://github.com/Rodpad/SW2Tide/releases/tag/v0.7",
         "https://github.com/Rodpad/SW2Tide/commit/fb8a946afbd8d061863b76c0480e4e0a4b593c78",
         "https://github.com/Rodpad/SW2Tide/releases/tag/v0.8",
-        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.81"
+        "https://github.com/Rodpad/SW2Tide/releases/tag/v0.81",
+        "https://github.com/Rodpad/SW2Tide/commit/17f4da923161e8c37dbd11915cf9915882032419"
       ],
       "eventIds": [],
       "repositories": [
@@ -8014,6 +8193,12 @@
           "type": "release",
           "identifier": "v0.81",
           "url": "https://github.com/Rodpad/SW2Tide/releases/tag/v0.81"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2tide",
+          "type": "commit",
+          "identifier": "17f4da923161e8c37dbd11915cf9915882032419",
+          "url": "https://github.com/Rodpad/SW2Tide/commit/17f4da923161e8c37dbd11915cf9915882032419"
         }
       ],
       "versions": [
@@ -8482,6 +8667,34 @@
       "versions": [
         "v0.1.0-preview.1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-20-switch2mouse.md",
+      "slug": "switch2mouse",
+      "title": "Con switch2mouse il Pro Controller muove il cursore su Windows",
+      "description": "Il programma usa via USB i Pro Controller di entrambe le generazioni e permette di personalizzare i pulsanti senza Steam.",
+      "date": "2026-12-20",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2mouse"
+      ],
+      "sources": [
+        "https://github.com/jfalvarez1/switch2mouse",
+        "https://github.com/jfalvarez1/switch2mouse/commit/18fa30c3754c81d49f5bde7dae304b437be07700"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jfalvarez1/switch2mouse"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/jfalvarez1/switch2mouse",
+          "type": "commit",
+          "identifier": "18fa30c3754c81d49f5bde7dae304b437be07700",
+          "url": "https://github.com/jfalvarez1/switch2mouse/commit/18fa30c3754c81d49f5bde7dae304b437be07700"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-18-switch2pc.md",
@@ -9248,7 +9461,8 @@
         "xc2-ns2-recomp"
       ],
       "sources": [
-        "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1"
+        "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1",
+        "https://github.com/weile10000/xc2-ns2-recomp/commit/71cac71765802b7cf9fa0ee6097d6bc021bbeef8"
       ],
       "eventIds": [],
       "repositories": [
@@ -9260,6 +9474,12 @@
           "type": "release",
           "identifier": "v0.4.1",
           "url": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1"
+        },
+        {
+          "repository": "https://github.com/weile10000/xc2-ns2-recomp",
+          "type": "commit",
+          "identifier": "71cac71765802b7cf9fa0ee6097d6bc021bbeef8",
+          "url": "https://github.com/weile10000/xc2-ns2-recomp/commit/71cac71765802b7cf9fa0ee6097d6bc021bbeef8"
         }
       ],
       "versions": [

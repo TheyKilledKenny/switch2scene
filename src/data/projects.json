@@ -80,7 +80,7 @@
     "category": "loaders",
     "author": "Olmectron",
     "version": "0.8.2",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
@@ -148,6 +148,10 @@
       {
         "date": "2026-12-19",
         "text": "Correzioni nei sorgenti per tastiera e salvataggi condivisi. La 0.9.0 resta una prerelease."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Nei sorgenti della 0.9.1 del 19 dicembre il game loader diventa la scelta predefinita anche per i giochi Switch 2. Il progetto gestisce la migrazione dei salvataggi e mantiene LayeredFS come alternativa. Il cambiamento riguarda il metodo di avvio e da solo non garantisce la compatibilità dei singoli giochi."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -2420,15 +2424,15 @@
     "name": "Ounce2NX",
     "author": "traumzip",
     "category": "porting",
-    "version": "0.1.6",
-    "checkedAt": "2026-12-19",
+    "version": "0.1.6.3",
+    "checkedAt": "2026-12-20",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
     "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco. 0.1.4: Nuova regolazione del dettaglio delle texture per Pokopia, Fast Fusion e Mario Tennis Fever; estrazione shader RE Engine e Unreal Engine; ottimizzazioni di rendering e latenza per Mario Tennis Fever.",
     "limits": "Pokopia e Mario Tennis Fever indicati nella FAQ; Fast Fusion in sviluppo. Calo di frame rate, difetti grafici, dock non testato, nessuna verifica indipendente.",
     "repository": "https://github.com/traumzip/Ounce2NX",
-    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6",
+    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3",
     "history": [
       {
         "date": "2026-12-19",
@@ -2469,6 +2473,10 @@
       {
         "date": "2026-12-12",
         "text": "La versione 0.1.4.1 disattiva il limitatore rielaborato a 30 FPS di Mario Tennis Fever per correggere un blocco nella modalità torre. È necessario ricostruire i titoli; nessun test indipendente."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "La 0.1.6.3 del 19 dicembre corregge secondo l’autore il crash al menu introdotto nelle due versioni precedenti. Per beneficiare della correzione occorre ricreare la conversione. Il progetto riguarda la prima Switch."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
@@ -3018,9 +3026,13 @@
       {
         "date": "2026-12-10",
         "text": "Build 650 (4c0e80c), pre-release automatica; distinta dalla build stabile 596."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Il 20 dicembre gli sviluppatori riferiscono un’accelerazione di circa dieci volte in una singola fase di traduzione degli shader più grandi, studiata anche su Kirby Air Riders. Il dato misura il tempo di elaborazione di quella fase. Per valutare gli FPS in gioco servono prove separate."
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/lichii.svg",
     "coverAlt": "Lichii — Emulazione su sistemi esterni"
   },
@@ -3440,6 +3452,10 @@
       {
         "date": "2026-12-15",
         "text": "Il codice della versione 4.4.0 introduce nuove opzioni di gestione dei controller. Il commit non equivale alla disponibilità di una release binaria."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Il codice della 5.0.1 del 19 dicembre corregge arresti improvvisi durante la ricerca e la navigazione. Interviene anche sul multiplayer locale e sulla cancellazione di un avvio già richiesto."
       }
     ],
     "version": "5.0.0",
@@ -3447,7 +3463,7 @@
     "details": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software.",
     "repository": "https://github.com/kazar-root/LunaNX",
     "releases": "https://github.com/kazar-root/LunaNX/releases/tag/v4.2.0",
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/lunanx.svg",
     "coverAlt": "LunaNX — Cloud gaming su Switch 2"
   },
@@ -3492,9 +3508,13 @@
       {
         "date": "2026-12-19",
         "text": "Il progetto Windows separato aggiunge nella 0.2.1-pre la Super Mini, non testata su hardware dall’autore."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Il 20 dicembre un giocatore ha riferito tre tentativi con Minecraft 26.62 e kaiHEN 20261201.1. Il messaggio di successo è comparso, ma il gioco si è chiuso con un errore e il menu homebrew non è partito. Il firmware della console resta sconosciuto. Questo singolo resoconto mostra perché conviene distinguere il messaggio a schermo dall’avvio effettivo del menu."
       }
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/bedrop.svg",
     "coverAlt": "BedROP — Entrypoint Minecraft Bedrock"
   },
@@ -4336,9 +4356,13 @@
       {
         "date": "2026-12-12",
         "text": "La prima release pubblica 0.7, datata 11 dicembre UTC, distribuisce il NRO. Restano i limiti delle API non ufficiali e l'assenza di test indipendenti."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Con il codice 0.92 del 19 dicembre il lettore TIDAL esclude dalle build destinate al pubblico il server usato dagli sviluppatori per i test remoti. La modifica riguarda quel servizio di prova, distinto dai comandi web del lettore."
       }
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/sw2tide.svg",
     "coverAlt": "SW2Tide — Lettore musicale nativo"
   },
@@ -5005,9 +5029,13 @@
       {
         "date": "2026-12-17",
         "text": "Nuove texture, armi e grafica su PC"
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Dal 20 dicembre la ricompilazione per PC identifica automaticamente il tipo di materiale prima di applicare i riflessi. Se manca una corrispondenza, torna al metodo precedente. La modifica nei sorgenti punta a ridurre gli effetti metallici fuori posto."
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/xc2-ns2-recomp.svg",
     "coverAlt": "XC2 NS2 Recomp — Nuove texture, armi e grafica su PC"
   },
@@ -5923,15 +5951,19 @@
     "status": "Release sperimentale",
     "description": "La ricompilazione della versione Xbox 360 arriva alla 1.0.0. L’autore riporta 60 FPS per buona parte delle prove in portatile.",
     "requirements": "Switch 2 con kaiHEN e copia personale Xbox 360 USA o europea.",
-    "details": "Ricompilazione statica basata su mgr-nx-deko, con rendering Vulkan tramite OunceVK.",
+    "details": "Il 19 dicembre RAM-1EL ha chiarito che le build principali usano **drako3d** e generano gli shader direttamente sulla console. Restano disponibili varianti Vulkan. Chi confronta le prestazioni deve quindi indicare anche quale versione ha provato.",
     "limits": "Prestazioni dichiarate dall’autore. I tagli più complessi possono provocare cali. Firmware esatto non specificato.",
     "repository": "https://github.com/RAM-1EL/murasama",
     "releases": "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Ricompilazione statica basata su mgr-nx-deko, con rendering Vulkan tramite OunceVK."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Il 19 dicembre RAM-1EL ha chiarito che le build principali usano drako3d e generano gli shader direttamente sulla console. Restano disponibili varianti Vulkan. Chi confronta le prestazioni deve quindi indicare anche quale versione ha provato."
       }
     ],
     "cover": "images/covers/projects/murasama.svg",
@@ -6339,5 +6371,120 @@
     "checkedAt": "2026-12-19",
     "cover": "images/covers/projects/headchii.svg",
     "coverAlt": "Headchii — Ocarina of Time su PC"
+  },
+  {
+    "slug": "ouncecord",
+    "name": "OunceCord",
+    "category": "homebrew",
+    "author": "nyathea",
+    "version": "0.2.1-beta (sorgenti)",
+    "status": "In sviluppo",
+    "description": "La beta 0.2.1 interviene su un errore che bloccava il collegamento ai canali vocali. Arrivano reazioni e thread.",
+    "requirements": "Switch 2 con kaiHEN. Firmware esatto non indicato.",
+    "details": "Il 19 dicembre nyathea ha corretto nei sorgenti un errore 404 durante la connessione audio. Dal menu di un messaggio si può rispondere o aggiungere una reazione. La barra laterale si richiude per lasciare più spazio alla conversazione.",
+    "limits": "L’autore avverte che usare un client di terze parti può esporre l’account a sanzioni da parte di Discord. Disponibilità della build aggiornata da confermare.",
+    "repository": "https://github.com/nyathea/OunceCord",
+    "releases": "https://github.com/nyathea/OunceCord",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "La beta 0.2.1 interviene su un errore che bloccava il collegamento ai canali vocali. Arrivano reazioni e thread."
+      }
+    ],
+    "cover": "images/covers/projects/ouncecord.svg",
+    "coverAlt": "OunceCord — Discord su Switch 2"
+  },
+  {
+    "slug": "kaidockperf-bokalmaga",
+    "name": "kaiDockPerf",
+    "category": "modding",
+    "author": "bokalmaga",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il fork di bokalmaga aggiunge profili sperimentali per CPU, GPU e memoria. La prova con Final Fantasy VII Rebirth copre solo una combinazione.",
+    "requirements": "Switch 2 alimentata via cavo con kaiHEN 20261201.1, firmware 23.0.1.",
+    "details": "Il plugin permette ai giochi di usare il profilo dock sullo schermo integrato. Il fork annunciato il 19 dicembre espone una frequenza GPU fino a 1.389,75 MHz. Nel test descritto da bokalmaga con Final Fantasy VII Rebirth la GPU era invece a 1.007,25 MHz, con CPU a 1.702,4 MHz e memoria a 3.750 MHz. Il 20 dicembre sono state corrette alcune sovrapposizioni nei menu.",
+    "limits": "La stabilità alla frequenza GPU massima resta da dimostrare. I profili sperimentali possono causare calore eccessivo e crash.",
+    "repository": "https://github.com/bokalmaga/kaiDockPerf",
+    "releases": "https://github.com/bokalmaga/kaiDockPerf",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il fork di bokalmaga aggiunge profili sperimentali per CPU, GPU e memoria. La prova con Final Fantasy VII Rebirth copre solo una combinazione."
+      }
+    ],
+    "cover": "images/covers/projects/kaidockperf-bokalmaga.svg",
+    "coverAlt": "kaiDockPerf — Profili in portatile"
+  },
+  {
+    "slug": "gungnir",
+    "name": "gungnir",
+    "category": "porting",
+    "author": "RAM-1EL",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "RAM-1EL distingue il progetto dalla versione per la prima Switch. Le prime misure in portatile favoriscono i 720p.",
+    "requirements": "Dati originali di Final Fantasy XIII per Xbox 360. Firmware non precisato.",
+    "details": "Il 20 dicembre RAM-1EL ha aggiornato il nome del progetto nella pagina e nel menu homebrew. La ricompilazione parte dal gioco Xbox 360. Secondo l’autore, con FSR1 a 720p in portatile si raggiungono i 60 FPS, mentre a 1080p si scende a circa 45–50 FPS.",
+    "limits": "I dati provengono dallo sviluppatore. Le release di fnxf_xiii riguardano la prima Switch. Disponibilità del pacchetto per Switch 2 da verificare.",
+    "repository": "https://github.com/RAM-1EL/gungnir",
+    "releases": "https://github.com/RAM-1EL/gungnir",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "RAM-1EL distingue il progetto dalla versione per la prima Switch. Le prime misure in portatile favoriscono i 720p."
+      }
+    ],
+    "cover": "images/covers/projects/gungnir.svg",
+    "coverAlt": "gungnir — Final Fantasy XIII"
+  },
+  {
+    "slug": "switch2mouse",
+    "name": "switch2mouse",
+    "category": "pc-accessori",
+    "author": "jfalvarez1",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il programma usa via USB i Pro Controller di entrambe le generazioni e permette di personalizzare i pulsanti senza Steam.",
+    "requirements": "PC Windows e Pro Controller collegato via USB.",
+    "details": "Chi usa il PC dal divano può spostare il puntatore e fare clic senza passare dal controller al mouse. La documentazione aggiornata il 20 dicembre mostra la disposizione iniziale dei comandi e indica quali tasti si possono riassegnare, comprese le singole direzioni della croce digitale.",
+    "limits": "La documentazione riguarda il collegamento via cavo. Il funzionamento via Bluetooth resta da verificare.",
+    "repository": "https://github.com/jfalvarez1/switch2mouse",
+    "releases": "https://github.com/jfalvarez1/switch2mouse",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il programma usa via USB i Pro Controller di entrambe le generazioni e permette di personalizzare i pulsanti senza Steam."
+      }
+    ],
+    "cover": "images/covers/projects/switch2mouse.svg",
+    "coverAlt": "switch2mouse — Mouse su Windows"
+  },
+  {
+    "slug": "ozone",
+    "name": "Ozone",
+    "category": "modding",
+    "author": "Malev0",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il progetto punta a rendere utilizzabili librerie per homebrew e singoli moduli di sistema. Lo sviluppo comprende una piattaforma virtuale per i test.",
+    "requirements": "Ambiente di sviluppo per Ounce. Firmware retail compatibile non dichiarato.",
+    "details": "Il 20 dicembre il progetto ha adattato il contatore di tempo della macchina virtuale alla frequenza attesa dal firmware. Una differenza tra i due orologi può far scadere prima o dopo il previsto le attese del software durante le prove.",
+    "limits": "Gli sviluppatori escludono un custom firmware completo. I progressi sulla macchina virtuale non dimostrano un nuovo accesso su console retail.",
+    "repository": "https://github.com/Malev0/Ozone",
+    "releases": "https://github.com/Malev0/Ozone",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il progetto punta a rendere utilizzabili librerie per homebrew e singoli moduli di sistema. Lo sviluppo comprende una piattaforma virtuale per i test."
+      }
+    ],
+    "cover": "images/covers/projects/ozone.svg",
+    "coverAlt": "Ozone — Moduli di sistema"
   }
 ]
