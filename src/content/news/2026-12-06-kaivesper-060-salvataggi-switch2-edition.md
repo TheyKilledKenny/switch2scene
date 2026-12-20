@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: loaders
 featured: true
 projects: ["kaivesper","kaivesper-prep"]
-sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta","https://github.com/Sank-kab/Kai-MTP"]
+sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta","https://github.com/Sank-kab/Kai-MTP","https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c","https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c"]
 cover: "images/covers/news/kaivesper-060-salvataggi-switch2-edition.svg"
 coverAlt: "KaiVesper 0.6.0 — Salvataggi su SD e Switch 2 Edition"
 ---
@@ -36,3 +36,11 @@ Il companion Windows ripristina i trasferimenti USB MTP diretti in tutte e tre l
 Il builder integra il commit kaiHEN 75b2ab1c con le PR #63, #65 e #70, dedicate alla gestione dinamica dei plugin e al reload. È una build specifica del progetto, non una nuova release ufficiale di kaiHEN. L'autore dichiara velocità USB fino a circa 200 MiB/s con Kai-MTP e USB 3.0; non abbiamo verificato indipendentemente queste prestazioni. Il firmware esatto non è specificato nella release e la compatibilità con 23.5.0 non è dimostrata.
 
 La prerelease è disponibile come [ZIP Windows](https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta). Conservate backup dei vostri dati prima di aggiornare.
+
+## Aggiornamento del 20 dicembre 2026 — Interfaccia a 720p e ripristino dei salvataggi
+
+I sorgenti di **KaiVesper 0.7.1 beta** introducono una nuova interfaccia a 720p e la possibilità di ripristinare lo stato precedente dei salvataggi in caso di errore. Su Windows **KaiVesper-Prep 0.7.2 beta** corregge problemi nei trasferimenti MTP e nella gestione dei contenuti aggiuntivi.
+
+Il progetto indica firmware 23.0.1 e hbmenu. FAT32 rimane sperimentale e l’autore non ha provato una scheda fisica in questo formato. Conviene conservare una copia separata dei progressi. Per entrambe le versioni abbiamo verificato il codice, mentre la distribuzione dei pacchetti resta da confermare.
+
+[Fonte originale](https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c) · [Fonte complementare](https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c)

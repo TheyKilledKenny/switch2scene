@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: jailbreak
 featured: false
 projects: ["seedsow-semi-untethered"]
-sources: ["https://gitlab.com/rushinz/seedsow-semi-untethered","https://github.com/Malev0/seedsow-fs-kaihen","https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/","https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2"]
+sources: ["https://gitlab.com/rushinz/seedsow-semi-untethered","https://github.com/Malev0/seedsow-fs-kaihen","https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/","https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2","https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/page-3","https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1"]
 cover: "images/covers/news/seedsow-semi-untethered.svg"
 coverAlt: "Seedsow semi-untethered — Avvio semi-untethered"
 ---
@@ -32,3 +32,9 @@ L'installer Seedsow FS-Kaihen 0.10.0 del 14 dicembre permette di scegliere il fo
 ## Aggiornamento del 19 dicembre 2026
 
 La cronologia pubblica di rushinz conferma la versione **1.0.2 del 5 dicembre**. Il numero 0.10.0 citato sopra riguarda invece l’installer di Malev0. I due progetti hanno versioni indipendenti. Il riferimento rimane il firmware 23.0.1 e restano validi gli avvisi sulla possibile perdita dei salvataggi. Nessuna estensione del supporto al 23.6.0 è documentata da questa release.
+
+## Aggiornamento del 20 dicembre 2026 — Una segnalazione sul fork di SeanHeuc
+
+Sul forum GBAtemp un utente segnala che l’installer **Seedsow FS-Kaihen** può indicare come incompleto il pacchetto 20261219.1 del fork di SeanHeuc. La discussione collega il messaggio alla nuova disposizione dei file. Il caso riguarda quella specifica combinazione di installer e pacchetto. Non abbiamo una verifica indipendente della correzione.
+
+[Discussione su GBAtemp](https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/page-3) · [Fonte complementare](https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1)

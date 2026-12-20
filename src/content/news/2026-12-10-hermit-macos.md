@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: porting
 featured: false
 projects: ["hermit"]
-sources: ["https://github.com/azmasm/hermit/releases/tag/v0.5.1","https://github.com/azmasm/hermit","https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1"]
+sources: ["https://github.com/azmasm/hermit/releases/tag/v0.5.1","https://github.com/azmasm/hermit","https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1","https://github.com/azmasm/hermit/commit/34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f"]
 cover: "images/covers/news/hermit-macos.svg"
 coverAlt: "Hermit — 0.5.1"
 ---
@@ -20,3 +20,9 @@ I fork switch2mac individuati rimandano allo stesso filone; non rappresentano au
 ## Aggiornamento del 15 dicembre 2026
 
 Il progetto nxnative documenta Jamboree TV su Mac, con 60 fps dichiarati dall'autore su M4 Pro. È un risultato sperimentale, non una garanzia di compatibilità generale.
+
+## Aggiornamento del 20 dicembre 2026 — Un profilo per Assassin’s Creed Shadows
+
+Hermit riconosce la versione Switch 2 di Assassin’s Creed Shadows grazie a un profilo derivato da nxnative. Il profilo identifica il gioco. Per stabilire se si riesce a completare una missione su Mac servono ancora prove in partita.
+
+[Fonte originale](https://github.com/azmasm/hermit/commit/34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f)

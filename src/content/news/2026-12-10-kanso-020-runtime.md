@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: loaders
 featured: false
 projects: ["kanso"]
-sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20","https://github.com/v0lumehi/kanso/releases/tag/v0.2.27","https://github.com/v0lumehi/kanso/releases/tag/v0.2.30","https://github.com/v0lumehi/kanso/releases/tag/v0.2.31","https://github.com/v0lumehi/kanso/releases/tag/v0.2.32"]
+sources: ["https://github.com/v0lumehi/kanso/releases/tag/v0.2.0","https://github.com/v0lumehi/kanso/blob/v0.2.0/docs/compatibility.md","https://github.com/v0lumehi/kanso/blob/main/docs/compatibility.md","https://github.com/v0lumehi/kanso/releases/tag/v0.2.3","https://github.com/v0lumehi/kanso/releases/tag/v0.2.4","https://github.com/v0lumehi/kanso/releases/tag/v0.2.5","https://github.com/v0lumehi/kanso/releases/tag/v0.2.6","https://github.com/v0lumehi/kanso/releases/tag/v0.2.7","https://github.com/v0lumehi/kanso/releases/tag/v0.2.8","https://github.com/v0lumehi/kanso/releases/tag/v0.2.20","https://github.com/v0lumehi/kanso/releases/tag/v0.2.27","https://github.com/v0lumehi/kanso/releases/tag/v0.2.30","https://github.com/v0lumehi/kanso/releases/tag/v0.2.31","https://github.com/v0lumehi/kanso/releases/tag/v0.2.32","https://github.com/v0lumehi/kanso/releases/tag/v0.2.33"]
 cover: "images/covers/news/kanso-020-runtime.svg"
 coverAlt: "Kanso 0.2.0 — Runtime diretto"
 ---
@@ -69,3 +69,9 @@ La 0.2.31 introduce upscaling neurale 2x, cambio dock/portatile senza riavvio, g
 La release del 17 dicembre introduce compilazione asincrona delle pipeline Vulkan su due worker Cortex-A78C, riducendo i blocchi a freddo; alcuni draw possono essere saltati temporaneamente. Amplia gli stati dinamici e corregge il packaging degli shader. Nessun nuovo supporto firmware dimostrato.
 
 [Fonte originale](https://github.com/v0lumehi/kanso/releases/tag/v0.2.32).
+
+## Aggiornamento del 20 dicembre 2026 — Mario Kart 8 Deluxe diventa giocabile secondo l’autore
+
+Nelle note della **0.2.33**, pubblicata il 19 dicembre, lo sviluppatore riporta circa **60 FPS** su Mario Kart Stadium e Sunshine Airport. Su DS Wario Stadium, però, la pista resta nera dietro gli indicatori di gara. Chi prova Kanso può quindi ottenere risultati diversi già cambiando circuito. La versione include anche correzioni video e ottimizzazioni delle code Vulkan.
+
+[Fonte originale](https://github.com/v0lumehi/kanso/releases/tag/v0.2.33)

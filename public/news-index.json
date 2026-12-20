@@ -585,6 +585,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-20-clawshot.md",
+      "slug": "clawshot",
+      "title": "Clawshot corregge due ostacoli nelle partite casuali di Ocarina of Time",
+      "description": "La 0.3.16 interviene sul ponte levatoio e sui forzieri del Tempio del Fuoco. Le correzioni valgono per le nuove partite generate.",
+      "date": "2026-12-20",
+      "category": "modding",
+      "projects": [
+        "clawshot"
+      ],
+      "sources": [
+        "https://github.com/hiKareeem/Clawshot",
+        "https://github.com/hiKareeem/Clawshot/commit/ae01d560dead9568befd1420af9fcf229ecf2361"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hikareeem/clawshot"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hikareeem/clawshot",
+          "type": "commit",
+          "identifier": "ae01d560dead9568befd1420af9fcf229ecf2361",
+          "url": "https://github.com/hiKareeem/Clawshot/commit/ae01d560dead9568befd1420af9fcf229ecf2361"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-cocoa-hub.md",
       "slug": "cocoa-hub",
       "title": "Cocoa Hub: mod di Mario Kart World dal browser",
@@ -724,7 +752,9 @@
         "https://github.com/Mvii7/Dozer/blob/main/CHANGELOG_DOZER.md",
         "https://github.com/Mvii7/Dozer/commit/8029479d517225263ef0f5702007984428538167",
         "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10",
-        "https://github.com/mvii7/dozer/commit/2ff8756415453a609f02c631e1be6f187a4b2a22"
+        "https://github.com/mvii7/dozer/commit/2ff8756415453a609f02c631e1be6f187a4b2a22",
+        "https://github.com/Mvii7/Dozer/commit/8312ffd11d8e33076ff954d69a10d00a9ad82e08",
+        "https://github.com/Mvii7/Dozer/commit/e473594642d9c1e24bc6e1bfcc7269161046d9f8"
       ],
       "eventIds": [],
       "repositories": [
@@ -748,6 +778,18 @@
           "type": "commit",
           "identifier": "2ff8756415453a609f02c631e1be6f187a4b2a22",
           "url": "https://github.com/mvii7/dozer/commit/2ff8756415453a609f02c631e1be6f187a4b2a22"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "commit",
+          "identifier": "8312ffd11d8e33076ff954d69a10d00a9ad82e08",
+          "url": "https://github.com/Mvii7/Dozer/commit/8312ffd11d8e33076ff954d69a10d00a9ad82e08"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "commit",
+          "identifier": "e473594642d9c1e24bc6e1bfcc7269161046d9f8",
+          "url": "https://github.com/Mvii7/Dozer/commit/e473594642d9c1e24bc6e1bfcc7269161046d9f8"
         }
       ],
       "versions": [
@@ -830,7 +872,9 @@
       ],
       "sources": [
         "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1",
-        "https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4"
+        "https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4",
+        "https://github.com/Pyro1992/Dusklight-NX2/commit/0376df6737de59d867362d1545e22fdfdd0301bd",
+        "https://github.com/Pyro1992/Dusklight-NX2/commit/16c5f4a33513ec3d6e91d70be542f58287ae269b"
       ],
       "eventIds": [],
       "repositories": [
@@ -848,6 +892,46 @@
           "type": "commit",
           "identifier": "42d488121e0745acf89a9da80da24b8e17c5cfd4",
           "url": "https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4"
+        },
+        {
+          "repository": "https://github.com/pyro1992/dusklight-nx2",
+          "type": "commit",
+          "identifier": "0376df6737de59d867362d1545e22fdfdd0301bd",
+          "url": "https://github.com/Pyro1992/Dusklight-NX2/commit/0376df6737de59d867362d1545e22fdfdd0301bd"
+        },
+        {
+          "repository": "https://github.com/pyro1992/dusklight-nx2",
+          "type": "commit",
+          "identifier": "16c5f4a33513ec3d6e91d70be542f58287ae269b",
+          "url": "https://github.com/Pyro1992/Dusklight-NX2/commit/16c5f4a33513ec3d6e91d70be542f58287ae269b"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-20-echora.md",
+      "slug": "echora",
+      "title": "Echora arriva al villaggio di Ocarina of Time su Linux",
+      "description": "Il progetto traduce in Rust il codice dell’edizione Switch 2. Gli sviluppatori hanno caricato un salvataggio e raggiunto le prime aree giocabili.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "echora"
+      ],
+      "sources": [
+        "https://github.com/Mars7x/echora",
+        "https://github.com/Mars7x/echora/commit/61a2aab532a92833db82926558720a0fc34b2d9e"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mars7x/echora"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mars7x/echora",
+          "type": "commit",
+          "identifier": "61a2aab532a92833db82926558720a0fc34b2d9e",
+          "url": "https://github.com/Mars7x/echora/commit/61a2aab532a92833db82926558720a0fc34b2d9e"
         }
       ],
       "versions": []
@@ -1036,6 +1120,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-20-elden-native.md",
+      "slug": "elden-native",
+      "title": "Elden Native porta su Android l’edizione Switch 2 di Elden Ring",
+      "description": "Lo stesso progetto Android supporta i dati delle edizioni Switch 2 e PS4. Il ramo PS4 è ancora sperimentale.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "elden-native"
+      ],
+      "sources": [
+        "https://github.com/0xm3trix/elden-native",
+        "https://github.com/0xm3trix/elden-native/commit/75ea1b873a5b5ea33d7956eaff12c7d01ba37e1e"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/0xm3trix/elden-native"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/0xm3trix/elden-native",
+          "type": "commit",
+          "identifier": "75ea1b873a5b5ea33d7956eaff12c7d01ba37e1e",
+          "url": "https://github.com/0xm3trix/elden-native/commit/75ea1b873a5b5ea33d7956eaff12c7d01ba37e1e"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-18-emblemweave.md",
       "slug": "emblemweave",
       "title": "EmblemWeave: Fire Emblem ricompilato su PC",
@@ -1184,6 +1296,41 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-20-fear2-recomp.md",
+      "slug": "fear2-recomp",
+      "title": "F.E.A.R. 2 su Switch 2 raggiunge i 30–35 FPS nelle prove dell’autore",
+      "description": "La ricompilazione di Project Origin parte dalla versione PC. Combattimenti, audio e salvataggi funzionano nelle prove pubblicate, ma le scene più pesanti rallentano.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "fear2-recomp"
+      ],
+      "sources": [
+        "https://github.com/Hostility554/FEAR2-Recomp",
+        "https://github.com/Hostility554/FEAR2-Recomp/commit/52bb2e84d2e68b382b45943146f0e2f9412cce7d",
+        "https://github.com/Hostility554/FEAR2-Recomp/commit/3e6a78ec8b6c5b0e5e5c6bdefe17346288c156f9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hostility554/fear2-recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hostility554/fear2-recomp",
+          "type": "commit",
+          "identifier": "52bb2e84d2e68b382b45943146f0e2f9412cce7d",
+          "url": "https://github.com/Hostility554/FEAR2-Recomp/commit/52bb2e84d2e68b382b45943146f0e2f9412cce7d"
+        },
+        {
+          "repository": "https://github.com/hostility554/fear2-recomp",
+          "type": "commit",
+          "identifier": "3e6a78ec8b6c5b0e5e5c6bdefe17346288c156f9",
+          "url": "https://github.com/Hostility554/FEAR2-Recomp/commit/3e6a78ec8b6c5b0e5e5c6bdefe17346288c156f9"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-13-fefw-fire-emblem.md",
       "slug": "fefw-fire-emblem",
       "title": "Fire Emblem Fortune’s Weave: progetto di ricostruzione",
@@ -1284,6 +1431,26 @@
       ],
       "eventIds": [],
       "repositories": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-20-flow-layeredfs.md",
+      "slug": "flow-layeredfs",
+      "title": "Flow LayeredFS elenca i giochi installati e controlla le funzioni online",
+      "description": "Il ramo sperimentale di Droplet per Reservoir aggiunge un elenco dei titoli presenti sulla console. Le prove disponibili cambiano a seconda della versione.",
+      "date": "2026-12-20",
+      "category": "modding",
+      "projects": [
+        "flow-layeredfs"
+      ],
+      "sources": [
+        "https://gitlab.com/seighttt/droplet/-/tree/flow-layeredfs"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://gitlab.com/seighttt/droplet"
+      ],
       "events": [],
       "versions": []
     },
@@ -1693,7 +1860,8 @@
       "sources": [
         "https://github.com/azmasm/hermit/releases/tag/v0.5.1",
         "https://github.com/azmasm/hermit",
-        "https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1"
+        "https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1",
+        "https://github.com/azmasm/hermit/commit/34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f"
       ],
       "eventIds": [],
       "repositories": [
@@ -1711,6 +1879,12 @@
           "type": "commit",
           "identifier": "5680e663e91aa849bddfc4a48cfa6d5a629102b1",
           "url": "https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1"
+        },
+        {
+          "repository": "https://github.com/azmasm/hermit",
+          "type": "commit",
+          "identifier": "34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f",
+          "url": "https://github.com/azmasm/hermit/commit/34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f"
         }
       ],
       "versions": [
@@ -3186,7 +3360,9 @@
         "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta",
         "https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79",
         "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta",
-        "https://github.com/Sank-kab/Kai-MTP"
+        "https://github.com/Sank-kab/Kai-MTP",
+        "https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c",
+        "https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c"
       ],
       "eventIds": [],
       "repositories": [
@@ -3218,6 +3394,18 @@
           "type": "release",
           "identifier": "v0.7.1-beta",
           "url": "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper",
+          "type": "commit",
+          "identifier": "3690c25a179ff7f81a8e661f57fec5857b678d4c",
+          "url": "https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper-prep",
+          "type": "commit",
+          "identifier": "58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c",
+          "url": "https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c"
         }
       ],
       "versions": [
@@ -3331,7 +3519,8 @@
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.27",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.30",
         "https://github.com/v0lumehi/kanso/releases/tag/v0.2.31",
-        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.32"
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.32",
+        "https://github.com/v0lumehi/kanso/releases/tag/v0.2.33"
       ],
       "eventIds": [],
       "repositories": [
@@ -3409,6 +3598,12 @@
           "type": "release",
           "identifier": "v0.2.32",
           "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.32"
+        },
+        {
+          "repository": "https://github.com/v0lumehi/kanso",
+          "type": "release",
+          "identifier": "v0.2.33",
+          "url": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.33"
         }
       ],
       "versions": [
@@ -3419,6 +3614,7 @@
         "v0.2.30",
         "v0.2.31",
         "v0.2.32",
+        "v0.2.33",
         "v0.2.4",
         "v0.2.5",
         "v0.2.6",
@@ -3837,7 +4033,8 @@
         "https://github.com/zortos293/Lichii/releases/tag/build-650",
         "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7",
         "https://github.com/zortos293/Lichii/releases/tag/build-715",
-        "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be"
+        "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be",
+        "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314"
       ],
       "eventIds": [],
       "repositories": [
@@ -3891,6 +4088,12 @@
           "type": "commit",
           "identifier": "d89cdbc72de4ea5e1dba822d5be209fc692a79be",
           "url": "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "307632fb16961cf89fdc881346c864777763c314",
+          "url": "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314"
         }
       ],
       "versions": [
@@ -5413,7 +5616,8 @@
         "https://github.com/Olmectron/nx2-flow/commit/eacd22abf3896f08ab518539fcf1b83118a38507",
         "https://github.com/Olmectron/nx2-flow/issues/155",
         "https://github.com/Olmectron/nx2-flow/issues/156",
-        "https://github.com/Olmectron/nx2-flow/commit/0ed2574d29201d25871f5cb5e028d317a158c180"
+        "https://github.com/Olmectron/nx2-flow/commit/0ed2574d29201d25871f5cb5e028d317a158c180",
+        "https://github.com/Olmectron/nx2-flow/releases"
       ],
       "eventIds": [],
       "repositories": [
@@ -5711,6 +5915,41 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-20-nx2-shield.md",
+      "slug": "nx2-shield",
+      "title": "NX2 Shield cambia il comportamento della modalità aereo",
+      "description": "L’utility sperimentale di Pyro1992 modifica i profili Wi-Fi e LAN salvati sulla console. La versione 0.1.3 nei sorgenti evita interruzioni ripetute della connessione.",
+      "date": "2026-12-20",
+      "category": "homebrew",
+      "projects": [
+        "nx2-shield"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/nx2-shield",
+        "https://github.com/Pyro1992/nx2-shield/commit/f844299985f9e46e2d9d32a1127549f0e981ced9",
+        "https://github.com/Pyro1992/nx2-shield/commit/8febd2ed53633e4788693f6f027b87d065dda654"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/nx2-shield"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/nx2-shield",
+          "type": "commit",
+          "identifier": "f844299985f9e46e2d9d32a1127549f0e981ced9",
+          "url": "https://github.com/Pyro1992/nx2-shield/commit/f844299985f9e46e2d9d32a1127549f0e981ced9"
+        },
+        {
+          "repository": "https://github.com/pyro1992/nx2-shield",
+          "type": "commit",
+          "identifier": "8febd2ed53633e4788693f6f027b87d065dda654",
+          "url": "https://github.com/Pyro1992/nx2-shield/commit/8febd2ed53633e4788693f6f027b87d065dda654"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-19-nx2-virtual-pad.md",
       "slug": "nx2-virtual-pad",
       "title": "nx2-virtual-pad fa riconoscere i Joy-Con 2 ai giochi Windows",
@@ -5903,6 +6142,35 @@
         "v0.5.1-beta.1",
         "v0.5.1-local-rc1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-20-nx2saria.md",
+      "slug": "nx2saria",
+      "title": "NX2Saria adatta la memoria delle texture alla RAM libera",
+      "description": "La seconda candidata della 0.31.2 cambia la gestione delle texture di Ocarina of Time sui PC in cui processore e grafica condividono la memoria.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "nx2saria"
+      ],
+      "sources": [
+        "https://github.com/Larbaco/NX2Saria",
+        "https://github.com/Larbaco/NX2Saria/commit/0282dcdc868aec7341db398cbd540dd98699cf6b",
+        "https://github.com/Larbaco/NX2Saria/releases"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/larbaco/nx2saria"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/larbaco/nx2saria",
+          "type": "commit",
+          "identifier": "0282dcdc868aec7341db398cbd540dd98699cf6b",
+          "url": "https://github.com/Larbaco/NX2Saria/commit/0282dcdc868aec7341db398cbd540dd98699cf6b"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-10-oboromi.md",
@@ -7098,11 +7366,14 @@
       "description": "Correzioni al launcher e alla diagnostica.",
       "date": "2026-12-14",
       "category": "porting",
-      "projects": [],
+      "projects": [
+        "recompia"
+      ],
       "sources": [
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.4",
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.5",
-        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.6"
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.6",
+        "https://github.com/Dittobyte/Recompia/commit/a4cc2203a1b3ef3100e58c79a8076a3a6055ede1"
       ],
       "eventIds": [],
       "repositories": [
@@ -7126,6 +7397,12 @@
           "type": "release",
           "identifier": "v0.25.6",
           "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.6"
+        },
+        {
+          "repository": "https://github.com/dittobyte/recompia",
+          "type": "commit",
+          "identifier": "a4cc2203a1b3ef3100e58c79a8076a3a6055ede1",
+          "url": "https://github.com/Dittobyte/Recompia/commit/a4cc2203a1b3ef3100e58c79a8076a3a6055ede1"
         }
       ],
       "versions": [
@@ -7461,11 +7738,14 @@
         "https://gitlab.com/rushinz/seedsow-semi-untethered",
         "https://github.com/Malev0/seedsow-fs-kaihen",
         "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
-        "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2"
+        "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2",
+        "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/page-3",
+        "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/malev0/seedsow-fs-kaihen",
+        "https://github.com/seanheuc/kaihen",
         "https://gitlab.com/rushinz/seedsow-semi-untethered"
       ],
       "events": [
@@ -7474,9 +7754,16 @@
           "type": "release",
           "identifier": "v1.0.2",
           "url": "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2"
+        },
+        {
+          "repository": "https://github.com/seanheuc/kaihen",
+          "type": "release",
+          "identifier": "20261219.1",
+          "url": "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1"
         }
       ],
       "versions": [
+        "20261219.1",
         "v1.0.2"
       ]
     },
@@ -8293,6 +8580,38 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-20-switch-discord-activity.md",
+      "slug": "switch-discord-activity",
+      "title": "Switch Discord Activity mostra su Discord a cosa stai giocando su Switch 2",
+      "description": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay.",
+      "date": "2026-12-20",
+      "category": "homebrew",
+      "projects": [
+        "switch-discord-activity"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/switch-discord-activity-switch-2",
+        "https://github.com/Pyro1992/switch-discord-activity-switch-2/blob/main/README_SWITCH2.md",
+        "https://github.com/Pyro1992/switch-discord-activity-switch-2/commit/0a4f410dd1e2d34de90bdb59c6a585ba2e9c09e9",
+        "https://github.com/ppkantorski/libultrahand/tree/nx2-develop",
+        "https://www.reddit.com/r/switch2hacks/comments/1ypc92v/switch_2_kaihen_port_of_switchdiscordactivity/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ppkantorski/libultrahand",
+        "https://github.com/pyro1992/switch-discord-activity-switch-2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/switch-discord-activity-switch-2",
+          "type": "commit",
+          "identifier": "0a4f410dd1e2d34de90bdb59c6a585ba2e9c09e9",
+          "url": "https://github.com/Pyro1992/switch-discord-activity-switch-2/commit/0a4f410dd1e2d34de90bdb59c6a585ba2e9c09e9"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-18-switch2-2350-research.md",
       "slug": "switch2-2350-research",
       "title": "Switch 2 23.5.0: nuove note di ricerca WebKit, non un jailbreak",
@@ -8352,7 +8671,8 @@
         "https://github.com/msageha/switch2-controller-api",
         "https://github.com/hannahbee91/nuxbt",
         "https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9",
-        "https://github.com/msageha/switch2-controller-api/pull/19"
+        "https://github.com/msageha/switch2-controller-api/pull/19",
+        "https://github.com/msageha/switch2-controller-api/commit/1fa97a1c0f10a33b042e07f9dd3cda981e9c3601"
       ],
       "eventIds": [],
       "repositories": [
@@ -8371,6 +8691,12 @@
           "type": "pull",
           "identifier": "19",
           "url": "https://github.com/msageha/switch2-controller-api/pull/19"
+        },
+        {
+          "repository": "https://github.com/msageha/switch2-controller-api",
+          "type": "commit",
+          "identifier": "1fa97a1c0f10a33b042e07f9dd3cda981e9c3601",
+          "url": "https://github.com/msageha/switch2-controller-api/commit/1fa97a1c0f10a33b042e07f9dd3cda981e9c3601"
         }
       ],
       "versions": []
@@ -8994,6 +9320,28 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-20-triforce.md",
+      "slug": "triforce",
+      "title": "Da NX2navi a Triforce, cosa cambia per Ocarina of Time su PC",
+      "description": "Chi segue la ricompilazione di Ocarina of Time trova in Triforce un nuovo launcher e una funzione per importare i progressi.",
+      "date": "2026-12-20",
+      "category": "porting",
+      "projects": [
+        "triforce"
+      ],
+      "sources": [
+        "https://git.triforceproject.com/triforce/source",
+        "https://github.com/loteran/Triforce",
+        "https://switch2fan.com/tools/triforce/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/loteran/triforce"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-13-trishula.md",
       "slug": "trishula",
       "title": "Trishula: Asura’s Wrath su Switch 2",
@@ -9499,7 +9847,9 @@
       "sources": [
         "https://github.com/MorpheusCode117/xc3-ns2-recomp",
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
-        "https://github.com/MorpheusCode117/xc3-ns2-recomp/blob/main/docs/COMPATIBILITY.md"
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/blob/main/docs/COMPATIBILITY.md",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/7fac0b97571aa35a7ed76e72290a4c076c163a1e",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/eb95f2b144e4a46b230b333947deec2fdc3d7d11"
       ],
       "eventIds": [],
       "repositories": [
@@ -9511,6 +9861,18 @@
           "type": "release",
           "identifier": "0.0.3",
           "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3"
+        },
+        {
+          "repository": "https://github.com/morpheuscode117/xc3-ns2-recomp",
+          "type": "commit",
+          "identifier": "7fac0b97571aa35a7ed76e72290a4c076c163a1e",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/7fac0b97571aa35a7ed76e72290a4c076c163a1e"
+        },
+        {
+          "repository": "https://github.com/morpheuscode117/xc3-ns2-recomp",
+          "type": "commit",
+          "identifier": "eb95f2b144e4a46b230b333947deec2fdc3d7d11",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/eb95f2b144e4a46b230b333947deec2fdc3d7d11"
         }
       ],
       "versions": [

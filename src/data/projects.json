@@ -87,7 +87,7 @@
     "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura. La 0.7.0 legge i dati da USB FAT32/exFAT o PC con companion 0.6.0; il codice resta sulla microSD. La 0.7.1 corregge compatibilità e controllo NUP, la 0.7.2 semplifica il menu e la 0.7.3 introduce log versionati (loader 0.1.11). La 0.7.5 mantiene aperto RomFS su SD, riducendo l'overhead delle richieste di lettura.",
     "limits": "Prerelease: test su una console, pochi giochi; Wi-Fi non testato, titoli Switch 2 possono bloccarsi per throughput insufficiente. Firmware esatto non indicato. Rischi per dati e account; 0.6.6 consigliata per uso solo SD. La 0.7.3 non è stata testata su console dall’autore; USB/PC invariati rispetto alla 0.7.0. La 0.7.5 è stata provata su una sola console; nessuna accelerazione USB/PC o con kaiHEN ufficiale.",
     "repository": "https://github.com/Olmectron/nx2-flow",
-    "releases": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.7.5",
+    "releases": "https://github.com/Olmectron/nx2-flow/releases",
     "history": [
       {
         "date": "2026-12-18",
@@ -152,6 +152,10 @@
       {
         "date": "2026-12-20",
         "text": "Nei sorgenti della 0.9.1 del 19 dicembre il game loader diventa la scelta predefinita anche per i giochi Switch 2. Il progetto gestisce la migrazione dei salvataggi e mantiene LayeredFS come alternativa. Il cambiamento riguarda il metodo di avvio e da solo non garantisce la compatibilità dei singoli giochi."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "La 0.9.1 è una prerelease. Il game loader diventa predefinito anche per Switch 2. La stabile resta la 0.8.2."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -184,7 +188,7 @@
     "category": "loaders",
     "author": "Sank-kab",
     "version": "0.6.0-beta",
-    "checkedAt": "2026-12-07",
+    "checkedAt": "2026-12-20",
     "status": "Beta",
     "description": "Gestione di profili LayeredFS, host, mod e salvataggi diretti su microSD.",
     "requirements": "kaiHEN 20261201.1+; per alcune funzioni avanzate utilizzare la build compatibile indicata dal progetto.",
@@ -216,6 +220,10 @@
       {
         "date": "2026-12-07",
         "text": "0.6.1-beta nei sorgenti: compatibilità stand-in e diagnostica; nuovo NRO non verificato."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "I sorgenti di KaiVesper 0.7.1 beta introducono una nuova interfaccia a 720p e la possibilità di ripristinare lo stato precedente dei salvataggi in caso di errore. Su Windows KaiVesper-Prep 0.7.2 beta corregge problemi nei trasferimenti MTP e nella gestione dei contenuti aggiuntivi."
       }
     ],
     "cover": "images/covers/projects/kaivesper.svg",
@@ -2018,15 +2026,15 @@
     "name": "Kanso",
     "author": "v0lumehi",
     "category": "loaders",
-    "version": "0.2.32",
-    "checkedAt": "2026-12-18",
+    "version": "0.2.33",
+    "checkedAt": "2026-12-20",
     "status": "Release pubblica (sperimentale)",
     "description": "Launcher homebrew in Rust con Cover Flow 3D, gestione mod e companion desktop.",
     "requirements": "Switch 2 con kaiHEN; companion per Windows x86_64, Linux x86_64 e macOS Apple Silicon.",
     "details": "Launcher Rust, MTP e companion; runtime diretto senza titolo host o LayeredFS, traduzione NVN Switch 1 verso Vulkan, decoder video hardware. La release 0.2.3 del 10 dicembre corregge il rilevamento dei titoli host Switch 2 nella modalità LayeredFS opzionale introdotta in 0.2.2, anche quando il servizio filesystem non riesce a leggere il metadato NPDM. Non estende la compatibilità firmware e non costituisce una nuova prova di funzionamento dei giochi. Le due release del 13 dicembre dichiarano progressi nei giochi Switch 1: la 0.2.4 porta Super Smash Bros. Ultimate a 60 FPS stabili e corregge la sovraesposizione del castello di Dracula; la 0.2.5 porta Octopath Traveler II a 30 FPS fissi, correggendo cubemap, caching e margine di memoria. Sono risultati degli sviluppatori, non test indipendenti; la tabella di compatibilità non li conferma ancora autonomamente. Nessuna estensione firmware annunciata. Le tre release del 13 dicembre correggono l'avvio di Ori and the Will of the Wisps (48–60 FPS dichiarati), la decodifica hardware H.264 e una perdita di memoria del runtime. Per Castlevania: Belmont’s Curse l'autore riferisce filmati corretti e gameplay del primo livello. La 0.2.8 amplia la memoria disponibile per le allocazioni grafiche; il primo capitolo di Celeste è dichiarato a 60 FPS. Sono test del progetto su Switch 2, non verifiche indipendenti né una garanzia per l'intero gioco. Nessuna nuova compatibilità firmware annunciata; i singoli asset non sono stati verificati. Asset companion Windows e Linux x64; nessuna nuova funzionalità console accertata.",
     "limits": "La tabella corrente classifica quattro giochi Switch 2 come Playable, diversamente dalla tabella al tag v0.2.0. Mancano misure dettagliate e test indipendenti; firmware numerico non verificato.",
     "repository": "https://github.com/v0lumehi/kanso",
-    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.32",
+    "releases": "https://github.com/v0lumehi/kanso/releases/tag/v0.2.33",
     "history": [
       {
         "date": "2026-12-18",
@@ -2071,6 +2079,10 @@
       {
         "date": "2026-12-14",
         "text": "Asset companion Windows e Linux x64; nessuna nuova funzionalità console accertata."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Nelle note della 0.2.33, pubblicata il 19 dicembre, lo sviluppatore riporta circa 60 FPS su Mario Kart Stadium e Sunshine Airport. Su DS Wario Stadium, però, la pista resta nera dietro gli indicatori di gara. Chi prova Kanso può quindi ottenere risultati diversi già cambiando circuito. La versione include anche correzioni video e ottimizzazioni delle code Vulkan."
       }
     ],
     "cover": "images/covers/projects/kanso.svg",
@@ -2082,7 +2094,7 @@
     "author": "Sank-kab",
     "category": "pc-accessori",
     "version": "0.7.1-beta",
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-20",
     "status": "Beta",
     "description": "Companion Windows per preparare i profili KaiVesper e i propri dump.",
     "requirements": "Windows, Node.js 18+, Python 3.9+ per il packing; Docker o WSL2 solo per le funzioni specificate dal progetto.",
@@ -2098,6 +2110,10 @@
       {
         "date": "2026-12-09",
         "text": "0.7.1 beta: MTP diretto, Kai-MTP Turbo, streaming RomFS senza duplicazione e builder aggiornato alle PR 63, 65 e 70."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "I sorgenti di KaiVesper 0.7.1 beta introducono una nuova interfaccia a 720p e la possibilità di ripristinare lo stato precedente dei salvataggi in caso di errore. Su Windows KaiVesper-Prep 0.7.2 beta corregge problemi nei trasferimenti MTP e nella gestione dei contenuti aggiuntivi."
       }
     ],
     "cover": "images/covers/projects/kaivesper-prep.svg",
@@ -3030,6 +3046,10 @@
       {
         "date": "2026-12-20",
         "text": "Il 20 dicembre gli sviluppatori riferiscono un’accelerazione di circa dieci volte in una singola fase di traduzione degli shader più grandi, studiata anche su Kirby Air Riders. Il dato misura il tempo di elaborazione di quella fase. Per valutare gli FPS in gioco servono prove separate."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Una correzione separata riguarda le scene nere e lo sfarfallio nella versione Switch 2 di Pokémon Legends Z-A. Il cambiamento interessa la resa delle immagini. Le misure sulla velocità di traduzione degli shader citate sopra riguardano un altro intervento."
       }
     ],
     "checkedAt": "2026-12-20",
@@ -3713,7 +3733,7 @@
     "author": "azmasm",
     "category": "porting",
     "version": "0.5.1",
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-20",
     "status": "Release pubblica (sperimentale)",
     "description": "Il progetto precedentemente chiamato switch2mac punta alla compilazione locale su Apple Silicon.",
     "requirements": "Mac Apple Silicon, Xcode con Metal Toolchain, .NET 10 e dump propri.",
@@ -3729,6 +3749,10 @@
       {
         "date": "2026-12-15",
         "text": "Il progetto nxnative documenta Jamboree TV su Mac, con 60 fps dichiarati dall'autore su M4 Pro. È un risultato sperimentale, non una garanzia di compatibilità generale."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Hermit riconosce la versione Switch 2 di Assassin’s Creed Shadows grazie a un profilo derivato da nxnative. Il profilo identifica il gioco. Per stabilire se si riesce a completare una missione su Mac servono ancora prove in partita."
       }
     ],
     "cover": "images/covers/projects/hermit.svg",
@@ -4017,9 +4041,13 @@
       {
         "date": "2026-12-11",
         "text": "Verificato aggiornamento documentazione con avvertenza sullo stop non sicuro; release binaria più recente non confermata."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Sul forum GBAtemp un utente segnala che l’installer Seedsow FS-Kaihen può indicare come incompleto il pacchetto 20261219.1 del fork di SeanHeuc. La discussione collega il messaggio alla nuova disposizione dei file. Il caso riguarda quella specifica combinazione di installer e pacchetto. Non abbiamo una verifica indipendente della correzione."
       }
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/seedsow-semi-untethered.svg",
     "coverAlt": "Seedsow semi-untethered — Avvio semi-untethered"
   },
@@ -4175,9 +4203,13 @@
       {
         "date": "2026-12-14",
         "text": "La PR 19, integrata il 14 dicembre, separa la gestione delle connessioni dalla lettura dello stato e corregge la perdita di input quando il trasporto è occupato. L'autore riferisce 108 test superati in Debian, ma non ha ancora verificato il comportamento Bluetooth su hardware reale. L'API va mantenuta su una rete fidata."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Se Switch 2 ha accettato il collegamento Bluetooth ma la riconnessione si interrompe in seguito, il programma Linux riprova senza allungare la pausa. L’attesa cresce solo quando la console non accetta la connessione."
       }
     ],
-    "checkedAt": "2026-12-14",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/switch2-controller-api.svg",
     "coverAlt": "Switch 2 Controller API — Controller virtuale via HTTP"
   },
@@ -4441,7 +4473,7 @@
     "author": "Mvii7",
     "category": "pc-accessori",
     "version": "0.2.10",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
@@ -4469,6 +4501,10 @@
       {
         "date": "2026-12-19",
         "text": "Nei sorgenti arrivano correzioni grafiche per Yoshi and the Mysterious Book."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "La versione x64 di Dozer ora condivide fra sei core il codice già tradotto. Su Windows gli sviluppatori riferiscono che la memoria inizialmente impegnata scende da 20 a 16 GiB. La quota per la grafica Switch 2 passa da 8 a 4 GiB. Il risparmio all’avvio non indica quanta RAM servirà durante una partita."
       }
     ],
     "cover": "images/covers/projects/dozer.svg",
@@ -4818,9 +4854,13 @@
       {
         "date": "2026-12-12",
         "text": "0.0.3: shader, particelle, filmati e frame generation."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Con la nuova opzione engine_scale il motore prepara la scena 3D direttamente alla risoluzione scelta. Un secondo intervento ripristina il ridimensionamento delle texture usate per gli effetti, dopo problemi di illuminazione su GPU AMD. Le modifiche sono nei sorgenti per PC. Mancano misure comparative degli FPS."
       }
     ],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/xc3-ns2-recomp.svg",
     "coverAlt": "Xenoblade Chronicles 3 su PC: Recomp 0.0.3"
   },
@@ -5060,9 +5100,13 @@
       {
         "date": "2026-12-17",
         "text": "Port nativo sperimentale"
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Nei sorgenti Switch 2 entrano il Randomizer e i salvataggi cloud della versione 1.2.0 di Alek. Il primo rimescola gli elementi dell’avventura, il secondo riguarda la sincronizzazione dei progressi. Arriva anche una correzione per Twilit Essentials 3.3.9. La disponibilità di una nuova build pronta da scaricare resta da confermare."
       }
     ],
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/dusklight-nx2.svg",
     "coverAlt": "Dusklight NX2 — Port nativo sperimentale"
   },
@@ -6216,7 +6260,7 @@
     "limits": "Le prestazioni dipendono da hardware e scena. Le nightly sono sperimentali.",
     "repository": "https://git.magicbean.dev/MagicBeanDev/Longshot",
     "releases": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "history": [
       {
         "date": "2026-12-18",
@@ -6225,6 +6269,10 @@
       {
         "date": "2026-12-19",
         "text": "Stabile 4.2.0 con benchmark, opzioni video e API per le mod."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Nella build di prova nightly-1747-8283a504 del 20 dicembre Longshot mantiene una sola istanza del DLSS asincrono in memoria invece di due. È una modifica sperimentale per PC. La versione stabile di riferimento resta la 4.2.0."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
@@ -6486,5 +6534,235 @@
     ],
     "cover": "images/covers/projects/ozone.svg",
     "coverAlt": "Ozone — Moduli di sistema"
+  },
+  {
+    "slug": "recompia",
+    "name": "Recompia",
+    "category": "porting",
+    "author": "Dittobyte",
+    "version": "0.25.9 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Ricompilazione di Pokémon Pokopia per PC e Android.",
+    "requirements": "Dati della propria copia di Pokopia per Switch 2.",
+    "details": "Supporto per mod e obiettivi.",
+    "limits": "La compatibilità multiplayer dipende dalle versioni usate.",
+    "repository": "https://github.com/Dittobyte/Recompia",
+    "releases": "https://github.com/Dittobyte/Recompia",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "I sorgenti della 0.25.9 aggiornano le mod ufficiali e la gestione degli obiettivi. Chi segue il progetto per il multiplayer deve tenere separate le due novità dal supporto alle sessioni cooperative, per cui questo aggiornamento non dà conferme."
+      }
+    ],
+    "cover": "images/covers/projects/recompia.svg",
+    "coverAlt": "Recompia — Pokopia su PC e Android"
+  },
+  {
+    "slug": "switch-discord-activity",
+    "name": "Switch Discord Activity",
+    "category": "homebrew",
+    "author": "Pyro1992",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay.",
+    "requirements": "Switch 2 con kaiHEN e connessione Internet. Firmware preciso non dichiarato.",
+    "details": "Se vuoi far sapere agli amici che hai iniziato una partita, puoi lasciare che sia la console ad aggiornare il tuo profilo. A differenza di OunceCord, che porta le conversazioni sulla console, Switch Discord Activity si occupa dello stato che gli altri vedono su Discord.",
+    "limits": "Il menu in sovrimpressione è sperimentale e richiede il ramo Switch 2 di Ultrahand. Il test è dell’autore. Prima di attivare la condivisione, considera che il titolo sarà visibile ai contatti secondo le impostazioni di Discord.",
+    "repository": "https://github.com/Pyro1992/switch-discord-activity-switch-2",
+    "releases": "https://github.com/Pyro1992/switch-discord-activity-switch-2",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay."
+      }
+    ],
+    "cover": "images/covers/projects/switch-discord-activity.svg",
+    "coverAlt": "Switch Discord Activity — Lo stato di gioco"
+  },
+  {
+    "slug": "fear2-recomp",
+    "name": "F.E.A.R. 2 Recompiled",
+    "category": "porting",
+    "author": "Hostility554",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "La ricompilazione di Project Origin parte dalla versione PC. Combattimenti, audio e salvataggi funzionano nelle prove pubblicate, ma le scene più pesanti rallentano.",
+    "requirements": "Copia personale Steam 1.1 e Switch 2 con ambiente homebrew. Firmware esatto non indicato.",
+    "details": "Hostility554 riferisce di aver giocato su una console reale con risoluzione interna di 2560 × 1440. Il dato descrive il lavoro del motore grafico, non la risoluzione dello schermo in portatile. Nelle sparatorie più affollate il frame rate scende e si possono avvertire brevi scatti.",
+    "limits": "L’illuminazione tende al rosso e alcune stanze risultano troppo buie. Restano effetti provvisori. Prestazioni dichiarate dall’autore, senza riscontro indipendente.",
+    "repository": "https://github.com/Hostility554/FEAR2-Recomp",
+    "releases": "https://github.com/Hostility554/FEAR2-Recomp",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "La ricompilazione di Project Origin parte dalla versione PC. Combattimenti, audio e salvataggi funzionano nelle prove pubblicate, ma le scene più pesanti rallentano."
+      }
+    ],
+    "cover": "images/covers/projects/fear2-recomp.svg",
+    "coverAlt": "F.E.A.R. 2 Recompiled — Project Origin"
+  },
+  {
+    "slug": "nx2-shield",
+    "name": "NX2 Shield",
+    "category": "homebrew",
+    "author": "Pyro1992",
+    "version": "0.1.3 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "L’utility sperimentale di Pyro1992 modifica i profili Wi-Fi e LAN salvati sulla console. La versione 0.1.3 nei sorgenti evita interruzioni ripetute della connessione.",
+    "requirements": "Switch 2 con kaiHEN. Firmware preciso non dichiarato.",
+    "details": "Quando rileva una configurazione da correggere, il plugin ora interviene una sola volta con la modalità aereo. Se il problema persiste, mostra un promemoria invece di interrompere nuovamente la rete.",
+    "limits": "L’autore ha provato il programma sulla propria console. Le modifiche persistono nelle impostazioni di rete e possono interferire con la connessione. Non ci sono garanzie contro le sospensioni dell’account.",
+    "repository": "https://github.com/Pyro1992/nx2-shield",
+    "releases": "https://github.com/Pyro1992/nx2-shield",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "L’utility sperimentale di Pyro1992 modifica i profili Wi-Fi e LAN salvati sulla console. La versione 0.1.3 nei sorgenti evita interruzioni ripetute della connessione."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-shield.svg",
+    "coverAlt": "NX2 Shield — Profili di rete"
+  },
+  {
+    "slug": "nx2saria",
+    "name": "NX2Saria",
+    "category": "porting",
+    "author": "Larbaco",
+    "version": "0.31.2-rc.2",
+    "status": "Release candidate",
+    "description": "La seconda candidata della 0.31.2 cambia la gestione delle texture di Ocarina of Time sui PC in cui processore e grafica condividono la memoria.",
+    "requirements": "Windows o Linux x86-64, Vulkan e copia personale dell’edizione Switch 2 aggiornata alla 1.1.1.",
+    "details": "Su un portatile con grafica integrata, sistema e gioco attingono alla stessa RAM. Se altre applicazioni ne occupano una parte, la memoria disponibile per le texture può essere molto inferiore al totale installato.",
+    "limits": "È una versione candidata. La modifica riduce il rischio di richiedere troppa memoria, ma mancano confronti sulle prestazioni in gioco.",
+    "repository": "https://github.com/Larbaco/NX2Saria",
+    "releases": "https://github.com/Larbaco/NX2Saria/releases",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "La seconda candidata della 0.31.2 cambia la gestione delle texture di Ocarina of Time sui PC in cui processore e grafica condividono la memoria."
+      }
+    ],
+    "cover": "images/covers/projects/nx2saria.svg",
+    "coverAlt": "NX2Saria — Ocarina of Time su PC"
+  },
+  {
+    "slug": "echora",
+    "name": "Echora",
+    "category": "porting",
+    "author": "Mars7x",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il progetto traduce in Rust il codice dell’edizione Switch 2. Gli sviluppatori hanno caricato un salvataggio e raggiunto le prime aree giocabili.",
+    "requirements": "Linux e dati della propria copia di Ocarina of Time per Switch 2.",
+    "details": "La prova più interessante parte da un salvataggio esistente. Il team è riuscito a muoversi nel villaggio, ma nella foresta il gioco procede ancora molto lentamente. Il 20 dicembre è cambiata la gestione in memoria di alcuni calcoli sulla GPU.",
+    "limits": "Il progetto può bloccarsi e mostrare errori grafici. Mancano misure che colleghino l’ultima modifica a un aumento degli FPS.",
+    "repository": "https://github.com/Mars7x/echora",
+    "releases": "https://github.com/Mars7x/echora",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il progetto traduce in Rust il codice dell’edizione Switch 2. Gli sviluppatori hanno caricato un salvataggio e raggiunto le prime aree giocabili."
+      }
+    ],
+    "cover": "images/covers/projects/echora.svg",
+    "coverAlt": "Echora — Ocarina of Time su Linux"
+  },
+  {
+    "slug": "clawshot",
+    "name": "Clawshot",
+    "category": "modding",
+    "author": "hiKareeem",
+    "version": "0.3.16",
+    "status": "In sviluppo",
+    "description": "La 0.3.16 interviene sul ponte levatoio e sui forzieri del Tempio del Fuoco. Le correzioni valgono per le nuove partite generate.",
+    "requirements": "Windows o Linux e dati di Ocarina of Time per Switch 2, versione 1.1.1.",
+    "details": "Clawshot rimescola la posizione degli oggetti a partire da un codice chiamato seed. Con lo stesso codice e le stesse impostazioni, più giocatori possono affrontare la stessa sfida.",
+    "limits": "Le cartelle generate in precedenza mantengono le vecchie condizioni. La documentazione distingue i casi già avviati da quelli nuovi.",
+    "repository": "https://github.com/hiKareeem/Clawshot",
+    "releases": "https://github.com/hiKareeem/Clawshot",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "La 0.3.16 interviene sul ponte levatoio e sui forzieri del Tempio del Fuoco. Le correzioni valgono per le nuove partite generate."
+      }
+    ],
+    "cover": "images/covers/projects/clawshot.svg",
+    "coverAlt": "Clawshot — Oggetti casuali"
+  },
+  {
+    "slug": "elden-native",
+    "name": "Elden Native",
+    "category": "porting",
+    "author": "0xm3trix",
+    "version": "0.29",
+    "status": "In sviluppo",
+    "description": "Lo stesso progetto Android supporta i dati delle edizioni Switch 2 e PS4. Il ramo PS4 è ancora sperimentale.",
+    "requirements": "Dispositivo ARM64 con Android 13 o successivo e copia personale del gioco.",
+    "details": "Il progetto raccoglie in una sola app due percorsi distinti. La documentazione indica come supportata l’edizione Switch 2, mentre quella PlayStation 4 è in prova. Le note della 0.29 del 20 dicembre riguardano soprattutto il formato panoramico su PS4.",
+    "limits": "Il comportamento dipende dal dispositivo e dai driver grafici. Le modifiche PS4 non dimostrano un aumento delle prestazioni per l’edizione Switch 2.",
+    "repository": "https://github.com/0xm3trix/elden-native",
+    "releases": "https://github.com/0xm3trix/elden-native",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Lo stesso progetto Android supporta i dati delle edizioni Switch 2 e PS4. Il ramo PS4 è ancora sperimentale."
+      }
+    ],
+    "cover": "images/covers/projects/elden-native.svg",
+    "coverAlt": "Elden Native — Elden Ring su Android"
+  },
+  {
+    "slug": "flow-layeredfs",
+    "name": "Flow LayeredFS",
+    "category": "modding",
+    "author": "seighttt",
+    "version": "1.3 (in sviluppo)",
+    "status": "In sviluppo",
+    "description": "Il ramo sperimentale di Droplet per Reservoir aggiunge un elenco dei titoli presenti sulla console. Le prove disponibili cambiano a seconda della versione.",
+    "requirements": "Switch 2 con kaiHEN. Nessuna nuova compatibilità firmware documentata.",
+    "details": "Il ramo 1.3 permette di vedere quali giochi sono installati e controllare le funzionalità online senza passare da un launcher dedicato. Per chi vuole capire quanto sia avanzato il progetto, la distinzione più importante è fra le versioni già provate su console e quella in sviluppo.",
+    "limits": "Per la 1.3 sono indicate compilazione e prove su PC. Restano da confermare il comportamento su Switch 2 e la data di un rilascio pubblico.",
+    "repository": "https://gitlab.com/seighttt/droplet/-/tree/flow-layeredfs",
+    "releases": "https://gitlab.com/seighttt/droplet/-/tree/flow-layeredfs",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il ramo sperimentale di Droplet per Reservoir aggiunge un elenco dei titoli presenti sulla console. Le prove disponibili cambiano a seconda della versione."
+      }
+    ],
+    "cover": "images/covers/projects/flow-layeredfs.svg",
+    "coverAlt": "Flow LayeredFS — Giochi e funzioni online"
+  },
+  {
+    "slug": "triforce",
+    "name": "Triforce",
+    "category": "porting",
+    "author": "Triforce",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Chi segue la ricompilazione di Ocarina of Time trova in Triforce un nuovo launcher e una funzione per importare i progressi.",
+    "requirements": "PC con grafica Vulkan e una copia personale del gioco.",
+    "details": "Il progetto offre la conversione dei salvataggi per chi arriva da NX2navi. Prima di importare una partita conviene conservare il file originale e verificare che il nuovo profilo mostri i progressi attesi.",
+    "limits": "Il fork Linux è indipendente. Le opzioni grafiche disponibili variano in base alla scheda video e ai driver.",
+    "repository": "https://git.triforceproject.com/triforce/source",
+    "releases": "https://git.triforceproject.com/triforce/source",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Chi segue la ricompilazione di Ocarina of Time trova in Triforce un nuovo launcher e una funzione per importare i progressi."
+      }
+    ],
+    "cover": "images/covers/projects/triforce.svg",
+    "coverAlt": "Triforce — Da NX2navi a Triforce"
   }
 ]

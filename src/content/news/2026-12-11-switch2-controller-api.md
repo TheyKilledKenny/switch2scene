@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: pc-accessori
 featured: false
 projects: ["switch2-controller-api"]
-sources: ["https://github.com/msageha/switch2-controller-api","https://github.com/hannahbee91/nuxbt","https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9","https://github.com/msageha/switch2-controller-api/pull/19"]
+sources: ["https://github.com/msageha/switch2-controller-api","https://github.com/hannahbee91/nuxbt","https://github.com/msageha/switch2-controller-api/commit/99638fdebd822db0db7b71c7b62ea538d84391c9","https://github.com/msageha/switch2-controller-api/pull/19","https://github.com/msageha/switch2-controller-api/commit/1fa97a1c0f10a33b042e07f9dd3cda981e9c3601"]
 cover: "images/covers/news/switch2-controller-api.svg"
 coverAlt: "Switch 2 Controller API — Controller virtuale via HTTP"
 ---
@@ -28,3 +28,9 @@ La PR #14, integrata il 13 dicembre, aggiunge una vera interfaccia web servita d
 ## Aggiornamento del 14 dicembre 2026
 
 La PR 19, integrata il 14 dicembre, separa la gestione delle connessioni dalla lettura dello stato e corregge la perdita di input quando il trasporto è occupato. L'autore riferisce 108 test superati in Debian, ma non ha ancora verificato il comportamento Bluetooth su hardware reale. L'API va mantenuta su una rete fidata.
+
+## Aggiornamento del 20 dicembre 2026 — Meno attesa quando la console ha già risposto
+
+Se Switch 2 ha accettato il collegamento Bluetooth ma la riconnessione si interrompe in seguito, il programma Linux riprova senza allungare la pausa. L’attesa cresce solo quando la console non accetta la connessione.
+
+[Fonte originale](https://github.com/msageha/switch2-controller-api/commit/1fa97a1c0f10a33b042e07f9dd3cda981e9c3601)
