@@ -2807,19 +2807,23 @@
     "name": "NX2Apple",
     "category": "pc-accessori",
     "author": "LNPANDY",
-    "version": "1.5.4",
-    "checkedAt": "2026-12-09",
+    "version": "1.5.5",
+    "checkedAt": "2026-12-20",
     "status": "Release pubblica",
     "description": "Port builder per dispositivi Apple.",
     "requirements": "iOS/iPadOS 26+; per NVN su Mac macOS 26.6+ e Xcode 27.2+.",
     "details": "Profili di gioco, multiutente, frame generation, LAN e Amiibo virtuali.",
     "limits": "486 profili non equivalgono a giochi verificati; compatibilità e prestazioni non testate indipendentemente.",
     "repository": "https://github.com/LNPANDY/NX2Apple",
-    "releases": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4",
+    "releases": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5",
     "history": [
       {
         "date": "2026-12-06",
         "text": "1.5.4: aggiornamento motore, multiutente e nuove funzioni."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "NX2Apple ha pubblicato la 1.5.5 il 20 dicembre. Su iOS si può sfogliare la libreria in orizzontale con una griglia di copertine. Su Mac il menu di gestione evita scansioni superflue della cache degli shader."
       }
     ],
     "cover": "images/covers/projects/nx2apple.svg",
@@ -3018,14 +3022,14 @@
     "name": "Lichii",
     "category": "pc-accessori",
     "author": "zortos293 e contributori",
-    "version": "2026.12.1",
+    "version": "2026.12.2",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale Switch e Switch 2 per sistemi esterni.",
     "requirements": "Sistema e GPU compatibili con la build; propri contenuti ottenuti legittimamente.",
     "details": "Ottimizzazioni CPU/GPU, gestione mod, aggiornamenti e DLC.",
     "limits": "Compatibilità dipendente da gioco, driver e hardware; dati prestazionali non indipendenti.",
     "repository": "https://github.com/zortos293/Lichii",
-    "releases": "https://github.com/zortos293/Lichii/releases/tag/build-596",
+    "releases": "https://github.com/zortos293/Lichii/releases/tag/build-731",
     "history": [
       {
         "date": "2026-12-17",
@@ -3050,6 +3054,10 @@
       {
         "date": "2026-12-20",
         "text": "Una correzione separata riguarda le scene nere e lo sfarfallio nella versione Switch 2 di Pokémon Legends Z-A. Il cambiamento interessa la resa delle immagini. Le misure sulla velocità di traduzione degli shader citate sopra riguardano un altro intervento."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Con la build 731 del 20 dicembre, il team di Lichii riferisce di aver raggiunto 60 FPS in Mario Kart 8 Deluxe anche nelle gare a otto giocatori. In Metroid Prime 4 Beyond funziona la modalità prestazioni a 120 FPS. Il frame rate effettivo dipende dal computer usato."
       }
     ],
     "checkedAt": "2026-12-20",
@@ -3476,13 +3484,17 @@
       {
         "date": "2026-12-20",
         "text": "Il codice della 5.0.1 del 19 dicembre corregge arresti improvvisi durante la ricerca e la navigazione. Interviene anche sul multiplayer locale e sulla cancellazione di un avvio già richiesto."
+      },
+      {
+        "date": "2026-12-20",
+        "text": "Pubblicata la 5.0.1 con correzioni per ricerca, navigazione e multiplayer locale."
       }
     ],
-    "version": "5.0.0",
+    "version": "5.0.1",
     "status": "Release pubblica (sperimentale)",
     "details": "Client Amazon Luna; streaming 1080p predefinito, tastiera regolabile, decoder software.",
     "repository": "https://github.com/kazar-root/LunaNX",
-    "releases": "https://github.com/kazar-root/LunaNX/releases/tag/v4.2.0",
+    "releases": "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.1",
     "checkedAt": "2026-12-20",
     "cover": "images/covers/projects/lunanx.svg",
     "coverAlt": "LunaNX — Cloud gaming su Switch 2"
@@ -6764,5 +6776,51 @@
     ],
     "cover": "images/covers/projects/triforce.svg",
     "coverAlt": "Triforce — Da NX2navi a Triforce"
+  },
+  {
+    "slug": "zelda-notes-offline-nx2",
+    "name": "Zelda Notes Offline NX2",
+    "category": "modding",
+    "author": "xiangpenpendexiaoye",
+    "version": "",
+    "status": "Sperimentale",
+    "description": "Un server locale mostra sul telefono posizione, percorso e oggetti raccolti in Ocarina of Time per Switch 2.",
+    "details": "La mappa segue Link mentre esplori. Quando il piano e l’area coincidono con quelli visualizzati sul telefono, una freccia indica la posizione e una traccia mostra il percorso già fatto. I dati della partita rimangono sul computer che ospita il servizio.",
+    "limits": "Il riconoscimento automatico degli oggetti è sperimentale. Anche i nomi di alcuni nemici possono essere imprecisi. La documentazione del 20 dicembre segnala ancora lacune nella lettura dei dati.",
+    "requirements": "Ocarina of Time per Switch 2, PC e telefono sulla rete locale. Firmware preciso non indicato.",
+    "repository": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
+    "releases": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
+    "checkedAt": "2026-12-20",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Un server locale mostra sul telefono posizione, percorso e oggetti raccolti in Ocarina of Time per Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/zelda-notes-offline-nx2.svg",
+    "coverAlt": "Zelda Notes Offline — La mappa sul telefono"
+  },
+  {
+    "slug": "pkp2nx",
+    "name": "PKP2NX",
+    "category": "porting",
+    "author": "jerbanpls",
+    "repository": "https://github.com/jerbanpls/pkp2nx-rw",
+    "releases": "https://github.com/jerbanpls/pkp2nx-rw/releases",
+    "description": "Fork di Ounce2NX per giocare a Pokémon Pokopia sulla prima Switch.",
+    "details": "Profili specifici per Pokopia 3.0.0 e 2.0.1a, con opzioni per velocità e durata delle giornate.",
+    "limits": "Pacchetto finale PKP1.3 da confermare.",
+    "requirements": "Prima Switch con CFW e copia personale di Pokopia.",
+    "status": "In sviluppo",
+    "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il 20 dicembre il fork PKP2NX ha integrato tre correzioni per Pokopia. Riguardano la velocità del testo, la camminata più rapida e la durata estesa delle giornate. Secondo la FAQ il passaggio alla 1.3 richiede il PC una volta."
+      }
+    ],
+    "cover": "images/covers/projects/pkp2nx.svg",
+    "coverAlt": "PKP2NX — Pokopia sulla prima Switch",
+    "version": "PKP1.3 (sorgenti)",
+    "checkedAt": "2026-12-20"
   }
 ]

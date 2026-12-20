@@ -4034,7 +4034,8 @@
         "https://github.com/zortos293/Lichii/commit/36e2f4951b1735f89dacf722ea508f6e29190ae7",
         "https://github.com/zortos293/Lichii/releases/tag/build-715",
         "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be",
-        "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314"
+        "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314",
+        "https://github.com/zortos293/Lichii/releases/tag/build-731"
       ],
       "eventIds": [],
       "repositories": [
@@ -4094,12 +4095,19 @@
           "type": "commit",
           "identifier": "307632fb16961cf89fdc881346c864777763c314",
           "url": "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "build-731",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/build-731"
         }
       ],
       "versions": [
         "build-596",
         "build-650",
-        "build-715"
+        "build-715",
+        "build-731"
       ]
     },
     {
@@ -4435,7 +4443,8 @@
         "https://github.com/kazar-root/LunaNX/pull/7",
         "https://github.com/kazar-root/LunaNX/commit/6151093655d14048eac61a0478d4533831324672",
         "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.0",
-        "https://github.com/kazar-root/LunaNX/commit/e94ae50fa6dc94e67b8327699742397336622452"
+        "https://github.com/kazar-root/LunaNX/commit/e94ae50fa6dc94e67b8327699742397336622452",
+        "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -4483,13 +4492,20 @@
           "type": "commit",
           "identifier": "e94ae50fa6dc94e67b8327699742397336622452",
           "url": "https://github.com/kazar-root/LunaNX/commit/e94ae50fa6dc94e67b8327699742397336622452"
+        },
+        {
+          "repository": "https://github.com/kazar-root/lunanx",
+          "type": "release",
+          "identifier": "v5.0.1",
+          "url": "https://github.com/kazar-root/LunaNX/releases/tag/v5.0.1"
         }
       ],
       "versions": [
         "v4.0.0",
         "v4.1.0",
         "v4.2.0",
-        "v5.0.0"
+        "v5.0.0",
+        "v5.0.1"
       ]
     },
     {
@@ -6016,7 +6032,8 @@
       "sources": [
         "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4",
         "https://github.com/LNPANDY/NX2Apple/commit/65e0076938f5d1f239f344e92358006cf0cad0b7",
-        "https://github.com/LNPANDY/NX2Apple/commit/e66506dc9fc445bb6357b769cd295639a5d2413e"
+        "https://github.com/LNPANDY/NX2Apple/commit/e66506dc9fc445bb6357b769cd295639a5d2413e",
+        "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -6040,10 +6057,17 @@
           "type": "commit",
           "identifier": "e66506dc9fc445bb6357b769cd295639a5d2413e",
           "url": "https://github.com/LNPANDY/NX2Apple/commit/e66506dc9fc445bb6357b769cd295639a5d2413e"
+        },
+        {
+          "repository": "https://github.com/lnpandy/nx2apple",
+          "type": "release",
+          "identifier": "v1.5.5",
+          "url": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5"
         }
       ],
       "versions": [
-        "v1.5.4"
+        "v1.5.4",
+        "v1.5.5"
       ]
     },
     {
@@ -6439,7 +6463,8 @@
       "date": "2026-12-07",
       "category": "porting",
       "projects": [
-        "ounce2nx"
+        "ounce2nx",
+        "pkp2nx"
       ],
       "sources": [
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.1",
@@ -6466,7 +6491,9 @@
         "https://github.com/RalphElMurr/ounce2nx-lsfg/commit/69e8db868fcb3242af15f3aa307902727b6add89",
         "https://github.com/jerbanpls/pkp2nx-rw/releases",
         "https://github.com/traumzip/Ounce2NX/commit/61aaa691c87f34bd940b708667a2b52ea0f2db83",
-        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3"
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3",
+        "https://github.com/jerbanpls/pkp2nx-rw/commit/7f5acb91ab865bbac494f3a6a6f99f7ddf53fe3f",
+        "https://github.com/jerbanpls/pkp2nx-rw/commit/2515256345fd86fdded48a755613df9f700109f3"
       ],
       "eventIds": [],
       "repositories": [
@@ -6588,6 +6615,18 @@
           "type": "release",
           "identifier": "v0.1.6.3",
           "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3"
+        },
+        {
+          "repository": "https://github.com/jerbanpls/pkp2nx-rw",
+          "type": "commit",
+          "identifier": "7f5acb91ab865bbac494f3a6a6f99f7ddf53fe3f",
+          "url": "https://github.com/jerbanpls/pkp2nx-rw/commit/7f5acb91ab865bbac494f3a6a6f99f7ddf53fe3f"
+        },
+        {
+          "repository": "https://github.com/jerbanpls/pkp2nx-rw",
+          "type": "commit",
+          "identifier": "2515256345fd86fdded48a755613df9f700109f3",
+          "url": "https://github.com/jerbanpls/pkp2nx-rw/commit/2515256345fd86fdded48a755613df9f700109f3"
         }
       ],
       "versions": [
@@ -9878,6 +9917,34 @@
       "versions": [
         "0.0.3"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-20-zelda-notes-offline-nx2.md",
+      "slug": "zelda-notes-offline-nx2",
+      "title": "Zelda Notes Offline porta la mappa di Ocarina of Time sul telefono",
+      "description": "Un server locale mostra sul telefono posizione, percorso e oggetti raccolti in Ocarina of Time per Switch 2.",
+      "date": "2026-12-20",
+      "category": "modding",
+      "projects": [
+        "zelda-notes-offline-nx2"
+      ],
+      "sources": [
+        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
+        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
+          "type": "commit",
+          "identifier": "19851885a654c0853077b9610caf701e1f5a2079",
+          "url": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079"
+        }
+      ],
+      "versions": []
     }
   ]
 }

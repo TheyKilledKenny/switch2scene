@@ -1,0 +1,25 @@
+---
+slug: "zelda-notes-offline-nx2"
+title: "Zelda Notes Offline porta la mappa di Ocarina of Time sul telefono"
+description: "Un server locale mostra sul telefono posizione, percorso e oggetti raccolti in Ocarina of Time per Switch 2."
+date: "2026-12-20"
+category: modding
+projects: ["zelda-notes-offline-nx2"]
+sources: ["https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2","https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079"]
+cover: "images/covers/news/zelda-notes-offline-nx2.svg"
+coverAlt: "Zelda Notes Offline — La mappa sul telefono"
+---
+
+La mappa segue Link mentre esplori. Quando il piano e l’area coincidono con quelli visualizzati sul telefono, una freccia indica la posizione e una traccia mostra il percorso già fatto. I dati della partita rimangono sul computer che ospita il servizio.
+
+## A caccia di collezionabili
+
+L’atlante descritto dall’autore comprende **60 mappe e 184 collezionabili**. Puoi filtrare gli oggetti per categoria e per età di Link, nascondere quelli già trovati e segnare a mano i ritrovamenti. Il sistema prova anche a riconoscere automaticamente alcune raccolte, tra cui i frammenti di cuore.
+
+Il riconoscimento automatico degli oggetti è sperimentale. Anche i nomi di alcuni nemici possono essere imprecisi. La documentazione del 20 dicembre segnala ancora lacune nella lettura dei dati.
+
+## Cosa serve
+
+Ocarina of Time per Switch 2, PC e telefono sulla rete locale. Firmware preciso non indicato. Il progetto è indipendente da Nintendo e richiede un server locale. L’interfaccia è disponibile in inglese e cinese.
+
+[Documentazione del progetto](https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2) · [Limiti dichiarati](https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079)
