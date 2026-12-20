@@ -1767,7 +1767,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "v1.0.1",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-20",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1776,6 +1776,10 @@
     "repository": "https://github.com/Eglantine-Community/Eglantine",
     "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
     "history": [
+      {
+        "date": "2026-12-20",
+        "text": "La prerelease automatica del 20 dicembre ricostruisce parte dello stato grafico NVN al ripristino dei save state, separa la gestione dei singoli Joy-Con e recupera flussi HID bloccati. Include ottimizzazioni Vulkan e della memoria. Sono elencati pacchetti Windows, Linux, macOS ARM64 e Android ARM64. Non è una release stabile e non dimostra compatibilità universale dei salvataggi o nuovi giochi funzionanti."
+      },
       {
         "date": "2026-12-19",
         "text": "La build sperimentale **daily-20261218**, pubblicata il 18 dicembre, interviene sui caratteri di sistema e sulle icone di Kirby, corregge una lettura a lunghezza zero della cache grafica NVN e avvisa quando un’impostazione richiede il riavvio. La pagina include anche un APK Android ARM64. La presenza del pacchetto da sola non conferma la giocabilità su telefono."
@@ -4854,15 +4858,19 @@
     "name": "XC3 NS2 Recomp",
     "author": "MorpheusCode117",
     "category": "porting",
-    "version": "0.0.3",
+    "version": "0.0.4",
     "status": "Release pubblica sperimentale",
     "description": "Ricompilazione statica per Windows con shader migliorati, correzioni grafiche e frame generation.",
     "requirements": "Windows x64, Vulkan 1.3, copia propria di XC3 Switch 2 Edition 3.0.0.",
     "details": "Ricompilazione statica con renderer Vulkan e traduzione shader.",
     "limits": "Test dichiarati su RTX 2000 Ada; AMD/Intel non verificati, stutter e ultrawide.",
     "repository": "https://github.com/MorpheusCode117/xc3-ns2-recomp",
-    "releases": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
+    "releases": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4",
     "history": [
+      {
+        "date": "2026-12-20",
+        "text": "Il 20 dicembre è uscita la 0.0.4 per Windows x64. Corregge la gestione DLSS, la risoluzione bloccata, le icone dei controller e alcuni filmati. Le pipeline precalcolate passano da 2.298 a 20.192, per ridurre gli scatti iniziali. engine_scale rimane sperimentale e limitato a scene 3D fino a 1920×1080; alcuni problemi AMD e ultrawide restano aperti. Il pacchetto da 230 MB non contiene il gioco. Nessun test indipendente."
+      },
       {
         "date": "2026-12-12",
         "text": "0.0.3: shader, particelle, filmati e frame generation."
@@ -5069,15 +5077,19 @@
     "name": "XC2 NS2 Recomp",
     "author": "weile10000",
     "category": "porting",
-    "version": "0.4.1",
+    "version": "v0.5.0",
     "status": "Release",
     "description": "Nuove texture, armi e grafica su PC",
     "requirements": "Dump retail 3.0.1; Windows 11 x64",
     "details": "XC2 NS2 Recomp 0.4.1",
     "limits": "Linux e Windows 10 best effort",
     "repository": "https://github.com/weile10000/xc2-ns2-recomp",
-    "releases": "https://github.com/weile10000/xc2-ns2-recomp/releases",
+    "releases": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.0",
     "history": [
+      {
+        "date": "2026-12-20",
+        "text": "La release 0.5.0 del 20 dicembre porta Dual Aegis: Pyra e Mythra possono accompagnare Rex contemporaneamente. La funzione è opzionale, come la simulazione di capelli e tessuti. Il renderer PBR riconosce automaticamente i materiali; sono incluse correzioni per GPU AMD e ottimizzazioni dei caricamenti. Il pacchetto per PC richiede i dati del proprio gioco. I risultati sono dichiarati dal progetto, non verificati indipendentemente."
+      },
       {
         "date": "2026-12-17",
         "text": "Nuove texture, armi e grafica su PC"

@@ -1025,7 +1025,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261209",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261216",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261217",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261218"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261218",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261220"
       ],
       "eventIds": [],
       "repositories": [
@@ -1055,13 +1056,20 @@
           "type": "release",
           "identifier": "daily-20261218",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261218"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261220",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261220"
         }
       ],
       "versions": [
         "daily-20261209",
         "daily-20261216",
         "daily-20261217",
-        "daily-20261218"
+        "daily-20261218",
+        "daily-20261220"
       ]
     },
     {
@@ -9849,7 +9857,8 @@
       ],
       "sources": [
         "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1",
-        "https://github.com/weile10000/xc2-ns2-recomp/commit/71cac71765802b7cf9fa0ee6097d6bc021bbeef8"
+        "https://github.com/weile10000/xc2-ns2-recomp/commit/71cac71765802b7cf9fa0ee6097d6bc021bbeef8",
+        "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9867,10 +9876,17 @@
           "type": "commit",
           "identifier": "71cac71765802b7cf9fa0ee6097d6bc021bbeef8",
           "url": "https://github.com/weile10000/xc2-ns2-recomp/commit/71cac71765802b7cf9fa0ee6097d6bc021bbeef8"
+        },
+        {
+          "repository": "https://github.com/weile10000/xc2-ns2-recomp",
+          "type": "release",
+          "identifier": "v0.5.0",
+          "url": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.0"
         }
       ],
       "versions": [
-        "v0.4.1"
+        "v0.4.1",
+        "v0.5.0"
       ]
     },
     {
@@ -9888,7 +9904,8 @@
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.3",
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/blob/main/docs/COMPATIBILITY.md",
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/7fac0b97571aa35a7ed76e72290a4c076c163a1e",
-        "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/eb95f2b144e4a46b230b333947deec2fdc3d7d11"
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/eb95f2b144e4a46b230b333947deec2fdc3d7d11",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4"
       ],
       "eventIds": [],
       "repositories": [
@@ -9912,10 +9929,17 @@
           "type": "commit",
           "identifier": "eb95f2b144e4a46b230b333947deec2fdc3d7d11",
           "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/eb95f2b144e4a46b230b333947deec2fdc3d7d11"
+        },
+        {
+          "repository": "https://github.com/morpheuscode117/xc3-ns2-recomp",
+          "type": "release",
+          "identifier": "0.0.4",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4"
         }
       ],
       "versions": [
-        "0.0.3"
+        "0.0.3",
+        "0.0.4"
       ]
     },
     {
