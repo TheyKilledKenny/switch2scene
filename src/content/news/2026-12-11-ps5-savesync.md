@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: homebrew
 featured: false
 projects: ["ps5-savesync"]
-sources: ["https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db"]
+sources: ["https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db","https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/0d8bc6c88d4eec6948e5cba99415a90e81baa885"]
 cover: "images/covers/news/ps5-savesync.svg"
 coverAlt: "PS5 SaveSync 0.9.1 — Salvataggi tra console"
 ---
@@ -32,3 +32,9 @@ La documentazione aggiornata del progetto segnala che anche Resident Evil Requie
 L'autore documenta ulteriori test con MandarinJuice 1.4.1 e ree-save-editor: entrambi non riescono a interpretare i campioni Switch 2 di PRAGMATA e Resident Evil Requiem. Rimane il blocco preventivo della scrittura; nessuna nuova soluzione o release.
 
 [Dettagli](https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db).
+
+## Aggiornamento del 21 dicembre 2026 — The Adventures of Elliot supera una prova su hardware
+
+Il 21 dicembre il progetto ha spostato The Adventures of Elliot tra i profili verificati. Un utente ha confermato il trasferimento della coppia di file di salvataggio fra PS5 e Switch 2 per le edizioni provate. Il test riguarda quel profilo specifico. È prudente conservare una copia dei progressi di entrambe le console.
+
+[Fonte originale](https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/0d8bc6c88d4eec6948e5cba99415a90e81baa885)

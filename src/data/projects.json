@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -69,6 +69,10 @@
       {
         "date": "2026-12-19",
         "text": "Integrate le PR 47 e 78 su menu homebrew e plugin. Ultima release ufficiale 20261201.1."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "PR 80 aperta. Superati i crash segnalati in cinque giochi secondo i tester. Nessuna release associata."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -3574,6 +3578,10 @@
       {
         "date": "2026-12-21",
         "text": "Nella stessa discussione un altro giocatore riferisce di aver visto il menu homebrew dopo diversi tentativi. L’autore del messaggio iniziale riferisce invece che Minecraft continua a chiudersi con un errore. I due resoconti mostrano perché il messaggio di successo, da solo, non basta per valutare l’affidabilità del procedimento."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "MCSwitchFS di MacleodTW riprende il lavoro su Minecraft. Il 21 dicembre il progetto ha aggiornato il riferimento a kaiHEN 20261201.1. Questa modifica non dimostra il supporto per altri firmware. L’autore avverte che un errore può rendere la console inutilizzabile."
       }
     ],
     "checkedAt": "2026-12-21",
@@ -4372,9 +4380,13 @@
       {
         "date": "2026-12-13",
         "text": "L'autore documenta ulteriori test con MandarinJuice 1.4.1 e ree-save-editor: entrambi non riescono a interpretare i campioni Switch 2 di PRAGMATA e Resident Evil Requiem. Rimane il blocco preventivo della scrittura; nessuna nuova soluzione o release."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Il 21 dicembre il progetto ha spostato The Adventures of Elliot tra i profili verificati. Un utente ha confermato il trasferimento della coppia di file di salvataggio fra PS5 e Switch 2 per le edizioni provate. Il test riguarda quel profilo specifico. È prudente conservare una copia dei progressi di entrambe le console."
       }
     ],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-21",
     "cover": "images/covers/projects/ps5-savesync.svg",
     "coverAlt": "PS5 SaveSync — Salvataggi tra console"
   },
@@ -4514,15 +4526,15 @@
     "name": "Dozer 0.2.9",
     "author": "Mvii7",
     "category": "pc-accessori",
-    "version": "0.2.10",
-    "checkedAt": "2026-12-20",
+    "version": "0.3.1",
+    "checkedAt": "2026-12-21",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
     "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti. La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori. La PR 238 integrata il 14 dicembre ottimizza le scritture brevi, la cache della memoria GPU e la sincronizzazione dei buffer. Non è disponibile un benchmark finale che quantifichi il beneficio nei giochi.",
     "limits": "Solo GPU NVIDIA provate secondo la documentazione; risultati non indipendenti e non generalizzabili.",
     "repository": "https://github.com/Mvii7/Dozer",
-    "releases": "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10",
+    "releases": "https://github.com/Mvii7/Dozer/releases/tag/v0.3.1",
     "history": [
       {
         "date": "2026-12-18",
@@ -4547,6 +4559,10 @@
       {
         "date": "2026-12-20",
         "text": "La versione x64 di Dozer ora condivide fra sei core il codice già tradotto. Su Windows gli sviluppatori riferiscono che la memoria inizialmente impegnata scende da 20 a 16 GiB. La quota per la grafica Switch 2 passa da 8 a 4 GiB. Il risparmio all’avvio non indica quanta RAM servirà durante una partita."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Il 21 dicembre Dozer ha ricevuto due aggiornamenti. Con la 0.3.0 il team stima una riduzione del consumo di RAM di circa il 25% e aggiunge il supporto per Joy-Con 2 e Pro Controller 2. È possibile cambiare gioco senza chiudere il programma."
       }
     ],
     "cover": "images/covers/projects/dozer.svg",
@@ -5154,9 +5170,13 @@
       {
         "date": "2026-12-20",
         "text": "Nei sorgenti Switch 2 entrano il Randomizer e i salvataggi cloud della versione 1.2.0 di Alek. Il primo rimescola gli elementi dell’avventura, il secondo riguarda la sincronizzazione dei progressi. Arriva anche una correzione per Twilit Essentials 3.3.9. La disponibilità di una nuova build pronta da scaricare resta da confermare."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Tenno6 ha scelto il nome Dusklight Ounce per distinguere il proprio port da quello di Pyro1992. Ounce usa Dawn e OunceVK per la grafica. Lo sviluppatore riporta 1080p e 60 fotogrammi visualizzati al secondo nelle aree provate, grazie all’interpolazione a partire da 30 Hz."
       }
     ],
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-21",
     "cover": "images/covers/projects/dusklight-nx2.svg",
     "coverAlt": "Dusklight NX2 — Port nativo sperimentale"
   },
@@ -5423,7 +5443,7 @@
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
     "releases": "https://github.com/yunwo-newbee/SeedFusion",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "history": [
       {
         "date": "2026-12-18",
@@ -5432,6 +5452,10 @@
       {
         "date": "2026-12-19",
         "text": "Convertitore PC 1.4 autonomo e componente basato su un fork di nx2-flow 0.9.0."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Il fork di oopuuu prova a evitare la necessità di spazio doppio sulla microSD durante i trasferimenti. Nei sorgenti del 21 dicembre i dati possono arrivare da USB, microSD o MTP direttamente alla memoria interna. È un intervento separato dal progetto principale. Mancano prove indipendenti sulla gestione degli errori durante la scrittura e sul recupero dopo un’interruzione."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -6960,5 +6984,258 @@
     "checkedAt": "2026-12-21",
     "cover": "images/covers/projects/switch2-ocarina-midi.svg",
     "coverAlt": "Ocarina MIDI — Zelda e la tastiera MIDI"
+  },
+  {
+    "slug": "nx2-amiibo",
+    "name": "NX2 Amiibo",
+    "category": "homebrew",
+    "author": "Pyro1992",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona.",
+    "requirements": "Switch 2 con kaiHEN e giochi compatibili avviati dalla HOME.",
+    "details": "La parte più utile prima di provare NX2 Amiibo è la distinzione tra i diversi tipi di avvio. Pyro1992 riferisce di aver provato giochi di prima e seconda generazione avviati dalla HOME. Con i titoli lanciati attraverso il menu homebrew, compreso il percorso usato da nx2-flow, il modulo non funziona secondo il README.",
+    "limits": "Progetto sperimentale. I test sono dell’autore e l’overlay richiede una versione compatibile di Ultrahand. Il firmware esatto non è specificato.",
+    "repository": "https://github.com/Pyro1992/nx2-amiibo",
+    "releases": "https://github.com/Pyro1992/nx2-amiibo",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-amiibo.svg",
+    "coverAlt": "NX2 Amiibo — Profili per gioco"
+  },
+  {
+    "slug": "kaidockperf-zaarourz",
+    "name": "kaiDockPerf di ZaarourZ",
+    "category": "modding",
+    "author": "ZaarourZ",
+    "version": "3.3.1 (annuncio)",
+    "status": "Annunciato",
+    "description": "Il fork aggiunge una libreria grafica e un menu Ultrahand per alternare i profili portatile e dock. Alcuni giochi richiedono un riavvio.",
+    "requirements": "Switch 2 con kaiHEN. Per il menu in gioco occorre un ambiente Ultrahand compatibile.",
+    "details": "Il 20 dicembre ZaarourZ ha presentato una variante del progetto di skyerday. È un ramo distinto da quello di bokalmaga. La libreria mostra i titoli e consente di conservare preferenze diverse per ciascuno.",
+    "limits": "Il controllo delle frequenze è opzionale. L’autore segnala che servono altre prove su console. Frequenze elevate possono aumentare calore e consumi e causare instabilità.",
+    "repository": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
+    "releases": "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Il fork aggiunge una libreria grafica e un menu Ultrahand per alternare i profili portatile e dock. Alcuni giochi richiedono un riavvio."
+      }
+    ],
+    "cover": "images/covers/projects/kaidockperf-zaarourz.svg",
+    "coverAlt": "kaiDockPerf — Il fork di ZaarourZ"
+  },
+  {
+    "slug": "orbit-switch",
+    "name": "Orbit",
+    "category": "pc-accessori",
+    "author": "appleforever11",
+    "version": "0.2.1",
+    "status": "In sviluppo",
+    "description": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.",
+    "requirements": "macOS 13 o successivo su Apple Silicon oppure Linux x86-64 con glibc 2.39 o successiva. Accesso homebrew compatibile per la microSD.",
+    "details": "Una volta collegata la console, Orbit può mostrare la microSD come un volume sul computer. Il servizio WebDAV usato per questa vista rimane locale. È possibile aggiungere nuovi file fino a 128 MiB senza sovrascrivere, rinominare o cancellare quelli già presenti tramite il volume.",
+    "limits": "L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati.",
+    "repository": "https://github.com/appleforever11/orbit-switch",
+    "releases": "https://github.com/appleforever11/orbit-switch/releases",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux."
+      }
+    ],
+    "cover": "images/covers/projects/orbit-switch.svg",
+    "coverAlt": "Orbit — Switch e computer via USB"
+  },
+  {
+    "slug": "civsetupwizard-esp32",
+    "name": "CivSetupWizard",
+    "category": "homebrew",
+    "author": "kazumogux",
+    "version": "0.2.2",
+    "status": "In sviluppo",
+    "description": "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2.",
+    "requirements": "Progetto Windows per ESP32-S3. L’autore documenta il firmware 23.0.1.",
+    "details": "Il progetto di kazumogux organizza il lavoro di SeanHeuc in una procedura guidata per Windows. Le schermate distinguono le operazioni che riguardano la scheda esterna da quelle relative alla microSD e alla console. La guida dell’autore, aggiornata il 21 dicembre, descrive anche la gestione di exFAT.",
+    "limits": "L’automazione lascia invariati i rischi per la console e i dati. Non ci sono prove di supporto per i firmware 23.5.0 o 23.6.0.",
+    "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
+    "releases": "https://github.com/kazumogux/civsetupwizard-esp32",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/civsetupwizard-esp32.svg",
+    "coverAlt": "CivSetupWizard — Interfaccia per Windows"
+  },
+  {
+    "slug": "mariachii",
+    "name": "Mariachii",
+    "category": "pc-accessori",
+    "author": "mihawk-99",
+    "version": "Alpha 1.2",
+    "status": "Alpha",
+    "description": "Il progetto sperimentale di emulazione Switch 2 per PS5 e PS5 Pro introduce MihawkGen e separa la lingua del gioco da quella dei menu.",
+    "requirements": "PS5 o PS5 Pro con ambiente homebrew compatibile. Firmware minimo non accertato.",
+    "details": "La novità grafica della Alpha 1.2 è MihawkGen. Il sistema stima il movimento tra due fotogrammi e genera immagini intermedie. Si può disattivare per confrontare la resa con quella nativa. Un contatore più alto con interpolazione non significa che il gioco elabori più velocemente i comandi.",
+    "limits": "Le note di rilascio descrivono le funzioni del programma. Mancano prove indipendenti di compatibilità estesa con i giochi commerciali e di prestazioni stabili.",
+    "repository": "https://github.com/mihawk-99/PS5_Mariachii",
+    "releases": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.003",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Il progetto sperimentale di emulazione Switch 2 per PS5 e PS5 Pro introduce MihawkGen e separa la lingua del gioco da quella dei menu."
+      }
+    ],
+    "cover": "images/covers/projects/mariachii.svg",
+    "coverAlt": "Mariachii — Switch 2 su PS5"
+  },
+  {
+    "slug": "dusklight-ounce",
+    "name": "Dusklight Ounce",
+    "category": "porting",
+    "author": "Tenno6",
+    "version": "0.1.2",
+    "status": "In sviluppo",
+    "description": "Tenno6 cambia nome al proprio port per distinguerlo da Dusklight NX2 di Pyro1992. Le due versioni usano percorsi grafici diversi e occupano lo stesso posto sulla microSD.",
+    "requirements": "Copia personale del gioco e Switch 2 con kaiHEN. Tenno6 cita la build 20261219.1.",
+    "details": "Dusklight Ounce usa Dawn e OunceVK per disegnare la scena. Nelle zone provate, compresa la città del castello, Tenno6 riferisce 1080p e 60 fotogrammi visualizzati al secondo. Il gioco lavora a 30 Hz e l’interpolazione genera le immagini intermedie.",
+    "limits": "I due port utilizzano lo stesso nome di file nella medesima cartella. Una copia può sostituire l’altra. Le misure di Tenno6 riguardano le aree provate.",
+    "repository": "https://github.com/Tenno6/dusklight-ounce",
+    "releases": "https://github.com/Tenno6/dusklight-ounce",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Tenno6 cambia nome al proprio port per distinguerlo da Dusklight NX2 di Pyro1992. Le due versioni usano percorsi grafici diversi e occupano lo stesso posto sulla microSD."
+      }
+    ],
+    "cover": "images/covers/projects/dusklight-ounce.svg",
+    "coverAlt": "Dusklight Ounce — Twilight Princess"
+  },
+  {
+    "slug": "project-spider",
+    "name": "Project Spider",
+    "category": "porting",
+    "author": "345688646789-ui",
+    "version": "1.0 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Il port sperimentale parte dal gioco Xbox 360. L’autore riporta menu e livelli avviabili in tutte e quattro le ambientazioni, con prestazioni diverse.",
+    "requirements": "Copia personale Xbox 360. L’autore ha provato Switch 2 con kaiHEN su firmware 23.0.1.",
+    "details": "Nei test dell’autore il capitolo Noir supera i 30 FPS in portatile, mentre il livello di Kraven scende a una mediana di 28,7 FPS. Il divario aiuta a capire perché una sola scena non basta a descrivere le prestazioni del port.",
+    "limits": "Le modifiche della V42 attendono conferma su hardware. Le misure precedenti provengono da una sola console. Il repository non contiene il gioco né un’applicazione pronta.",
+    "repository": "https://github.com/345688646789-ui/project-spider-nx2",
+    "releases": "https://github.com/345688646789-ui/project-spider-nx2",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Il port sperimentale parte dal gioco Xbox 360. L’autore riporta menu e livelli avviabili in tutte e quattro le ambientazioni, con prestazioni diverse."
+      }
+    ],
+    "cover": "images/covers/projects/project-spider.svg",
+    "coverAlt": "Project Spider — Shattered Dimensions"
+  },
+  {
+    "slug": "blur-nx",
+    "name": "Blur NX",
+    "category": "porting",
+    "author": "brendongl",
+    "version": "1.2.0",
+    "status": "In sviluppo",
+    "description": "Il fork di brendongl propone una build specifica per Switch 2 e punta alle gare a quattro giocatori sullo stesso schermo.",
+    "requirements": "Disco personale Xbox 360, aggiornamento 2 del gioco e ambiente homebrew compatibile.",
+    "details": "Il port di Blur parte dall’edizione Xbox 360 del gioco di Bizarre Creations. La versione per Switch 2 usa drako3d e ha un eseguibile dedicato. Il 21 dicembre la documentazione ha chiarito la distinzione tra le due piattaforme anche nella pagina di preparazione del gioco.",
+    "limits": "Lo sviluppatore avverte di tenere separate le applicazioni per le due console. Le prestazioni in multiplayer non sono state verificate indipendentemente.",
+    "repository": "https://github.com/brendongl/blur-nx",
+    "releases": "https://github.com/brendongl/blur-nx",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Il fork di brendongl propone una build specifica per Switch 2 e punta alle gare a quattro giocatori sullo stesso schermo."
+      }
+    ],
+    "cover": "images/covers/projects/blur-nx.svg",
+    "coverAlt": "Blur NX — Corse a schermo diviso"
+  },
+  {
+    "slug": "switch2-linux-controller",
+    "name": "Switch2-Linux",
+    "category": "pc-accessori",
+    "author": "PiersIdk",
+    "version": "0.1.3",
+    "status": "In sviluppo",
+    "description": "Il programma gestisce i controller su Linux e permette di usare i Joy-Con 2 insieme, singolarmente o come mouse.",
+    "requirements": "Computer Linux con Bluetooth e controller compatibile.",
+    "details": "Il nome può trarre in inganno. Switch2-Linux si esegue sul computer e gestisce i controller senza aggiungere moduli al kernel. I giochi li ricevono come normali periferiche di input.",
+    "limits": "Le prove riportate per il Pro Controller 2 non coprono tutte le combinazioni di periferiche e giochi.",
+    "repository": "https://github.com/PiersIdk/Switch2-Linux",
+    "releases": "https://github.com/PiersIdk/Switch2-Linux",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Il programma gestisce i controller su Linux e permette di usare i Joy-Con 2 insieme, singolarmente o come mouse."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-linux-controller.svg",
+    "coverAlt": "Switch2-Linux — Controller senza fili"
+  },
+  {
+    "slug": "switch2walk",
+    "name": "Switch2Walk",
+    "category": "pc-accessori",
+    "author": "yarosz",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il programma converte i pulsanti del controller in input da tastiera e mouse mentre Big Walk è aperto.",
+    "requirements": "Mac, Big Walk e Pro Controller 2 collegato via USB.",
+    "details": "Un Mac può riconoscere il controller collegato via USB anche quando Big Walk non ne interpreta i pulsanti. Switch2Walk gestisce il collegamento e invia al gioco le azioni corrispondenti a quelle della tastiera e del mouse.",
+    "limits": "Il progetto richiede i permessi di accessibilità di macOS per simulare gli input. La documentazione riguarda il collegamento via cavo.",
+    "repository": "https://github.com/yarosz/switch2walk",
+    "releases": "https://github.com/yarosz/switch2walk",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Il programma converte i pulsanti del controller in input da tastiera e mouse mentre Big Walk è aperto."
+      }
+    ],
+    "cover": "images/covers/projects/switch2walk.svg",
+    "coverAlt": "Switch2Walk — Big Walk su Mac"
+  },
+  {
+    "slug": "mango",
+    "name": "Mango",
+    "category": "pc-accessori",
+    "author": "therealshulgin",
+    "version": "0.8.2",
+    "status": "In sviluppo",
+    "description": "Il launcher permette di gestire versioni e impostazioni dei giochi ricompilati per PC, compresi i progetti dedicati a Switch 2.",
+    "requirements": "Windows o Linux e copie personali dei giochi richiesti dai singoli port.",
+    "details": "Chi segue più ricompilazioni spesso deve controllare una pagina diversa per ogni aggiornamento. Mango raccoglie in un solo programma la libreria, le preferenze e gli aggiornamenti dei progetti supportati.",
+    "limits": "Il supporto Linux è in beta. La presenza di una voce in libreria non garantisce la compatibilità del gioco sul proprio computer.",
+    "repository": "https://github.com/therealshulgin/mango",
+    "releases": "https://github.com/therealshulgin/mango",
+    "checkedAt": "2026-12-21",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Il launcher permette di gestire versioni e impostazioni dei giochi ricompilati per PC, compresi i progetti dedicati a Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/mango.svg",
+    "coverAlt": "Mango — Libreria per PC"
   }
 ]

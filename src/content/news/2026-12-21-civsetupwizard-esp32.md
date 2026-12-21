@@ -1,0 +1,23 @@
+---
+slug: "civsetupwizard-esp32"
+title: "CivSetupWizard riunisce su Windows i controlli per Civ-Autoloader"
+description: "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2."
+date: "2026-12-21"
+category: homebrew
+projects: ["civsetupwizard-esp32"]
+sources: ["https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2","https://re-doing.com/civsetupwizard-esp32-kaihen-exfat/","https://github.com/kazumogux/civsetupwizard-esp32"]
+cover: "images/covers/news/civsetupwizard-esp32.svg"
+coverAlt: "CivSetupWizard — Interfaccia per Windows"
+---
+
+La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2.
+
+Il progetto di kazumogux organizza il lavoro di SeanHeuc in una procedura guidata per Windows. Le schermate distinguono le operazioni che riguardano la scheda esterna da quelle relative alla microSD e alla console. La guida dell’autore, aggiornata il 21 dicembre, descrive anche la gestione di exFAT.
+
+La novità riguarda l’interfaccia. Il programma mantiene i vincoli di compatibilità del progetto di partenza.
+
+## Requisiti e limiti
+
+Progetto Windows per ESP32-S3. L’autore documenta il firmware 23.0.1. L’automazione lascia invariati i rischi per la console e i dati. Non ci sono prove di supporto per i firmware 23.5.0 o 23.6.0.
+
+[Fonte originale](https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2) · [Fonte 2](https://re-doing.com/civsetupwizard-esp32-kaihen-exfat/) · [Fonte 3](https://github.com/kazumogux/civsetupwizard-esp32)

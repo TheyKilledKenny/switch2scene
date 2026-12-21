@@ -218,7 +218,9 @@
         "https://github.com/CanadaBry/MCSwitchFS-kaiHEN/releases/tag/v0.1.0",
         "https://github.com/kazumogux/bedropldn-windows-esp32/releases/tag/v0.2.1-pre",
         "https://www.reddit.com/r/switch2hacks/comments/1yn80vy/finally_got_semiuntethered_bedrop_working_my/",
-        "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/"
+        "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/",
+        "https://github.com/MacleodTW/MCSwitchFS-kaiHEN",
+        "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/commit/22c6028e9b88887b52daa668bfc1ccb6bef3880a"
       ],
       "eventIds": [],
       "repositories": [
@@ -228,6 +230,7 @@
         "https://github.com/falsidge/bedrop",
         "https://github.com/kayvzxd/bedropfs-kaihen",
         "https://github.com/kazumogux/bedropldn-windows-esp32",
+        "https://github.com/macleodtw/mcswitchfs-kaihen",
         "https://github.com/tasenjo80/switch2-npdm-explorer"
       ],
       "events": [
@@ -248,6 +251,12 @@
           "type": "release",
           "identifier": "v0.2.1-pre",
           "url": "https://github.com/kazumogux/bedropldn-windows-esp32/releases/tag/v0.2.1-pre"
+        },
+        {
+          "repository": "https://github.com/macleodtw/mcswitchfs-kaihen",
+          "type": "commit",
+          "identifier": "22c6028e9b88887b52daa668bfc1ccb6bef3880a",
+          "url": "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/commit/22c6028e9b88887b52daa668bfc1ccb6bef3880a"
         }
       ],
       "versions": [
@@ -328,6 +337,27 @@
       "versions": [
         "0.1.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-21-blur-nx.md",
+      "slug": "blur-nx",
+      "title": "Blur NX 1.2.0 distingue le versioni Switch e Switch 2 del gioco di corse",
+      "description": "Il fork di brendongl propone una build specifica per Switch 2 e punta alle gare a quattro giocatori sullo stesso schermo.",
+      "date": "2026-12-21",
+      "category": "porting",
+      "projects": [
+        "blur-nx"
+      ],
+      "sources": [
+        "https://github.com/brendongl/blur-nx",
+        "https://github.com/brendongl/blur-nx/tree/v1.2.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/brendongl/blur-nx"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-20-botw-vietnamese.md",
@@ -556,6 +586,37 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-21-civsetupwizard-esp32.md",
+      "slug": "civsetupwizard-esp32",
+      "title": "CivSetupWizard riunisce su Windows i controlli per Civ-Autoloader",
+      "description": "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2.",
+      "date": "2026-12-21",
+      "category": "homebrew",
+      "projects": [
+        "civsetupwizard-esp32"
+      ],
+      "sources": [
+        "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2",
+        "https://re-doing.com/civsetupwizard-esp32-kaihen-exfat/",
+        "https://github.com/kazumogux/civsetupwizard-esp32"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kazumogux/civsetupwizard-esp32"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
+          "type": "release",
+          "identifier": "v0.2.2",
+          "url": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2"
+        }
+      ],
+      "versions": [
+        "v0.2.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-12-civswitchfs-kaihen-split.md",
       "slug": "civswitchfs-kaihen-split",
       "title": "CivSwitchFS Split: Salvataggio e payload separati",
@@ -767,8 +828,8 @@
     {
       "file": "src/content/news/2026-12-12-dozer.md",
       "slug": "dozer",
-      "title": "Dozer lavora alla compatibilità con Yoshi and the Mysterious Book",
-      "description": "Nei sorgenti arrivano correzioni grafiche per Yoshi and the Mysterious Book.",
+      "title": "Dozer 0.3.1 corregge gli scatti in Bananza e Mario Kart World",
+      "description": "La serie 0.3 aggiunge il supporto per i nuovi controller e riduce la memoria richiesta secondo gli sviluppatori.",
       "date": "2026-12-12",
       "category": "pc-accessori",
       "projects": [
@@ -781,7 +842,9 @@
         "https://github.com/Mvii7/Dozer/releases/tag/v0.2.10",
         "https://github.com/mvii7/dozer/commit/2ff8756415453a609f02c631e1be6f187a4b2a22",
         "https://github.com/Mvii7/Dozer/commit/8312ffd11d8e33076ff954d69a10d00a9ad82e08",
-        "https://github.com/Mvii7/Dozer/commit/e473594642d9c1e24bc6e1bfcc7269161046d9f8"
+        "https://github.com/Mvii7/Dozer/commit/e473594642d9c1e24bc6e1bfcc7269161046d9f8",
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.3.1",
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.3.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -817,10 +880,24 @@
           "type": "commit",
           "identifier": "e473594642d9c1e24bc6e1bfcc7269161046d9f8",
           "url": "https://github.com/Mvii7/Dozer/commit/e473594642d9c1e24bc6e1bfcc7269161046d9f8"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "release",
+          "identifier": "v0.3.1",
+          "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.3.1"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.3.0"
         }
       ],
       "versions": [
-        "v0.2.10"
+        "v0.2.10",
+        "v0.3.0",
+        "v0.3.1"
       ]
     },
     {
@@ -901,11 +978,14 @@
         "https://github.com/Pyro1992/Dusklight-NX2/commit/bd3232cf7e545203d9873478494211055c22cfe1",
         "https://github.com/Pyro1992/Dusklight-NX2/commit/42d488121e0745acf89a9da80da24b8e17c5cfd4",
         "https://github.com/Pyro1992/Dusklight-NX2/commit/0376df6737de59d867362d1545e22fdfdd0301bd",
-        "https://github.com/Pyro1992/Dusklight-NX2/commit/16c5f4a33513ec3d6e91d70be542f58287ae269b"
+        "https://github.com/Pyro1992/Dusklight-NX2/commit/16c5f4a33513ec3d6e91d70be542f58287ae269b",
+        "https://github.com/Tenno6/dusklight-ounce",
+        "https://github.com/Tenno6/dusklight-ounce/commit/8296caefac0ef7c83e5db30a0a515ad7cef5e282"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/pyro1992/dusklight-nx2"
+        "https://github.com/pyro1992/dusklight-nx2",
+        "https://github.com/tenno6/dusklight-ounce"
       ],
       "events": [
         {
@@ -931,6 +1011,40 @@
           "type": "commit",
           "identifier": "16c5f4a33513ec3d6e91d70be542f58287ae269b",
           "url": "https://github.com/Pyro1992/Dusklight-NX2/commit/16c5f4a33513ec3d6e91d70be542f58287ae269b"
+        },
+        {
+          "repository": "https://github.com/tenno6/dusklight-ounce",
+          "type": "commit",
+          "identifier": "8296caefac0ef7c83e5db30a0a515ad7cef5e282",
+          "url": "https://github.com/Tenno6/dusklight-ounce/commit/8296caefac0ef7c83e5db30a0a515ad7cef5e282"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-21-dusklight-ounce.md",
+      "slug": "dusklight-ounce",
+      "title": "Twilight Princess ha due port su Switch 2, come distinguere Dusklight Ounce",
+      "description": "Tenno6 cambia nome al proprio port per distinguerlo da Dusklight NX2 di Pyro1992. Le due versioni usano percorsi grafici diversi e occupano lo stesso posto sulla microSD.",
+      "date": "2026-12-21",
+      "category": "porting",
+      "projects": [
+        "dusklight-ounce"
+      ],
+      "sources": [
+        "https://github.com/Tenno6/dusklight-ounce",
+        "https://github.com/Tenno6/dusklight-ounce/commit/8296caefac0ef7c83e5db30a0a515ad7cef5e282"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/tenno6/dusklight-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/tenno6/dusklight-ounce",
+          "type": "commit",
+          "identifier": "8296caefac0ef7c83e5db30a0a515ad7cef5e282",
+          "url": "https://github.com/Tenno6/dusklight-ounce/commit/8296caefac0ef7c83e5db30a0a515ad7cef5e282"
         }
       ],
       "versions": []
@@ -1572,6 +1686,23 @@
       "versions": [
         "v1.2.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-21-gamegear-paprium.md",
+      "slug": "gamegear-paprium",
+      "title": "Markus95 annuncia Game Gear e Paprium per Switch 2",
+      "description": "Due annunci distinti riguardano la portatile Sega e il gioco per Mega Drive. Le prime informazioni arrivano dai messaggi di Markus95 ripresi da GameGaz.",
+      "date": "2026-12-21",
+      "category": "emulatori",
+      "projects": [],
+      "sources": [
+        "https://gamegaz.com/2026122146792/",
+        "https://x.com/Markus00095"
+      ],
+      "eventIds": [],
+      "repositories": [],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-18-gh-updater.md",
@@ -2250,6 +2381,22 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-21-infamous-second-son.md",
+      "slug": "infamous-second-son",
+      "title": "inFAMOUS Second Son su Switch 2, cosa mostra la prima dimostrazione",
+      "description": "Un filmato del 19 dicembre mostra il gioco PS4 su Switch 2 secondo il suo autore. Il lavoro sulla grafica è ancora in corso.",
+      "date": "2026-12-21",
+      "category": "porting",
+      "projects": [],
+      "sources": [
+        "https://www.reddit.com/r/switch2hacks/comments/1yop8iw/sw2_has_some_potential/"
+      ],
+      "eventIds": [],
+      "repositories": [],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-06-infamous2-ricompilazione-switch2.md",
       "slug": "infamous2-ricompilazione-switch2",
       "title": "inFAMOUS 2 su Switch 2: ricompilazione nativa dalla PS3",
@@ -2538,6 +2685,24 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-21-kaidockperf-zaarourz.md",
+      "slug": "kaidockperf-zaarourz",
+      "title": "kaiDockPerf 3.3.1 di ZaarourZ porta i profili prestazioni nel menu di gioco",
+      "description": "Il fork aggiunge una libreria grafica e un menu Ultrahand per alternare i profili portatile e dock. Alcuni giochi richiedono un riavvio.",
+      "date": "2026-12-21",
+      "category": "modding",
+      "projects": [
+        "kaidockperf-zaarourz"
+      ],
+      "sources": [
+        "https://www.reddit.com/r/switch2hacks/comments/1yplqmr/release_kaidockperf_331_zaarourzs_fork_of/"
+      ],
+      "eventIds": [],
+      "repositories": [],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-kaidump-110-fat32.md",
       "slug": "kaidump-110-fat32",
       "title": "KaiDump 1.0.10: backup NUP oltre 4 GiB anche su FAT32",
@@ -2589,6 +2754,34 @@
       "versions": [
         "1.0.10"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-21-kaihen-crash-splatoon-3.md",
+      "slug": "kaihen-crash-splatoon-3",
+      "title": "kaiHEN, una correzione in prova per i crash di Splatoon 3 e Silksong",
+      "description": "La proposta #80 affronta lo stesso problema in cinque giochi. In Splatoon 3 il blocco arrivava al caricamento della partita.",
+      "date": "2026-12-21",
+      "category": "modding",
+      "projects": [
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/kaihen/pull/80",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "80",
+          "url": "https://github.com/ouncebrew/kaihen/pull/80"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-13-kaihen-ftpd-plugin.md",
@@ -4598,6 +4791,65 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-21-mango.md",
+      "slug": "mango",
+      "title": "Mango riunisce in una libreria le ricompilazioni per PC di più console",
+      "description": "Il launcher permette di gestire versioni e impostazioni dei giochi ricompilati per PC, compresi i progetti dedicati a Switch 2.",
+      "date": "2026-12-21",
+      "category": "pc-accessori",
+      "projects": [
+        "mango"
+      ],
+      "sources": [
+        "https://github.com/therealshulgin/mango",
+        "https://github.com/therealshulgin/mango/tree/v0.8.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/therealshulgin/mango"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-21-mariachii.md",
+      "slug": "mariachii",
+      "title": "Mariachii Alpha 1.2 aggiunge fotogrammi interpolati e lingue per profilo",
+      "description": "Il progetto sperimentale di emulazione Switch 2 per PS5 e PS5 Pro introduce MihawkGen e separa la lingua del gioco da quella dei menu.",
+      "date": "2026-12-21",
+      "category": "pc-accessori",
+      "projects": [
+        "mariachii"
+      ],
+      "sources": [
+        "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.002",
+        "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.003",
+        "https://github.com/mihawk-99/PS5_Mariachii"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mihawk-99/ps5_mariachii"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mihawk-99/ps5_mariachii",
+          "type": "release",
+          "identifier": "01.000.002",
+          "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.002"
+        },
+        {
+          "repository": "https://github.com/mihawk-99/ps5_mariachii",
+          "type": "release",
+          "identifier": "01.000.003",
+          "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.003"
+        }
+      ],
+      "versions": [
+        "01.000.002",
+        "01.000.003"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-melonds-nx2-11-online-microfono.md",
       "slug": "melonds-nx2-11-online-microfono",
       "title": "melonDS NX2 1.1: online e microfono per i giochi Nintendo DS",
@@ -5374,6 +5626,34 @@
         "https://github.com/darkuser89/nup-nx2"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-21-nx2-amiibo.md",
+      "slug": "nx2-amiibo",
+      "title": "NX2 Amiibo porta gli amiibo virtuali nei giochi avviati dalla HOME",
+      "description": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona.",
+      "date": "2026-12-21",
+      "category": "homebrew",
+      "projects": [
+        "nx2-amiibo"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/nx2-amiibo",
+        "https://github.com/Pyro1992/nx2-amiibo/commit/46827a0983f824255c0029e930d235c31b17c37c"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/nx2-amiibo"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/nx2-amiibo",
+          "type": "commit",
+          "identifier": "46827a0983f824255c0029e930d235c31b17c37c",
+          "url": "https://github.com/Pyro1992/nx2-amiibo/commit/46827a0983f824255c0029e930d235c31b17c37c"
+        }
+      ],
       "versions": []
     },
     {
@@ -6406,6 +6686,44 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-21-orbit-switch.md",
+      "slug": "orbit-switch",
+      "title": "Orbit porta la microSD di Switch 2 sulla scrivania del Mac",
+      "description": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.",
+      "date": "2026-12-21",
+      "category": "pc-accessori",
+      "projects": [
+        "orbit-switch"
+      ],
+      "sources": [
+        "https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0",
+        "https://github.com/appleforever11/orbit-switch/tree/v0.2.1",
+        "https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd",
+        "https://github.com/appleforever11/orbit-switch"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/appleforever11/orbit-switch"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "commit",
+          "identifier": "66aa70053f588fb3641563c61dfbb315946258dd",
+          "url": "https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-10-orchid-0143.md",
       "slug": "orchid-0143",
       "title": "Orchid 0.14.3: correzioni video e shader per Switch 2",
@@ -7364,6 +7682,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-21-project-spider.md",
+      "slug": "project-spider",
+      "title": "Project Spider prova i quattro universi di Shattered Dimensions su Switch 2",
+      "description": "Il port sperimentale parte dal gioco Xbox 360. L’autore riporta menu e livelli avviabili in tutte e quattro le ambientazioni, con prestazioni diverse.",
+      "date": "2026-12-21",
+      "category": "porting",
+      "projects": [
+        "project-spider"
+      ],
+      "sources": [
+        "https://github.com/345688646789-ui/project-spider-nx2",
+        "https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/345688646789-ui/project-spider-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/345688646789-ui/project-spider-nx2",
+          "type": "commit",
+          "identifier": "df9ea0c8be19e28340bd6764fc7f279cdc9a83a9",
+          "url": "https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-ps5-savesync.md",
       "slug": "ps5-savesync",
       "title": "PS5 SaveSync 0.9.1: i salvataggi viaggiano tra PS5 e Switch 2",
@@ -7377,7 +7723,8 @@
         "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
         "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/releases/tag/v0.9.1",
         "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/013b28a637e8e7721cc33b5cc14c502f47e4482d",
-        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db"
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db",
+        "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/0d8bc6c88d4eec6948e5cba99415a90e81baa885"
       ],
       "eventIds": [],
       "repositories": [
@@ -7401,6 +7748,12 @@
           "type": "commit",
           "identifier": "f412ed8d008c358b36aacc3016865aa7e30d57db",
           "url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/f412ed8d008c358b36aacc3016865aa7e30d57db"
+        },
+        {
+          "repository": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync",
+          "type": "commit",
+          "identifier": "0d8bc6c88d4eec6948e5cba99415a90e81baa885",
+          "url": "https://github.com/xiangpenpendexiaoye/nx2-ps5-save-sync/commit/0d8bc6c88d4eec6948e5cba99415a90e81baa885"
         }
       ],
       "versions": [
@@ -7851,10 +8204,12 @@
       ],
       "sources": [
         "https://github.com/yunwo-newbee/SeedFusion",
-        "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9"
+        "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9",
+        "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/oopuuu/seedfusion",
         "https://github.com/yunwo-newbee/seedfusion"
       ],
       "events": [
@@ -7863,6 +8218,12 @@
           "type": "commit",
           "identifier": "9e6623b98d8a1efbbd8289ba279924694fb50af9",
           "url": "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9"
+        },
+        {
+          "repository": "https://github.com/oopuuu/seedfusion",
+          "type": "commit",
+          "identifier": "a43be853b0c5bc97ca73e76ed6d6e47778367a49",
+          "url": "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49"
         }
       ],
       "versions": []
@@ -8989,6 +9350,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-21-switch2-linux-controller.md",
+      "slug": "switch2-linux-controller",
+      "title": "Switch2-Linux collega Joy-Con 2 e Pro Controller 2 al PC via Bluetooth",
+      "description": "Il programma gestisce i controller su Linux e permette di usare i Joy-Con 2 insieme, singolarmente o come mouse.",
+      "date": "2026-12-21",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-linux-controller"
+      ],
+      "sources": [
+        "https://github.com/PiersIdk/Switch2-Linux",
+        "https://github.com/PiersIdk/Switch2-Linux/commit/159dff319c9d6981f8eeb28178547ed930a63ef2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/piersidk/switch2-linux"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/piersidk/switch2-linux",
+          "type": "commit",
+          "identifier": "159dff319c9d6981f8eeb28178547ed930a63ef2",
+          "url": "https://github.com/PiersIdk/Switch2-Linux/commit/159dff319c9d6981f8eeb28178547ed930a63ef2"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-switch2-npdm-explorer.md",
       "slug": "switch2-npdm-explorer",
       "title": "NPDM Explorer: una mappa dei moduli di sistema Switch 2",
@@ -9325,6 +9714,34 @@
       "versions": [
         "v1.4.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-21-switch2walk.md",
+      "slug": "switch2walk",
+      "title": "Switch2Walk traduce i comandi del Pro Controller 2 per Big Walk su Mac",
+      "description": "Il programma converte i pulsanti del controller in input da tastiera e mouse mentre Big Walk è aperto.",
+      "date": "2026-12-21",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2walk"
+      ],
+      "sources": [
+        "https://github.com/yarosz/switch2walk",
+        "https://github.com/yarosz/switch2walk/commit/7c441fb13f77031afa9cc9b6114b3010c7626ded"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yarosz/switch2walk"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/yarosz/switch2walk",
+          "type": "commit",
+          "identifier": "7c441fb13f77031afa9cc9b6114b3010c7626ded",
+          "url": "https://github.com/yarosz/switch2walk/commit/7c441fb13f77031afa9cc9b6114b3010c7626ded"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-13-tethersnap.md",
