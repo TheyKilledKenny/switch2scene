@@ -2528,11 +2528,13 @@
         "jinkies"
       ],
       "sources": [
-        "https://github.com/cpypwn/Jinkies"
+        "https://github.com/cpypwn/Jinkies",
+        "https://github.com/MarioMasta64/Jinki-Save-Updater"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/cpypwn/jinkies"
+        "https://github.com/cpypwn/jinkies",
+        "https://github.com/mariomasta64/jinki-save-updater"
       ],
       "events": [],
       "versions": []
@@ -6907,7 +6909,8 @@
         "https://github.com/traumzip/Ounce2NX/commit/61aaa691c87f34bd940b708667a2b52ea0f2db83",
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3",
         "https://github.com/jerbanpls/pkp2nx-rw/commit/7f5acb91ab865bbac494f3a6a6f99f7ddf53fe3f",
-        "https://github.com/jerbanpls/pkp2nx-rw/commit/2515256345fd86fdded48a755613df9f700109f3"
+        "https://github.com/jerbanpls/pkp2nx-rw/commit/2515256345fd86fdded48a755613df9f700109f3",
+        "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.3.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -7041,6 +7044,12 @@
           "type": "commit",
           "identifier": "2515256345fd86fdded48a755613df9f700109f3",
           "url": "https://github.com/jerbanpls/pkp2nx-rw/commit/2515256345fd86fdded48a755613df9f700109f3"
+        },
+        {
+          "repository": "https://github.com/jerbanpls/pkp2nx-rw",
+          "type": "release",
+          "identifier": "vPKP1.3.2",
+          "url": "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.3.2"
         }
       ],
       "versions": [
@@ -7052,7 +7061,8 @@
         "v0.1.5",
         "v0.1.6",
         "v0.1.6.3",
-        "vPKP1.1"
+        "vPKP1.1",
+        "vPKP1.3.2"
       ]
     },
     {
