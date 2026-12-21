@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: loaders
 featured: true
 projects: ["kaivesper","kaivesper-prep"]
-sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta","https://github.com/Sank-kab/Kai-MTP","https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c","https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c"]
+sources: ["https://github.com/Sank-kab/KaiVesper/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.6.0-beta","https://github.com/Sank-kab/KaiVesper/commit/956f1720e10585ed3495c16ce26281f4cc229f79","https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta","https://github.com/Sank-kab/Kai-MTP","https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c","https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c","https://github.com/Sank-kab/KaiVesper/commit/cfee13db634c91f5baf5f38c4aa8a33db3a00047","https://github.com/Sank-kab/KaiVesper/tree/v0.7.2-beta"]
 cover: "images/covers/news/kaivesper-060-salvataggi-switch2-edition.svg"
 coverAlt: "KaiVesper 0.6.0 — Salvataggi su SD e Switch 2 Edition"
 ---
@@ -44,3 +44,9 @@ I sorgenti di **KaiVesper 0.7.1 beta** introducono una nuova interfaccia a 720p 
 Il progetto indica firmware 23.0.1 e hbmenu. FAT32 rimane sperimentale e l’autore non ha provato una scheda fisica in questo formato. Conviene conservare una copia separata dei progressi. Per entrambe le versioni abbiamo verificato il codice, mentre la distribuzione dei pacchetti resta da confermare.
 
 [Fonte originale](https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c) · [Fonte complementare](https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c)
+
+## Aggiornamento del 21 dicembre 2026 — I filtri della libreria passano al controller
+
+Dopo la beta 0.7.1, nei sorgenti della **0.7.2 beta per console** del 20 dicembre arrivano nuovi comandi per filtrare la scheda Hosts. Si può passare dalla lista completa ai soli titoli Switch, Switch 2 o Switch 2 Edition usando la croce direzionale, lo stick sinistro o ZR. La modifica riguarda l’app sulla console, distinta da KaiVesper-Prep per Windows.
+
+[Fonte originale](https://github.com/Sank-kab/KaiVesper/commit/cfee13db634c91f5baf5f38c4aa8a33db3a00047) · [Fonte 2](https://github.com/Sank-kab/KaiVesper/tree/v0.7.2-beta)

@@ -187,8 +187,8 @@
     "name": "KaiVesper",
     "category": "loaders",
     "author": "Sank-kab",
-    "version": "0.6.0-beta",
-    "checkedAt": "2026-12-20",
+    "version": "0.7.2-beta (tag)",
+    "checkedAt": "2026-12-21",
     "status": "Beta",
     "description": "Gestione di profili LayeredFS, host, mod e salvataggi diretti su microSD.",
     "requirements": "kaiHEN 20261201.1+; per alcune funzioni avanzate utilizzare la build compatibile indicata dal progetto.",
@@ -224,6 +224,10 @@
       {
         "date": "2026-12-20",
         "text": "I sorgenti di KaiVesper 0.7.1 beta introducono una nuova interfaccia a 720p e la possibilità di ripristinare lo stato precedente dei salvataggi in caso di errore. Su Windows KaiVesper-Prep 0.7.2 beta corregge problemi nei trasferimenti MTP e nella gestione dei contenuti aggiuntivi."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Dopo la beta 0.7.1, nei sorgenti della 0.7.2 beta per console del 20 dicembre arrivano nuovi comandi per filtrare la scheda Hosts. Si può passare dalla lista completa ai soli titoli Switch, Switch 2 o Switch 2 Edition usando la croce direzionale, lo stick sinistro o ZR. La modifica riguarda l’app sulla console, distinta da KaiVesper-Prep per Windows."
       }
     ],
     "cover": "images/covers/projects/kaivesper.svg",
@@ -260,7 +264,7 @@
     "category": "emulatori",
     "author": "Clutch0011",
     "version": "3.0",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-21",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
@@ -288,6 +292,10 @@
       {
         "date": "2026-12-12",
         "text": "La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Il 20 dicembre è stata integrata una modifica ai menu tattili. Dopo aver trascinato un elenco e sollevato il dito, la lista continua a scorrere e rallenta gradualmente. È una modifica ai sorgenti successiva alla 3.0. Non cambia la velocità di emulazione dei giochi."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -374,15 +382,15 @@
     "name": "NX2 BreRun",
     "category": "loaders",
     "author": "byizmysh",
-    "version": "1.0.1",
-    "checkedAt": "2026-12-17",
+    "version": "1.2",
+    "checkedAt": "2026-12-21",
     "status": "Release pubblica (sperimentale)",
-    "description": "Salvataggi account su microSD per giochi compatibili LayeredFS.",
-    "requirements": "IZ2S 0.6.0 o kaiHEN 20261208; host compatibile.",
-    "details": "LayeredFS sperimentale Switch 2, salvataggi separati da Direct loader e scorciatoie IZ2S.",
-    "limits": "Compatibilità variabile per host e gioco; backup raccomandati.",
+    "description": "La modalità Direct arriva in via sperimentale sui titoli Switch a 64 bit compatibili. I salvataggi restano separati da quelli di LayeredFS.",
+    "requirements": "Il README della 1.2 indica kaiHEN 20261201.1 o successivo. IZ2S 0.6 usa lo stesso ambiente.",
+    "details": "Se un gioco riparte dall’inizio dopo il passaggio a Direct, la vecchia partita potrebbe essere ancora al suo posto. Con NX2 BreRun 1.2, pubblicato il 20 dicembre, le due modalità di avvio usano spazi separati. Quando il profilo è compatibile, il programma può copiarlo in uno slot Direct libero conservando l’originale. Prima di creare una nuova partita conviene controllare modalità, giocatore e slot selezionato.",
+    "limits": "La compatibilità in Direct varia da gioco a gioco. Conserva una copia dei salvataggi prima di trasferirli.",
     "repository": "https://github.com/byizmysh/nx2-brerun",
-    "releases": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.0.1",
+    "releases": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.2",
     "history": [
       {
         "date": "2026-12-13",
@@ -399,8 +407,14 @@
       {
         "date": "2026-12-02",
         "text": "0.9.0: Salvataggi account su microSD per giochi compatibili LayeredFS."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "La modalità Direct arriva in via sperimentale sui titoli Switch a 64 bit compatibili. I salvataggi restano separati da quelli di LayeredFS."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/nx2-brerun.svg",
+    "coverAlt": "NX2 BreRun — Avvio diretto e salvataggi"
   },
   {
     "slug": "toronja",
@@ -1766,15 +1780,15 @@
     "name": "Eglantine",
     "author": "Eglantine-Community",
     "category": "pc-accessori",
-    "version": "v1.0.1",
-    "checkedAt": "2026-12-20",
+    "version": "1.1.0",
+    "checkedAt": "2026-12-21",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
     "details": "Percorso NVN selezionabile, frontend Ampere; daily-20261213 introduce ScarletNX opzionale accanto a Dynarmic.",
     "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
     "repository": "https://github.com/Eglantine-Community/Eglantine",
-    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
+    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0",
     "history": [
       {
         "date": "2026-12-20",
@@ -1807,6 +1821,10 @@
       {
         "date": "2026-12-13",
         "text": "daily-20261213: ScarletNX opzionale e ottimizzazioni NVN/Vulkan; prerelease."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "La versione stabile 1.1.0 del 20 dicembre permette di fermare una partita e riprenderla dallo stesso punto, anche lontano da un checkpoint. I nove slot per gli stati istantanei sono sperimentali e disattivati per impostazione predefinita. Conviene mantenere anche i normali salvataggi del gioco."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -3173,7 +3191,7 @@
     "limits": "Sostituisce creport e scrive nella cronologia errori; rischio ban esplicitamente dichiarato. Non intercetta tutti i crash.",
     "repository": "https://github.com/Ben216k/Chlorine",
     "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1",
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-21",
     "history": [
       {
         "date": "2026-12-17",
@@ -3186,6 +3204,10 @@
       {
         "date": "2026-12-11",
         "text": "Precisati i limiti della PR #66: solo CodeFS per programmi avviati dopo HEN; test dichiarati su creport e Album."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "La proposta #77 di Ben216k porterebbe in kaiHEN la parte di Chlorine che scrive i rapporti di arresto. Chi segnala un problema potrebbe allegare un file di testo con i dettagli dell’errore. Chlorine 1.2.1 sa già leggere il formato proposto."
       }
     ],
     "cover": "images/covers/projects/chlorine.svg",
@@ -3548,9 +3570,13 @@
       {
         "date": "2026-12-20",
         "text": "Il 20 dicembre un giocatore ha riferito tre tentativi con Minecraft 26.62 e kaiHEN 20261201.1. Il messaggio di successo è comparso, ma il gioco si è chiuso con un errore e il menu homebrew non è partito. Il firmware della console resta sconosciuto. Questo singolo resoconto mostra perché conviene distinguere il messaggio a schermo dall’avvio effettivo del menu."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "Nella stessa discussione un altro giocatore riferisce di aver visto il menu homebrew dopo diversi tentativi. L’autore del messaggio iniziale riferisce invece che Minecraft continua a chiudersi con un errore. I due resoconti mostrano perché il messaggio di successo, da solo, non basta per valutare l’affidabilità del procedimento."
       }
     ],
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-21",
     "cover": "images/covers/projects/bedrop.svg",
     "coverAlt": "BedROP — Entrypoint Minecraft Bedrock"
   },
@@ -6591,19 +6617,23 @@
     "name": "Switch Discord Activity",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "",
-    "status": "In sviluppo",
+    "version": "1.1.10-s2",
+    "status": "Release pubblica",
     "description": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay.",
     "requirements": "Switch 2 con kaiHEN e connessione Internet. Firmware preciso non dichiarato.",
     "details": "Se vuoi far sapere agli amici che hai iniziato una partita, puoi lasciare che sia la console ad aggiornare il tuo profilo. A differenza di OunceCord, che porta le conversazioni sulla console, Switch Discord Activity si occupa dello stato che gli altri vedono su Discord.",
     "limits": "Il menu in sovrimpressione è sperimentale e richiede il ramo Switch 2 di Ultrahand. Il test è dell’autore. Prima di attivare la condivisione, considera che il titolo sarà visibile ai contatti secondo le impostazioni di Discord.",
     "repository": "https://github.com/Pyro1992/switch-discord-activity-switch-2",
-    "releases": "https://github.com/Pyro1992/switch-discord-activity-switch-2",
-    "checkedAt": "2026-12-20",
+    "releases": "https://github.com/Pyro1992/switch-discord-activity-switch-2/releases",
+    "checkedAt": "2026-12-21",
     "history": [
       {
         "date": "2026-12-20",
         "text": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay."
+      },
+      {
+        "date": "2026-12-21",
+        "text": "La versione 1.1.10-s2 del 20 dicembre distingue il port di Pyro1992 dal progetto originale per la prima Switch. Il plugin aggiorna lo stato Discord in background e l’app gestisce le preferenze. Per queste due funzioni si può fare a meno del menu in sovrimpressione, che resta sperimentale e richiede Ultrahand per Switch 2."
       }
     ],
     "cover": "images/covers/projects/switch-discord-activity.svg",
@@ -6907,5 +6937,28 @@
     ],
     "cover": "images/covers/projects/space-rangers-hd.svg",
     "coverAlt": "Space Rangers HD — La campagna su Switch 2"
+  },
+  {
+    "repository": "https://github.com/josephpauljohnston/switch2-ocarina-midi",
+    "author": "josephpauljohnston",
+    "history": [
+      {
+        "date": "2026-12-21",
+        "text": "Un piccolo adattatore traduce le note di uno strumento MIDI in comandi per Ocarina of Time. Accetta strumenti Bluetooth o collegati via cavo."
+      }
+    ],
+    "status": "Progetto hardware",
+    "slug": "switch2-ocarina-midi",
+    "name": "Ocarina MIDI",
+    "category": "pc-accessori",
+    "version": "",
+    "description": "Un piccolo adattatore traduce le note di uno strumento MIDI in comandi per Ocarina of Time. Accetta strumenti Bluetooth o collegati via cavo.",
+    "requirements": "Scheda Pro Micro nRF52840, strumento MIDI e collegamento USB alla console. La documentazione non indica kaiHEN come requisito.",
+    "details": "Premi un tasto sulla tastiera e Link suona la nota corrispondente. È l’idea alla base di Switch 2 Ocarina MIDI Controller, un progetto di josephpauljohnston che usa una scheda con chip nRF52840 come ponte fra strumento e console.",
+    "limits": "Il progetto richiede hardware dedicato. Mancano misure indipendenti della latenza e una conferma della compatibilità con tutti gli strumenti.",
+    "releases": "https://github.com/josephpauljohnston/switch2-ocarina-midi",
+    "checkedAt": "2026-12-21",
+    "cover": "images/covers/projects/switch2-ocarina-midi.svg",
+    "coverAlt": "Ocarina MIDI — Zelda e la tastiera MIDI"
   }
 ]

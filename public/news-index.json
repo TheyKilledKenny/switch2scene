@@ -451,7 +451,8 @@
         "https://github.com/Ben216k/Chlorine",
         "https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine",
         "https://github.com/ouncebrew/kaihen/pull/66",
-        "https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060"
+        "https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060",
+        "https://github.com/ouncebrew/kaihen/pull/77"
       ],
       "eventIds": [],
       "repositories": [
@@ -483,6 +484,12 @@
           "type": "commit",
           "identifier": "730e1ea9680c550ee756f6bff8b8f2038a95f060",
           "url": "https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "77",
+          "url": "https://github.com/ouncebrew/kaihen/pull/77"
         }
       ],
       "versions": [
@@ -989,8 +996,8 @@
     {
       "file": "src/content/news/2026-12-11-eglantine-101.md",
       "slug": "eglantine-101",
-      "title": "Eglantine: prima stabile e aggiornamento 1.0.1",
-      "description": "Nuovo percorso grafico NVN, miglioramenti dichiarati nei giochi e distribuzione dei pacchetti aggiornata.",
+      "title": "Eglantine 1.1.0 introduce nove slot per i salvataggi istantanei",
+      "description": "Salvataggi istantanei sperimentali, partite LAN in Mario Kart World e un secondo motore CPU opzionale nella versione stabile.",
       "date": "2026-12-11",
       "category": "pc-accessori",
       "projects": [
@@ -999,7 +1006,9 @@
       "sources": [
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/v0.1.0",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261213"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261213",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261221"
       ],
       "eventIds": [],
       "repositories": [
@@ -1023,12 +1032,26 @@
           "type": "release",
           "identifier": "daily-20261213",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261213"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261221",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261221"
         }
       ],
       "versions": [
         "daily-20261213",
+        "daily-20261221",
         "v0.1.0",
-        "v1.0.1"
+        "v1.0.1",
+        "v1.1.0"
       ]
     },
     {
@@ -3390,7 +3413,9 @@
         "https://github.com/Sank-kab/KaiVesper-Prep/releases/tag/v0.7.1-beta",
         "https://github.com/Sank-kab/Kai-MTP",
         "https://github.com/Sank-kab/KaiVesper/commit/3690c25a179ff7f81a8e661f57fec5857b678d4c",
-        "https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c"
+        "https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c",
+        "https://github.com/Sank-kab/KaiVesper/commit/cfee13db634c91f5baf5f38c4aa8a33db3a00047",
+        "https://github.com/Sank-kab/KaiVesper/tree/v0.7.2-beta"
       ],
       "eventIds": [],
       "repositories": [
@@ -3434,6 +3459,12 @@
           "type": "commit",
           "identifier": "58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c",
           "url": "https://github.com/Sank-kab/KaiVesper-Prep/commit/58a7a776ca85ed8d37c1b9c3f5446ddc7e57179c"
+        },
+        {
+          "repository": "https://github.com/sank-kab/kaivesper",
+          "type": "commit",
+          "identifier": "cfee13db634c91f5baf5f38c4aa8a33db3a00047",
+          "url": "https://github.com/Sank-kab/KaiVesper/commit/cfee13db634c91f5baf5f38c4aa8a33db3a00047"
         }
       ],
       "versions": [
@@ -4581,7 +4612,8 @@
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0",
         "https://github.com/Clutch0011/melonDS-NX2",
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0",
-        "https://github.com/kiv9393/melonDS-NX2"
+        "https://github.com/kiv9393/melonDS-NX2",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb"
       ],
       "eventIds": [],
       "repositories": [
@@ -4606,6 +4638,12 @@
           "type": "release",
           "identifier": "v3.0",
           "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb"
         }
       ],
       "versions": [
@@ -5337,6 +5375,36 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-21-nx2-brerun.md",
+      "slug": "nx2-brerun",
+      "title": "NX2 BreRun 1.2 prova l’avvio diretto dei giochi della prima Switch",
+      "description": "La modalità Direct arriva in via sperimentale sui titoli Switch a 64 bit compatibili. I salvataggi restano separati da quelli di LayeredFS.",
+      "date": "2026-12-21",
+      "category": "loaders",
+      "projects": [
+        "nx2-brerun"
+      ],
+      "sources": [
+        "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.2",
+        "https://github.com/byizmysh/nx2-brerun/tree/v1.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/nx2-brerun"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/byizmysh/nx2-brerun",
+          "type": "release",
+          "identifier": "v1.2",
+          "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.2"
+        }
+      ],
+      "versions": [
+        "v1.2"
+      ]
     },
     {
       "file": "src/content/news/2026-12-01-nx2-flow-050-compatibilita.md",
@@ -8689,7 +8757,10 @@
         "https://github.com/Pyro1992/switch-discord-activity-switch-2/blob/main/README_SWITCH2.md",
         "https://github.com/Pyro1992/switch-discord-activity-switch-2/commit/0a4f410dd1e2d34de90bdb59c6a585ba2e9c09e9",
         "https://github.com/ppkantorski/libultrahand/tree/nx2-develop",
-        "https://www.reddit.com/r/switch2hacks/comments/1ypc92v/switch_2_kaihen_port_of_switchdiscordactivity/"
+        "https://www.reddit.com/r/switch2hacks/comments/1ypc92v/switch_2_kaihen_port_of_switchdiscordactivity/",
+        "https://github.com/Pyro1992/switch-discord-activity-switch-2/releases",
+        "https://gbatemp.net/threads/switch-2-kaihen-port-of-switch-discord-activity.687763/",
+        "https://github.com/Pyro1992/switch-discord-activity-switch-2/tree/v1.1.10-s2"
       ],
       "eventIds": [],
       "repositories": [
@@ -8936,6 +9007,34 @@
         "https://github.com/tasenjo80/switch2-npdm-explorer"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-21-switch2-ocarina-midi.md",
+      "slug": "switch2-ocarina-midi",
+      "title": "Una tastiera MIDI per suonare l’ocarina di Zelda su Switch 2",
+      "description": "Un piccolo adattatore traduce le note di uno strumento MIDI in comandi per Ocarina of Time. Accetta strumenti Bluetooth o collegati via cavo.",
+      "date": "2026-12-21",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-ocarina-midi"
+      ],
+      "sources": [
+        "https://github.com/josephpauljohnston/switch2-ocarina-midi",
+        "https://github.com/josephpauljohnston/switch2-ocarina-midi/commit/0320f9ce984e83910f308416b80eebf28fd192a6"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/josephpauljohnston/switch2-ocarina-midi"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/josephpauljohnston/switch2-ocarina-midi",
+          "type": "commit",
+          "identifier": "0320f9ce984e83910f308416b80eebf28fd192a6",
+          "url": "https://github.com/josephpauljohnston/switch2-ocarina-midi/commit/0320f9ce984e83910f308416b80eebf28fd192a6"
+        }
+      ],
       "versions": []
     },
     {

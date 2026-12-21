@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: emulatori
 featured: true
 projects: ["melonds-nx2"]
-sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0","https://github.com/kiv9393/melonDS-NX2"]
+sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0","https://github.com/kiv9393/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb"]
 cover: "images/covers/news/melonds-nx2-11-online-microfono.svg"
 coverAlt: "melonDS NX2 1.1 — Online WFC, microfono e ZIP"
 ---
@@ -40,3 +40,9 @@ Il README indica la versione 3.0, basata sul commit upstream 068ef390 del 10 dic
 ## Aggiornamento del 19 dicembre 2026
 
 Il 13 dicembre Clutch0011 ha pubblicato **melonDS NX2 3.0** con il file NRO. Ruotando la console, immagine, comandi tattili e menu seguono l’orientamento. In verticale ciascuno dei due schermi DS sfrutta tutta la larghezza disponibile. La mappatura dei pulsanti si può personalizzare per gioco. La release corregge inoltre un problema Wi-Fi. Il fork di kiv9393 riporta la stessa versione nel README, senza una release propria verificata.
+
+## Aggiornamento del 21 dicembre 2026 — Lo scorrimento delle liste diventa più fluido
+
+Il 20 dicembre è stata integrata una modifica ai menu tattili. Dopo aver trascinato un elenco e sollevato il dito, la lista continua a scorrere e rallenta gradualmente. È una modifica ai sorgenti successiva alla 3.0. Non cambia la velocità di emulazione dei giochi.
+
+[Fonte originale](https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb)

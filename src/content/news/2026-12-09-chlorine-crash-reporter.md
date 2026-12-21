@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: homebrew
 featured: false
 projects: ["chlorine"]
-sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1","https://github.com/Ben216k/Chlorine","https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060"]
+sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1","https://github.com/Ben216k/Chlorine","https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060","https://github.com/ouncebrew/kaihen/pull/77"]
 cover: "images/covers/news/chlorine-crash-reporter.svg"
 coverAlt: "Chlorine — Diagnostica dei crash"
 ---
@@ -28,3 +28,11 @@ La [PR #66](https://github.com/ouncebrew/kaihen/pull/66), ancora aperta, estende
 ## Aggiornamento del 17 dicembre 2026
 
 Il codice 1.2.1 riconosce il nuovo formato del crash reporter proposto in kaiHEN; binari non confermati.
+
+## Aggiornamento del 21 dicembre 2026 — Un registro dei crash integrato in kaiHEN
+
+La proposta **#77** di Ben216k porterebbe in kaiHEN la parte di Chlorine che scrive i rapporti di arresto. Chi segnala un problema potrebbe allegare un file di testo con i dettagli dell’errore. Chlorine 1.2.1 sa già leggere il formato proposto.
+
+La richiesta è ancora aperta al 21 dicembre. Il sistema proposto non copre gli arresti dei moduli KIP e la sua presenza nel codice in revisione non implica che sia incluso nella release ufficiale.
+
+[Fonte originale](https://github.com/ouncebrew/kaihen/pull/77)
