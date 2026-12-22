@@ -2991,7 +2991,7 @@
       "file": "src/content/news/2026-12-06-kaihen-plugin-globali-aggiornamenti.md",
       "slug": "kaihen-plugin-globali-aggiornamenti",
       "title": "kaiHEN: moduli globali, gestione dei plugin e ricerca sugli aggiornamenti",
-      "description": "Il 19 dicembre sono state integrate le correzioni per il menu homebrew e l’avvio dei plugin. La versione di SeanHeuc segue un percorso separato.",
+      "description": "Due proposte del 21 e 22 dicembre accelerano la telemetria CPU e la estendono ai giochi Switch 1 a 64 bit.",
       "date": "2026-12-06",
       "category": "jailbreak",
       "projects": [
@@ -3031,7 +3031,9 @@
         "https://github.com/ouncebrew/kaihen/pull/76",
         "https://github.com/ouncebrew/kaihen/pull/78",
         "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1",
-        "https://github.com/ouncebrew/kaihen/releases"
+        "https://github.com/ouncebrew/kaihen/releases",
+        "https://github.com/ouncebrew/kaihen/pull/81",
+        "https://github.com/ouncebrew/kaihen/pull/83"
       ],
       "eventIds": [],
       "repositories": [
@@ -3239,6 +3241,18 @@
           "type": "release",
           "identifier": "20261219.1",
           "url": "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "81",
+          "url": "https://github.com/ouncebrew/kaihen/pull/81"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "83",
+          "url": "https://github.com/ouncebrew/kaihen/pull/83"
         }
       ],
       "versions": [
