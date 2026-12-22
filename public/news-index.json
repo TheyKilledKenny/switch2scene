@@ -3352,6 +3352,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-22-kaiibo.md",
+      "slug": "kaiibo",
+      "title": "kaiibo porta gli amiibo virtuali nei giochi Switch 2",
+      "description": "Un modulo kaiHEN e un overlay Ultrahand gestiscono le figure virtuali e i dati salvati dai giochi.",
+      "date": "2026-12-22",
+      "category": "homebrew",
+      "projects": [
+        "kaiibo"
+      ],
+      "sources": [
+        "https://github.com/WolfThatMoos/kaiibo"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/wolfthatmoos/kaiibo"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-06-kaijam-110-midi-piano-batteria.md",
       "slug": "kaijam-110-midi-piano-batteria",
       "title": "KaiJam 1.1 trasforma Switch 2 in un piccolo studio musicale",

@@ -7245,5 +7245,28 @@
     ],
     "cover": "images/covers/projects/mango.svg",
     "coverAlt": "Mango — Libreria per PC"
+  },
+  {
+    "slug": "kaiibo",
+    "name": "kaiibo",
+    "category": "homebrew",
+    "author": "WolfThatMoos",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Un modulo kaiHEN e un overlay Ultrahand gestiscono le figure virtuali e i dati salvati dai giochi.",
+    "requirements": "Switch 2 con kaiHEN; build compatibile Ultrahand per l’overlay.",
+    "details": "Modulo NFC interno al gioco, scansione singola o persistente, preferiti e dati delle figure salvati su SD.",
+    "limits": "Solo giochi Switch 2; firmware numerico e release non verificati. Test dichiarati dall’autore.",
+    "repository": "https://github.com/WolfThatMoos/kaiibo",
+    "releases": "https://github.com/WolfThatMoos/kaiibo",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Documentate le funzioni del modulo e dell’overlay."
+      }
+    ],
+    "cover": "images/covers/projects/kaiibo.svg",
+    "coverAlt": "kaiibo — Modulo NFC e overlay"
   }
 ]
