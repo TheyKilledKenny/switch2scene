@@ -5,14 +5,14 @@ description: "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti US
 date: "2026-12-21"
 category: pc-accessori
 projects: ["orbit-switch"]
-sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0","https://github.com/appleforever11/orbit-switch/tree/v0.2.1","https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd","https://github.com/appleforever11/orbit-switch"]
+sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0","https://github.com/appleforever11/orbit-switch/tree/v0.2.1","https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd","https://github.com/appleforever11/orbit-switch","https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2","https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa"]
 cover: "images/covers/news/orbit-switch.svg"
 coverAlt: "Orbit — Switch e computer via USB"
 ---
 
 Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.
 
-Una volta collegata la console, Orbit può mostrare la microSD come un volume sul computer. Il servizio WebDAV usato per questa vista rimane locale. È possibile aggiungere nuovi file fino a **128 MiB** senza sovrascrivere, rinominare o cancellare quelli già presenti tramite il volume.
+Una volta collegata la console, Orbit può mostrare la microSD come un volume sul computer. Il servizio WebDAV usato per questa vista rimane locale. Nella versione 0.2.1 era possibile aggiungere nuovi file fino a **128 MiB** senza sovrascrivere, rinominare o cancellare quelli già presenti tramite il volume.
 
 Dopo il debutto della 0.1.0, la documentazione della **0.2.1** indica che il pacchetto Mac è firmato e autenticato da Apple. L’autore ha verificato il trasferimento USB su Switch 2 con un Mac confrontando i dati copiati.
 
@@ -21,3 +21,11 @@ Dopo il debutto della 0.1.0, la documentazione della **0.2.1** indica che il pac
 macOS 13 o successivo su Apple Silicon oppure Linux x86-64 con glibc 2.39 o successiva. Accesso homebrew compatibile per la microSD. L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati.
 
 [Fonte originale](https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0) · [Fonte 2](https://github.com/appleforever11/orbit-switch/tree/v0.2.1) · [Fonte 3](https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd) · [Fonte 4](https://github.com/appleforever11/orbit-switch)
+
+## Aggiornamento del 22 dicembre 2026 — Via il limite di 128 MiB per i trasferimenti USB
+
+Con **Orbit 0.2.2** si possono inviare più file insieme. Il programma li trasferisce e li verifica a blocchi. Il limite di 128 MiB della versione precedente è stato rimosso, ma rimangono i vincoli della scheda e del servizio USB. Su FAT32 ogni file deve restare sotto 4 GiB.
+
+Nella prova dell’autore tra Mac e Switch 2, il trasferimento di circa 4 GiB ha richiesto 36 secondi. La verifica ha aggiunto altri 33 secondi. I tempi dipendono anche dalla microSD e non sono stati replicati su Linux.
+
+[Fonte originale](https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2) · [Fonte complementare](https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa)

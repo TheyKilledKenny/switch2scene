@@ -6,7 +6,7 @@ date: "2026-12-18"
 category: loaders
 featured: false
 projects: ["seedfusion"]
-sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49"]
+sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1"]
 cover: "images/covers/news/seedfusion.svg"
 coverAlt: "SeedFusion — Gestione libreria e USB"
 ---
@@ -28,3 +28,11 @@ Nel [codice della 1.0.3](https://github.com/yunwo-newbee/SeedFusion/commit/9e662
 Il fork di oopuuu prova a evitare la necessità di spazio doppio sulla microSD durante i trasferimenti. Nei sorgenti del 21 dicembre i dati possono arrivare da USB, microSD o MTP direttamente alla memoria interna. È un intervento separato dal progetto principale. Mancano prove indipendenti sulla gestione degli errori durante la scrittura e sul recupero dopo un’interruzione.
 
 [Fonte originale](https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49)
+
+## Aggiornamento del 22 dicembre 2026 — Meno attese all’avvio e una correzione per Professor Layton
+
+La **1.0.10** del progetto principale evita di riscrivere dati che non sono cambiati e conserva alcune informazioni sulla microSD per gli avvii successivi. La versione corregge anche un problema di avvio con Professor Layton e interviene sulla gestione dei salvataggi su scheda.
+
+Queste modifiche appartengono al progetto di yunwo-newbee. La scrittura diretta nella memoria interna descritta nel precedente aggiornamento riguarda il fork di oopuuu.
+
+[Fonte originale](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10) · [Fonte complementare](https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1)

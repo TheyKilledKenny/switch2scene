@@ -6,7 +6,7 @@ date: "2026-12-08"
 category: homebrew
 featured: false
 projects: ["kaihen-installer"]
-sources: ["https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116","https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208","https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035","https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"]
+sources: ["https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116","https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208","https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035","https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202","https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243","https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e"]
 cover: "images/covers/news/kaihen-installer-46-app.svg"
 coverAlt: "kaiHEN Installer — 46 app nel catalogo"
 ---
@@ -25,3 +25,11 @@ La build 20261211-1035 aggiunge NS2xPCSX-Enhanced, emulatore PlayStation, al cat
 ## Aggiornamento del 12 dicembre
 
 La versione 20261212-1202 aggiunge NS2xN64-Enhanced al catalogo stock, che raggiunge 49 app. Non è un nuovo exploit. [Release](https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202).
+
+## Aggiornamento del 22 dicembre 2026 — Aggiornato il componente Civ-Autoloader
+
+La versione **20261222-2243** integra la beta 1.7.0 di Civ-Autoloader. Lo sviluppatore del componente riferisce che nelle proprie prove la seconda fase è passata da circa 35 a 14 secondi. Il dato riguarda quella fase specifica e non misura la durata complessiva della configurazione.
+
+Il firmware di riferimento rimane 23.0.1. L’aggiornamento non dimostra l’estensione della compatibilità ad altri firmware e non elimina i rischi per i dati della console.
+
+[Fonte originale](https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243) · [Fonte complementare](https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e)

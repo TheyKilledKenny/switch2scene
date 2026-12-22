@@ -1785,7 +1785,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "1.1.0",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1829,6 +1829,10 @@
       {
         "date": "2026-12-21",
         "text": "La versione stabile 1.1.0 del 20 dicembre permette di fermare una partita e riprenderla dallo stesso punto, anche lontano da un checkpoint. I nove slot per gli stati istantanei sono sperimentali e disattivati per impostazione predefinita. Conviene mantenere anche i normali salvataggi del gioco."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "La versione giornaliera riserva più spazio alle immagini da renderizzare sulle schede AMD con poca memoria video e corregge il ridimensionamento dei fotogrammi. Include anche un percorso di prova ripetibile per Hyrule Warriors. Il nuovo test, da solo, non dimostra un aumento degli FPS."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -1965,15 +1969,15 @@
     "name": "kaiHEN Installer",
     "author": "yyoossk",
     "category": "pc-accessori",
-    "version": "20261212-1202",
-    "checkedAt": "2026-12-12",
+    "version": "20261222-2243",
+    "checkedAt": "2026-12-22",
     "status": "Release pubblica (sperimentale)",
     "description": "Strumento esterno per installare kaiHEN.",
     "requirements": "Windows o Android; firmware 23.0.1 e kaiHEN 20261201.1 indicati.",
     "details": "Distribuzione con build stock kaiHEN.",
     "limits": "Avvio Android non verificato; rischio brick. Non dimostra compatibilità con altri firmware.",
     "repository": "https://github.com/yyoossk/kaihen-installer",
-    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202",
+    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243",
     "history": [
       {
         "date": "2026-12-03",
@@ -1994,6 +1998,10 @@
       {
         "date": "2026-12-12",
         "text": "NS2xN64-Enhanced aggiunto al catalogo stock: 49 app."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "La versione 20261222-2243 integra la beta 1.7.0 di Civ-Autoloader. Lo sviluppatore del componente riferisce che nelle proprie prove la seconda fase è passata da circa 35 a 14 secondi. Il dato riguarda quella fase specifica e non misura la durata complessiva della configurazione."
       }
     ],
     "cover": "images/covers/projects/kaihen-installer.svg",
@@ -2580,7 +2588,7 @@
     "author": "ouncebrew",
     "category": "homebrew",
     "version": "1.0.0",
-    "checkedAt": "2026-12-11",
+    "checkedAt": "2026-12-22",
     "status": "Release sperimentale",
     "description": "Il nuovo strumento di ouncebrew propone aggiornamento online, installazione da ZIP e ricarica a caldo.",
     "requirements": "Switch 2 con hbmenu e build kaiHEN dotata di hot reload (PR #65). Firmware numerico non dichiarato.",
@@ -2604,6 +2612,10 @@
       {
         "date": "2026-12-11",
         "text": "Sorgenti: confronto versioni a tre componenti, build datate considerate precedenti; nessuna nuova release kaiHEN confermata."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "Il 22 dicembre il fork di redraz ha cambiato il collegamento usato per gli aggiornamenti, passando dal progetto principale al ramo di SeanHeuc. È una differenza da controllare quando si confrontano le versioni. Il cambiamento non equivale a una nuova release ufficiale di kaiHEN."
       }
     ],
     "cover": "images/covers/projects/kaihen-updater.svg",
@@ -5439,15 +5451,15 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.0.3 (sorgenti)",
+    "version": "1.0.10",
     "status": "Sorgenti / sperimentale",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
-    "details": "Il README indica backend allineato a SeedSwap 1.11.0 e una correzione separata per letture exFAT frammentate: da circa 3 a 59 MiB/s nel test dichiarato dall'autore. La modifica dipende da fork specifici di kaiHEN e nx2-flow.",
+    "details": "Avvio ottimizzato, gestione della cache e dei salvataggi su microSD.",
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
-    "releases": "https://github.com/yunwo-newbee/SeedFusion",
-    "checkedAt": "2026-12-21",
+    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-18",
@@ -5460,6 +5472,10 @@
       {
         "date": "2026-12-21",
         "text": "Il fork di oopuuu prova a evitare la necessità di spazio doppio sulla microSD durante i trasferimenti. Nei sorgenti del 21 dicembre i dati possono arrivare da USB, microSD o MTP direttamente alla memoria interna. È un intervento separato dal progetto principale. Mancano prove indipendenti sulla gestione degli errori durante la scrittura e sul recupero dopo un’interruzione."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "La 1.0.10 del progetto principale evita di riscrivere dati che non sono cambiati e conserva alcune informazioni sulla microSD per gli avvii successivi. La versione corregge anche un problema di avvio con Professor Layton e interviene sulla gestione dei salvataggi su scheda."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -6069,15 +6085,15 @@
     "name": "Murasama",
     "category": "porting",
     "author": "RAM-1EL",
-    "version": "1.0.0",
+    "version": "1.1.1 (sorgenti)",
     "status": "Release sperimentale",
     "description": "La ricompilazione della versione Xbox 360 arriva alla 1.0.0. L’autore riporta 60 FPS per buona parte delle prove in portatile.",
     "requirements": "Switch 2 con kaiHEN e copia personale Xbox 360 USA o europea.",
-    "details": "Il 19 dicembre RAM-1EL ha chiarito che le build principali usano **drako3d** e generano gli shader direttamente sulla console. Restano disponibili varianti Vulkan. Chi confronta le prestazioni deve quindi indicare anche quale versione ha provato.",
+    "details": "Correzione per la memoria dei comandi grafici con drako3d. Vulkan rimane disponibile come alternativa.",
     "limits": "Prestazioni dichiarate dall’autore. I tagli più complessi possono provocare cali. Firmware esatto non specificato.",
     "repository": "https://github.com/RAM-1EL/murasama",
     "releases": "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-18",
@@ -6086,6 +6102,10 @@
       {
         "date": "2026-12-20",
         "text": "Il 19 dicembre RAM-1EL ha chiarito che le build principali usano drako3d e generano gli shader direttamente sulla console. Restano disponibili varianti Vulkan. Chi confronta le prestazioni deve quindi indicare anche quale versione ha provato."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "Nei sorgenti della 1.1.1 gli sviluppatori hanno corretto un problema che poteva chiudere il gioco nelle scene più impegnative. In quelle situazioni il renderer drako3d poteva esaurire lo spazio riservato ai comandi grafici."
       }
     ],
     "cover": "images/covers/projects/murasama.svg",
@@ -6549,19 +6569,23 @@
     "name": "gungnir",
     "category": "porting",
     "author": "RAM-1EL",
-    "version": "",
+    "version": "0.1.1 (sorgenti)",
     "status": "In sviluppo",
     "description": "RAM-1EL distingue il progetto dalla versione per la prima Switch. Le prime misure in portatile favoriscono i 720p.",
     "requirements": "Dati originali di Final Fantasy XIII per Xbox 360. Firmware non precisato.",
     "details": "Il 20 dicembre RAM-1EL ha aggiornato il nome del progetto nella pagina e nel menu homebrew. La ricompilazione parte dal gioco Xbox 360. Secondo l’autore, con FSR1 a 720p in portatile si raggiungono i 60 FPS, mentre a 1080p si scende a circa 45–50 FPS.",
-    "limits": "I dati provengono dallo sviluppatore. Le release di fnxf_xiii riguardano la prima Switch. Disponibilità del pacchetto per Switch 2 da verificare.",
+    "limits": "Sessione completa e disponibilità del pacchetto da verificare.",
     "repository": "https://github.com/RAM-1EL/gungnir",
     "releases": "https://github.com/RAM-1EL/gungnir",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-20",
         "text": "RAM-1EL distingue il progetto dalla versione per la prima Switch. Le prime misure in portatile favoriscono i 720p."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "La documentazione della 0.1.1 riporta una sessione di diverse ore su Switch 2 con audio e video funzionanti. Il dato aggiunge un riscontro sulla durata della prova rispetto ai primi test di prestazioni. La campagna completa resta da verificare."
       }
     ],
     "cover": "images/covers/projects/gungnir.svg",
@@ -6718,7 +6742,7 @@
     "name": "NX2Saria",
     "category": "porting",
     "author": "Larbaco",
-    "version": "0.31.2-rc.2",
+    "version": "0.31.2-rc.3 (sorgenti)",
     "status": "Release candidate",
     "description": "La seconda candidata della 0.31.2 cambia la gestione delle texture di Ocarina of Time sui PC in cui processore e grafica condividono la memoria.",
     "requirements": "Windows o Linux x86-64, Vulkan e copia personale dell’edizione Switch 2 aggiornata alla 1.1.1.",
@@ -6726,11 +6750,15 @@
     "limits": "È una versione candidata. La modifica riduce il rischio di richiedere troppa memoria, ma mancano confronti sulle prestazioni in gioco.",
     "repository": "https://github.com/Larbaco/NX2Saria",
     "releases": "https://github.com/Larbaco/NX2Saria/releases",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-20",
         "text": "La seconda candidata della 0.31.2 cambia la gestione delle texture di Ocarina of Time sui PC in cui processore e grafica condividono la memoria."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "Nei sorgenti della terza candidata il progetto disattiva per impostazione predefinita i marcatori di gruppo con il driver proprietario AMD su Windows. Gli sviluppatori stanno verificando la frequenza dei crash. Servono ancora dati comparativi per stabilire se la modifica risolva il problema."
       }
     ],
     "cover": "images/covers/projects/nx2saria.svg",
@@ -6914,11 +6942,15 @@
     "limits": "La versione Windows è in alpha. Il supporto Linux e le partite online sono sperimentali.",
     "repository": "https://github.com/Kendoismebutmaybenot/wondershot",
     "releases": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-20",
         "text": "Il programma che prepara Super Mario Bros. Wonder per PC ora si controlla anche con il pad. La nuova alpha riguarda Windows e Linux."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "Dalla versione 0.1.4-alpha.5 alcune cartelle di aggiornamento potevano restare sul disco anche a operazione completata. Il 22 dicembre è stata inserita nei sorgenti una correzione per eliminare i file temporanei residui. La modifica riguarda lo spazio occupato sul PC e lascia invariata la grafica del gioco."
       }
     ],
     "cover": "images/covers/projects/wondershot.svg",
@@ -6998,19 +7030,23 @@
     "name": "NX2 Amiibo",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "",
-    "status": "In sviluppo",
+    "version": "1.1.0",
+    "status": "Release 1.1.0",
     "description": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona.",
     "requirements": "Switch 2 con kaiHEN e giochi compatibili avviati dalla HOME.",
     "details": "La parte più utile prima di provare NX2 Amiibo è la distinzione tra i diversi tipi di avvio. Pyro1992 riferisce di aver provato giochi di prima e seconda generazione avviati dalla HOME. Con i titoli lanciati attraverso il menu homebrew, compreso il percorso usato da nx2-flow, il modulo non funziona secondo il README.",
     "limits": "Progetto sperimentale. I test sono dell’autore e l’overlay richiede una versione compatibile di Ultrahand. Il firmware esatto non è specificato.",
     "repository": "https://github.com/Pyro1992/nx2-amiibo",
-    "releases": "https://github.com/Pyro1992/nx2-amiibo",
-    "checkedAt": "2026-12-21",
+    "releases": "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.1.0",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-21",
         "text": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "La versione 1.1.0 di Pyro1992 aggiunge sette figure di Kirby Air Riders e mostra il Mii del proprietario. Il catalogo delle figure si può aggiornare separatamente dall’app. La connessione è opzionale e rimane disattivata finché l’utente non la autorizza."
       }
     ],
     "cover": "images/covers/projects/nx2-amiibo.svg",
@@ -7044,19 +7080,23 @@
     "name": "Orbit",
     "category": "pc-accessori",
     "author": "appleforever11",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "status": "In sviluppo",
     "description": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.",
     "requirements": "macOS 13 o successivo su Apple Silicon oppure Linux x86-64 con glibc 2.39 o successiva. Accesso homebrew compatibile per la microSD.",
-    "details": "Una volta collegata la console, Orbit può mostrare la microSD come un volume sul computer. Il servizio WebDAV usato per questa vista rimane locale. È possibile aggiungere nuovi file fino a 128 MiB senza sovrascrivere, rinominare o cancellare quelli già presenti tramite il volume.",
+    "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB.",
     "limits": "L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati.",
     "repository": "https://github.com/appleforever11/orbit-switch",
-    "releases": "https://github.com/appleforever11/orbit-switch/releases",
-    "checkedAt": "2026-12-21",
+    "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-21",
         "text": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "Con Orbit 0.2.2 si possono inviare più file insieme. Il programma li trasferisce e li verifica a blocchi. Il limite di 128 MiB della versione precedente è stato rimosso, ma rimangono i vincoli della scheda e del servizio USB. Su FAT32 ogni file deve restare sotto 4 GiB."
       }
     ],
     "cover": "images/covers/projects/orbit-switch.svg",
@@ -7136,19 +7176,23 @@
     "name": "Project Spider",
     "category": "porting",
     "author": "345688646789-ui",
-    "version": "1.0 (sorgenti)",
+    "version": "1.2.0 (sorgenti)",
     "status": "In sviluppo",
     "description": "Il port sperimentale parte dal gioco Xbox 360. L’autore riporta menu e livelli avviabili in tutte e quattro le ambientazioni, con prestazioni diverse.",
     "requirements": "Copia personale Xbox 360. L’autore ha provato Switch 2 con kaiHEN su firmware 23.0.1.",
     "details": "Nei test dell’autore il capitolo Noir supera i 30 FPS in portatile, mentre il livello di Kraven scende a una mediana di 28,7 FPS. Il divario aiuta a capire perché una sola scena non basta a descrivere le prestazioni del port.",
-    "limits": "Le modifiche della V42 attendono conferma su hardware. Le misure precedenti provengono da una sola console. Il repository non contiene il gioco né un’applicazione pronta.",
+    "limits": "Prove su una sola console. Il repository non contiene il gioco né una build pronta.",
     "repository": "https://github.com/345688646789-ui/project-spider-nx2",
     "releases": "https://github.com/345688646789-ui/project-spider-nx2",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "history": [
       {
         "date": "2026-12-21",
         "text": "Il port sperimentale parte dal gioco Xbox 360. L’autore riporta menu e livelli avviabili in tutte e quattro le ambientazioni, con prestazioni diverse."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "La versione 1.2.0 dei sorgenti aggiunge AMD FSR 1.0 e un menu per le impostazioni grafiche. Nella prova in portatile su firmware 23.0.1, l’autore riporta circa 30 FPS di base a 960 × 540. Con la generazione opzionale di fotogrammi LSFG 3.1, che richiede una propria copia di Lossless Scaling, l’uscita video raggiunge circa 55–60 FPS."
       }
     ],
     "cover": "images/covers/projects/project-spider.svg",
@@ -7268,5 +7312,258 @@
     ],
     "cover": "images/covers/projects/kaiibo.svg",
     "coverAlt": "kaiibo — Modulo NFC e overlay"
+  },
+  {
+    "slug": "smash-ldn",
+    "name": "Smash LDN",
+    "category": "jailbreak",
+    "author": "Malev0",
+    "version": "Prova di concetto",
+    "status": "Dimostrazione sperimentale",
+    "description": "Il ricercatore riferisce di aver eseguito codice dentro Smash Ultimate. La dimostrazione resta confinata al gioco.",
+    "requirements": "Prova di ricerca su Super Smash Bros. Ultimate 13.0.5. Firmware di sistema non dichiarato.",
+    "details": "Il numero da leggere con attenzione è 13.0.5. Identifica la versione di Super Smash Bros. Ultimate citata da Malev0. La documentazione non indica la versione del sistema operativo della console usata nella prova.",
+    "limits": "Non risultano dimostrati privilegi di sistema, accesso generale ai file o un jailbreak per i firmware 23.5.0 e 23.6.0. Mancano riscontri indipendenti.",
+    "repository": "https://github.com/Malev0/smash-ldn-exploit",
+    "releases": "https://github.com/Malev0/smash-ldn-exploit",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il ricercatore riferisce di aver eseguito codice dentro Smash Ultimate. La dimostrazione resta confinata al gioco."
+      }
+    ],
+    "cover": "images/covers/projects/smash-ldn.svg",
+    "coverAlt": "Smash LDN — Una prova su Switch 2"
+  },
+  {
+    "slug": "orbis-ounce-mele",
+    "name": "Orbis-Ounce",
+    "category": "porting",
+    "author": "aignis",
+    "version": "0.2.6 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Il progetto Orbis-Ounce mostra il primo Mass Effect in esecuzione su Switch 2. I 60 FPS riportati dal team riguardano menu e scene leggere.",
+    "requirements": "Copia personale di Mass Effect Legendary Edition per PS4, edizione USA CUSA19500 v1.00, e ambiente homebrew Switch 2. Firmware esatto non indicato.",
+    "details": "Per capire a che punto è il progetto conviene separare i tre giochi della raccolta. Gli sviluppatori indicano come giocabile il primo Mass Effect nell’edizione americana per PS4. Per il secondo hanno esaminato la compatibilità del codice, mentre il lavoro sul terzo deve ancora cominciare.",
+    "limits": "Non abbiamo verificato una build pronta per il pubblico né una partita completa.",
+    "repository": "https://github.com/aignis/orbis-ounce-mele",
+    "releases": "https://github.com/aignis/orbis-ounce-mele",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il progetto Orbis-Ounce mostra il primo Mass Effect in esecuzione su Switch 2. I 60 FPS riportati dal team riguardano menu e scene leggere."
+      }
+    ],
+    "cover": "images/covers/projects/orbis-ounce-mele.svg",
+    "coverAlt": "Orbis-Ounce — Mass Effect su Switch 2"
+  },
+  {
+    "slug": "mugen-nx2",
+    "name": "Mugen-NX2",
+    "category": "homebrew",
+    "author": "MEGASLAVMAN",
+    "version": "1.13 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Il motore permette di costruire una selezione di personaggi e arene e organizzare duelli locali con due controller.",
+    "requirements": "Switch 2 con menu homebrew e personaggi, scenari e dati propri. Firmware preciso non dichiarato.",
+    "details": "In modalità Arcade si affrontano sette avversari in successione. In Survival, invece, la salute rimasta passa al combattimento seguente con un recupero parziale. Per provare mosse e combinazioni si può passare all’allenamento con barre che si ricaricano.",
+    "limits": "La compatibilità con i pacchetti MUGEN è parziale. Mancano il gioco online, gli incontri a squadre e il supporto per gli script Lua e ZSS di Ikemen GO.",
+    "repository": "https://github.com/MEGASLAVMAN/Mugen-NX2",
+    "releases": "https://github.com/MEGASLAVMAN/Mugen-NX2",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il motore permette di costruire una selezione di personaggi e arene e organizzare duelli locali con due controller."
+      }
+    ],
+    "cover": "images/covers/projects/mugen-nx2.svg",
+    "coverAlt": "Mugen-NX2 — Picchiaduro personalizzati"
+  },
+  {
+    "slug": "ozmagic",
+    "name": "ozMagic",
+    "category": "modding",
+    "author": "DidierSardine",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto di DidierSardine separa il gioco sulla console dai controlli sul secondo dispositivo. L’autore chiarisce che le schermate dimostrative sono simulate.",
+    "requirements": "Switch 2 con kaiHEN 20261201.1, Windows 10 o 11 x64 con .NET 8 oppure Android 7 o successivo.",
+    "details": "Con ozMagic l’interfaccia rimane sul computer o sul telefono mentre il gioco occupa lo schermo della console. L’applicazione è disponibile in inglese e francese. L’autore riferisce di aver fatto prove su hardware reale, ma le immagini del progetto illustrano un gioco simulato. Da quelle schermate non si può dedurre quali titoli siano compatibili.",
+    "limits": "Non sono disponibili verifiche indipendenti della compatibilità gioco per gioco. Le modifiche possono compromettere i progressi.",
+    "repository": "https://github.com/DidierSardine/ozMagic",
+    "releases": "https://github.com/DidierSardine/ozMagic",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il progetto di DidierSardine separa il gioco sulla console dai controlli sul secondo dispositivo. L’autore chiarisce che le schermate dimostrative sono simulate."
+      }
+    ],
+    "cover": "images/covers/projects/ozmagic.svg",
+    "coverAlt": "ozMagic — Client Windows e Android"
+  },
+  {
+    "slug": "romm2nx",
+    "name": "romM2NX",
+    "category": "homebrew",
+    "author": "porkchopkilla",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il client permette di sfogliare la raccolta personale su RomM, copiare un titolo sulla microSD e scegliere l’emulatore con cui aprirlo.",
+    "requirements": "Server RomM personale raggiungibile in rete, contenuti propri, microSD e Switch 2 con kaiHEN.",
+    "details": "Chi tiene la propria raccolta su un server RomM può scorrere i giochi dal divano e copiare sulla console solo quelli che intende usare. Una volta associata una piattaforma a un emulatore, romM2NX sa a quale programma passare il titolo selezionato.",
+    "limits": "Il client non include giochi. La compatibilità di ogni titolo dipende dall’emulatore scelto.",
+    "repository": "https://github.com/porkchopkilla/romM2NX-Switch2",
+    "releases": "https://github.com/porkchopkilla/romM2NX-Switch2",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il client permette di sfogliare la raccolta personale su RomM, copiare un titolo sulla microSD e scegliere l’emulatore con cui aprirlo."
+      }
+    ],
+    "cover": "images/covers/projects/romm2nx.svg",
+    "coverAlt": "romM2NX — La libreria sulla console"
+  },
+  {
+    "slug": "flufinx2",
+    "name": "FluFiNX2",
+    "category": "loaders",
+    "author": "6am0gus7",
+    "version": "0.1.0 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Il launcher legge dalla console sia file singoli sia copie personali suddivise in più parti. La prima versione è sperimentale.",
+    "requirements": "Switch 2 con ambiente kaiHEN compatibile e copie personali. Il progetto indica kaiHEN 20261201.1 o successivo.",
+    "details": "La novità per chi gestisce la raccolta dal salotto è che il programma prepara i titoli direttamente su Switch 2. Per ogni gioco si usa lo stesso browser, senza dover creare un’applicazione separata sul computer.",
+    "limits": "I risultati di un gioco non si estendono a tutta la libreria. La gestione dei salvataggi dipende dalla modalità selezionata. Conviene conservarne una copia separata.",
+    "repository": "https://github.com/6am0gus7/FluFiNX2",
+    "releases": "https://github.com/6am0gus7/FluFiNX2",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il launcher legge dalla console sia file singoli sia copie personali suddivise in più parti. La prima versione è sperimentale."
+      }
+    ],
+    "cover": "images/covers/projects/flufinx2.svg",
+    "coverAlt": "FluFiNX2 — Una libreria offline"
+  },
+  {
+    "slug": "hen-reloader",
+    "name": "Hen Reloader",
+    "category": "homebrew",
+    "author": "FerreiraPablo",
+    "version": "1.1.0 (documentazione)",
+    "status": "In sviluppo",
+    "description": "La versione 1.1.0 descritta da FerreiraPablo controlla se l’ambiente in esecuzione supporta la ricarica senza riavviare la console.",
+    "requirements": "Switch 2 con una build compatibile del ramo di SeanHeuc. Firmware esatto non dichiarato.",
+    "details": "Il punto di partenza è la schermata di stato. Mostra la versione del protocollo, i plugin attivi e l’esito dell’ultimo tentativo. Quando l’ambiente è compatibile, il programma può ricaricare i componenti HEN e RO e riavviare i plugin.",
+    "limits": "La funzione richiede il protocollo 14. La documentazione non certifica che tutte le build di kaiHEN siano compatibili.",
+    "repository": "https://github.com/FerreiraPablo/kaihen-henreloader",
+    "releases": "https://github.com/FerreiraPablo/kaihen-henreloader",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "La versione 1.1.0 descritta da FerreiraPablo controlla se l’ambiente in esecuzione supporta la ricarica senza riavviare la console."
+      }
+    ],
+    "cover": "images/covers/projects/hen-reloader.svg",
+    "coverAlt": "Hen Reloader — Ricarica dei plugin"
+  },
+  {
+    "slug": "skyrim-switch2-enhanced",
+    "name": "Skyrim Enhanced",
+    "category": "modding",
+    "author": "cyrilistuff",
+    "version": "1.0",
+    "status": "In sviluppo",
+    "description": "Una correzione riguarda le ombre nella fortezza di Helgen. La seconda aumenta la risoluzione della scena 3D da 1600 × 900 a 1920 × 1080.",
+    "requirements": "Skyrim per Switch aggiornato alla 1.1.404. L’autore ha provato le mod su Switch 2 con nx2-flow.",
+    "details": "Chi vuole correggere solo le luci degli interni può tenere la risoluzione originale. I due interventi di cyrilistuff sono indipendenti. SkyrimStencilFix agisce sui dati delle ombre che alcune luci leggevano in modo errato.",
+    "limits": "Le prove riguardano la versione per la prima Switch eseguita su Switch 2. Mancano confronti indipendenti degli FPS nelle scene più pesanti.",
+    "repository": "https://github.com/cyrilistuff/skyrim-switch2-enhanced",
+    "releases": "https://github.com/cyrilistuff/skyrim-switch2-enhanced",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Una correzione riguarda le ombre nella fortezza di Helgen. La seconda aumenta la risoluzione della scena 3D da 1600 × 900 a 1920 × 1080."
+      }
+    ],
+    "cover": "images/covers/projects/skyrim-switch2-enhanced.svg",
+    "coverAlt": "Skyrim Enhanced — Luci e risoluzione"
+  },
+  {
+    "slug": "fh1-nx2",
+    "name": "FH1-nx2",
+    "category": "porting",
+    "author": "HDErick",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto aggiunge un percorso grafico dedicato alla nuova console. La prima prova su hardware rimane da fare.",
+    "requirements": "Copia personale Xbox 360 e ambiente di compilazione Windows. Firmware per Switch 2 non indicato.",
+    "details": "Il fork di HDErick adatta il port del primo Forza Horizon per Xbox 360. Il lavoro specifico per Switch 2 riguarda il renderer drako3d e la compilazione degli shader per la GPU della console. Il 22 dicembre il ramo ha incorporato anche una correzione del progetto originale per la vernice opaca delle auto.",
+    "limits": "Non sono disponibili una prova di gara su Switch 2 o una build pronta per il download.",
+    "repository": "https://github.com/HDErick/fh1-nx2",
+    "releases": "https://github.com/HDErick/fh1-nx2",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il progetto aggiunge un percorso grafico dedicato alla nuova console. La prima prova su hardware rimane da fare."
+      }
+    ],
+    "cover": "images/covers/projects/fh1-nx2.svg",
+    "coverAlt": "FH1-nx2 — Forza Horizon"
+  },
+  {
+    "slug": "joycon2mac",
+    "name": "JoyCon2Mac",
+    "category": "pc-accessori",
+    "author": "jgzirkle1",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto collega i Joy-Con 2 al Mac via Bluetooth. La procedura descritta dall’autore richiede una riduzione delle protezioni di sistema.",
+    "requirements": "Mac con Bluetooth e Joy-Con 2. Progetto sperimentale.",
+    "details": "JoyCon2Mac presenta i due controller alle applicazioni attraverso dispositivi virtuali. Tra le opzioni documentate ci sono un controller compatibile con il profilo DualSense, il movimento del puntatore e la vibrazione indipendente dei due Joy-Con.",
+    "limits": "Sconsigliamo questa configurazione su un Mac di uso quotidiano. La documentazione non dimostra che ogni gioco riconosca tutti gli ingressi.",
+    "repository": "https://github.com/jgzirkle1/JoyCon2Mac",
+    "releases": "https://github.com/jgzirkle1/JoyCon2Mac",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il progetto collega i Joy-Con 2 al Mac via Bluetooth. La procedura descritta dall’autore richiede una riduzione delle protezioni di sistema."
+      }
+    ],
+    "cover": "images/covers/projects/joycon2mac.svg",
+    "coverAlt": "JoyCon2Mac — Controller e mouse"
+  },
+  {
+    "slug": "nxnative-apple",
+    "name": "nxnative",
+    "category": "pc-accessori",
+    "author": "seedds",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto distingue fra giochi avviati e sequenze effettivamente provate. Le prove su Mac non certificano la stessa resa su iPhone o iPad.",
+    "requirements": "Mac con Apple Silicon e copia personale del titolo. Il progetto documenta anche iPhone e iPad.",
+    "details": "La tabella di nxnative permette di capire quanto è avanzato un test. Per Assassin’s Creed Shadows gli sviluppatori citano l’Animus Hub e la sequenza iniziale a Kyoto. Per Back to the Dawn riportano il titolo, la creazione del personaggio e l’introduzione.",
+    "limits": "Le prestazioni dipendono dal gioco e dal dispositivo. I risultati riportati sono degli sviluppatori.",
+    "repository": "https://github.com/seedds/nxnative",
+    "releases": "https://github.com/seedds/nxnative",
+    "checkedAt": "2026-12-22",
+    "history": [
+      {
+        "date": "2026-12-22",
+        "text": "Il progetto distingue fra giochi avviati e sequenze effettivamente provate. Le prove su Mac non certificano la stessa resa su iPhone o iPad."
+      }
+    ],
+    "cover": "images/covers/projects/nxnative-apple.svg",
+    "coverAlt": "nxnative — Apple Silicon"
   }
 ]

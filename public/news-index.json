@@ -826,6 +826,27 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-22-dock-usb-c-hdr.md",
+      "slug": "dock-usb-c-hdr",
+      "title": "Switch 2 e dock USB-C, perché il modello esatto cambia il risultato in HDR",
+      "description": "Due progetti indipendenti descrivono il comportamento di altrettanti hub. Il test a 4K e 60 Hz riguarda una specifica revisione del Baseus BS-OH102.",
+      "date": "2026-12-22",
+      "category": "pc-accessori",
+      "projects": [],
+      "sources": [
+        "https://github.com/gabireze/baseus-bs-oh102-switch2-dock",
+        "https://github.com/acpatelmd/switch2-hub-patcher",
+        "https://blog.nozomi.space/posts/sw2_dock/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/acpatelmd/switch2-hub-patcher",
+        "https://github.com/gabireze/baseus-bs-oh102-switch2-dock"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-dozer.md",
       "slug": "dozer",
       "title": "Dozer 0.3.1 corregge gli scatti in Bananza e Mario Kart World",
@@ -1122,7 +1143,9 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.0.1",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261213",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261221"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261221",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261222",
+        "https://github.com/Eglantine-Community/Eglantine/pull/1320"
       ],
       "eventIds": [],
       "repositories": [
@@ -1158,11 +1181,24 @@
           "type": "release",
           "identifier": "daily-20261221",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261221"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261222",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261222"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "pull",
+          "identifier": "1320",
+          "url": "https://github.com/Eglantine-Community/Eglantine/pull/1320"
         }
       ],
       "versions": [
         "daily-20261213",
         "daily-20261221",
+        "daily-20261222",
         "v0.1.0",
         "v1.0.1",
         "v1.1.0"
@@ -1552,6 +1588,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-22-fh1-nx2.md",
+      "slug": "fh1-nx2",
+      "title": "Forza Horizon, il fork FH1-nx2 prepara una build per Switch 2",
+      "description": "Il progetto aggiunge un percorso grafico dedicato alla nuova console. La prima prova su hardware rimane da fare.",
+      "date": "2026-12-22",
+      "category": "porting",
+      "projects": [
+        "fh1-nx2"
+      ],
+      "sources": [
+        "https://github.com/HDErick/fh1-nx2",
+        "https://github.com/HDErick/fh1-nx2/commit/75afdf9ca0216b1ba90b3f2c9ddd29b35e64dc90"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hderick/fh1-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hderick/fh1-nx2",
+          "type": "commit",
+          "identifier": "75afdf9ca0216b1ba90b3f2c9ddd29b35e64dc90",
+          "url": "https://github.com/HDErick/fh1-nx2/commit/75afdf9ca0216b1ba90b3f2c9ddd29b35e64dc90"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-04-firefox-ounce-prima-release.md",
       "slug": "firefox-ounce-prima-release",
       "title": "Firefox su Switch 2: arriva la prima release pubblica",
@@ -1617,6 +1681,34 @@
         "https://gitlab.com/seighttt/droplet"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-22-flufinx2.md",
+      "slug": "flufinx2",
+      "title": "FluFiNX2 riunisce in una libreria offline i giochi di due generazioni",
+      "description": "Il launcher legge dalla console sia file singoli sia copie personali suddivise in più parti. La prima versione è sperimentale.",
+      "date": "2026-12-22",
+      "category": "loaders",
+      "projects": [
+        "flufinx2"
+      ],
+      "sources": [
+        "https://github.com/6am0gus7/FluFiNX2",
+        "https://github.com/6am0gus7/FluFiNX2/commit/c9d8694a99c47b97009fd3aa16b782f5070dde64"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/6am0gus7/flufinx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/6am0gus7/flufinx2",
+          "type": "commit",
+          "identifier": "c9d8694a99c47b97009fd3aa16b782f5070dde64",
+          "url": "https://github.com/6am0gus7/FluFiNX2/commit/c9d8694a99c47b97009fd3aa16b782f5070dde64"
+        }
+      ],
       "versions": []
     },
     {
@@ -1795,7 +1887,8 @@
         "https://github.com/RAM-1EL/gungnir",
         "https://github.com/RAM-1EL/gungnir/commit/87d66e92497173803e02e62d96ccefc4422411d9",
         "https://github.com/RAM-1EL/gungnir/commit/4ac26a1c5bc2170f16b15598516acc59195e3427",
-        "https://github.com/RAM-1EL/gungnir/commit/928396f6f013e3311039399f49fcc02e0cb8f1b7"
+        "https://github.com/RAM-1EL/gungnir/commit/928396f6f013e3311039399f49fcc02e0cb8f1b7",
+        "https://github.com/RAM-1EL/gungnir/commit/37869c9ccf2f5f6be560887ad190aa232b37b10a"
       ],
       "eventIds": [],
       "repositories": [
@@ -1819,6 +1912,12 @@
           "type": "commit",
           "identifier": "928396f6f013e3311039399f49fcc02e0cb8f1b7",
           "url": "https://github.com/RAM-1EL/gungnir/commit/928396f6f013e3311039399f49fcc02e0cb8f1b7"
+        },
+        {
+          "repository": "https://github.com/ram-1el/gungnir",
+          "type": "commit",
+          "identifier": "37869c9ccf2f5f6be560887ad190aa232b37b10a",
+          "url": "https://github.com/RAM-1EL/gungnir/commit/37869c9ccf2f5f6be560887ad190aa232b37b10a"
         }
       ],
       "versions": []
@@ -1997,6 +2096,34 @@
         "https://github.com/averne/fizeau"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-22-hen-reloader.md",
+      "slug": "hen-reloader",
+      "title": "Hen Reloader mostra quali plugin sono attivi e se kaiHEN può ripartire",
+      "description": "La versione 1.1.0 descritta da FerreiraPablo controlla se l’ambiente in esecuzione supporta la ricarica senza riavviare la console.",
+      "date": "2026-12-22",
+      "category": "homebrew",
+      "projects": [
+        "hen-reloader"
+      ],
+      "sources": [
+        "https://github.com/FerreiraPablo/kaihen-henreloader",
+        "https://github.com/FerreiraPablo/kaihen-henreloader/commit/109caea444dc8c5ec0b57547381675591043d2a5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ferreirapablo/kaihen-henreloader"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ferreirapablo/kaihen-henreloader",
+          "type": "commit",
+          "identifier": "109caea444dc8c5ec0b57547381675591043d2a5",
+          "url": "https://github.com/FerreiraPablo/kaihen-henreloader/commit/109caea444dc8c5ec0b57547381675591043d2a5"
+        }
+      ],
       "versions": []
     },
     {
@@ -2588,6 +2715,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-22-joycon2mac.md",
+      "slug": "joycon2mac",
+      "title": "JoyCon2Mac su macOS, cosa offre il driver e quali protezioni richiede di disattivare",
+      "description": "Il progetto collega i Joy-Con 2 al Mac via Bluetooth. La procedura descritta dall’autore richiede una riduzione delle protezioni di sistema.",
+      "date": "2026-12-22",
+      "category": "pc-accessori",
+      "projects": [
+        "joycon2mac"
+      ],
+      "sources": [
+        "https://github.com/jgzirkle1/JoyCon2Mac"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jgzirkle1/joycon2mac"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-kaicheat.md",
       "slug": "kaicheat",
       "title": "KaiCheat 0.6.1: cheat, FPS e CPU boost per i giochi Switch 1 su Switch 2",
@@ -2829,7 +2976,9 @@
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116",
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208",
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035",
-        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202",
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243",
+        "https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e"
       ],
       "eventIds": [],
       "repositories": [
@@ -2859,13 +3008,26 @@
           "type": "release",
           "identifier": "20261212-1202",
           "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "release",
+          "identifier": "20261222-2243",
+          "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "commit",
+          "identifier": "1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e",
+          "url": "https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e"
         }
       ],
       "versions": [
         "20261208-1116",
         "20261210-1208",
         "20261211-1035",
-        "20261212-1202"
+        "20261212-1202",
+        "20261222-2243"
       ]
     },
     {
@@ -3308,12 +3470,15 @@
         "https://github.com/ouncebrew/kaihen/pull/65",
         "https://github.com/ouncebrew/kaihen/pull/70",
         "https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1",
-        "https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32"
+        "https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32",
+        "https://github.com/redraz/kaihen-updater",
+        "https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/ouncebrew/kaihen",
-        "https://github.com/ouncebrew/kaihen-updater"
+        "https://github.com/ouncebrew/kaihen-updater",
+        "https://github.com/redraz/kaihen-updater"
       ],
       "events": [
         {
@@ -3345,6 +3510,12 @@
           "type": "commit",
           "identifier": "b3f127176c0284bc1f423e022e8cecea4e179b32",
           "url": "https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32"
+        },
+        {
+          "repository": "https://github.com/redraz/kaihen-updater",
+          "type": "commit",
+          "identifier": "f63224cf3b6e05229902f614bcdab5d5e4f0543f",
+          "url": "https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f"
         }
       ],
       "versions": [
@@ -5129,6 +5300,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-22-mugen-nx2.md",
+      "slug": "mugen-nx2",
+      "title": "Mugen-NX2 porta i combattimenti di MUGEN su Switch 2",
+      "description": "Il motore permette di costruire una selezione di personaggi e arene e organizzare duelli locali con due controller.",
+      "date": "2026-12-22",
+      "category": "homebrew",
+      "projects": [
+        "mugen-nx2"
+      ],
+      "sources": [
+        "https://github.com/MEGASLAVMAN/Mugen-NX2",
+        "https://github.com/MEGASLAVMAN/Mugen-NX2/commit/35d718a9b88efc95ffb24a6ebecf13f9046b55c3"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/megaslavman/mugen-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/megaslavman/mugen-nx2",
+          "type": "commit",
+          "identifier": "35d718a9b88efc95ffb24a6ebecf13f9046b55c3",
+          "url": "https://github.com/MEGASLAVMAN/Mugen-NX2/commit/35d718a9b88efc95ffb24a6ebecf13f9046b55c3"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-19-murasama.md",
       "slug": "murasama",
       "title": "Murasama porta Metal Gear Rising su Switch 2. La prova più dura è la Blade Mode",
@@ -5141,7 +5340,8 @@
       "sources": [
         "https://github.com/RAM-1EL/murasama",
         "https://github.com/RAM-1EL/murasama/releases/tag/v1.0.0",
-        "https://github.com/RAM-1EL/murasama/commit/94bd2a07c9647390ee4008020f27a1da8e8ad2f1"
+        "https://github.com/RAM-1EL/murasama/commit/94bd2a07c9647390ee4008020f27a1da8e8ad2f1",
+        "https://github.com/RAM-1EL/murasama/commit/22b6c3852adb539ae8ba9eb2ebd8eeffddeed0b9"
       ],
       "eventIds": [],
       "repositories": [
@@ -5159,6 +5359,12 @@
           "type": "commit",
           "identifier": "94bd2a07c9647390ee4008020f27a1da8e8ad2f1",
           "url": "https://github.com/RAM-1EL/murasama/commit/94bd2a07c9647390ee4008020f27a1da8e8ad2f1"
+        },
+        {
+          "repository": "https://github.com/ram-1el/murasama",
+          "type": "commit",
+          "identifier": "22b6c3852adb539ae8ba9eb2ebd8eeffddeed0b9",
+          "url": "https://github.com/RAM-1EL/murasama/commit/22b6c3852adb539ae8ba9eb2ebd8eeffddeed0b9"
         }
       ],
       "versions": [
@@ -5676,7 +5882,9 @@
       ],
       "sources": [
         "https://github.com/Pyro1992/nx2-amiibo",
-        "https://github.com/Pyro1992/nx2-amiibo/commit/46827a0983f824255c0029e930d235c31b17c37c"
+        "https://github.com/Pyro1992/nx2-amiibo/commit/46827a0983f824255c0029e930d235c31b17c37c",
+        "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.1.0",
+        "https://github.com/Pyro1992/nx2-amiibo/commit/a48717e71207d156b4ba901027155c04b8e9a14e"
       ],
       "eventIds": [],
       "repositories": [
@@ -5688,9 +5896,23 @@
           "type": "commit",
           "identifier": "46827a0983f824255c0029e930d235c31b17c37c",
           "url": "https://github.com/Pyro1992/nx2-amiibo/commit/46827a0983f824255c0029e930d235c31b17c37c"
+        },
+        {
+          "repository": "https://github.com/pyro1992/nx2-amiibo",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/pyro1992/nx2-amiibo",
+          "type": "commit",
+          "identifier": "a48717e71207d156b4ba901027155c04b8e9a14e",
+          "url": "https://github.com/Pyro1992/nx2-amiibo/commit/a48717e71207d156b4ba901027155c04b8e9a14e"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.1.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-21-nx2-brerun.md",
@@ -6531,13 +6753,23 @@
       "category": "pc-accessori",
       "projects": [],
       "sources": [
-        "https://github.com/riyuehui/NX2Harmony"
+        "https://github.com/riyuehui/NX2Harmony",
+        "https://github.com/kongmuqiu/NX2Harmony",
+        "https://github.com/kongmuqiu/NX2Harmony/commit/478af835ecf6f8b3bd2298626dfa163ff8c2c0da"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/kongmuqiu/nx2harmony",
         "https://github.com/riyuehui/nx2harmony"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/kongmuqiu/nx2harmony",
+          "type": "commit",
+          "identifier": "478af835ecf6f8b3bd2298626dfa163ff8c2c0da",
+          "url": "https://github.com/kongmuqiu/NX2Harmony/commit/478af835ecf6f8b3bd2298626dfa163ff8c2c0da"
+        }
+      ],
       "versions": []
     },
     {
@@ -6592,7 +6824,8 @@
       "sources": [
         "https://github.com/Larbaco/NX2Saria",
         "https://github.com/Larbaco/NX2Saria/commit/0282dcdc868aec7341db398cbd540dd98699cf6b",
-        "https://github.com/Larbaco/NX2Saria/releases"
+        "https://github.com/Larbaco/NX2Saria/releases",
+        "https://github.com/Larbaco/NX2Saria/commit/8f62a2b077e31e47f37b7c98e66bcfdd9051b24b"
       ],
       "eventIds": [],
       "repositories": [
@@ -6604,8 +6837,34 @@
           "type": "commit",
           "identifier": "0282dcdc868aec7341db398cbd540dd98699cf6b",
           "url": "https://github.com/Larbaco/NX2Saria/commit/0282dcdc868aec7341db398cbd540dd98699cf6b"
+        },
+        {
+          "repository": "https://github.com/larbaco/nx2saria",
+          "type": "commit",
+          "identifier": "8f62a2b077e31e47f37b7c98e66bcfdd9051b24b",
+          "url": "https://github.com/Larbaco/NX2Saria/commit/8f62a2b077e31e47f37b7c98e66bcfdd9051b24b"
         }
       ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-22-nxnative-apple.md",
+      "slug": "nxnative-apple",
+      "title": "nxnative su Mac, come leggere le prove dei giochi Switch 2",
+      "description": "Il progetto distingue fra giochi avviati e sequenze effettivamente provate. Le prove su Mac non certificano la stessa resa su iPhone o iPad.",
+      "date": "2026-12-22",
+      "category": "pc-accessori",
+      "projects": [
+        "nxnative-apple"
+      ],
+      "sources": [
+        "https://github.com/seedds/nxnative"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/seedds/nxnative"
+      ],
+      "events": [],
       "versions": []
     },
     {
@@ -6722,6 +6981,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-22-orbis-ounce-mele.md",
+      "slug": "orbis-ounce-mele",
+      "title": "Mass Effect Legendary Edition su Switch 2, i primi test riguardano il capitolo originale",
+      "description": "Il progetto Orbis-Ounce mostra il primo Mass Effect in esecuzione su Switch 2. I 60 FPS riportati dal team riguardano menu e scene leggere.",
+      "date": "2026-12-22",
+      "category": "porting",
+      "projects": [
+        "orbis-ounce-mele"
+      ],
+      "sources": [
+        "https://github.com/aignis/orbis-ounce-mele",
+        "https://github.com/aignis/orbis-ounce",
+        "https://github.com/aignis/orbis-ounce-mele/commit/8a938b7b10f983284b2c69eae7f954465c96d081"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/aignis/orbis-ounce",
+        "https://github.com/aignis/orbis-ounce-mele"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/aignis/orbis-ounce-mele",
+          "type": "commit",
+          "identifier": "8a938b7b10f983284b2c69eae7f954465c96d081",
+          "url": "https://github.com/aignis/orbis-ounce-mele/commit/8a938b7b10f983284b2c69eae7f954465c96d081"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-21-orbit-switch.md",
       "slug": "orbit-switch",
       "title": "Orbit porta la microSD di Switch 2 sulla scrivania del Mac",
@@ -6735,7 +7024,9 @@
         "https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0",
         "https://github.com/appleforever11/orbit-switch/tree/v0.2.1",
         "https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd",
-        "https://github.com/appleforever11/orbit-switch"
+        "https://github.com/appleforever11/orbit-switch",
+        "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2",
+        "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa"
       ],
       "eventIds": [],
       "repositories": [
@@ -6753,10 +7044,23 @@
           "type": "commit",
           "identifier": "66aa70053f588fb3641563c61dfbb315946258dd",
           "url": "https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "release",
+          "identifier": "v0.2.2",
+          "url": "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "commit",
+          "identifier": "186ad0953508b9f4672e775b0456fe03005cceaa",
+          "url": "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa"
         }
       ],
       "versions": [
-        "v0.1.0"
+        "v0.1.0",
+        "v0.2.2"
       ]
     },
     {
@@ -7341,6 +7645,27 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-22-ozmagic.md",
+      "slug": "ozmagic",
+      "title": "ozMagic, un editor per i giochi Switch 2 con interfaccia su PC e Android",
+      "description": "Il progetto di DidierSardine separa il gioco sulla console dai controlli sul secondo dispositivo. L’autore chiarisce che le schermate dimostrative sono simulate.",
+      "date": "2026-12-22",
+      "category": "modding",
+      "projects": [
+        "ozmagic"
+      ],
+      "sources": [
+        "https://github.com/DidierSardine/ozMagic",
+        "https://www.reddit.com/r/switch2hacks/comments/1yraz5n/ozmagic_a_ram_editor_cheat_engine_for_your_switch/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/didiersardine/ozmagic"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-20-ozone.md",
       "slug": "ozone",
       "title": "Ozone lavora al port di alcuni componenti di Atmosphère su Switch 2",
@@ -7737,7 +8062,8 @@
       ],
       "sources": [
         "https://github.com/345688646789-ui/project-spider-nx2",
-        "https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9"
+        "https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9",
+        "https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a"
       ],
       "eventIds": [],
       "repositories": [
@@ -7749,6 +8075,12 @@
           "type": "commit",
           "identifier": "df9ea0c8be19e28340bd6764fc7f279cdc9a83a9",
           "url": "https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9"
+        },
+        {
+          "repository": "https://github.com/345688646789-ui/project-spider-nx2",
+          "type": "commit",
+          "identifier": "755591505ead56628af9cd25e5ca5d1c85b7b49a",
+          "url": "https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a"
         }
       ],
       "versions": []
@@ -8079,6 +8411,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-22-romm2nx.md",
+      "slug": "romm2nx",
+      "title": "romM2NX apre la libreria del server di casa su Switch 2",
+      "description": "Il client permette di sfogliare la raccolta personale su RomM, copiare un titolo sulla microSD e scegliere l’emulatore con cui aprirlo.",
+      "date": "2026-12-22",
+      "category": "homebrew",
+      "projects": [
+        "romm2nx"
+      ],
+      "sources": [
+        "https://github.com/porkchopkilla/romM2NX-Switch2",
+        "https://github.com/porkchopkilla/romM2NX-Switch2/commit/1e6f40433593783a182a74c7d412c9c4469b6598"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/porkchopkilla/romm2nx-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/porkchopkilla/romm2nx-switch2",
+          "type": "commit",
+          "identifier": "1e6f40433593783a182a74c7d412c9c4469b6598",
+          "url": "https://github.com/porkchopkilla/romM2NX-Switch2/commit/1e6f40433593783a182a74c7d412c9c4469b6598"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-rpynx2-renpy-switch2.md",
       "slug": "rpynx2-renpy-switch2",
       "title": "rpynx2: le visual novel Ren’Py puntano a Nintendo Switch 2",
@@ -8249,7 +8609,9 @@
       "sources": [
         "https://github.com/yunwo-newbee/SeedFusion",
         "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9",
-        "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49"
+        "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49",
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10",
+        "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1"
       ],
       "eventIds": [],
       "repositories": [
@@ -8268,9 +8630,23 @@
           "type": "commit",
           "identifier": "a43be853b0c5bc97ca73e76ed6d6e47778367a49",
           "url": "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "release",
+          "identifier": "v1.0.10",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "commit",
+          "identifier": "c9f7f19ccdca2969569668b65947979b46ae17c1",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.10"
+      ]
     },
     {
       "file": "src/content/news/2026-12-11-seedsow-semi-untethered.md",
@@ -8500,6 +8876,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-22-skyrim-switch2-enhanced.md",
+      "slug": "skyrim-switch2-enhanced",
+      "title": "Skyrim su Switch 2, due mod per le luci degli interni e il rendering a 1080p",
+      "description": "Una correzione riguarda le ombre nella fortezza di Helgen. La seconda aumenta la risoluzione della scena 3D da 1600 × 900 a 1920 × 1080.",
+      "date": "2026-12-22",
+      "category": "modding",
+      "projects": [
+        "skyrim-switch2-enhanced"
+      ],
+      "sources": [
+        "https://github.com/cyrilistuff/skyrim-switch2-enhanced",
+        "https://github.com/cyrilistuff/skyrim-switch2-enhanced/commit/06559a09e3f419df8474a115dcba616d232dbf81"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyrilistuff/skyrim-switch2-enhanced"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cyrilistuff/skyrim-switch2-enhanced",
+          "type": "commit",
+          "identifier": "06559a09e3f419df8474a115dcba616d232dbf81",
+          "url": "https://github.com/cyrilistuff/skyrim-switch2-enhanced/commit/06559a09e3f419df8474a115dcba616d232dbf81"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-01-slay-the-spire-memkeeper.md",
       "slug": "slay-the-spire-memkeeper",
       "title": "Slay the Spire 2 diventa più fluido e Memkeeper aiuta a capire i crash",
@@ -8560,6 +8964,26 @@
         "0.0.2",
         "0.0.3"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-22-smash-ldn.md",
+      "slug": "smash-ldn",
+      "title": "Super Smash Bros. Ultimate su Switch 2, cosa dimostra la prova di Malev0",
+      "description": "Il ricercatore riferisce di aver eseguito codice dentro Smash Ultimate. La dimostrazione resta confinata al gioco.",
+      "date": "2026-12-22",
+      "category": "jailbreak",
+      "projects": [
+        "smash-ldn"
+      ],
+      "sources": [
+        "https://github.com/Malev0/smash-ldn-exploit"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/malev0/smash-ldn-exploit"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-10-sonic-riders-rebuilt-0137.md",
@@ -10425,7 +10849,8 @@
       "sources": [
         "https://github.com/Kendoismebutmaybenot/wondershot",
         "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5",
-        "https://recomplauncher.com/game/wondershot"
+        "https://recomplauncher.com/game/wondershot",
+        "https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99"
       ],
       "eventIds": [],
       "repositories": [
@@ -10437,6 +10862,12 @@
           "type": "release",
           "identifier": "v0.1.4-alpha.5",
           "url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5"
+        },
+        {
+          "repository": "https://github.com/kendoismebutmaybenot/wondershot",
+          "type": "commit",
+          "identifier": "f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99",
+          "url": "https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99"
         }
       ],
       "versions": [
