@@ -641,7 +641,9 @@
       "sources": [
         "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2",
         "https://re-doing.com/civsetupwizard-esp32-kaihen-exfat/",
-        "https://github.com/kazumogux/civsetupwizard-esp32"
+        "https://github.com/kazumogux/civsetupwizard-esp32",
+        "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3",
+        "https://re-doing.com/en/civsetupwizard-esp32-kaihen-exfat-us/"
       ],
       "eventIds": [],
       "repositories": [
@@ -653,10 +655,17 @@
           "type": "release",
           "identifier": "v0.2.2",
           "url": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2"
+        },
+        {
+          "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
+          "type": "release",
+          "identifier": "v0.2.3",
+          "url": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3"
         }
       ],
       "versions": [
-        "v0.2.2"
+        "v0.2.2",
+        "v0.2.3"
       ]
     },
     {
@@ -2056,7 +2065,8 @@
         "https://github.com/RAM-1EL/gungnir/commit/928396f6f013e3311039399f49fcc02e0cb8f1b7",
         "https://github.com/RAM-1EL/gungnir/commit/37869c9ccf2f5f6be560887ad190aa232b37b10a",
         "https://github.com/RAM-1EL/gungnir/commit/cae9cae3632cb52762639a9bddb1870e68aee644",
-        "https://github.com/RAM-1EL/gungnir/commit/f2391d82861d4229314f445efe6a613c27c75343"
+        "https://github.com/RAM-1EL/gungnir/commit/f2391d82861d4229314f445efe6a613c27c75343",
+        "https://github.com/RAM-1EL/gungnir/tree/v0.1.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -6147,7 +6157,8 @@
         "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.1.0",
         "https://github.com/Pyro1992/nx2-amiibo/commit/a48717e71207d156b4ba901027155c04b8e9a14e",
         "https://github.com/Pyro1992/nx2-amiibo/commit/5ecb2511a327cda1dfaa3e2765f1261be33cfca0",
-        "https://github.com/Pyro1992/nx2-amiibo/commit/2a983fe861d351a69c022d2cb67710a9ff86c0bd"
+        "https://github.com/Pyro1992/nx2-amiibo/commit/2a983fe861d351a69c022d2cb67710a9ff86c0bd",
+        "https://github.com/Pyro1992/nx2-amiibo/tree/v1.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -10226,7 +10237,8 @@
         "https://github.com/DarkEslariate/switch2-display",
         "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1",
         "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728",
-        "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255"
+        "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255",
+        "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1"
       ],
       "eventIds": [],
       "repositories": [

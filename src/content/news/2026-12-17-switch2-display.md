@@ -6,7 +6,7 @@ date: "2026-12-17"
 category: pc-accessori
 featured: false
 projects: ["switch2-display"]
-sources: ["https://github.com/DarkEslariate/switch2-display", "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1", "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728", "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255"]
+sources: ["https://github.com/DarkEslariate/switch2-display", "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1", "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728", "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255", "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1"]
 cover: "images/covers/news/switch2-display.svg"
 coverAlt: "Switch 2 Display — Secondo monitor Windows"
 ---
@@ -24,3 +24,5 @@ Windows 10/11 x64, kaiHEN e ounce-hbmenu. Prestazioni dichiarate dall'autore, no
 Nella 1.1.1 la ricerca del PC sulla rete usa meno scansioni TCP. Il display virtuale passa a 120 Hz solo dopo la connessione. In questo modo Windows evita di cambiare frequenza mentre la console sta ancora cercando il computer. L’autore avverte che il monitor principale può comunque lampeggiare brevemente quando si collega o si scollega Switch 2.
 
 [Fonte 1](https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728) · [Fonte 2](https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255)
+
+[Codice della versione 1.1.1](https://github.com/DarkEslariate/switch2-display/tree/v1.1.1)

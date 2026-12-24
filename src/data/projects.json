@@ -5442,7 +5442,7 @@
     "name": "Switch 2 Display",
     "author": "DarkEslariate",
     "category": "pc-accessori",
-    "version": "1.1.1 (codice)",
+    "version": "1.1.1 (tag)",
     "status": "Release pubblica (sperimentale)",
     "description": "Un secondo schermo esteso per Windows, via USB-C o Wi-Fi.",
     "requirements": "Windows 10/11 x64, kaiHEN e ounce-hbmenu.",
@@ -6645,7 +6645,7 @@
     "name": "gungnir",
     "category": "porting",
     "author": "RAM-1EL",
-    "version": "0.1.1 (sorgenti)",
+    "version": "0.1.2 (tag)",
     "status": "In sviluppo",
     "description": "RAM-1EL distingue il progetto dalla versione per la prima Switch. Le prime misure in portatile favoriscono i 720p.",
     "requirements": "Dati originali di Final Fantasy XIII per Xbox 360. Firmware non precisato.",
@@ -7118,7 +7118,7 @@
     "name": "NX2 Amiibo",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.2.0 (codice)",
+    "version": "1.2.0 (tag)",
     "status": "Release 1.1.0",
     "description": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona.",
     "requirements": "Switch 2 con kaiHEN e giochi compatibili avviati dalla HOME.",
@@ -7199,7 +7199,7 @@
     "name": "CivSetupWizard",
     "category": "homebrew",
     "author": "kazumogux",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "status": "In sviluppo",
     "description": "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2.",
     "requirements": "Progetto Windows per ESP32-S3. L’autore documenta il firmware 23.0.1.",
@@ -7207,11 +7207,15 @@
     "limits": "L’automazione lascia invariati i rischi per la console e i dati. Non ci sono prove di supporto per i firmware 23.5.0 o 23.6.0.",
     "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
     "releases": "https://github.com/kazumogux/civsetupwizard-esp32",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-24",
     "history": [
       {
         "date": "2026-12-21",
         "text": "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "La 0.2.3 rende più visibile la conferma relativa a exFAT. La versione del 22 dicembre aggiorna i componenti inclusi e mette in evidenza la richiesta di conferma sul supporto exFAT. La guida aggiornata il 23 dicembre distingue il pacchetto leggero per chi ha già il runtime desktop .NET 8 da quello che lo include. Il firmware documentato resta il 23.0.1."
       }
     ],
     "cover": "images/covers/projects/civsetupwizard-esp32.svg",
