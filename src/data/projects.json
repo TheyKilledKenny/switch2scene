@@ -7743,5 +7743,97 @@
     ],
     "cover": "images/covers/projects/nx2-control.svg",
     "coverAlt": "NX2 Control — Una prova su una griglia 8 × 8"
+  },
+  {
+    "slug": "nx2-qemu",
+    "name": "nx2_qemu",
+    "category": "emulatori",
+    "author": "moltusai-cmd",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Le immagini pubblicate dall’autore mostrano il menu HOME, la tastiera e la gestione dei controller di Switch 2 su un computer con grafica Intel Iris Xe. Sono prove di singoli componenti di sistema.",
+    "requirements": "Le prove descritte riguardano il firmware 23.0.1. I file proprietari della console non sono inclusi nel progetto.",
+    "details": "Il progetto usa QEMU per l’ambiente ARM64 e affida la grafica a un programma sul PC che usa Vulkan. Il risultato interessante è vedere le interfacce del sistema operativo disegnate dal computer. Un gioco commerciale richiede molti altri servizi e le schermate mostrate non permettono di stimarne la velocità.",
+    "limits": "Le immagini provengono dallo sviluppatore. La compatibilità con i giochi e la riproducibilità su altre GPU restano da verificare.",
+    "repository": "https://github.com/moltusai-cmd/nx2_qemu",
+    "releases": "https://github.com/moltusai-cmd/nx2_qemu",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Le immagini pubblicate dall’autore mostrano il menu HOME, la tastiera e la gestione dei controller di Switch 2 su un computer con grafica Intel Iris Xe. Sono prove di singoli componenti di sistema."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-qemu.svg",
+    "coverAlt": "nx2_qemu — La schermata HOME su PC"
+  },
+  {
+    "slug": "eden-nx2-desktop",
+    "name": "Eden NX2",
+    "category": "emulatori",
+    "author": "yzxdmb01",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il repository di yzxdmb01 riprende il lavoro su Switch 2 del ramo di Takoroka e raccoglie modifiche sviluppate per computer e dispositivi Android.",
+    "requirements": "La documentazione elenca Windows, Linux, macOS e Android. I requisiti effettivi cambiano secondo il sistema e la GPU.",
+    "details": "Per capire da dove arrivano le modifiche conviene seguire la storia dei progetti. Il lavoro iniziale di Eden NX2 è proseguito in Eglantine e poi in Lichii. Da Lichii è nato Hokkaido, orientato ai telefoni Android. Il ramo di yzxdmb01 riporta parte di quel lavoro sotto il nome Eden.",
+    "limits": "Il supporto a Switch 2 resta sperimentale. Il nome comune non rende intercambiabili le versioni e i risultati ottenuti su un altro ramo non certificano la compatibilità di questo.",
+    "repository": "https://github.com/yzxdmb01/eden-nx2",
+    "releases": "https://github.com/yzxdmb01/eden-nx2",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il repository di yzxdmb01 riprende il lavoro su Switch 2 del ramo di Takoroka e raccoglie modifiche sviluppate per computer e dispositivi Android."
+      }
+    ],
+    "cover": "images/covers/projects/eden-nx2-desktop.svg",
+    "coverAlt": "Eden NX2 — Da Lichii a Hokkaido"
+  },
+  {
+    "slug": "civ-autoloader-mac",
+    "name": "Mac Flasher",
+    "category": "pc-accessori",
+    "author": "narakai",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto indipendente di narakai riunisce in una finestra di macOS le operazioni di preparazione della scheda ESP32-S3 e della microSD per chi usa Civ-Autoloader.",
+    "requirements": "Il progetto riguarda macOS e la variante per ESP32-S3. Per kaiHEN il firmware di riferimento resta 23.0.1.",
+    "details": "L’app è scritta in Python con Tkinter. La distinzione fra interfaccia e componenti è importante per capire gli aggiornamenti. Il programma scarica separatamente i file pubblicati dai progetti originali, quindi la versione dell’app per Mac da sola non identifica quella dei componenti.",
+    "limits": "Il programma non aggiunge supporto a nuovi firmware. L’autore segnala che l’app non è firmata con un certificato Apple a pagamento. Non abbiamo verificato il pacchetto binario.",
+    "repository": "https://github.com/narakai/civ-autoloader-kaihen-flasher-mac",
+    "releases": "https://github.com/narakai/civ-autoloader-kaihen-flasher-mac",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il progetto indipendente di narakai riunisce in una finestra di macOS le operazioni di preparazione della scheda ESP32-S3 e della microSD per chi usa Civ-Autoloader."
+      }
+    ],
+    "cover": "images/covers/projects/civ-autoloader-mac.svg",
+    "coverAlt": "Mac Flasher — Civ-Autoloader su macOS"
+  },
+  {
+    "slug": "grok-nx-2",
+    "name": "Grok NX 2",
+    "category": "homebrew",
+    "author": "MEGASLAVMAN",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il plugin kaiHEN di MEGASLAVMAN permette ad assistenti e programmi esterni di interagire con la console anche durante una partita. Il punto critico è chi può usare quelle funzioni.",
+    "requirements": "Il progetto presuppone un ambiente kaiHEN già funzionante. La documentazione non fornisce una matrice completa di compatibilità.",
+    "details": "L’autore avverte che il servizio non richiede una password o un token. Un altro dispositivo sulla stessa rete potrebbe quindi modificare o cancellare i file sulla microSD. Il rischio riguarda anche chi intende usare il plugin soltanto per leggere informazioni.",
+    "limits": "Su una rete condivisa è prudente tenere il plugin disattivato. Il nome del progetto non implica che l’accesso sia riservato a un solo assistente o al proprietario della console.",
+    "repository": "https://github.com/MEGASLAVMAN/Grok-NX-2",
+    "releases": "https://github.com/MEGASLAVMAN/Grok-NX-2",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il plugin kaiHEN di MEGASLAVMAN permette ad assistenti e programmi esterni di interagire con la console anche durante una partita. Il punto critico è chi può usare quelle funzioni."
+      }
+    ],
+    "cover": "images/covers/projects/grok-nx-2.svg",
+    "coverAlt": "Grok NX 2 — Attenzione ai permessi"
   }
 ]

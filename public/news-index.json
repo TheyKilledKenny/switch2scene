@@ -600,6 +600,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-24-civ-autoloader-mac.md",
+      "slug": "civ-autoloader-mac",
+      "title": "Civ-Autoloader, una nuova interfaccia per chi usa il Mac",
+      "description": "Il progetto indipendente di narakai riunisce in una finestra di macOS le operazioni di preparazione della scheda ESP32-S3 e della microSD per chi usa Civ-Autoloader.",
+      "date": "2026-12-24",
+      "category": "pc-accessori",
+      "projects": [
+        "civ-autoloader-mac"
+      ],
+      "sources": [
+        "https://github.com/narakai/civ-autoloader-kaihen-flasher-mac"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/narakai/civ-autoloader-kaihen-flasher-mac"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-21-civsetupwizard-esp32.md",
       "slug": "civsetupwizard-esp32",
       "title": "CivSetupWizard riunisce su Windows i controlli per Civ-Autoloader",
@@ -1161,6 +1181,26 @@
       "versions": [
         "build-386"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-eden-nx2-desktop.md",
+      "slug": "eden-nx2-desktop",
+      "title": "Eden NX2 riunisce in un ramo sperimentale il lavoro di Lichii e Hokkaido",
+      "description": "Il repository di yzxdmb01 riprende il lavoro su Switch 2 del ramo di Takoroka e raccoglie modifiche sviluppate per computer e dispositivi Android.",
+      "date": "2026-12-24",
+      "category": "emulatori",
+      "projects": [
+        "eden-nx2-desktop"
+      ],
+      "sources": [
+        "https://github.com/yzxdmb01/eden-nx2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yzxdmb01/eden-nx2"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-11-eglantine-101.md",
@@ -1913,6 +1953,26 @@
           "url": "https://github.com/203Null/GR2port-NX2/commit/4b92a7eb19fee1009c9252f0d836ac08a34fa107"
         }
       ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-24-grok-nx-2.md",
+      "slug": "grok-nx-2",
+      "title": "Grok NX 2, perché il plugin per gli assistenti AI richiede prudenza",
+      "description": "Il plugin kaiHEN di MEGASLAVMAN permette ad assistenti e programmi esterni di interagire con la console anche durante una partita. Il punto critico è chi può usare quelle funzioni.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "grok-nx-2"
+      ],
+      "sources": [
+        "https://github.com/MEGASLAVMAN/Grok-NX-2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/megaslavman/grok-nx-2"
+      ],
+      "events": [],
       "versions": []
     },
     {
@@ -6707,6 +6767,26 @@
         "2026-12-16",
         "civ7-2026-12-16c"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-nx2-qemu.md",
+      "slug": "nx2-qemu",
+      "title": "nx2_qemu mostra la schermata HOME di Switch 2 su PC. E i giochi?",
+      "description": "Le immagini pubblicate dall’autore mostrano il menu HOME, la tastiera e la gestione dei controller di Switch 2 su un computer con grafica Intel Iris Xe. Sono prove di singoli componenti di sistema.",
+      "date": "2026-12-24",
+      "category": "emulatori",
+      "projects": [
+        "nx2-qemu"
+      ],
+      "sources": [
+        "https://github.com/moltusai-cmd/nx2_qemu"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/moltusai-cmd/nx2_qemu"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-nx2-savekeeper.md",
