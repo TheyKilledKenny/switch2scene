@@ -3088,10 +3088,10 @@
     "name": "Lichii",
     "category": "pc-accessori",
     "author": "zortos293 e contributori",
-    "version": "2026.12.2",
+    "version": "2026.12.3 (build 753)",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale Switch e Switch 2 per sistemi esterni.",
-    "requirements": "Sistema e GPU compatibili con la build; propri contenuti ottenuti legittimamente.",
+    "requirements": "Dalla build 753 servono GPU e driver con Vulkan. Usare contenuti propri.",
     "details": "Ottimizzazioni CPU/GPU, gestione mod, aggiornamenti e DLC.",
     "limits": "Compatibilità dipendente da gioco, driver e hardware; dati prestazionali non indipendenti.",
     "repository": "https://github.com/zortos293/Lichii",
@@ -3128,6 +3128,10 @@
       {
         "date": "2026-12-24",
         "text": "Segnalazioni per i giochi che non partono. Il codice del 24 dicembre introduce rapporti automatici per gli arresti anomali e i tentativi di avvio falliti. La modifica riguarda la diagnostica. Per conoscere le impostazioni di invio e i dati inclusi occorre verificare la versione distribuita."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "La build 753 richiede Vulkan. La versione 2026.12.3 del 23 dicembre abbandona OpenGL. Chi lo usava dovrà verificare il supporto Vulkan della scheda video e dei driver. La nuova modalità Big Picture offre una libreria a schermo intero pensata per il televisore."
       }
     ],
     "checkedAt": "2026-12-24",
@@ -4742,17 +4746,17 @@
   },
   {
     "slug": "nx2linux",
-    "name": "NX2Linux",
+    "name": "NX2PC (ex NX2Linux)",
     "author": "EreCore",
     "category": "homebrew",
-    "version": "0.5.1 Beta",
+    "version": "0.5.5",
     "status": "Release pubblica (sperimentale)",
-    "description": "Arch Linux e KDE sulla console",
-    "requirements": "PC Arch Linux x86-64, 32 GiB liberi sul PC e 9 GiB su microSD; ambiente homebrew compatibile.",
-    "details": "NRO precompilato e installer online; disco ext4 persistente. KDE provato dall'autore su Mario Kart World; terminale anche su Civilization VII.",
-    "limits": "Installazione online esatta ancora da validare su hardware; rendering software lento.",
-    "repository": "https://github.com/EreCore/NX2Linux",
-    "releases": "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1",
+    "description": "Arch Linux ARM e KDE Plasma con accelerazione grafica su Switch 2.",
+    "requirements": "Homebrew, Mario Kart World come titolo ospite nelle prove e almeno 10 GB liberi su microSD.",
+    "details": "Il desktop gira localmente senza sostituire Horizon. La cartella dati è distinta da NX2Linux.",
+    "limits": "Privilegi di amministratore e browser senza sandbox. Evitare account sensibili.",
+    "repository": "https://github.com/EreCore/NX2PC",
+    "releases": "https://github.com/EreCore/NX2PC/releases",
     "history": [
       {
         "date": "2026-12-12",
@@ -4761,9 +4765,13 @@
       {
         "date": "2026-12-12",
         "text": "Arch Linux e KDE sulla console"
+      },
+      {
+        "date": "2026-12-24",
+        "text": "NX2PC 0.5.5, come cambia il desktop. EreCore ha rinominato NX2Linux in NX2PC. Arch Linux ARM con KDE Plasma gira sulla console tramite Linux Kernel Library, senza sostituire Horizon. La novità è l’accelerazione grafica. Lo sviluppatore riporta 60 fps sul desktop e in una gara di SuperTuxKart a 1024 × 576. Sono misure dell’autore, non un risultato garantito per tutti i giochi."
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-24",
     "cover": "images/covers/projects/nx2linux.svg",
     "coverAlt": "NX2Linux: Arch Linux e KDE sulla console"
   },
@@ -5384,7 +5392,7 @@
     "name": "3ds-nx",
     "author": "Olmectron",
     "category": "porting",
-    "version": "0.9.0",
+    "version": "0.9.1 (anteprima)",
     "status": "Release pubblica (sperimentale)",
     "description": "La release candidate introduce il secondo core e un renderer Drako3D per Switch 2.",
     "requirements": "Dump personali, ambiente homebrew compatibile, Python e devkitPro; Windows, Linux e macOS sperimentale.",
@@ -5403,7 +5411,11 @@
       },
       {
         "date": "2026-12-24",
-        "text": "Nome e icona del gioco nel collegamento. Il collegamento di avvio ora può riprendere nome e icona dal programma NRO. Sono cambiati anche il trattamento dei caratteri UTF-8 e il ridimensionamento delle immagini. Il codice indica 0.9.1 dal 23 dicembre, ma la disponibilità del pacchetto resta da confermare."
+        "text": "Nome e icona del gioco nel collegamento. Il collegamento di avvio ora può riprendere nome e icona dal programma NRO. Sono cambiati anche il trattamento dei caratteri UTF-8 e il ridimensionamento delle immagini. Il 23 dicembre è uscita l’anteprima 0.9.1."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "La 0.9.1 è disponibile in anteprima. La nuova versione riduce il lavoro della GPU in alcune scene. Lo sviluppatore indica circa il 28% di istruzioni in meno negli shader più pesanti. Il dato riguarda le istruzioni, non il numero di fotogrammi al secondo. Al primo avvio la ricompilazione degli shader può richiedere più tempo."
       }
     ],
     "checkedAt": "2026-12-24",
@@ -6964,12 +6976,12 @@
     "name": "Zelda Notes Offline NX2",
     "category": "modding",
     "author": "xiangpenpendexiaoye",
-    "version": "",
+    "version": "2.1.0",
     "status": "Sperimentale",
     "description": "Un server locale mostra sul telefono posizione, percorso e oggetti raccolti in Ocarina of Time per Switch 2.",
     "details": "La mappa segue Link mentre esplori. Quando il piano e l’area coincidono con quelli visualizzati sul telefono, una freccia indica la posizione e una traccia mostra il percorso già fatto. I dati della partita rimangono sul computer che ospita il servizio.",
     "limits": "Il riconoscimento automatico degli oggetti è sperimentale. Anche i nomi di alcuni nemici possono essere imprecisi. La documentazione del 20 dicembre segnala ancora lacune nella lettura dei dati.",
-    "requirements": "Ocarina of Time per Switch 2, PC e telefono sulla rete locale. Firmware preciso non indicato.",
+    "requirements": "Ocarina of Time 1.1.1 modificato e ambiente compatibile. Server su PC o telefono Android con root.",
     "repository": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
     "releases": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
     "checkedAt": "2026-12-24",
@@ -6981,6 +6993,10 @@
       {
         "date": "2026-12-24",
         "text": "Il server locale arriva sui router OpenWrt. Il port di xbcyl813 sposta sul router il servizio che gestisce i dati di Zelda Notes. In questo modo un computer dedicato non deve restare acceso durante la partita. Il progetto richiede Python e SQLite sul router e la versione modificata 1.1.1 di Ocarina of Time. Gli ultimi interventi riguardano la compilazione automatica. La disponibilità di pacchetti funzionanti resta da confermare."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Con la 2.1.0 il server può girare sul telefono. L’app Android scritta in Kotlin ospita il servizio direttamente sul telefono. A differenza della pagina web consultabile dal cellulare, questa modalità permette di lasciare spento il PC. Richiede però un dispositivo Android con privilegi di root. Restano necessari il gioco modificato nella versione 1.1.1 e un ambiente compatibile sulla console. La variante per router OpenWrt è un progetto separato."
       }
     ],
     "cover": "images/covers/projects/zelda-notes-offline-nx2.svg",
@@ -7726,7 +7742,7 @@
     "description": "Il progetto riprende la versione per PC del 2001 di Harry Potter e la Pietra Filosofale. Lo sviluppatore ha provato il primo capitolo su Switch 2.",
     "requirements": "Servono i dati della propria copia PC e un ambiente homebrew compatibile su Switch 2.",
     "details": "Flipendo usa SurrealEngine per leggere i dati del gioco. Il port impiega Vulkan per la grafica e offre comandi tramite Joy-Con e touch. Il gioco conserva i progressi sulla console.",
-    "limits": "La Camera dei Segreti usa lo stesso motore, ma il test documentato sul port riguarda solo il primo episodio. Non ci sono elementi per estendere il risultato al seguito.",
+    "limits": "Il primo episodio e La Camera dei Segreti richiedono port distinti.",
     "repository": "https://github.com/cyberpunkych/hp1-nx2",
     "releases": "https://github.com/cyberpunkych/hp1-nx2",
     "checkedAt": "2026-12-24",
@@ -7734,6 +7750,10 @@
       {
         "date": "2026-12-24",
         "text": "Il progetto riprende la versione per PC del 2001 di Harry Potter e la Pietra Filosofale. Lo sviluppatore ha provato il primo capitolo su Switch 2."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Un progetto separato per il secondo capitolo. Il 24 dicembre cyberpunkych ha pubblicato i sorgenti di [Flipendo HP2 per Switch 2](/switch2scene/news/hp2-nx2/). La Camera dei Segreti richiede i dati del secondo gioco PC e ha un proprio eseguibile."
       }
     ],
     "cover": "images/covers/projects/flipendo-nx2.svg",
@@ -7761,6 +7781,10 @@
       {
         "date": "2026-12-24",
         "text": "Aggiornato il menu dei plugin. Una correzione del 24 dicembre permette al menu di elencare anche i plugin copiati subito prima della riapertura. La numerazione 0.5.0 compare nel sistema di compilazione. La pubblicazione di un pacchetto con quel numero resta da verificare."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Un plugin FTP per i trasferimenti di file. Nel codice del 24 dicembre è comparso un server FTP sotto forma di plugin. La funzione è separata dai menu grafici e riguarda lo scambio di file in rete. Mancano ancora una verifica del pacchetto distribuito e una prova diretta sulla console."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -7909,7 +7933,7 @@
     "name": "OunceTube",
     "category": "homebrew",
     "author": "nyathea",
-    "version": "0.14 (codice)",
+    "version": "0.14.1 (codice)",
     "status": "In sviluppo",
     "description": "OunceTube riprende la versione per smart TV di YouTube e la adatta ai comandi di Switch 2. Il client è indipendente da Google e Nintendo.",
     "requirements": "Il progetto richiede una Switch 2 con kaiHEN. Per la ricerca vocale YouTube chiede il consenso a ricevere la registrazione del microfono.",
@@ -7926,6 +7950,10 @@
       {
         "date": "2026-12-24",
         "text": "La versione 0.14 cambia il motore di esecuzione. La configurazione di compilazione attiva il JIT, che traduce il codice durante l’esecuzione. Per gli ambienti kaiHEN meno recenti resta prevista una variante senza JIT. La modifica riguarda il funzionamento del client e non dimostra un aumento della risoluzione o della frequenza dei video."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Riproduzione senza account. Il codice della 0.14.1 interviene sulla riproduzione in modalità ospite. La compilazione standard mantiene il JIT. La presenza della modifica nei sorgenti non certifica la disponibilità di un nuovo pacchetto."
       }
     ],
     "cover": "images/covers/projects/ouncetube.svg",
@@ -8068,5 +8096,120 @@
     ],
     "cover": "images/covers/projects/we-were-here-local.svg",
     "coverAlt": "We Were Here — Due console nella stessa stanza"
+  },
+  {
+    "slug": "hp2-nx2",
+    "name": "Flipendo HP2",
+    "category": "porting",
+    "author": "cyberpunkych",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Dopo La Pietra Filosofale, il progetto Flipendo arriva al secondo capitolo di Harry Potter. Il 24 dicembre cyberpunkych ha pubblicato i sorgenti del port dedicato alla Camera dei Segreti.",
+    "requirements": "Occorrono una Switch 2 con ambiente homebrew e una copia personale della versione PC del 2002. Il repository non include mappe, filmati o altri dati del gioco.",
+    "details": "Il motore si basa su SurrealEngine e legge le mappe e i contenuti del gioco per PC. La documentazione descrive il menu e la gestione dei salvataggi. Questo progetto ha un eseguibile dedicato, distinto da quello per il primo episodio.",
+    "limits": "Il codice è pubblico. Non abbiamo verificato il pacchetto compilato né la possibilità di completare l’intera avventura sulla console.",
+    "repository": "https://github.com/cyberpunkych/hp2-nx2",
+    "releases": "https://github.com/cyberpunkych/hp2-nx2",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Dopo La Pietra Filosofale, il progetto Flipendo arriva al secondo capitolo di Harry Potter. Il 24 dicembre cyberpunkych ha pubblicato i sorgenti del port dedicato alla Camera dei Segreti."
+      }
+    ],
+    "cover": "images/covers/projects/hp2-nx2.svg",
+    "coverAlt": "Flipendo HP2 — Il secondo anno a Hogwarts"
+  },
+  {
+    "slug": "moonlight-nx2-netbird",
+    "name": "Moonlight NX2",
+    "category": "homebrew",
+    "author": "MentallyOverwhelmed",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il fork di MentallyOverwhelmed integra il collegamento alla rete privata NetBird nel client di streaming per Switch 2. Il PC continua a eseguire il gioco e la console riceve il video e rimanda i comandi.",
+    "requirements": "Servono un computer con Sunshine e una console in grado di eseguire homebrew. Per la modalità remota il progetto usa NetBird.",
+    "details": "In casa il programma conserva la ricerca dei PC sulla rete locale. Per il collegamento remoto propone l’accesso tramite codice QR e la scelta delle rotte. Se i due dispositivi non riescono a comunicare direttamente, la connessione può passare da un server intermedio con un possibile aumento della latenza.",
+    "limits": "Il fork è separato dal Moonlight NX2 originale. Le prestazioni su una rete domestica non permettono di prevedere il ritardo durante una sessione da fuori casa. Mancano misure indipendenti su console.",
+    "repository": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird",
+    "releases": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il fork di MentallyOverwhelmed integra il collegamento alla rete privata NetBird nel client di streaming per Switch 2. Il PC continua a eseguire il gioco e la console riceve il video e rimanda i comandi."
+      }
+    ],
+    "cover": "images/covers/projects/moonlight-nx2-netbird.svg",
+    "coverAlt": "Moonlight NX2 — Lo streaming passa da NetBird"
+  },
+  {
+    "slug": "switch2-xbox-controllers",
+    "name": "Controller Xbox",
+    "category": "pc-accessori",
+    "author": "o-jcardenass",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto di o-jcardenass usa una piccola scheda per far riconoscere un controller Xbox alla Switch 2 come un Pro Controller wireless. La console e il pad comunicano entrambi con la scheda via Bluetooth.",
+    "requirements": "Servono un controller Xbox con Bluetooth LE e una scheda ESP32-S3 per ciascun pad. La prova descritta usa una sola scheda e una sola console.",
+    "details": "L’autore riferisce che funzionano pulsanti, stick, riattivazione della console, indicazione della batteria e vibrazione dei motori principali. Sono stati provati i modelli Xbox 1914 e 1708, ma la versione finale del firmware non è stata ricontrollata separatamente su entrambi.",
+    "limits": "Mancano i controlli di movimento e la vibrazione dei grilletti. Il funzionamento di più schede sulla stessa console resta da verificare.",
+    "repository": "https://github.com/o-jcardenass/switch2-xbox-controllers",
+    "releases": "https://github.com/o-jcardenass/switch2-xbox-controllers",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il progetto di o-jcardenass usa una piccola scheda per far riconoscere un controller Xbox alla Switch 2 come un Pro Controller wireless. La console e il pad comunicano entrambi con la scheda via Bluetooth."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-xbox-controllers.svg",
+    "coverAlt": "Controller Xbox — Un ponte Bluetooth fra pad e console"
+  },
+  {
+    "slug": "switch2-wake-siri",
+    "name": "Switch 2 Wake",
+    "category": "pc-accessori",
+    "author": "Jasstkn",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto di Jasstkn collega un comando rapido di iPhone a un Raspberry Pi vicino alla console. L’obiettivo è risvegliare la Switch 2 nel dock senza prendere in mano il Joy-Con.",
+    "requirements": "La configurazione documentata comprende un iPhone, un Raspberry Pi con Bluetooth e un Joy-Con 2 già associato alla propria console.",
+    "details": "Il comando parte dal telefono, ma il segnale Bluetooth che raggiunge la console viene dal Raspberry Pi. Questa distinzione spiega perché il solo comando rapido non basta e perché il computer deve restare acceso e nel raggio della console.",
+    "limits": "La funzione descritta riguarda il risveglio dalla modalità riposo. Non è documentata l’accensione da console completamente spenta.",
+    "repository": "https://github.com/Jasstkn/switch2-wake",
+    "releases": "https://github.com/Jasstkn/switch2-wake",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il progetto di Jasstkn collega un comando rapido di iPhone a un Raspberry Pi vicino alla console. L’obiettivo è risvegliare la Switch 2 nel dock senza prendere in mano il Joy-Con."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-wake-siri.svg",
+    "coverAlt": "Switch 2 Wake — Una scorciatoia per il salotto"
+  },
+  {
+    "slug": "switch2-controller-bridge",
+    "name": "Controller DIY",
+    "category": "pc-accessori",
+    "author": "y52en",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Due progetti sperimentali affrontano problemi opposti. Il primo permette a un dispositivo USB di inviare comandi a Switch 2. Il secondo permette di usare i controller della console su un computer.",
+    "requirements": "Il primo progetto usa una scheda ESP32-C3. Il secondo è destinato a Raspberry Pi Pico 2 W o schede compatibili con nRF52840.",
+    "details": "Il firmware di y52en riceve lo stato dei pulsanti via USB e lo trasmette alla console tramite Bluetooth LE. Switch2-Pico di dimizago riceve invece il segnale di un controller Nintendo e presenta un dispositivo USB al computer. Fra i controller previsti ci sono Pro Controller per Switch 2 e Joy-Con 2.",
+    "limits": "Entrambi sono sperimentali. In particolare, lo sviluppatore di Switch2-Pico precisa di non aver ancora provato il firmware su hardware reale.",
+    "repository": "https://github.com/y52en/esp32c3-switch2-controller",
+    "releases": "https://github.com/y52en/esp32c3-switch2-controller",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Due progetti sperimentali affrontano problemi opposti. Il primo permette a un dispositivo USB di inviare comandi a Switch 2. Il secondo permette di usare i controller della console su un computer."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-controller-bridge.svg",
+    "coverAlt": "Controller DIY — Due progetti in direzioni opposte"
   }
 ]

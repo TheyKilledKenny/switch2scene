@@ -62,7 +62,8 @@
         "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1",
         "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.0",
         "https://github.com/Olmectron/3ds-nx/commit/ebc43ce281fdb06502b6644ac90e2964b1c2aca9",
-        "https://github.com/Olmectron/3ds-nx/commit/919d0cb42076c0fdcb2ed873acd6f4f28d1ae0e9"
+        "https://github.com/Olmectron/3ds-nx/commit/919d0cb42076c0fdcb2ed873acd6f4f28d1ae0e9",
+        "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -92,11 +93,18 @@
           "type": "commit",
           "identifier": "919d0cb42076c0fdcb2ed873acd6f4f28d1ae0e9",
           "url": "https://github.com/Olmectron/3ds-nx/commit/919d0cb42076c0fdcb2ed873acd6f4f28d1ae0e9"
+        },
+        {
+          "repository": "https://github.com/olmectron/3ds-nx",
+          "type": "release",
+          "identifier": "v0.9.1",
+          "url": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.1"
         }
       ],
       "versions": [
         "v0.8.5-rc1",
-        "v0.9.0"
+        "v0.9.0",
+        "v0.9.1"
       ]
     },
     {
@@ -1809,11 +1817,13 @@
         "flipendo-nx2"
       ],
       "sources": [
-        "https://github.com/cyberpunkych/hp1-nx2"
+        "https://github.com/cyberpunkych/hp1-nx2",
+        "https://github.com/cyberpunkych/hp2-nx2"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/cyberpunkych/hp1-nx2"
+        "https://github.com/cyberpunkych/hp1-nx2",
+        "https://github.com/cyberpunkych/hp2-nx2"
       ],
       "events": [],
       "versions": []
@@ -2603,6 +2613,34 @@
       "versions": [
         "v0.2.4"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-hp2-nx2.md",
+      "slug": "hp2-nx2",
+      "title": "La Camera dei Segreti su Switch 2, pubblicato il port del gioco PC del 2002",
+      "description": "Dopo La Pietra Filosofale, il progetto Flipendo arriva al secondo capitolo di Harry Potter. Il 24 dicembre cyberpunkych ha pubblicato i sorgenti del port dedicato alla Camera dei Segreti.",
+      "date": "2026-12-24",
+      "category": "porting",
+      "projects": [
+        "hp2-nx2"
+      ],
+      "sources": [
+        "https://github.com/cyberpunkych/hp2-nx2",
+        "https://github.com/cyberpunkych/hp2-nx2/commit/86e58140649cb4c35d673908c257d81e783ddce9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyberpunkych/hp2-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cyberpunkych/hp2-nx2",
+          "type": "commit",
+          "identifier": "86e58140649cb4c35d673908c257d81e783ddce9",
+          "url": "https://github.com/cyberpunkych/hp2-nx2/commit/86e58140649cb4c35d673908c257d81e783ddce9"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-11-30-hpak.md",
@@ -4689,8 +4727,8 @@
     {
       "file": "src/content/news/2026-12-09-lichii-build-596.md",
       "slug": "lichii-build-596",
-      "title": "Lichii build 596: nuovi progressi nell'emulazione Switch 2",
-      "description": "Ottimizzazioni CPU/GPU e miglioramenti della gestione dei contenuti nella release dell'8 dicembre.",
+      "title": "Lichii, dalla build 596 alla 753 con Vulkan e Big Picture",
+      "description": "La versione 2026.12.3 richiede Vulkan e introduce una modalità a schermo intero per il televisore.",
       "date": "2026-12-09",
       "category": "pc-accessori",
       "projects": [
@@ -4707,7 +4745,8 @@
         "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be",
         "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314",
         "https://github.com/zortos293/Lichii/releases/tag/build-731",
-        "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3"
+        "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3",
+        "https://github.com/zortos293/Lichii/releases/tag/build-753"
       ],
       "eventIds": [],
       "repositories": [
@@ -4779,13 +4818,20 @@
           "type": "commit",
           "identifier": "3341d0d2c8be8b3823262a2aeaf956afaccab9f3",
           "url": "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "build-753",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/build-753"
         }
       ],
       "versions": [
         "build-596",
         "build-650",
         "build-715",
-        "build-731"
+        "build-731",
+        "build-753"
       ]
     },
     {
@@ -5521,6 +5567,34 @@
       "versions": [
         "v1.2.3"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-moonlight-nx2-netbird.md",
+      "slug": "moonlight-nx2-netbird",
+      "title": "Moonlight NX2 integra NetBird per giocare lontano dal PC",
+      "description": "Il fork di MentallyOverwhelmed integra il collegamento alla rete privata NetBird nel client di streaming per Switch 2. Il PC continua a eseguire il gioco e la console riceve il video e rimanda i comandi.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "moonlight-nx2-netbird"
+      ],
+      "sources": [
+        "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird",
+        "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/commit/3e6e7e2d7774a1fb8363ac2bcb9105c80a33adaa"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mentallyoverwhelmed/moonlight-nx2-netbird"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mentallyoverwhelmed/moonlight-nx2-netbird",
+          "type": "commit",
+          "identifier": "3e6e7e2d7774a1fb8363ac2bcb9105c80a33adaa",
+          "url": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/commit/3e6e7e2d7774a1fb8363ac2bcb9105c80a33adaa"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-19-mtf-recomp.md",
@@ -6742,7 +6816,8 @@
       ],
       "sources": [
         "https://github.com/capibawa/nx2-imgui",
-        "https://github.com/capibawa/nx2-imgui/commit/34c740339b16a64640b69a10874f30cdc0aa96fe"
+        "https://github.com/capibawa/nx2-imgui/commit/34c740339b16a64640b69a10874f30cdc0aa96fe",
+        "https://github.com/capibawa/nx2-imgui/commit/539d00e1a69cb5bef5b2e116baf333bfc06a76aa"
       ],
       "eventIds": [],
       "repositories": [
@@ -6754,6 +6829,12 @@
           "type": "commit",
           "identifier": "34c740339b16a64640b69a10874f30cdc0aa96fe",
           "url": "https://github.com/capibawa/nx2-imgui/commit/34c740339b16a64640b69a10874f30cdc0aa96fe"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "539d00e1a69cb5bef5b2e116baf333bfc06a76aa",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/539d00e1a69cb5bef5b2e116baf333bfc06a76aa"
         }
       ],
       "versions": []
@@ -7205,7 +7286,7 @@
     {
       "file": "src/content/news/2026-12-12-nx2linux.md",
       "slug": "nx2linux",
-      "title": "NX2Linux: Arch Linux e KDE sulla console",
+      "title": "NX2Linux diventa NX2PC, Arch Linux e KDE con accelerazione grafica su Switch 2",
       "description": "NX2Linux esegue localmente Arch Linux ARM tramite Linux Kernel Library adattata e runtime ARM64, senza sostituire il sistema della console.",
       "date": "2026-12-12",
       "category": "homebrew",
@@ -7216,11 +7297,14 @@
         "https://github.com/EreCore/NX2Linux",
         "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-local-rc1",
         "https://github.com/EreCore/NX2Linux/blob/main/docs/HARDWARE-TESTS.md",
-        "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1"
+        "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1",
+        "https://github.com/EreCore/NX2PC",
+        "https://github.com/EreCore/NX2PC/releases/tag/v0.5.5"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/erecore/nx2linux"
+        "https://github.com/erecore/nx2linux",
+        "https://github.com/erecore/nx2pc"
       ],
       "events": [
         {
@@ -7234,11 +7318,18 @@
           "type": "release",
           "identifier": "v0.5.1-beta.1",
           "url": "https://github.com/EreCore/NX2Linux/releases/tag/v0.5.1-beta.1"
+        },
+        {
+          "repository": "https://github.com/erecore/nx2pc",
+          "type": "release",
+          "identifier": "v0.5.5",
+          "url": "https://github.com/EreCore/NX2PC/releases/tag/v0.5.5"
         }
       ],
       "versions": [
         "v0.5.1-beta.1",
-        "v0.5.1-local-rc1"
+        "v0.5.1-local-rc1",
+        "v0.5.5"
       ]
     },
     {
@@ -8041,7 +8132,8 @@
       "sources": [
         "https://github.com/nyathea/ouncetube",
         "https://github.com/nyathea/ouncetube/commit/a34dcf008ad8a6676c14223668335de71d447fbc",
-        "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78"
+        "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78",
+        "https://github.com/nyathea/ouncetube/commit/cea56b20804e5f3c2daa4d2aaf684a39286c96c8"
       ],
       "eventIds": [],
       "repositories": [
@@ -8059,6 +8151,12 @@
           "type": "commit",
           "identifier": "fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78",
           "url": "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncetube",
+          "type": "commit",
+          "identifier": "cea56b20804e5f3c2daa4d2aaf684a39286c96c8",
+          "url": "https://github.com/nyathea/ouncetube/commit/cea56b20804e5f3c2daa4d2aaf684a39286c96c8"
         }
       ],
       "versions": []
@@ -10224,6 +10322,28 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-24-switch2-controller-bridge.md",
+      "slug": "switch2-controller-bridge",
+      "title": "ESP32-C3 e Switch2-Pico, dalla porta USB alla console e viceversa",
+      "description": "Due progetti sperimentali affrontano problemi opposti. Il primo permette a un dispositivo USB di inviare comandi a Switch 2. Il secondo permette di usare i controller della console su un computer.",
+      "date": "2026-12-24",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-controller-bridge"
+      ],
+      "sources": [
+        "https://github.com/y52en/esp32c3-switch2-controller",
+        "https://github.com/dimizago/switch2-pico"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/dimizago/switch2-pico",
+        "https://github.com/y52en/esp32c3-switch2-controller"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-17-switch2-display.md",
       "slug": "switch2-display",
       "title": "Switch 2 Display: la console diventa un secondo monitor",
@@ -10538,6 +10658,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-24-switch2-wake-siri.md",
+      "slug": "switch2-wake-siri",
+      "title": "Switch 2 Wake, un comando a Siri per svegliare la console nel dock",
+      "description": "Il progetto di Jasstkn collega un comando rapido di iPhone a un Raspberry Pi vicino alla console. L’obiettivo è risvegliare la Switch 2 nel dock senza prendere in mano il Joy-Con.",
+      "date": "2026-12-24",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-wake-siri"
+      ],
+      "sources": [
+        "https://github.com/Jasstkn/switch2-wake"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jasstkn/switch2-wake"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-switch2-wake-up.md",
       "slug": "switch2-wake-up",
       "title": "Switch 2 Wake Up: risveglio BLE con ESPHome",
@@ -10553,6 +10693,26 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/bmouser/switch2-wake-up"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-24-switch2-xbox-controllers.md",
+      "slug": "switch2-xbox-controllers",
+      "title": "Un controller Xbox su Switch 2 con una scheda ESP32-S3",
+      "description": "Il progetto di o-jcardenass usa una piccola scheda per far riconoscere un controller Xbox alla Switch 2 come un Pro Controller wireless. La console e il pad comunicano entrambi con la scheda via Bluetooth.",
+      "date": "2026-12-24",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-xbox-controllers"
+      ],
+      "sources": [
+        "https://github.com/o-jcardenass/switch2-xbox-controllers"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/o-jcardenass/switch2-xbox-controllers"
       ],
       "events": [],
       "versions": []
@@ -11636,7 +11796,8 @@
         "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
         "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079",
         "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
-        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad"
+        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad",
+        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/9f9a2f711f257afa3b992090ee01684c533b56cf"
       ],
       "eventIds": [],
       "repositories": [
@@ -11655,6 +11816,12 @@
           "type": "commit",
           "identifier": "649f3169f93d5c6ada9783ae7ef6419414e294ad",
           "url": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad"
+        },
+        {
+          "repository": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
+          "type": "commit",
+          "identifier": "9f9a2f711f257afa3b992090ee01684c533b56cf",
+          "url": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/9f9a2f711f257afa3b992090ee01684c533b56cf"
         }
       ],
       "versions": []

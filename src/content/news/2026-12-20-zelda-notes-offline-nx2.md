@@ -5,7 +5,7 @@ description: "Un server locale mostra sul telefono posizione, percorso e oggetti
 date: "2026-12-20"
 category: modding
 projects: ["zelda-notes-offline-nx2"]
-sources: ["https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2", "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079", "https://github.com/xbcyl813/openwrt-nx2-zeldanotes", "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad"]
+sources: ["https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2", "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079", "https://github.com/xbcyl813/openwrt-nx2-zeldanotes", "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad", "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/9f9a2f711f257afa3b992090ee01684c533b56cf"]
 cover: "images/covers/news/zelda-notes-offline-nx2.svg"
 coverAlt: "Zelda Notes Offline — La mappa sul telefono"
 ---
@@ -29,3 +29,9 @@ Ocarina of Time per Switch 2, PC e telefono sulla rete locale. Firmware preciso 
 Il port di xbcyl813 sposta sul router il servizio che gestisce i dati di Zelda Notes. In questo modo un computer dedicato non deve restare acceso durante la partita. Il progetto richiede Python e SQLite sul router e la versione modificata 1.1.1 di Ocarina of Time. Gli ultimi interventi riguardano la compilazione automatica. La disponibilità di pacchetti funzionanti resta da confermare.
 
 [Fonte 1](https://github.com/xbcyl813/openwrt-nx2-zeldanotes) · [Fonte 2](https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad)
+
+## Aggiornamento del 24 dicembre 2026 — Con la 2.1.0 il server può girare sul telefono
+
+L’app Android scritta in Kotlin ospita il servizio direttamente sul telefono. A differenza della pagina web consultabile dal cellulare, questa modalità permette di lasciare spento il PC. Richiede però un dispositivo Android con privilegi di root. Restano necessari il gioco modificato nella versione 1.1.1 e un ambiente compatibile sulla console. La variante per router OpenWrt è un progetto separato.
+
+[Fonte 1](https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/9f9a2f711f257afa3b992090ee01684c533b56cf)
