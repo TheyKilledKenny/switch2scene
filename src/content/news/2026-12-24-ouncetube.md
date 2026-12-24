@@ -5,7 +5,7 @@ description: "OunceTube riprende la versione per smart TV di YouTube e la adatta
 date: "2026-12-24"
 category: homebrew
 projects: ["ouncetube"]
-sources: ["https://github.com/nyathea/ouncetube"]
+sources: ["https://github.com/nyathea/ouncetube", "https://github.com/nyathea/ouncetube/commit/a34dcf008ad8a6676c14223668335de71d447fbc", "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78"]
 cover: "images/covers/news/ouncetube.svg"
 coverAlt: "OunceTube — Dal televisore alla modalità portatile"
 ---
@@ -23,3 +23,9 @@ Il progetto richiede una Switch 2 con kaiHEN. Per la ricerca vocale YouTube chie
 L’autore segnala che alcuni video possono risultare incompatibili quando YouTube li distribuisce in un formato protetto. Le risoluzioni dichiarate dipendono anche dal flusso disponibile.
 
 [Documentazione del progetto](https://github.com/nyathea/ouncetube)
+
+## Aggiornamento del 24 dicembre 2026 — La versione 0.14 cambia il motore di esecuzione
+
+La configurazione di compilazione attiva il JIT, che traduce il codice durante l’esecuzione. Per gli ambienti kaiHEN meno recenti resta prevista una variante senza JIT. La modifica riguarda il funzionamento del client e non dimostra un aumento della risoluzione o della frequenza dei video.
+
+[Fonte 1](https://github.com/nyathea/ouncetube/commit/a34dcf008ad8a6676c14223668335de71d447fbc) · [Fonte 2](https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78)

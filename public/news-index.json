@@ -1249,7 +1249,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261221",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261222",
         "https://github.com/Eglantine-Community/Eglantine/pull/1320",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224"
       ],
       "eventIds": [],
       "repositories": [
@@ -1303,6 +1304,12 @@
           "type": "release",
           "identifier": "daily-20261223",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261224",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224"
         }
       ],
       "versions": [
@@ -1310,6 +1317,7 @@
         "daily-20261221",
         "daily-20261222",
         "daily-20261223",
+        "daily-20261224",
         "v0.1.0",
         "v1.0.1",
         "v1.1.0"
@@ -2046,7 +2054,9 @@
         "https://github.com/RAM-1EL/gungnir/commit/87d66e92497173803e02e62d96ccefc4422411d9",
         "https://github.com/RAM-1EL/gungnir/commit/4ac26a1c5bc2170f16b15598516acc59195e3427",
         "https://github.com/RAM-1EL/gungnir/commit/928396f6f013e3311039399f49fcc02e0cb8f1b7",
-        "https://github.com/RAM-1EL/gungnir/commit/37869c9ccf2f5f6be560887ad190aa232b37b10a"
+        "https://github.com/RAM-1EL/gungnir/commit/37869c9ccf2f5f6be560887ad190aa232b37b10a",
+        "https://github.com/RAM-1EL/gungnir/commit/cae9cae3632cb52762639a9bddb1870e68aee644",
+        "https://github.com/RAM-1EL/gungnir/commit/f2391d82861d4229314f445efe6a613c27c75343"
       ],
       "eventIds": [],
       "repositories": [
@@ -2076,6 +2086,18 @@
           "type": "commit",
           "identifier": "37869c9ccf2f5f6be560887ad190aa232b37b10a",
           "url": "https://github.com/RAM-1EL/gungnir/commit/37869c9ccf2f5f6be560887ad190aa232b37b10a"
+        },
+        {
+          "repository": "https://github.com/ram-1el/gungnir",
+          "type": "commit",
+          "identifier": "cae9cae3632cb52762639a9bddb1870e68aee644",
+          "url": "https://github.com/RAM-1EL/gungnir/commit/cae9cae3632cb52762639a9bddb1870e68aee644"
+        },
+        {
+          "repository": "https://github.com/ram-1el/gungnir",
+          "type": "commit",
+          "identifier": "f2391d82861d4229314f445efe6a613c27c75343",
+          "url": "https://github.com/RAM-1EL/gungnir/commit/f2391d82861d4229314f445efe6a613c27c75343"
         }
       ],
       "versions": []
@@ -3355,7 +3377,8 @@
         "https://github.com/ouncebrew/kaihen/pull/81",
         "https://github.com/ouncebrew/kaihen/pull/83",
         "https://github.com/ouncebrew/kaihen/pull/84",
-        "https://github.com/ouncebrew/kaihen/pull/85"
+        "https://github.com/ouncebrew/kaihen/pull/85",
+        "https://github.com/sunnyqeen/kaihen/commit/834d3a184667bf5c4b29e9916fc954f4bce76af9"
       ],
       "eventIds": [],
       "repositories": [
@@ -3363,7 +3386,8 @@
         "https://github.com/ouncebrew/kaihen",
         "https://github.com/ouncebrew/kaihen-plugin-manager",
         "https://github.com/panic0916/lumi-switch2-fix",
-        "https://github.com/seanheuc/kaihen"
+        "https://github.com/seanheuc/kaihen",
+        "https://github.com/sunnyqeen/kaihen"
       ],
       "events": [
         {
@@ -3587,6 +3611,12 @@
           "type": "pull",
           "identifier": "85",
           "url": "https://github.com/ouncebrew/kaihen/pull/85"
+        },
+        {
+          "repository": "https://github.com/sunnyqeen/kaihen",
+          "type": "commit",
+          "identifier": "834d3a184667bf5c4b29e9916fc954f4bce76af9",
+          "url": "https://github.com/sunnyqeen/kaihen/commit/834d3a184667bf5c4b29e9916fc954f4bce76af9"
         }
       ],
       "versions": [
@@ -6115,7 +6145,9 @@
         "https://github.com/Pyro1992/nx2-amiibo",
         "https://github.com/Pyro1992/nx2-amiibo/commit/46827a0983f824255c0029e930d235c31b17c37c",
         "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.1.0",
-        "https://github.com/Pyro1992/nx2-amiibo/commit/a48717e71207d156b4ba901027155c04b8e9a14e"
+        "https://github.com/Pyro1992/nx2-amiibo/commit/a48717e71207d156b4ba901027155c04b8e9a14e",
+        "https://github.com/Pyro1992/nx2-amiibo/commit/5ecb2511a327cda1dfaa3e2765f1261be33cfca0",
+        "https://github.com/Pyro1992/nx2-amiibo/commit/2a983fe861d351a69c022d2cb67710a9ff86c0bd"
       ],
       "eventIds": [],
       "repositories": [
@@ -6139,6 +6171,18 @@
           "type": "commit",
           "identifier": "a48717e71207d156b4ba901027155c04b8e9a14e",
           "url": "https://github.com/Pyro1992/nx2-amiibo/commit/a48717e71207d156b4ba901027155c04b8e9a14e"
+        },
+        {
+          "repository": "https://github.com/pyro1992/nx2-amiibo",
+          "type": "commit",
+          "identifier": "5ecb2511a327cda1dfaa3e2765f1261be33cfca0",
+          "url": "https://github.com/Pyro1992/nx2-amiibo/commit/5ecb2511a327cda1dfaa3e2765f1261be33cfca0"
+        },
+        {
+          "repository": "https://github.com/pyro1992/nx2-amiibo",
+          "type": "commit",
+          "identifier": "2a983fe861d351a69c022d2cb67710a9ff86c0bd",
+          "url": "https://github.com/Pyro1992/nx2-amiibo/commit/2a983fe861d351a69c022d2cb67710a9ff86c0bd"
         }
       ],
       "versions": [
@@ -6521,7 +6565,8 @@
         "https://github.com/Olmectron/nx2-flow/releases",
         "https://github.com/Olmectron/nx2-flow/commit/b169b6df53ca7dcc994c9581ed894cc5081a428c",
         "https://github.com/Olmectron/nx2-flow/pull/178",
-        "https://github.com/Olmectron/nx2-flow/issues/179"
+        "https://github.com/Olmectron/nx2-flow/issues/179",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -6650,6 +6695,12 @@
           "type": "issue",
           "identifier": "179",
           "url": "https://github.com/Olmectron/nx2-flow/issues/179"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.2",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2"
         }
       ],
       "versions": [
@@ -6664,7 +6715,8 @@
         "v0.8.0",
         "v0.8.1",
         "v0.8.2",
-        "v0.9.0"
+        "v0.9.0",
+        "v0.9.2"
       ]
     },
     {
@@ -6775,7 +6827,9 @@
         "https://github.com/superzeldalink/nx2-over-civ7/commit/1562569e0111b1afe3c6ce5ea402d18accdc0562",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/9e989f69438b9068ac68ce6e459ca5d541b0b092",
         "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-16c",
-        "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-16"
+        "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-16",
+        "https://github.com/superzeldalink/nx2-flow/commit/01b5e014036b7ceaf28abcc14f0e5befe377907a",
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454"
       ],
       "eventIds": [],
       "repositories": [
@@ -6831,6 +6885,18 @@
           "type": "release",
           "identifier": "2026-12-16",
           "url": "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-16"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-flow",
+          "type": "commit",
+          "identifier": "01b5e014036b7ceaf28abcc14f0e5befe377907a",
+          "url": "https://github.com/superzeldalink/nx2-flow/commit/01b5e014036b7ceaf28abcc14f0e5befe377907a"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "commit",
+          "identifier": "fae86ea63d941b1937f51592ab258e18b1586454",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454"
         }
       ],
       "versions": [
@@ -7962,13 +8028,56 @@
         "ouncetube"
       ],
       "sources": [
-        "https://github.com/nyathea/ouncetube"
+        "https://github.com/nyathea/ouncetube",
+        "https://github.com/nyathea/ouncetube/commit/a34dcf008ad8a6676c14223668335de71d447fbc",
+        "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/nyathea/ouncetube"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/nyathea/ouncetube",
+          "type": "commit",
+          "identifier": "a34dcf008ad8a6676c14223668335de71d447fbc",
+          "url": "https://github.com/nyathea/ouncetube/commit/a34dcf008ad8a6676c14223668335de71d447fbc"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncetube",
+          "type": "commit",
+          "identifier": "fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78",
+          "url": "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-24-ouncetv.md",
+      "slug": "ouncetv",
+      "title": "OunceTV porta le playlist IPTV e la guida dei programmi su Switch 2",
+      "description": "OunceTV raccoglie in un’unica interfaccia i canali in diretta e le serie della propria libreria. A differenza di OunceTube, che apre YouTube, questo lettore parte dalle sorgenti scelte dall’utente.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "ouncetv"
+      ],
+      "sources": [
+        "https://github.com/JMUtechnologies/OunceTV",
+        "https://github.com/JMUtechnologies/OunceTV/commit/35f578e187f79710057822fd7f2971d996bb5f5d"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jmutechnologies/ouncetv"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/jmutechnologies/ouncetv",
+          "type": "commit",
+          "identifier": "35f578e187f79710057822fd7f2971d996bb5f5d",
+          "url": "https://github.com/JMUtechnologies/OunceTV/commit/35f578e187f79710057822fd7f2971d996bb5f5d"
+        }
+      ],
       "versions": []
     },
     {
@@ -10115,7 +10224,9 @@
       ],
       "sources": [
         "https://github.com/DarkEslariate/switch2-display",
-        "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1"
+        "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1",
+        "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728",
+        "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255"
       ],
       "eventIds": [],
       "repositories": [
@@ -10127,6 +10238,18 @@
           "type": "release",
           "identifier": "v1.0.1",
           "url": "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1"
+        },
+        {
+          "repository": "https://github.com/darkeslariate/switch2-display",
+          "type": "commit",
+          "identifier": "32e30568188508cdfa8732498800a83436bef728",
+          "url": "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728"
+        },
+        {
+          "repository": "https://github.com/darkeslariate/switch2-display",
+          "type": "commit",
+          "identifier": "3bea6078d2b7f42683a86ac4f2c83751064b6255",
+          "url": "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255"
         }
       ],
       "versions": [
@@ -11234,6 +11357,34 @@
       "versions": [
         "v0.9.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-we-were-here-local.md",
+      "slug": "we-were-here-local",
+      "title": "We Were Here in cooperativa locale, anche fra Switch e Switch 2",
+      "description": "Due giocatori possono affrontare gli enigmi dalla stessa stanza senza collegarsi ai server del gioco. La modifica di brendongl permette a una console di ospitare la partita e all’altra di partecipare tramite rete wireless locale.",
+      "date": "2026-12-24",
+      "category": "modding",
+      "projects": [
+        "we-were-here-local"
+      ],
+      "sources": [
+        "https://github.com/brendongl/we-were-here-local-play",
+        "https://github.com/brendongl/we-were-here-local-play/commit/75d3e9ef0c61af35cd3333788196265f60f692ed"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/brendongl/we-were-here-local-play"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/brendongl/we-were-here-local-play",
+          "type": "commit",
+          "identifier": "75d3e9ef0c61af35cd3333788196265f60f692ed",
+          "url": "https://github.com/brendongl/we-were-here-local-play/commit/75d3e9ef0c61af35cd3333788196265f60f692ed"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-wiliwili-plus-switch2.md",

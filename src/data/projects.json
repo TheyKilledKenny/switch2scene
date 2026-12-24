@@ -77,6 +77,10 @@
       {
         "date": "2026-12-24",
         "text": "Plugin su otto core, due proposte ancora aperte. La proposta 84 permetterebbe ai singoli plugin di usare tutti gli otto core. L’autore riporta una prova riuscita su firmware 23.0.1 con il driver exFAT presente. Il risultato indica quanti core sono accessibili, senza misurare un aumento degli FPS."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Quattro scelte di avvio nel ramo di sunnyqeen. Il fork di sunnyqeen permette di associare fino a quattro titoli a pulsanti diversi. La modifica risale al 23 dicembre e resta separata dalla versione ufficiale di kaiHEN. Lo sviluppatore non indica una nuova compatibilità firmware per questa funzione."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -87,7 +91,7 @@
     "name": "nx2-flow",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.9.1",
+    "version": "0.9.2 (anteprima)",
     "checkedAt": "2026-12-24",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
@@ -167,7 +171,11 @@
       },
       {
         "date": "2026-12-24",
-        "text": "Recupero delle sessioni LayeredFS bloccate. Il 23 dicembre il codice è passato alla versione 0.9.2 con loader 0.3.2. Fra le modifiche c’è il recupero delle sessioni LayeredFS rimaste bloccate. L’ultima release pubblica verificata è la 0.9.1 del 19 dicembre."
+        "text": "Recupero delle sessioni LayeredFS bloccate. Il 23 dicembre il codice è passato alla versione 0.9.2 con loader 0.3.2. Fra le modifiche c’è il recupero delle sessioni LayeredFS rimaste bloccate. La 0.9.2 è disponibile come anteprima dal 23 dicembre."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "La 0.9.2 è disponibile in anteprima. La pagina ufficiale conferma la pubblicazione della 0.9.2 il 23 dicembre. Il limite dei pacchetti di contenuti aggiuntivi per gioco sale da 64 a 128. Il team segnala anche una correzione per i filmati dei giochi della prima Switch che si bloccavano o diventavano neri dopo un secondo. La versione indicata dall’autore come stabile resta la 0.8.2."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -1849,6 +1857,10 @@
       {
         "date": "2026-12-24",
         "text": "Mii e pacchetti Switch 2 Edition nella build del 23 dicembre. La versione di prova legge gli archivi MiiModel e MiiEdit e gestisce i file dei pacchetti di aggiornamento Switch 2 Edition insieme a quelli del gioco base. Cambia anche la gestione della memoria grafica sui PC con GPU integrata."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Nuove opzioni grafiche nella build del 24 dicembre. La versione sperimentale aggiunge al percorso grafico NVN filtri per attenuare le scalettature, effetti di post-produzione e generazione di fotogrammi intermedi. I limiti di 90 e 120 fps possono ora adeguare la frequenza dello schermo emulato. Selezionare 120 fps non garantisce che il gioco produca 120 fotogrammi reali al secondo."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -4718,9 +4730,13 @@
       {
         "date": "2026-12-15",
         "text": "Un nuovo intervento corregge un crash in Ocarina of Time, con test su console 23.0.1 dichiarato dall'autore. Non implica compatibilità generale con altri titoli."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Due nuovi titoli in preparazione. Il ramo di superzeldalink contiene modifiche per Metroid Prime 4 in edizione Switch 2 e Mewgenics. Il progetto ha anche separato la gestione dei file NUP da quella delle cartelle di gioco. Le modifiche riguardano il fork dedicato a Civilization VII. Per entrambi i titoli manca ancora una conferma di funzionamento in partita."
       }
     ],
-    "checkedAt": "2026-12-17",
+    "checkedAt": "2026-12-24",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
@@ -5426,7 +5442,7 @@
     "name": "Switch 2 Display",
     "author": "DarkEslariate",
     "category": "pc-accessori",
-    "version": "1.0.1",
+    "version": "1.1.1 (codice)",
     "status": "Release pubblica (sperimentale)",
     "description": "Un secondo schermo esteso per Windows, via USB-C o Wi-Fi.",
     "requirements": "Windows 10/11 x64, kaiHEN e ounce-hbmenu.",
@@ -5434,11 +5450,15 @@
     "limits": "Prestazioni dichiarate dall'autore, non verificate indipendentemente; firmware esatto non specificato.",
     "repository": "https://github.com/DarkEslariate/switch2-display",
     "releases": "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-24",
     "history": [
       {
         "date": "2026-12-17",
         "text": "Driver virtuale, audio e risoluzione fino a 1080p a 120 Hz dichiarati. La 1.0.1 corregge l'estrazione Brewstore, senza novità funzionali."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Meno tentativi di connessione a vuoto. Nella 1.1.1 la ricerca del PC sulla rete usa meno scansioni TCP. Il display virtuale passa a 120 Hz solo dopo la connessione. In questo modo Windows evita di cambiare frequenza mentre la console sta ancora cercando il computer. L’autore avverte che il monitor principale può comunque lampeggiare brevemente quando si collega o si scollega Switch 2."
       }
     ],
     "cover": "images/covers/projects/switch2-display.svg",
@@ -6633,7 +6653,7 @@
     "limits": "Sessione completa e disponibilità del pacchetto da verificare.",
     "repository": "https://github.com/RAM-1EL/gungnir",
     "releases": "https://github.com/RAM-1EL/gungnir",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-24",
     "history": [
       {
         "date": "2026-12-20",
@@ -6642,6 +6662,10 @@
       {
         "date": "2026-12-22",
         "text": "La documentazione della 0.1.1 riporta una sessione di diverse ore su Switch 2 con audio e video funzionanti. Il dato aggiunge un riscontro sulla durata della prova rispetto ai primi test di prestazioni. La campagna completa resta da verificare."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Una build per studiare i problemi audio. Una versione diagnostica registra informazioni sulla riproduzione delle voci e degli effetti di Final Fantasy XIII. Il codice riporta il numero 0.1.2. La diagnostica permette di studiare dove si interrompe un suono, ma resta da verificare quali difetti siano stati risolti."
       }
     ],
     "cover": "images/covers/projects/gungnir.svg",
@@ -7094,7 +7118,7 @@
     "name": "NX2 Amiibo",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.1.0",
+    "version": "1.2.0 (codice)",
     "status": "Release 1.1.0",
     "description": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona.",
     "requirements": "Switch 2 con kaiHEN e giochi compatibili avviati dalla HOME.",
@@ -7102,7 +7126,7 @@
     "limits": "Progetto sperimentale. I test sono dell’autore e l’overlay richiede una versione compatibile di Ultrahand. Il firmware esatto non è specificato.",
     "repository": "https://github.com/Pyro1992/nx2-amiibo",
     "releases": "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.1.0",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-24",
     "history": [
       {
         "date": "2026-12-21",
@@ -7111,6 +7135,10 @@
       {
         "date": "2026-12-22",
         "text": "La versione 1.1.0 di Pyro1992 aggiunge sette figure di Kirby Air Riders e mostra il Mii del proprietario. Il catalogo delle figure si può aggiornare separatamente dall’app. La connessione è opzionale e rimane disattivata finché l’utente non la autorizza."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Quali amiibo riconosce il gioco aperto?. Il pannello della versione 1.2.0 confronta le figure presenti sulla microSD con il database di compatibilità del gioco in esecuzione. Si può così scegliere una figura senza uscire dalla partita. Un indicatore mostra anche lo stato del modulo."
       }
     ],
     "cover": "images/covers/projects/nx2-amiibo.svg",
@@ -7877,7 +7905,7 @@
     "name": "OunceTube",
     "category": "homebrew",
     "author": "nyathea",
-    "version": "Sorgenti",
+    "version": "0.14 (codice)",
     "status": "In sviluppo",
     "description": "OunceTube riprende la versione per smart TV di YouTube e la adatta ai comandi di Switch 2. Il client è indipendente da Google e Nintendo.",
     "requirements": "Il progetto richiede una Switch 2 con kaiHEN. Per la ricerca vocale YouTube chiede il consenso a ricevere la registrazione del microfono.",
@@ -7890,6 +7918,10 @@
       {
         "date": "2026-12-24",
         "text": "OunceTube riprende la versione per smart TV di YouTube e la adatta ai comandi di Switch 2. Il client è indipendente da Google e Nintendo."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "La versione 0.14 cambia il motore di esecuzione. La configurazione di compilazione attiva il JIT, che traduce il codice durante l’esecuzione. Per gli ambienti kaiHEN meno recenti resta prevista una variante senza JIT. La modifica riguarda il funzionamento del client e non dimostra un aumento della risoluzione o della frequenza dei video."
       }
     ],
     "cover": "images/covers/projects/ouncetube.svg",
@@ -7986,5 +8018,51 @@
     ],
     "cover": "images/covers/projects/twinjoy.svg",
     "coverAlt": "TwinJoy — Mouse e tastiera via Bluetooth"
+  },
+  {
+    "slug": "ouncetv",
+    "name": "OunceTV",
+    "category": "homebrew",
+    "author": "JMUtechnologies",
+    "version": "1.00 preview",
+    "status": "In sviluppo",
+    "description": "OunceTV raccoglie in un’unica interfaccia i canali in diretta e le serie della propria libreria. A differenza di OunceTube, che apre YouTube, questo lettore parte dalle sorgenti scelte dall’utente.",
+    "requirements": "Servono una Switch 2 predisposta per gli homebrew e una playlist M3U personale o un account Xtream autorizzato. Il programma non include canali né abbonamenti.",
+    "details": "La guida mostra il programma in corso e quello successivo. Si possono sfogliare i gruppi di canali o riprendere una serie. Se una libreria supera i limiti di importazione, l’app lo segnala. Il progetto usa KaiVideo per la riproduzione e riprende da ProsperoTV il sistema di lettura delle liste M3U.",
+    "limits": "La documentazione presenta la 1.00 come anteprima. I test descritti per il collegamento Ethernet opzionale sono prove locali e non certificano la riproduzione di ogni flusso sulla console.",
+    "repository": "https://github.com/JMUtechnologies/OunceTV",
+    "releases": "https://github.com/JMUtechnologies/OunceTV",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "OunceTV raccoglie in un’unica interfaccia i canali in diretta e le serie della propria libreria. A differenza di OunceTube, che apre YouTube, questo lettore parte dalle sorgenti scelte dall’utente."
+      }
+    ],
+    "cover": "images/covers/projects/ouncetv.svg",
+    "coverAlt": "OunceTV — Canali, guida TV e serie"
+  },
+  {
+    "slug": "we-were-here-local",
+    "name": "We Were Here",
+    "category": "modding",
+    "author": "brendongl",
+    "version": "0.4.0 (codice)",
+    "status": "In sviluppo",
+    "description": "Due giocatori possono affrontare gli enigmi dalla stessa stanza senza collegarsi ai server del gioco. La modifica di brendongl permette a una console di ospitare la partita e all’altra di partecipare tramite rete wireless locale.",
+    "requirements": "Ogni giocatore deve avere la propria copia del titolo. L’autore indica Atmosphère sulla prima Switch e kaiHEN sulla seconda. Le versioni indicate sono 1.0.2 per il primo episodio e 1.0.6 per Together.",
+    "details": "Il progetto comprende We Were Here, We Were Here Too e We Were Here Together. L’autore mostra Together su una prima Switch e una Switch 2 collegate fra loro. Il codice della versione 0.4.0 aggiunge anche una visuale opzionale in terza persona per chi trova scomoda quella in soggettiva.",
+    "limits": "Per We Were Here Too la modifica richiede la revisione v196608. La più recente v262144 non è supportata. La prova mostrata per Together non dimostra lo stesso risultato con ogni combinazione di console e gioco.",
+    "repository": "https://github.com/brendongl/we-were-here-local-play",
+    "releases": "https://github.com/brendongl/we-were-here-local-play",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Due giocatori possono affrontare gli enigmi dalla stessa stanza senza collegarsi ai server del gioco. La modifica di brendongl permette a una console di ospitare la partita e all’altra di partecipare tramite rete wireless locale."
+      }
+    ],
+    "cover": "images/covers/projects/we-were-here-local.svg",
+    "coverAlt": "We Were Here — Due console nella stessa stanza"
   }
 ]
