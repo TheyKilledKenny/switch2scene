@@ -6,7 +6,7 @@ date: "2026-12-12"
 category: pc-accessori
 featured: false
 projects: ["nup-studio"]
-sources: ["https://github.com/darkuser89/NUP-NX2"]
+sources: ["https://github.com/darkuser89/NUP-NX2", "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1"]
 cover: "images/covers/news/nup-studio.svg"
 coverAlt: "NUP Studio — Gestione NUP su macOS"
 ---
@@ -24,3 +24,9 @@ App firmata ad hoc, non notarizzata; nessuna garanzia di recupero dei dati corro
 ## Fonti
 
 - [Repository e documentazione originale](https://github.com/darkuser89/NUP-NX2)
+
+## Aggiornamento del 24 dicembre 2026 — La stima della compressione diventa facoltativa
+
+Nel codice della 1.5.10 per Mac con chip Apple si può chiedere una stima del livello Zstandard quando serve. Chi sta solo consultando il contenitore può evitare il calcolo. La modifica è documentata nel codice del 24 dicembre, senza una verifica del pacchetto binario.
+
+[Fonte 1](https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1)

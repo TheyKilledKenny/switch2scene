@@ -131,13 +131,22 @@
       ],
       "sources": [
         "https://github.com/yassinsolim/aw-nx/blob/main/README-switch2.md",
-        "https://github.com/yassinsolim/aw-nx"
+        "https://github.com/yassinsolim/aw-nx",
+        "https://github.com/HDErick/aw-nx2/commit/7df6bdea7cf7b20a77e56b50dc36bc6a8f68f22e"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/hderick/aw-nx2",
         "https://github.com/yassinsolim/aw-nx"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/hderick/aw-nx2",
+          "type": "commit",
+          "identifier": "7df6bdea7cf7b20a77e56b50dc36bc6a8f68f22e",
+          "url": "https://github.com/HDErick/aw-nx2/commit/7df6bdea7cf7b20a77e56b50dc36bc6a8f68f22e"
+        }
+      ],
       "versions": []
     },
     {
@@ -1040,6 +1049,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-24-driveclub-nx2.md",
+      "slug": "driveclub-nx2",
+      "title": "DriveClub su Switch 2, quanto cambia fra alimentatore e batteria",
+      "description": "Il port sperimentale di DriveClub per Switch 2 ha ora un primo codice pubblico. Il dato più interessante nelle prove di OverkillLabs3 è lo scarto fra la console collegata alla corrente e quella a batteria.",
+      "date": "2026-12-24",
+      "category": "porting",
+      "projects": [
+        "driveclub-nx2"
+      ],
+      "sources": [
+        "https://github.com/OverkillLabs3/driveclub-recomp-NX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/overkilllabs3/driveclub-recomp-nx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-17-dusklight-nx2.md",
       "slug": "dusklight-nx2",
       "title": "Dusklight NX2: Twilight Princess",
@@ -1681,7 +1710,8 @@
       ],
       "sources": [
         "https://github.com/HDErick/fh1-nx2",
-        "https://github.com/HDErick/fh1-nx2/commit/75afdf9ca0216b1ba90b3f2c9ddd29b35e64dc90"
+        "https://github.com/HDErick/fh1-nx2/commit/75afdf9ca0216b1ba90b3f2c9ddd29b35e64dc90",
+        "https://github.com/HDErick/fh1-nx2/commit/58db2195ff2f41296790b4e9361775b78e4989f4"
       ],
       "eventIds": [],
       "repositories": [
@@ -1693,6 +1723,12 @@
           "type": "commit",
           "identifier": "75afdf9ca0216b1ba90b3f2c9ddd29b35e64dc90",
           "url": "https://github.com/HDErick/fh1-nx2/commit/75afdf9ca0216b1ba90b3f2c9ddd29b35e64dc90"
+        },
+        {
+          "repository": "https://github.com/hderick/fh1-nx2",
+          "type": "commit",
+          "identifier": "58db2195ff2f41296790b4e9361775b78e4989f4",
+          "url": "https://github.com/HDErick/fh1-nx2/commit/58db2195ff2f41296790b4e9361775b78e4989f4"
         }
       ],
       "versions": []
@@ -4630,7 +4666,8 @@
         "https://github.com/zortos293/Lichii/releases/tag/build-715",
         "https://github.com/zortos293/Lichii/commit/d89cdbc72de4ea5e1dba822d5be209fc692a79be",
         "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314",
-        "https://github.com/zortos293/Lichii/releases/tag/build-731"
+        "https://github.com/zortos293/Lichii/releases/tag/build-731",
+        "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3"
       ],
       "eventIds": [],
       "repositories": [
@@ -4696,6 +4733,12 @@
           "type": "release",
           "identifier": "build-731",
           "url": "https://github.com/zortos293/Lichii/releases/tag/build-731"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "3341d0d2c8be8b3823262a2aeaf956afaccab9f3",
+          "url": "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3"
         }
       ],
       "versions": [
@@ -4924,7 +4967,9 @@
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
         "https://longshot.magicbean.dev/",
         "https://longshot.magicbean.dev/news/longshot-4-3-0/",
-        "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/tag/v2.3.0"
+        "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/tag/v2.3.0",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/2831",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/3802"
       ],
       "eventIds": [],
       "repositories": [
@@ -6039,13 +6084,21 @@
         "nup-studio"
       ],
       "sources": [
-        "https://github.com/darkuser89/NUP-NX2"
+        "https://github.com/darkuser89/NUP-NX2",
+        "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/darkuser89/nup-nx2"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/darkuser89/nup-nx2",
+          "type": "commit",
+          "identifier": "6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1",
+          "url": "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1"
+        }
+      ],
       "versions": []
     },
     {
@@ -6625,13 +6678,21 @@
         "nx2-imgui"
       ],
       "sources": [
-        "https://github.com/capibawa/nx2-imgui"
+        "https://github.com/capibawa/nx2-imgui",
+        "https://github.com/capibawa/nx2-imgui/commit/34c740339b16a64640b69a10874f30cdc0aa96fe"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/capibawa/nx2-imgui"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "34c740339b16a64640b69a10874f30cdc0aa96fe",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/34c740339b16a64640b69a10874f30cdc0aa96fe"
+        }
+      ],
       "versions": []
     },
     {
@@ -6666,10 +6727,13 @@
       ],
       "sources": [
         "https://github.com/Pyro1992/nx2-monitor",
-        "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.2"
+        "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.2",
+        "https://github.com/bokalmaga/nx2-monitor",
+        "https://github.com/bokalmaga/nx2-monitor/commit/2b6f69f3584d498f84475b3e2516fdd4b032d8a9"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/bokalmaga/nx2-monitor",
         "https://github.com/pyro1992/nx2-monitor"
       ],
       "events": [
@@ -6678,6 +6742,12 @@
           "type": "release",
           "identifier": "v0.9.2",
           "url": "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.2"
+        },
+        {
+          "repository": "https://github.com/bokalmaga/nx2-monitor",
+          "type": "commit",
+          "identifier": "2b6f69f3584d498f84475b3e2516fdd4b032d8a9",
+          "url": "https://github.com/bokalmaga/nx2-monitor/commit/2b6f69f3584d498f84475b3e2516fdd4b032d8a9"
         }
       ],
       "versions": [
@@ -7531,7 +7601,9 @@
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3",
         "https://github.com/jerbanpls/pkp2nx-rw/commit/7f5acb91ab865bbac494f3a6a6f99f7ddf53fe3f",
         "https://github.com/jerbanpls/pkp2nx-rw/commit/2515256345fd86fdded48a755613df9f700109f3",
-        "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.3.2"
+        "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.3.2",
+        "https://github.com/jerbanpls/pkp2nx-rw/commit/69ce5c820ee98a4bd39e0c3449e8607265d9673b",
+        "https://github.com/jerbanpls/pkp2nx-rw/commit/05e4e76bf9e1df3a88989327e6572bc1edcf663c"
       ],
       "eventIds": [],
       "repositories": [
@@ -7671,6 +7743,18 @@
           "type": "release",
           "identifier": "vPKP1.3.2",
           "url": "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.3.2"
+        },
+        {
+          "repository": "https://github.com/jerbanpls/pkp2nx-rw",
+          "type": "commit",
+          "identifier": "69ce5c820ee98a4bd39e0c3449e8607265d9673b",
+          "url": "https://github.com/jerbanpls/pkp2nx-rw/commit/69ce5c820ee98a4bd39e0c3449e8607265d9673b"
+        },
+        {
+          "repository": "https://github.com/jerbanpls/pkp2nx-rw",
+          "type": "commit",
+          "identifier": "05e4e76bf9e1df3a88989327e6572bc1edcf663c",
+          "url": "https://github.com/jerbanpls/pkp2nx-rw/commit/05e4e76bf9e1df3a88989327e6572bc1edcf663c"
         }
       ],
       "versions": [
@@ -7863,6 +7947,26 @@
       "repositories": [
         "https://github.com/emiyl/ounceshell",
         "https://github.com/kurumuz/ounceshell"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-24-ouncetube.md",
+      "slug": "ouncetube",
+      "title": "OunceTube porta YouTube su Switch 2 con ricerca vocale e dirette",
+      "description": "OunceTube riprende la versione per smart TV di YouTube e la adatta ai comandi di Switch 2. Il client è indipendente da Google e Nintendo.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "ouncetube"
+      ],
+      "sources": [
+        "https://github.com/nyathea/ouncetube"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nyathea/ouncetube"
       ],
       "events": [],
       "versions": []
@@ -8061,6 +8165,26 @@
       "versions": [
         "v0.5.2"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-pokedaisy-switch2.md",
+      "slug": "pokedaisy-switch2",
+      "title": "PokeDaisy su Switch 2 riunisce quattro generazioni di portatili",
+      "description": "Il port di ffsmusher adatta PokeDaisy 1.7.2 a Switch 2. La libreria riconosce i giochi per Game Boy, Game Boy Color, Game Boy Advance e Nintendo DS.",
+      "date": "2026-12-24",
+      "category": "emulatori",
+      "projects": [
+        "pokedaisy-switch2"
+      ],
+      "sources": [
+        "https://github.com/ffsmusher/pokedaisy-switch2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ffsmusher/pokedaisy-switch2"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-12-pokoedit.md",
@@ -10751,6 +10875,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-24-twinjoy.md",
+      "slug": "twinjoy",
+      "title": "TwinJoy usa una scheda ESP32 per collegare mouse e tastiera a Switch 2",
+      "description": "TwinJoy permette di comandare Switch 2 con mouse e tastiera attraverso una scheda che si presenta alla console come Joy-Con 2. Dopo la configurazione si può fare a meno del PC.",
+      "date": "2026-12-24",
+      "category": "pc-accessori",
+      "projects": [
+        "twinjoy"
+      ],
+      "sources": [
+        "https://github.com/easyworld/TwinJoy"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/easyworld/twinjoy"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-ubuntu-firefox-homebrew.md",
       "slug": "ubuntu-firefox-homebrew",
       "title": "Ubuntu e Firefox su Switch 2? La ricerca Linux in userspace prende forma",
@@ -11327,10 +11471,13 @@
       ],
       "sources": [
         "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2",
-        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079"
+        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079",
+        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
+        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
         "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2"
       ],
       "events": [
@@ -11339,8 +11486,34 @@
           "type": "commit",
           "identifier": "19851885a654c0853077b9610caf701e1f5a2079",
           "url": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079"
+        },
+        {
+          "repository": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
+          "type": "commit",
+          "identifier": "649f3169f93d5c6ada9783ae7ef6419414e294ad",
+          "url": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad"
         }
       ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-24-zeton.md",
+      "slug": "zeton",
+      "title": "Žeton 0.7.0 porta i giochi DS sul televisore con un puntatore per il touch",
+      "description": "Come si usa il touchscreen del Nintendo DS quando Switch 2 è nel dock? Žeton permette di spostare un puntatore con lo stick destro e simulare il tocco con ZR.",
+      "date": "2026-12-24",
+      "category": "emulatori",
+      "projects": [
+        "zeton"
+      ],
+      "sources": [
+        "https://github.com/slobodan-rs/zeton"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/slobodan-rs/zeton"
+      ],
+      "events": [],
       "versions": []
     }
   ]

@@ -5,7 +5,7 @@ description: "Un server locale mostra sul telefono posizione, percorso e oggetti
 date: "2026-12-20"
 category: modding
 projects: ["zelda-notes-offline-nx2"]
-sources: ["https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2","https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079"]
+sources: ["https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2", "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079", "https://github.com/xbcyl813/openwrt-nx2-zeldanotes", "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad"]
 cover: "images/covers/news/zelda-notes-offline-nx2.svg"
 coverAlt: "Zelda Notes Offline — La mappa sul telefono"
 ---
@@ -23,3 +23,9 @@ Il riconoscimento automatico degli oggetti è sperimentale. Anche i nomi di alcu
 Ocarina of Time per Switch 2, PC e telefono sulla rete locale. Firmware preciso non indicato. Il progetto è indipendente da Nintendo e richiede un server locale. L’interfaccia è disponibile in inglese e cinese.
 
 [Documentazione del progetto](https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2) · [Limiti dichiarati](https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079)
+
+## Aggiornamento del 24 dicembre 2026 — Il server locale arriva sui router OpenWrt
+
+Il port di xbcyl813 sposta sul router il servizio che gestisce i dati di Zelda Notes. In questo modo un computer dedicato non deve restare acceso durante la partita. Il progetto richiede Python e SQLite sul router e la versione modificata 1.1.1 di Ocarina of Time. Gli ultimi interventi riguardano la compilazione automatica. La disponibilità di pacchetti funzionanti resta da confermare.
+
+[Fonte 1](https://github.com/xbcyl813/openwrt-nx2-zeldanotes) · [Fonte 2](https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad)
