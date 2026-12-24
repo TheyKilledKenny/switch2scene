@@ -6,7 +6,7 @@ date: "2026-12-13"
 category: pc-accessori
 featured: false
 projects: ["lsm-nup-studio"]
-sources: ["https://github.com/MakerLS/LSM-NUP-Studio"]
+sources: ["https://github.com/MakerLS/LSM-NUP-Studio", "https://github.com/MakerLS/LSM-NUP-Studio/commit/67468084458f7ad4bf2e7e75395600eff1149893"]
 cover: "images/covers/news/lsm-nup-studio.svg"
 coverAlt: "LSM NUP Studio: Gestione NUP su Windows"
 ---
@@ -24,3 +24,9 @@ Prima versione dichiarata, binari e data release non verificati. Non decifra con
 ## Fonti
 
 - [Repository e sorgenti](https://github.com/MakerLS/LSM-NUP-Studio)
+
+## Aggiornamento del 24 dicembre 2026 — Il nome del gioco diventa modificabile
+
+Nel codice del 23 dicembre si può correggere il nome del gioco prima di creare il contenitore. Il programma propone LZ4B come scelta iniziale per la compressione. Chi usa una versione precedente potrebbe non vedere ancora queste opzioni.
+
+[Fonte 1](https://github.com/MakerLS/LSM-NUP-Studio/commit/67468084458f7ad4bf2e7e75395600eff1149893)

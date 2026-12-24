@@ -60,7 +60,9 @@
       "sources": [
         "https://github.com/Olmectron/3ds-nx",
         "https://github.com/Olmectron/3ds-nx/releases/tag/v0.8.5-rc1",
-        "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.0"
+        "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.0",
+        "https://github.com/Olmectron/3ds-nx/commit/ebc43ce281fdb06502b6644ac90e2964b1c2aca9",
+        "https://github.com/Olmectron/3ds-nx/commit/919d0cb42076c0fdcb2ed873acd6f4f28d1ae0e9"
       ],
       "eventIds": [],
       "repositories": [
@@ -78,6 +80,18 @@
           "type": "release",
           "identifier": "v0.9.0",
           "url": "https://github.com/Olmectron/3ds-nx/releases/tag/v0.9.0"
+        },
+        {
+          "repository": "https://github.com/olmectron/3ds-nx",
+          "type": "commit",
+          "identifier": "ebc43ce281fdb06502b6644ac90e2964b1c2aca9",
+          "url": "https://github.com/Olmectron/3ds-nx/commit/ebc43ce281fdb06502b6644ac90e2964b1c2aca9"
+        },
+        {
+          "repository": "https://github.com/olmectron/3ds-nx",
+          "type": "commit",
+          "identifier": "919d0cb42076c0fdcb2ed873acd6f4f28d1ae0e9",
+          "url": "https://github.com/Olmectron/3ds-nx/commit/919d0cb42076c0fdcb2ed873acd6f4f28d1ae0e9"
         }
       ],
       "versions": [
@@ -788,6 +802,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-24-devilutionx-nx2.md",
+      "slug": "devilutionx-nx2",
+      "title": "Diablo su Switch 2, DevilutionX porta Tristram sul touchscreen",
+      "description": "Il port di cyberpunkych adatta a Switch 2 il motore libero DevilutionX 1.5.5. Per giocare si possono usare i Joy-Con oppure il touchscreen.",
+      "date": "2026-12-24",
+      "category": "porting",
+      "projects": [
+        "devilutionx-nx2"
+      ],
+      "sources": [
+        "https://github.com/cyberpunkych/DevilutionX-NX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyberpunkych/devilutionx-nx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-dkb-recomp.md",
       "slug": "dkb-recomp",
       "title": "DKB Recomp 0.7.0: Bananza su PC con nuove opzioni grafiche",
@@ -1145,7 +1179,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261221",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261222",
-        "https://github.com/Eglantine-Community/Eglantine/pull/1320"
+        "https://github.com/Eglantine-Community/Eglantine/pull/1320",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223"
       ],
       "eventIds": [],
       "repositories": [
@@ -1193,12 +1228,19 @@
           "type": "pull",
           "identifier": "1320",
           "url": "https://github.com/Eglantine-Community/Eglantine/pull/1320"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261223",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223"
         }
       ],
       "versions": [
         "daily-20261213",
         "daily-20261221",
         "daily-20261222",
+        "daily-20261223",
         "v0.1.0",
         "v1.0.1",
         "v1.1.0"
@@ -1660,6 +1702,26 @@
       ],
       "eventIds": [],
       "repositories": [],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-24-flipendo-nx2.md",
+      "slug": "flipendo-nx2",
+      "title": "Flipendo porta su Switch 2 il primo Harry Potter per PC",
+      "description": "Il progetto riprende la versione per PC del 2001 di Harry Potter e la Pietra Filosofale. Lo sviluppatore ha provato il primo capitolo su Switch 2.",
+      "date": "2026-12-24",
+      "category": "porting",
+      "projects": [
+        "flipendo-nx2"
+      ],
+      "sources": [
+        "https://github.com/cyberpunkych/hp1-nx2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyberpunkych/hp1-nx2"
+      ],
       "events": [],
       "versions": []
     },
@@ -3195,7 +3257,9 @@
         "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1",
         "https://github.com/ouncebrew/kaihen/releases",
         "https://github.com/ouncebrew/kaihen/pull/81",
-        "https://github.com/ouncebrew/kaihen/pull/83"
+        "https://github.com/ouncebrew/kaihen/pull/83",
+        "https://github.com/ouncebrew/kaihen/pull/84",
+        "https://github.com/ouncebrew/kaihen/pull/85"
       ],
       "eventIds": [],
       "repositories": [
@@ -3415,6 +3479,18 @@
           "type": "pull",
           "identifier": "83",
           "url": "https://github.com/ouncebrew/kaihen/pull/83"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "84",
+          "url": "https://github.com/ouncebrew/kaihen/pull/84"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "85",
+          "url": "https://github.com/ouncebrew/kaihen/pull/85"
         }
       ],
       "versions": [
@@ -4786,7 +4862,9 @@
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases",
         "https://github.com/Sacrappy/HeyListen/releases/tag/v0.4.4",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
-        "https://longshot.magicbean.dev/"
+        "https://longshot.magicbean.dev/",
+        "https://longshot.magicbean.dev/news/longshot-4-3-0/",
+        "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/tag/v2.3.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -4845,13 +4923,21 @@
         "lsm-nup-studio"
       ],
       "sources": [
-        "https://github.com/MakerLS/LSM-NUP-Studio"
+        "https://github.com/MakerLS/LSM-NUP-Studio",
+        "https://github.com/MakerLS/LSM-NUP-Studio/commit/67468084458f7ad4bf2e7e75395600eff1149893"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/makerls/lsm-nup-studio"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/makerls/lsm-nup-studio",
+          "type": "commit",
+          "identifier": "67468084458f7ad4bf2e7e75395600eff1149893",
+          "url": "https://github.com/MakerLS/LSM-NUP-Studio/commit/67468084458f7ad4bf2e7e75395600eff1149893"
+        }
+      ],
       "versions": []
     },
     {
@@ -5031,7 +5117,8 @@
       "sources": [
         "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.002",
         "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.003",
-        "https://github.com/mihawk-99/PS5_Mariachii"
+        "https://github.com/mihawk-99/PS5_Mariachii",
+        "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.004"
       ],
       "eventIds": [],
       "repositories": [
@@ -5049,11 +5136,18 @@
           "type": "release",
           "identifier": "01.000.003",
           "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.003"
+        },
+        {
+          "repository": "https://github.com/mihawk-99/ps5_mariachii",
+          "type": "release",
+          "identifier": "01.000.004",
+          "url": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.004"
         }
       ],
       "versions": [
         "01.000.002",
-        "01.000.003"
+        "01.000.003",
+        "01.000.004"
       ]
     },
     {
@@ -5072,7 +5166,9 @@
         "https://github.com/Clutch0011/melonDS-NX2",
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0",
         "https://github.com/kiv9393/melonDS-NX2",
-        "https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb"
+        "https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766"
       ],
       "eventIds": [],
       "repositories": [
@@ -5103,6 +5199,18 @@
           "type": "commit",
           "identifier": "04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb",
           "url": "https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "37bd0ae68bc8f6908ce45c48669f84b7a5a38766",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766"
         }
       ],
       "versions": [
@@ -5157,7 +5265,8 @@
       "sources": [
         "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25",
         "https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622",
-        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.26"
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.26",
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27"
       ],
       "eventIds": [],
       "repositories": [
@@ -5181,11 +5290,18 @@
           "type": "release",
           "identifier": "v0.1.26",
           "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.26"
+        },
+        {
+          "repository": "https://github.com/adriadam10/mkw-recomp",
+          "type": "release",
+          "identifier": "v0.1.27",
+          "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27"
         }
       ],
       "versions": [
         "v0.1.25",
-        "v0.1.26"
+        "v0.1.26",
+        "v0.1.27"
       ]
     },
     {
@@ -5533,10 +5649,12 @@
       ],
       "sources": [
         "https://github.com/Pyro1992/nfsmw-Switch2",
-        "https://github.com/StevensND/nfsmw-nx"
+        "https://github.com/StevensND/nfsmw-nx",
+        "https://github.com/Pyro1992/nfsmw-nx2-installer"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/pyro1992/nfsmw-nx2-installer",
         "https://github.com/pyro1992/nfsmw-switch2",
         "https://github.com/stevensnd/nfsmw-nx"
       ],
@@ -5945,6 +6063,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-24-nx2-control.md",
+      "slug": "nx2-control",
+      "title": "NX2 Control, un test da Windows a Switch 2 con una griglia interattiva",
+      "description": "Una piccola griglia di 64 caselle permette di verificare due cose distinte. Il comando inviato dal PC deve arrivare all’app e il computer deve poter leggere lo stato aggiornato della griglia.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "nx2-control"
+      ],
+      "sources": [
+        "https://github.com/JULEKYO/NX2-Control"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/julekyo/nx2-control"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-01-nx2-flow-050-compatibilita.md",
       "slug": "nx2-flow-050-compatibilita",
       "title": "nx2-flow e nx2-layered cambiano marcia: più compatibilità, mod e backup compressi",
@@ -6267,7 +6405,10 @@
         "https://github.com/Olmectron/nx2-flow/issues/155",
         "https://github.com/Olmectron/nx2-flow/issues/156",
         "https://github.com/Olmectron/nx2-flow/commit/0ed2574d29201d25871f5cb5e028d317a158c180",
-        "https://github.com/Olmectron/nx2-flow/releases"
+        "https://github.com/Olmectron/nx2-flow/releases",
+        "https://github.com/Olmectron/nx2-flow/commit/b169b6df53ca7dcc994c9581ed894cc5081a428c",
+        "https://github.com/Olmectron/nx2-flow/pull/178",
+        "https://github.com/Olmectron/nx2-flow/issues/179"
       ],
       "eventIds": [],
       "repositories": [
@@ -6378,6 +6519,24 @@
           "type": "commit",
           "identifier": "0ed2574d29201d25871f5cb5e028d317a158c180",
           "url": "https://github.com/Olmectron/nx2-flow/commit/0ed2574d29201d25871f5cb5e028d317a158c180"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "commit",
+          "identifier": "b169b6df53ca7dcc994c9581ed894cc5081a428c",
+          "url": "https://github.com/Olmectron/nx2-flow/commit/b169b6df53ca7dcc994c9581ed894cc5081a428c"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "178",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/178"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "issue",
+          "identifier": "179",
+          "url": "https://github.com/Olmectron/nx2-flow/issues/179"
         }
       ],
       "versions": [
@@ -6394,6 +6553,26 @@
         "v0.8.2",
         "v0.9.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-nx2-imgui.md",
+      "slug": "nx2-imgui",
+      "title": "nx2-imgui porta i menu di Dear ImGui nelle app e nei plugin di Switch 2",
+      "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "nx2-imgui"
+      ],
+      "sources": [
+        "https://github.com/capibawa/nx2-imgui"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/capibawa/nx2-imgui"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-12-nx2-local-updater-esp32.md",
@@ -6631,10 +6810,12 @@
       ],
       "sources": [
         "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489",
-        "https://github.com/shirai91/nx2android/commit/f600f8e20924e9ab265ece928085c8dc26fc02b3"
+        "https://github.com/shirai91/nx2android/commit/f600f8e20924e9ab265ece928085c8dc26fc02b3",
+        "https://github.com/Shade1994/nx2android-mtk"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/shade1994/nx2android-mtk",
         "https://github.com/shirai91/nx2android"
       ],
       "events": [
@@ -6705,6 +6886,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-24-nx2capture.md",
+      "slug": "nx2capture",
+      "title": "NX2 Capture registra quello che vede il tuo homebrew",
+      "description": "Quando un difetto grafico dura solo pochi fotogrammi, una registrazione con i log può aiutare a ricostruire il problema. NX2 Capture permette di raccogliere entrambi durante la stessa prova.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "nx2capture"
+      ],
+      "sources": [
+        "https://github.com/cyberpunkych/NX2Capture"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyberpunkych/nx2capture"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-nx2cloudbuilder-ios.md",
       "slug": "nx2cloudbuilder-ios",
       "title": "NX2CloudBuilder: controllare le compilazioni NX2Apple direttamente da iOS",
@@ -6755,10 +6956,12 @@
       "sources": [
         "https://github.com/riyuehui/NX2Harmony",
         "https://github.com/kongmuqiu/NX2Harmony",
-        "https://github.com/kongmuqiu/NX2Harmony/commit/478af835ecf6f8b3bd2298626dfa163ff8c2c0da"
+        "https://github.com/kongmuqiu/NX2Harmony/commit/478af835ecf6f8b3bd2298626dfa163ff8c2c0da",
+        "https://github.com/Eidosper/NX2Harmony"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/eidosper/nx2harmony",
         "https://github.com/kongmuqiu/nx2harmony",
         "https://github.com/riyuehui/nx2harmony"
       ],
@@ -10650,6 +10853,26 @@
       "versions": [
         "v0.1.4"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-24-vanilla-nx2.md",
+      "slug": "vanilla-nx2",
+      "title": "Vanilla-NX2 trasforma Switch 2 in un GamePad per Cemu",
+      "description": "Il gioco gira sul PC e Switch 2 mostra lo schermo del GamePad. Con Vanilla-NX2 si può toccare una mappa sulla console mentre la scena principale resta sul monitor.",
+      "date": "2026-12-24",
+      "category": "homebrew",
+      "projects": [
+        "vanilla-nx2"
+      ],
+      "sources": [
+        "https://github.com/JULEKYO/Vanilla-NX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/julekyo/vanilla-nx2"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-06-versionforge-210-backup-aggiornamenti.md",

@@ -6,7 +6,7 @@ date: "2026-12-14"
 category: porting
 featured: false
 projects: []
-sources: ["https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25","https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622","https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.26"]
+sources: ["https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25", "https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622", "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.26", "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27"]
 cover: "images/covers/news/mkw-recomp.svg"
 coverAlt: "Mario Kart World su PC: mkw-recomp 0.1.25 — FSR 4 e correzioni grafiche NVIDIA."
 ---
@@ -24,3 +24,11 @@ Il codice della 0.1.26 aggiorna la gestione del mapping dei controller SDL; non 
 ## Aggiornamento del 17 dicembre 2026
 
 La 0.1.26 aggiunge touchscreen e mouse opzionale, importazione salvataggi, ottimizzazioni split screen e AMD Anti-Lag 2 opzionale. Correzioni HDR NVIDIA e rendering Intel; nessun guadagno di latenza RADV dichiarato.
+
+## Aggiornamento del 24 dicembre 2026 — Meno scatti nella prova della Coppa Guscio
+
+La 0.1.27 consente di scegliere il monitor e lo schermo intero esclusivo. Introduce anche la generazione adattiva dei fotogrammi.
+
+Nella terza gara della Coppa Guscio, su Ryzen 9 5900X, lo sviluppatore ha misurato un calo del tempo del fotogramma più lento da 178–193 a 141–151 millisecondi in otto prove su nove. La media degli FPS è rimasta invariata. Il vantaggio riguarda quindi gli scatti più evidenti.
+
+[Fonte 1](https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27)

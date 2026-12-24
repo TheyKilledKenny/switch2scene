@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-24",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -73,6 +73,10 @@
       {
         "date": "2026-12-21",
         "text": "PR 80 aperta. Superati i crash segnalati in cinque giochi secondo i tester. Nessuna release associata."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Plugin su otto core, due proposte ancora aperte. La proposta 84 permetterebbe ai singoli plugin di usare tutti gli otto core. L’autore riporta una prova riuscita su firmware 23.0.1 con il driver exFAT presente. Il risultato indica quanti core sono accessibili, senza misurare un aumento degli FPS."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -83,8 +87,8 @@
     "name": "nx2-flow",
     "category": "loaders",
     "author": "Olmectron",
-    "version": "0.8.2",
-    "checkedAt": "2026-12-20",
+    "version": "0.9.1",
+    "checkedAt": "2026-12-24",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
@@ -160,6 +164,10 @@
       {
         "date": "2026-12-20",
         "text": "La 0.9.1 è una prerelease. Il game loader diventa predefinito anche per Switch 2. La stabile resta la 0.8.2."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Recupero delle sessioni LayeredFS bloccate. Il 23 dicembre il codice è passato alla versione 0.9.2 con loader 0.3.2. Fra le modifiche c’è il recupero delle sessioni LayeredFS rimaste bloccate. L’ultima release pubblica verificata è la 0.9.1 del 19 dicembre."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -268,7 +276,7 @@
     "category": "emulatori",
     "author": "Clutch0011",
     "version": "3.0",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-24",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
@@ -300,6 +308,10 @@
       {
         "date": "2026-12-21",
         "text": "Il 20 dicembre è stata integrata una modifica ai menu tattili. Dopo aver trascinato un elenco e sollevato il dito, la lista continua a scorrere e rallenta gradualmente. È una modifica ai sorgenti successiva alla 3.0. Non cambia la velocità di emulazione dei giochi."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Bordi più puliti in Pokémon Diamante e SoulSilver. Aumentando la risoluzione oltre quella originale, il renderer OpenGL poteva allargare le fessure fra i poligoni. Il codice del 23 dicembre corregge il difetto e lascia i contorni disattivati per impostazione iniziale. Le modifiche sono nel sorgente, in attesa di una nuova distribuzione verificata."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -1785,7 +1797,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "1.1.0",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-24",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1833,6 +1845,10 @@
       {
         "date": "2026-12-22",
         "text": "La versione giornaliera riserva più spazio alle immagini da renderizzare sulle schede AMD con poca memoria video e corregge il ridimensionamento dei fotogrammi. Include anche un percorso di prova ripetibile per Hyrule Warriors. Il nuovo test, da solo, non dimostra un aumento degli FPS."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Mii e pacchetti Switch 2 Edition nella build del 23 dicembre. La versione di prova legge gli archivi MiiModel e MiiEdit e gestisce i file dei pacchetti di aggiornamento Switch 2 Edition insieme a quelli del gioco base. Cambia anche la gestione della memoria grafica sui PC con GPU integrata."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -4836,9 +4852,13 @@
       {
         "date": "2026-12-12",
         "text": "Ricompilazione Xbox 360"
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Uno strumento separato per i dati della versione Xbox 360. Pyro1992 presenta un’applicazione web che prepara i dati a partire dalla propria copia Xbox 360 di Most Wanted del 2005. Il progetto è separato dal motore di gioco per Switch 2. La presenza di questo strumento non dimostra progressi nelle prestazioni del port."
       }
     ],
-    "checkedAt": "2026-12-12",
+    "checkedAt": "2026-12-24",
     "cover": "images/covers/projects/nfsmw-switch2.svg",
     "coverAlt": "Need for Speed Most Wanted: Ricompilazione Xbox 360"
   },
@@ -5051,9 +5071,13 @@
       {
         "date": "2026-12-13",
         "text": "Documentazione pubblica esaminata."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Il nome del gioco diventa modificabile. Nel codice del 23 dicembre si può correggere il nome del gioco prima di creare il contenitore. Il programma propone LZ4B come scelta iniziale per la compressione. Chi usa una versione precedente potrebbe non vedere ancora queste opzioni."
       }
     ],
-    "checkedAt": "2026-12-13",
+    "checkedAt": "2026-12-24",
     "cover": "images/covers/projects/lsm-nup-studio.svg",
     "coverAlt": "LSM NUP Studio: Gestione NUP su Windows"
   },
@@ -5217,9 +5241,13 @@
       {
         "date": "2026-12-17",
         "text": "Ricompilazione sperimentale Switch 1"
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Un ramo dedicato ai chip MediaTek con GPU Mali. Il fork di Shade1994 riporta una prova di Blasphemous 2 su Redmi K50 con Dimensity 8100, GPU Mali-G610 e Android 13. L’autore dichiara da 30 a 40 FPS. È un risultato circoscritto a quel gioco e a quel telefono."
       }
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-24",
     "cover": "images/covers/projects/nx2android.svg",
     "coverAlt": "nx2android — Ricompilazione sperimentale Switch 1"
   },
@@ -5344,9 +5372,13 @@
       {
         "date": "2026-12-17",
         "text": "La release candidate introduce il secondo core e un renderer Drako3D per Switch 2."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Nome e icona del gioco nel collegamento. Il collegamento di avvio ora può riprendere nome e icona dal programma NRO. Sono cambiati anche il trattamento dei caratteri UTF-8 e il ridimensionamento delle immagini. Il codice indica 0.9.1 dal 23 dicembre, ma la disponibilità del pacchetto resta da confermare."
       }
     ],
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-24",
     "cover": "images/covers/projects/3ds-nx.svg",
     "coverAlt": "3ds-nx — Ricompilazione Nintendo 3DS"
   },
@@ -6350,7 +6382,7 @@
     "name": "Longshot",
     "category": "porting",
     "author": "MagicBeanDev",
-    "version": "4.2.0",
+    "version": "4.3.1",
     "status": "Stabile",
     "description": "Ricompilazione di Ocarina of Time per PC con benchmark integrato.",
     "requirements": "Copia personale della versione supportata, Windows o Linux a 64 bit, Vulkan 1.3, 6 GB di memoria video e 12 GB di RAM.",
@@ -6358,7 +6390,7 @@
     "limits": "Le prestazioni dipendono da hardware e scena. Le nightly sono sperimentali.",
     "repository": "https://git.magicbean.dev/MagicBeanDev/Longshot",
     "releases": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-24",
     "history": [
       {
         "date": "2026-12-18",
@@ -6371,6 +6403,10 @@
       {
         "date": "2026-12-20",
         "text": "Nella build di prova nightly-1747-8283a504 del 20 dicembre Longshot mantiene una sola istanza del DLSS asincrono in memoria invece di due. È una modifica sperimentale per PC. La versione stabile di riferimento resta la 4.2.0."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "La 4.3.1 corregge un problema sulle portatili AMD. La versione 4.3.1 corregge la gestione delle frequenze su Linux durante la compilazione degli shader. Il problema poteva provocare spegnimenti su ROG Ally e Legion Go. Arrivano anche correzioni al menu dei comandi e alla grafica."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
@@ -7130,7 +7166,7 @@
     "name": "Mariachii",
     "category": "pc-accessori",
     "author": "mihawk-99",
-    "version": "Alpha 1.2",
+    "version": "Alpha 1.3",
     "status": "Alpha",
     "description": "Il progetto sperimentale di emulazione Switch 2 per PS5 e PS5 Pro introduce MihawkGen e separa la lingua del gioco da quella dei menu.",
     "requirements": "PS5 o PS5 Pro con ambiente homebrew compatibile. Firmware minimo non accertato.",
@@ -7138,11 +7174,15 @@
     "limits": "Le note di rilascio descrivono le funzioni del programma. Mancano prove indipendenti di compatibilità estesa con i giochi commerciali e di prestazioni stabili.",
     "repository": "https://github.com/mihawk-99/PS5_Mariachii",
     "releases": "https://github.com/mihawk-99/PS5_Mariachii/releases/tag/01.000.003",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-24",
     "history": [
       {
         "date": "2026-12-21",
         "text": "Il progetto sperimentale di emulazione Switch 2 per PS5 e PS5 Pro introduce MihawkGen e separa la lingua del gioco da quella dei menu."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "Alpha 1.3, una tastiera per i giochi che chiedono testo. La versione 01.000.004 per PS5 e PS5 Pro aggiunge la tastiera virtuale e permette di vedere la risoluzione interna durante il gioco. L’interfaccia offre 32 lingue. Gli sviluppatori segnalano interventi sulla memoria e sui blocchi della GPU. Resta una versione di prova per console già predisposte agli homebrew."
       }
     ],
     "cover": "images/covers/projects/mariachii.svg",
@@ -7565,5 +7605,143 @@
     ],
     "cover": "images/covers/projects/nxnative-apple.svg",
     "coverAlt": "nxnative — Apple Silicon"
+  },
+  {
+    "slug": "vanilla-nx2",
+    "name": "Vanilla-NX2",
+    "category": "homebrew",
+    "author": "JULEKYO",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il gioco gira sul PC e Switch 2 mostra lo schermo del GamePad. Con Vanilla-NX2 si può toccare una mappa sulla console mentre la scena principale resta sul monitor.",
+    "requirements": "Servono un PC con Cemu e una Switch 2 in grado di eseguire homebrew.",
+    "details": "In modalità Cemu il progetto trasmette video H.264 a 854 × 480 e punta a 60 fotogrammi al secondo. Nella direzione opposta viaggiano i comandi dei pulsanti, degli stick e del touchscreen, insieme ai dati dei sensori di movimento.",
+    "limits": "La modalità per una Wii U fisica via rete è sperimentale. Gli sviluppatori indicano che i controlli di movimento in questa configurazione richiedono ancora prove su hardware. Il lavoro sulla versione 0.20.2 è visibile nel codice.",
+    "repository": "https://github.com/JULEKYO/Vanilla-NX2",
+    "releases": "https://github.com/JULEKYO/Vanilla-NX2",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il gioco gira sul PC e Switch 2 mostra lo schermo del GamePad. Con Vanilla-NX2 si può toccare una mappa sulla console mentre la scena principale resta sul monitor."
+      }
+    ],
+    "cover": "images/covers/projects/vanilla-nx2.svg",
+    "coverAlt": "Vanilla-NX2 — Il secondo schermo di Cemu"
+  },
+  {
+    "slug": "devilutionx-nx2",
+    "name": "DevilutionX-NX2",
+    "category": "porting",
+    "author": "cyberpunkych",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il port di cyberpunkych adatta a Switch 2 il motore libero DevilutionX 1.5.5. Per giocare si possono usare i Joy-Con oppure il touchscreen.",
+    "requirements": "Occorrono una copia originale di Diablo per PC e una Switch 2 con ambiente homebrew. Hellfire è facoltativo.",
+    "details": "La distinzione fra motore e gioco conta già al primo avvio. Il port contiene il programma che gestisce il mondo di Diablo, mentre grafica, suoni e livelli provengono dalla propria edizione PC. Chi possiede anche Hellfire può usare i dati dell’espansione.",
+    "limits": "La versione 1.5.5 identifica il motore di partenza. Mancano misure indipendenti delle prestazioni sulla console e una verifica del pacchetto di distribuzione.",
+    "repository": "https://github.com/cyberpunkych/DevilutionX-NX2",
+    "releases": "https://github.com/cyberpunkych/DevilutionX-NX2",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il port di cyberpunkych adatta a Switch 2 il motore libero DevilutionX 1.5.5. Per giocare si possono usare i Joy-Con oppure il touchscreen."
+      }
+    ],
+    "cover": "images/covers/projects/devilutionx-nx2.svg",
+    "coverAlt": "DevilutionX-NX2 — Diablo con Joy-Con e touch"
+  },
+  {
+    "slug": "flipendo-nx2",
+    "name": "Flipendo",
+    "category": "porting",
+    "author": "cyberpunkych",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto riprende la versione per PC del 2001 di Harry Potter e la Pietra Filosofale. Lo sviluppatore ha provato il primo capitolo su Switch 2.",
+    "requirements": "Servono i dati della propria copia PC e un ambiente homebrew compatibile su Switch 2.",
+    "details": "Flipendo usa SurrealEngine per leggere i dati del gioco. Il port impiega Vulkan per la grafica e offre comandi tramite Joy-Con e touch. Il gioco conserva i progressi sulla console.",
+    "limits": "La Camera dei Segreti usa lo stesso motore, ma il test documentato sul port riguarda solo il primo episodio. Non ci sono elementi per estendere il risultato al seguito.",
+    "repository": "https://github.com/cyberpunkych/hp1-nx2",
+    "releases": "https://github.com/cyberpunkych/hp1-nx2",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Il progetto riprende la versione per PC del 2001 di Harry Potter e la Pietra Filosofale. Lo sviluppatore ha provato il primo capitolo su Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/flipendo-nx2.svg",
+    "coverAlt": "Flipendo — Il primo capitolo per PC"
+  },
+  {
+    "slug": "nx2-imgui",
+    "name": "nx2-imgui",
+    "category": "homebrew",
+    "author": "capibawa",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
+    "requirements": "È una libreria da integrare nel proprio progetto. Le finestre sovrapposte al gioco richiedono un plugin kaiHEN compatibile.",
+    "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller.",
+    "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
+    "repository": "https://github.com/capibawa/nx2-imgui",
+    "releases": "https://github.com/capibawa/nx2-imgui",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-imgui.svg",
+    "coverAlt": "nx2-imgui — Menu per app e plugin"
+  },
+  {
+    "slug": "nx2capture",
+    "name": "NX2 Capture SDK",
+    "category": "homebrew",
+    "author": "cyberpunkych",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Quando un difetto grafico dura solo pochi fotogrammi, una registrazione con i log può aiutare a ricostruire il problema. NX2 Capture permette di raccogliere entrambi durante la stessa prova.",
+    "requirements": "Lo sviluppatore deve integrare la libreria nel proprio homebrew. Per la raccolta via USB serve un PC Linux.",
+    "details": "La libreria C lavora dentro l’applicazione. Invia fotogrammi, schermate e dati diagnostici via USB al computer Linux, dove le clip vengono salvate in formato AVI con video MJPEG. Il progetto documenta anche l’uso con Vulkan e SDL.",
+    "limits": "La registrazione è limitata all’app che incorpora la libreria. La schermata HOME e i giochi eseguiti separatamente restano fuori dalla cattura.",
+    "repository": "https://github.com/cyberpunkych/NX2Capture",
+    "releases": "https://github.com/cyberpunkych/NX2Capture",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Quando un difetto grafico dura solo pochi fotogrammi, una registrazione con i log può aiutare a ricostruire il problema. NX2 Capture permette di raccogliere entrambi durante la stessa prova."
+      }
+    ],
+    "cover": "images/covers/projects/nx2capture.svg",
+    "coverAlt": "NX2 Capture SDK — Video e log di una singola app"
+  },
+  {
+    "slug": "nx2-control",
+    "name": "NX2 Control",
+    "category": "homebrew",
+    "author": "JULEKYO",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Una piccola griglia di 64 caselle permette di verificare due cose distinte. Il comando inviato dal PC deve arrivare all’app e il computer deve poter leggere lo stato aggiornato della griglia.",
+    "requirements": "La prova sulla console richiede l’applicazione nativa in primo piano e un ambiente homebrew compatibile.",
+    "details": "La demo 0.1.0 gira sul PC. Per la prova nativa 0.1.2 l’autore riferisce di aver usato una Switch 2 fisica e un computer Windows sulla stessa rete privata. L’app mostra una richiesta di approvazione e consente di interrompere la sessione.",
+    "limits": "Il risultato riguarda soltanto la griglia. Il progetto non dimostra il controllo della schermata HOME, di altri giochi o la trasmissione del video della console.",
+    "repository": "https://github.com/JULEKYO/NX2-Control",
+    "releases": "https://github.com/JULEKYO/NX2-Control",
+    "checkedAt": "2026-12-24",
+    "history": [
+      {
+        "date": "2026-12-24",
+        "text": "Una piccola griglia di 64 caselle permette di verificare due cose distinte. Il comando inviato dal PC deve arrivare all’app e il computer deve poter leggere lo stato aggiornato della griglia."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-control.svg",
+    "coverAlt": "NX2 Control — Una prova su una griglia 8 × 8"
   }
 ]

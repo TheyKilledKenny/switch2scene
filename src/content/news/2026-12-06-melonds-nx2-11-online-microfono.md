@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: emulatori
 featured: true
 projects: ["melonds-nx2"]
-sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0","https://github.com/kiv9393/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb"]
+sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1", "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0", "https://github.com/Clutch0011/melonDS-NX2", "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0", "https://github.com/kiv9393/melonDS-NX2", "https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb", "https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84", "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766"]
 cover: "images/covers/news/melonds-nx2-11-online-microfono.svg"
 coverAlt: "melonDS NX2 1.1 — Online WFC, microfono e ZIP"
 ---
@@ -46,3 +46,9 @@ Il 13 dicembre Clutch0011 ha pubblicato **melonDS NX2 3.0** con il file NRO. Ruo
 Il 20 dicembre è stata integrata una modifica ai menu tattili. Dopo aver trascinato un elenco e sollevato il dito, la lista continua a scorrere e rallenta gradualmente. È una modifica ai sorgenti successiva alla 3.0. Non cambia la velocità di emulazione dei giochi.
 
 [Fonte originale](https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb)
+
+## Aggiornamento del 24 dicembre 2026 — Bordi più puliti in Pokémon Diamante e SoulSilver
+
+Aumentando la risoluzione oltre quella originale, il renderer OpenGL poteva allargare le fessure fra i poligoni. Il codice del 23 dicembre corregge il difetto e lascia i contorni disattivati per impostazione iniziale. Le modifiche sono nel sorgente, in attesa di una nuova distribuzione verificata.
+
+[Fonte 1](https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84) · [Fonte 2](https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766)
