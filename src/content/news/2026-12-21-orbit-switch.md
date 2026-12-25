@@ -5,7 +5,7 @@ description: "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti US
 date: "2026-12-21"
 category: pc-accessori
 projects: ["orbit-switch"]
-sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0","https://github.com/appleforever11/orbit-switch/tree/v0.2.1","https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd","https://github.com/appleforever11/orbit-switch","https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2","https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa"]
+sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0", "https://github.com/appleforever11/orbit-switch/tree/v0.2.1", "https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd", "https://github.com/appleforever11/orbit-switch", "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2", "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa", "https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7", "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3"]
 cover: "images/covers/news/orbit-switch.svg"
 coverAlt: "Orbit — Switch e computer via USB"
 ---
@@ -29,3 +29,11 @@ Con **Orbit 0.2.2** si possono inviare più file insieme. Il programma li trasfe
 Nella prova dell’autore tra Mac e Switch 2, il trasferimento di circa 4 GiB ha richiesto 36 secondi. La verifica ha aggiunto altri 33 secondi. I tempi dipendono anche dalla microSD e non sono stati replicati su Linux.
 
 [Fonte originale](https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2) · [Fonte complementare](https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa)
+
+## Aggiornamento del 25 dicembre 2026 — La libreria si consulta anche a console scollegata
+
+Orbit 1.0.1 consente di sfogliare 146 schede homebrew anche quando Switch 2 non è collegata al computer. Si possono cercare le app e preparare una selezione prima di accedere alla microSD. Il programma presenta i file da controllare prima dell’installazione.
+
+Le schermate dedicate alla libreria personale e agli aggiornamenti possono mostrare una copia datata dell’ultima scansione. Per conoscere il contenuto attuale della scheda serve una nuova lettura. Su Mac il progetto documenta anche l’integrazione con Finder tramite FSKit.
+
+[Fonte 1](https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7) · [Fonte 2](https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3)

@@ -6,7 +6,7 @@ date: "2026-12-17"
 category: pc-accessori
 featured: false
 projects: ["switch2-display"]
-sources: ["https://github.com/DarkEslariate/switch2-display", "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1", "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728", "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255", "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1"]
+sources: ["https://github.com/DarkEslariate/switch2-display", "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1", "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728", "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255", "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1", "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd"]
 cover: "images/covers/news/switch2-display.svg"
 coverAlt: "Switch 2 Display — Secondo monitor Windows"
 ---
@@ -26,3 +26,11 @@ Nella 1.1.1 la ricerca del PC sulla rete usa meno scansioni TCP. Il display virt
 [Fonte 1](https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728) · [Fonte 2](https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255)
 
 [Codice della versione 1.1.1](https://github.com/DarkEslariate/switch2-display/tree/v1.1.1)
+
+## Aggiornamento del 25 dicembre 2026 — Touch, giroscopio e Joy-Con 2 per controllare Windows
+
+Con la 1.2.0 la console può inviare al PC i tocchi sullo schermo e i comandi dei controller mentre mostra il desktop di Windows. Si può usare il Joy-Con 2 come mouse oppure presentare al gioco un controller virtuale Xbox 360 o DualShock 4.
+
+La modifica del 25 dicembre documenta anche giroscopio, vibrazione e collegamento USB. Il comportamento effettivo dipende dal programma Windows e dal tipo di controller che riconosce. Abbiamo verificato il tag della versione, senza prove dirette su hardware.
+
+[Fonte 1](https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd)

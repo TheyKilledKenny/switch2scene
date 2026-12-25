@@ -2338,7 +2338,8 @@
       ],
       "sources": [
         "https://github.com/Garnet0115/hen-switcher",
-        "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2"
+        "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2",
+        "https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7"
       ],
       "eventIds": [],
       "repositories": [
@@ -2350,6 +2351,12 @@
           "type": "release",
           "identifier": "v0.1.2",
           "url": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2"
+        },
+        {
+          "repository": "https://github.com/garnet0115/hen-switcher",
+          "type": "commit",
+          "identifier": "043e85fed3e2734740c2e8581de49a8c274d3af7",
+          "url": "https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7"
         }
       ],
       "versions": [
@@ -2484,6 +2491,34 @@
         "v0.9.0",
         "v2.1.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-25-hope-store.md",
+      "slug": "hope-store",
+      "title": "Hope Store cerca i nuovi port di HopeGoblin direttamente su GitHub",
+      "description": "La scheda Ports di Hope Store può ora cercare i progetti di HopeGoblin direttamente su GitHub. L’obiettivo è aggiornare il catalogo senza dover pubblicare una nuova versione del negozio per ogni titolo aggiunto.",
+      "date": "2026-12-25",
+      "category": "homebrew",
+      "projects": [
+        "hope-store"
+      ],
+      "sources": [
+        "https://github.com/hopegoblin-cr/hope-store",
+        "https://github.com/hopegoblin-cr/hope-store/commit/d65fed62ecf47d04b0a65d490ad2e4e7a97fab06"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hopegoblin-cr/hope-store"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hopegoblin-cr/hope-store",
+          "type": "commit",
+          "identifier": "d65fed62ecf47d04b0a65d490ad2e4e7a97fab06",
+          "url": "https://github.com/hopegoblin-cr/hope-store/commit/d65fed62ecf47d04b0a65d490ad2e4e7a97fab06"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-19-horizon-nx2.md",
@@ -3426,7 +3461,9 @@
         "https://github.com/ouncebrew/kaihen/pull/83",
         "https://github.com/ouncebrew/kaihen/pull/84",
         "https://github.com/ouncebrew/kaihen/pull/85",
-        "https://github.com/sunnyqeen/kaihen/commit/834d3a184667bf5c4b29e9916fc954f4bce76af9"
+        "https://github.com/sunnyqeen/kaihen/commit/834d3a184667bf5c4b29e9916fc954f4bce76af9",
+        "https://github.com/ouncebrew/kaihen/pull/86",
+        "https://github.com/ppkantorski/light-salt"
       ],
       "eventIds": [],
       "repositories": [
@@ -3434,6 +3471,7 @@
         "https://github.com/ouncebrew/kaihen",
         "https://github.com/ouncebrew/kaihen-plugin-manager",
         "https://github.com/panic0916/lumi-switch2-fix",
+        "https://github.com/ppkantorski/light-salt",
         "https://github.com/seanheuc/kaihen",
         "https://github.com/sunnyqeen/kaihen"
       ],
@@ -3665,6 +3703,12 @@
           "type": "commit",
           "identifier": "834d3a184667bf5c4b29e9916fc954f4bce76af9",
           "url": "https://github.com/sunnyqeen/kaihen/commit/834d3a184667bf5c4b29e9916fc954f4bce76af9"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "86",
+          "url": "https://github.com/ouncebrew/kaihen/pull/86"
         }
       ],
       "versions": [
@@ -4746,7 +4790,8 @@
         "https://github.com/zortos293/Lichii/commit/307632fb16961cf89fdc881346c864777763c314",
         "https://github.com/zortos293/Lichii/releases/tag/build-731",
         "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3",
-        "https://github.com/zortos293/Lichii/releases/tag/build-753"
+        "https://github.com/zortos293/Lichii/releases/tag/build-753",
+        "https://github.com/zortos293/Lichii/releases/tag/build-797"
       ],
       "eventIds": [],
       "repositories": [
@@ -4824,6 +4869,12 @@
           "type": "release",
           "identifier": "build-753",
           "url": "https://github.com/zortos293/Lichii/releases/tag/build-753"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "build-797",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/build-797"
         }
       ],
       "versions": [
@@ -4831,8 +4882,37 @@
         "build-650",
         "build-715",
         "build-731",
-        "build-753"
+        "build-753",
+        "build-797"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-25-light-salt.md",
+      "slug": "light-salt",
+      "title": "Light Salt misura gli FPS dei giochi su Switch 2. Cosa manca per usarlo?",
+      "description": "Light Salt nasce per mostrare quanti fotogrammi produce un gioco e a quale risoluzione disegna la scena. Il progetto di ppkantorski sposta il lavoro di misura dentro il gioco e lascia a un pannello come Status Monitor il compito di mostrare i dati.",
+      "date": "2026-12-25",
+      "category": "homebrew",
+      "projects": [
+        "light-salt"
+      ],
+      "sources": [
+        "https://github.com/ppkantorski/light-salt",
+        "https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ppkantorski/light-salt"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ppkantorski/light-salt",
+          "type": "commit",
+          "identifier": "99461a3d52d7080aa3f21e76f0c92bfd39203f30",
+          "url": "https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-loader-donor-main-npdm.md",
@@ -5738,8 +5818,8 @@
     {
       "file": "src/content/news/2026-12-10-n-launcher-045.md",
       "slug": "n-launcher-045",
-      "title": "N Launcher 0.0.45: fix grafico per Elden Ring e novità Switch 1",
-      "description": "Due release del 9 dicembre migliorano la gestione dei contenuti Switch 1 e correggono un crash grafico di Elden Ring.",
+      "title": "N Launcher 0.0.48 corregge l’avvio di Xenoblade Chronicles su Switch 2",
+      "description": "La versione natalizia corregge la scelta del programma nelle edizioni Switch 2 che includono più eseguibili.",
       "date": "2026-12-10",
       "category": "loaders",
       "projects": [
@@ -5749,7 +5829,10 @@
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.44",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45",
         "https://github.com/garza-eng/n-launcher-plus/commit/59db67007a89a56a97f153ac6f23b6a460cab739",
-        "https://github.com/garza-eng/n-launcher-plus/commit/4d8b7570b2b568eb047eefb721b5d2f678e77b3d"
+        "https://github.com/garza-eng/n-launcher-plus/commit/4d8b7570b2b568eb047eefb721b5d2f678e77b3d",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.48",
+        "https://github.com/davidkalil10/n-launcher/pull/55",
+        "https://github.com/davidkalil10/n-launcher/commit/df665cc78e07a9b50e858201a4d0bb7ff1fa0662"
       ],
       "eventIds": [],
       "repositories": [
@@ -5780,11 +5863,30 @@
           "type": "commit",
           "identifier": "4d8b7570b2b568eb047eefb721b5d2f678e77b3d",
           "url": "https://github.com/garza-eng/n-launcher-plus/commit/4d8b7570b2b568eb047eefb721b5d2f678e77b3d"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.48",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.48"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "pull",
+          "identifier": "55",
+          "url": "https://github.com/davidkalil10/n-launcher/pull/55"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "commit",
+          "identifier": "df665cc78e07a9b50e858201a4d0bb7ff1fa0662",
+          "url": "https://github.com/davidkalil10/n-launcher/commit/df665cc78e07a9b50e858201a4d0bb7ff1fa0662"
         }
       ],
       "versions": [
         "v0.0.44",
-        "v0.0.45"
+        "v0.0.45",
+        "v0.0.48"
       ]
     },
     {
@@ -6651,7 +6753,11 @@
         "https://github.com/Olmectron/nx2-flow/commit/b169b6df53ca7dcc994c9581ed894cc5081a428c",
         "https://github.com/Olmectron/nx2-flow/pull/178",
         "https://github.com/Olmectron/nx2-flow/issues/179",
-        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2"
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2",
+        "https://github.com/Olmectron/nx2-flow/pull/173",
+        "https://github.com/Olmectron/nx2-flow/pull/175",
+        "https://github.com/Olmectron/nx2-flow/pull/176",
+        "https://github.com/Olmectron/nx2-flow/pull/177"
       ],
       "eventIds": [],
       "repositories": [
@@ -6786,6 +6892,30 @@
           "type": "release",
           "identifier": "v0.9.2",
           "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "173",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/173"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "175",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/175"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "176",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/176"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "177",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/177"
         }
       ],
       "versions": [
@@ -7156,10 +7286,13 @@
         "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.4",
         "https://github.com/LNPANDY/NX2Apple/commit/65e0076938f5d1f239f344e92358006cf0cad0b7",
         "https://github.com/LNPANDY/NX2Apple/commit/e66506dc9fc445bb6357b769cd295639a5d2413e",
-        "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5"
+        "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5",
+        "https://github.com/KanekiCuba0/NX2Apple/commit/a65487f86d095661971bf37a77e9c0f2967befc7",
+        "https://github.com/KanekiCuba0/NX2Apple/commit/c305bfc6bc7b9f18798fbb856d7dff99f2f7dc42"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/kanekicuba0/nx2apple",
         "https://github.com/lnpandy/nx2apple"
       ],
       "events": [
@@ -7186,6 +7319,18 @@
           "type": "release",
           "identifier": "v1.5.5",
           "url": "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5"
+        },
+        {
+          "repository": "https://github.com/kanekicuba0/nx2apple",
+          "type": "commit",
+          "identifier": "a65487f86d095661971bf37a77e9c0f2967befc7",
+          "url": "https://github.com/KanekiCuba0/NX2Apple/commit/a65487f86d095661971bf37a77e9c0f2967befc7"
+        },
+        {
+          "repository": "https://github.com/kanekicuba0/nx2apple",
+          "type": "commit",
+          "identifier": "c305bfc6bc7b9f18798fbb856d7dff99f2f7dc42",
+          "url": "https://github.com/KanekiCuba0/NX2Apple/commit/c305bfc6bc7b9f18798fbb856d7dff99f2f7dc42"
         }
       ],
       "versions": [
@@ -7547,7 +7692,9 @@
         "https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd",
         "https://github.com/appleforever11/orbit-switch",
         "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2",
-        "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa"
+        "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa",
+        "https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7",
+        "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3"
       ],
       "eventIds": [],
       "repositories": [
@@ -7577,6 +7724,18 @@
           "type": "commit",
           "identifier": "186ad0953508b9f4672e775b0456fe03005cceaa",
           "url": "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "commit",
+          "identifier": "715e763eec1c504dfcf4456edb736904bdc812e7",
+          "url": "https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "commit",
+          "identifier": "4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3",
+          "url": "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3"
         }
       ],
       "versions": [
@@ -10358,7 +10517,8 @@
         "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1",
         "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728",
         "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255",
-        "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1"
+        "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1",
+        "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd"
       ],
       "eventIds": [],
       "repositories": [
@@ -10382,6 +10542,12 @@
           "type": "commit",
           "identifier": "3bea6078d2b7f42683a86ac4f2c83751064b6255",
           "url": "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255"
+        },
+        {
+          "repository": "https://github.com/darkeslariate/switch2-display",
+          "type": "commit",
+          "identifier": "22b98618af3287896e9edb8fb6e6477a8a681cfd",
+          "url": "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd"
         }
       ],
       "versions": [
@@ -11797,7 +11963,10 @@
         "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/19851885a654c0853077b9610caf701e1f5a2079",
         "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
         "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/649f3169f93d5c6ada9783ae7ef6419414e294ad",
-        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/9f9a2f711f257afa3b992090ee01684c533b56cf"
+        "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/9f9a2f711f257afa3b992090ee01684c533b56cf",
+        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/7ecb719485a841694092b3e68e363f2e5bfb6cd9",
+        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/cfbd865dc24ca651dcb5bef2167a4f41409ed269",
+        "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/02e9f89006d5d9088aaf9c12d639b455246c63aa"
       ],
       "eventIds": [],
       "repositories": [
@@ -11822,6 +11991,24 @@
           "type": "commit",
           "identifier": "9f9a2f711f257afa3b992090ee01684c533b56cf",
           "url": "https://github.com/xiangpenpendexiaoye/zelda-notes-offline-nx2/commit/9f9a2f711f257afa3b992090ee01684c533b56cf"
+        },
+        {
+          "repository": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
+          "type": "commit",
+          "identifier": "7ecb719485a841694092b3e68e363f2e5bfb6cd9",
+          "url": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/7ecb719485a841694092b3e68e363f2e5bfb6cd9"
+        },
+        {
+          "repository": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
+          "type": "commit",
+          "identifier": "cfbd865dc24ca651dcb5bef2167a4f41409ed269",
+          "url": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/cfbd865dc24ca651dcb5bef2167a4f41409ed269"
+        },
+        {
+          "repository": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes",
+          "type": "commit",
+          "identifier": "02e9f89006d5d9088aaf9c12d639b455246c63aa",
+          "url": "https://github.com/xbcyl813/openwrt-nx2-zeldanotes/commit/02e9f89006d5d9088aaf9c12d639b455246c63aa"
         }
       ],
       "versions": []
