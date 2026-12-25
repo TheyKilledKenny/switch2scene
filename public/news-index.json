@@ -4901,7 +4901,8 @@
         "https://github.com/zortos293/Lichii/releases/tag/build-731",
         "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3",
         "https://github.com/zortos293/Lichii/releases/tag/build-753",
-        "https://github.com/zortos293/Lichii/releases/tag/build-797"
+        "https://github.com/zortos293/Lichii/releases/tag/build-797",
+        "https://github.com/zortos293/Lichii/commit/c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1"
       ],
       "eventIds": [],
       "repositories": [
@@ -4985,6 +4986,12 @@
           "type": "release",
           "identifier": "build-797",
           "url": "https://github.com/zortos293/Lichii/releases/tag/build-797"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1",
+          "url": "https://github.com/zortos293/Lichii/commit/c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1"
         }
       ],
       "versions": [
@@ -8119,7 +8126,8 @@
         "https://github.com/jerbanpls/pkp2nx-rw/commit/2515256345fd86fdded48a755613df9f700109f3",
         "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.3.2",
         "https://github.com/jerbanpls/pkp2nx-rw/commit/69ce5c820ee98a4bd39e0c3449e8607265d9673b",
-        "https://github.com/jerbanpls/pkp2nx-rw/commit/05e4e76bf9e1df3a88989327e6572bc1edcf663c"
+        "https://github.com/jerbanpls/pkp2nx-rw/commit/05e4e76bf9e1df3a88989327e6572bc1edcf663c",
+        "https://github.com/traumzip/Ounce2NX/commit/26325aa4f36d02e3d9458894a9d510ef5d4d7cec"
       ],
       "eventIds": [],
       "repositories": [
@@ -8271,6 +8279,12 @@
           "type": "commit",
           "identifier": "05e4e76bf9e1df3a88989327e6572bc1edcf663c",
           "url": "https://github.com/jerbanpls/pkp2nx-rw/commit/05e4e76bf9e1df3a88989327e6572bc1edcf663c"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "commit",
+          "identifier": "26325aa4f36d02e3d9458894a9d510ef5d4d7cec",
+          "url": "https://github.com/traumzip/Ounce2NX/commit/26325aa4f36d02e3d9458894a9d510ef5d4d7cec"
         }
       ],
       "versions": [

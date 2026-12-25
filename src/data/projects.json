@@ -2534,8 +2534,8 @@
     "name": "Ounce2NX",
     "author": "traumzip",
     "category": "porting",
-    "version": "0.1.6.3",
-    "checkedAt": "2026-12-20",
+    "version": "0.1.7.1",
+    "checkedAt": "2026-12-25",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
@@ -2587,6 +2587,10 @@
       {
         "date": "2026-12-20",
         "text": "La 0.1.6.3 del 19 dicembre corregge secondo l’autore il crash al menu introdotto nelle due versioni precedenti. Per beneficiare della correzione occorre ricreare la conversione. Il progetto riguarda la prima Switch."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Donkey Kong Bananza, risolti due arresti nei menu. Il changelog della 0.1.7.1 segnala una correzione per gli arresti nel guardaroba e nella scheda di stato. Per applicarla, gli sviluppatori chiedono di rigenerare le immagini dei menu con la nuova versione prima di ricostruire il titolo. Si possono conservare filmati e pacchetto shader della 0.1.7."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
@@ -3124,7 +3128,7 @@
     "name": "Lichii",
     "category": "pc-accessori",
     "author": "zortos293 e contributori",
-    "version": "2026.12.4 (build 797)",
+    "version": "2026.12.5 (build 817)",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale Switch e Switch 2 per sistemi esterni.",
     "requirements": "Dalla build 753 servono GPU e driver con Vulkan. Usare contenuti propri.",
@@ -3172,6 +3176,10 @@
       {
         "date": "2026-12-25",
         "text": "La build 797 corregge diversi difetti grafici. La versione 2026.12.4 interviene sui crash dei driver AMD in Windows e sui personaggi che potevano sparire o apparire neri in Super Mario Galaxy 2. In Breath of the Wild i segnali del cannocchiale ora dovrebbero cadere nel punto mirato. In Ocarina of Time è stato corretto un lampo nero alla chiusura del menu sopra i 60 fps."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Build 817, attenzione ai file personali prima di aggiornare. Chi ha già usato Restore Previous Version dovrebbe controllare la cartella .update-backup dentro la directory di Lichii. Su Linux è nascosta. Gli sviluppatori avvertono che il prossimo aggiornamento potrebbe cancellare i file rimasti lì. Se ci sono giochi, mod o file di ReShade, chiudete Lichii e salvatene una copia fuori dalla cartella prima di procedere."
       }
     ],
     "checkedAt": "2026-12-25",
