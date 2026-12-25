@@ -85,6 +85,10 @@
       {
         "date": "2026-12-25",
         "text": "Il contatore degli FPS si sposta in un plugin. La proposta 86 di ppkantorski introduce plugin caricati direttamente nei giochi a 64 bit di Switch e Switch 2. Prevede inoltre che i plugin abbiano accesso agli otto core per impostazione iniziale. Il conteggio degli FPS passerebbe a Light Salt, che può comunicare anche la risoluzione a Status Monitor."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Scorciatoie per scegliere le mod all’avvio. La proposta 87 di sunnyqeen permetterebbe di associare combinazioni di tasti a profili LayeredFS diversi. Per esempio, due profili potrebbero puntare a cartelle differenti per lo stesso titolo. Si potrebbero anche raggruppare più identificativi di gioco."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -184,6 +188,10 @@
       {
         "date": "2026-12-25",
         "text": "Cinque modifiche integrate per i giochi della prima Switch. Il 25 dicembre il team ha integrato cinque contributi nel loader. Con uno schermo a 120 Hz alcuni titoli Switch possono superare i 60 fps. In una prova con Hatsune Miku l’autore riporta 118–120 fps. In altri giochi aumentare la frequenza può accelerare anche le animazioni."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Parametri automatici e mod disattivate, sei proposte in esame. La proposta 188 leggerebbe dalla lista di sistema le impostazioni di compatibilità del gioco, lasciando la possibilità di cambiarle a mano. L’autore riporta una prova con Breath of the Wild 1.6.0 su firmware 23.0.1. La 187 affronta un caso in cui una mod disattivata poteva ancora applicare una modifica e causare un arresto."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -367,7 +375,7 @@
     "name": "N Launcher",
     "category": "loaders",
     "author": "davidkalil10",
-    "version": "0.0.48",
+    "version": "0.0.52",
     "checkedAt": "2026-12-25",
     "status": "Release pubblica (sperimentale)",
     "description": "Game manager sperimentale con gestione salvataggi SD, mod e profili memoria.",
@@ -375,7 +383,7 @@
     "details": "FAT32 split RomFS, isolamento DLC, correzioni memoria grafica e salvataggi Kirby Air Riders. Release 0.0.44–0.0.45: decompressione RomFS, DLC Switch 1 e fix grafico Elden Ring.",
     "limits": "Compatibilità dipendente da titolo e donor; risultati dell'autore, non indipendenti. Backup dei salvataggi consigliato.",
     "repository": "https://github.com/davidkalil10/n-launcher",
-    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.45",
+    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.52",
     "history": [
       {
         "date": "2026-12-19",
@@ -408,6 +416,10 @@
       {
         "date": "2026-12-25",
         "text": "Come cambia la scelta del programma. Alcune edizioni Switch 2 contengono più programmi. N Launcher poteva selezionare quello sbagliato. La 0.0.48 riconosce la variante nativa e il team riferisce che Xenoblade Chronicles Definitive Edition Switch 2 Edition 2.0.0 ora si avvia. I test citati comprendono salvataggi, audio e vibrazione."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Avvio diretto e overlay per singolo gioco. Con la 0.0.52 chi usa l’avvio diretto può scegliere per ciascun gioco della prima Switch se attivare il pannello in sovrimpressione. La modalità diretta è opzionale e riguarda i titoli a 64 bit. È arrivata con la 0.0.51 e si basa sul lavoro di nx2-flow 0.9.2."
       }
     ],
     "cover": "images/covers/projects/n-launcher.svg",
@@ -1167,8 +1179,8 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.14.4",
-    "checkedAt": "2026-12-12",
+    "version": "0.15.7 (alpha Switch 2)",
+    "checkedAt": "2026-12-25",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione con gare online, nuovi personaggi e musica personalizzata.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
@@ -1196,6 +1208,10 @@
       {
         "date": "2026-12-12",
         "text": "0.14.4: Correzione della desincronizzazione online con Sonic's Shoes e Shadow's Shoes; aggiornamenti incrementali."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Riders Rebuilt 0.15.7 include il setup per Switch 2. La release del 23 dicembre aggiunge alla modalità storia lo schermo condiviso fino a quattro giocatori. Il pacchetto Switch 2 resta in alpha e consente soltanto il gioco offline. Gli autori confermano la compilazione, ma non hanno provato questa versione sulla console."
       }
     ]
   },
@@ -1817,7 +1833,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "1.1.0",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1873,6 +1889,10 @@
       {
         "date": "2026-12-24",
         "text": "Nuove opzioni grafiche nella build del 24 dicembre. La versione sperimentale aggiunge al percorso grafico NVN filtri per attenuare le scalettature, effetti di post-produzione e generazione di fotogrammi intermedi. I limiti di 90 e 120 fps possono ora adeguare la frequenza dello schermo emulato. Selezionare 120 fps non garantisce che il gioco produca 120 fotogrammi reali al secondo."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Controller su Linux e ripresa delle partite. La build sperimentale del 25 dicembre corregge la gestione dei controller Switch 2 collegati via Bluetooth LE su Linux. Per Mario Kart World attiva di default il percorso grafico dedicato alle GPU AMD."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -6270,7 +6290,7 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "1.4.9",
+    "version": "1.8.1 (documentazione)",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
@@ -6278,7 +6298,7 @@
     "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
     "repository": "https://github.com/3decker/3decker-NX",
     "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.4.9",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-25",
     "history": [
       {
         "date": "2026-12-18",
@@ -6287,6 +6307,10 @@
       {
         "date": "2026-12-19",
         "text": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "La 1.8.1 avvisa quando serve un altro APK. Su Android il controllo della variante dell’app arriva prima della preparazione del gioco. Un nuovo comando permette di rimuovere i dati generati durante la preparazione e ripartire da zero. Le pause più brevi durante i salvataggi riguardano i giochi della prima Switch. Le note del 25 dicembre non documentano un ampliamento della compatibilità Switch 2."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -7977,7 +8001,7 @@
     "name": "OunceTube",
     "category": "homebrew",
     "author": "nyathea",
-    "version": "0.15.0 (codice)",
+    "version": "0.15.2 (codice)",
     "status": "In sviluppo",
     "description": "OunceTube riprende la versione per smart TV di YouTube e la adatta ai comandi di Switch 2. Il client è indipendente da Google e Nintendo.",
     "requirements": "Il progetto richiede una Switch 2 con kaiHEN. Per la ricerca vocale YouTube chiede il consenso a ricevere la registrazione del microfono.",
@@ -8002,6 +8026,10 @@
       {
         "date": "2026-12-25",
         "text": "Comandi video e tastiera dei commenti. Con i video correlati nascosti, la freccia verso il basso non fa più sparire i comandi di riproduzione. La barra di avanzamento e i pulsanti restano in basso. Nella schermata dei commenti la tastiera a schermo si trova subito prima del comando vocale, anche durante una modifica. Queste correzioni seguono il passaggio alla 0.15.0 nei sorgenti."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Arrivano i 120 Hz nel codice della 0.15.2. Il progetto ha aggiunto la gestione dei 120 Hz. Il valore indica quante volte al secondo lo schermo può aggiornarsi. Un video a 60 fps mantiene i suoi 60 fotogrammi distinti anche su un display a 120 Hz. La modifica è visibile nei sorgenti, mentre resta da verificare la disponibilità del pacchetto aggiornato."
       }
     ],
     "cover": "images/covers/projects/ouncetube.svg",
@@ -8305,5 +8333,143 @@
     ],
     "cover": "images/covers/projects/hope-store.svg",
     "coverAlt": "Hope Store — Il catalogo dei port"
+  },
+  {
+    "slug": "ghostship-switch2",
+    "name": "Ghostship Switch 2",
+    "category": "porting",
+    "author": "Pyro1992",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Pyro1992 ha presentato il 25 dicembre una versione nativa di Ghostship per Switch 2. Il port amatoriale di Super Mario 64 usa OpenGL e permette di allargare la visuale oltre i bordi dello schermo originale.",
+    "requirements": "Servono una Switch 2 predisposta per gli homebrew e i dati estratti dalla propria copia americana o giapponese di Super Mario 64. Il progetto non include il gioco.",
+    "details": "Il progetto parte da Ghostship Nautilus Alfa 3.0.0. Lo sviluppatore indica fino a 120 fotogrammi al secondo a 1080p e una modalità sperimentale per TV a 4K e 60 fps. Chi preferisce rifinire i dettagli può provare i pacchetti di texture HD e il filtro MSAA per attenuare le scalettature.",
+    "limits": "Il README cita il pacchetto v1.0.0. Disponibilità del file e prestazioni su console non sono state verificate in modo indipendente. Il progetto non indica un firmware minimo.",
+    "repository": "https://github.com/Pyro1992/ghostship-switch2",
+    "releases": "https://github.com/Pyro1992/ghostship-switch2",
+    "checkedAt": "2026-12-25",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "Pyro1992 ha presentato il 25 dicembre una versione nativa di Ghostship per Switch 2. Il port amatoriale di Super Mario 64 usa OpenGL e permette di allargare la visuale oltre i bordi dello schermo originale."
+      }
+    ],
+    "cover": "images/covers/projects/ghostship-switch2.svg",
+    "coverAlt": "Ghostship Switch 2 — Il castello in widescreen"
+  },
+  {
+    "slug": "fear-recomp",
+    "name": "F.E.A.R. Recompiled",
+    "category": "porting",
+    "author": "Hostility554",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Dopo il secondo capitolo, anche il primo F.E.A.R. ha un progetto dedicato a Switch 2. Hostility554 ha ricompilato per ARM64 il codice della versione PC del 2005.",
+    "requirements": "Occorrono una copia personale di F.E.A.R. Platinum Collection 1.08 di GOG e un ambiente homebrew funzionante su Switch 2. Le espansioni restano escluse.",
+    "details": "Secondo l’autore funzionano i combattimenti, la fisica, i filmati, i controlli analogici e i salvataggi. La media di 58 fps a 720p nasconde cali nelle sparatorie più affollate e brevi scatti ai checkpoint. Le prove riportate riguardano la campagna principale.",
+    "limits": "La documentazione della 0.1.0 segnala difetti grafici nelle zone in ombra. Non abbiamo verificato direttamente il pacchetto né misurato le prestazioni.",
+    "repository": "https://github.com/Hostility554/FEAR-Recomp",
+    "releases": "https://github.com/Hostility554/FEAR-Recomp",
+    "checkedAt": "2026-12-25",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "Dopo il secondo capitolo, anche il primo F.E.A.R. ha un progetto dedicato a Switch 2. Hostility554 ha ricompilato per ARM64 il codice della versione PC del 2005."
+      }
+    ],
+    "cover": "images/covers/projects/fear-recomp.svg",
+    "coverAlt": "F.E.A.R. Recompiled — La campagna del primo episodio"
+  },
+  {
+    "slug": "sdcardprobe",
+    "name": "SDCardProbe",
+    "category": "homebrew",
+    "author": "kazumogux",
+    "version": "1.2.0",
+    "status": "Versione documentata",
+    "description": "Due microSD con la stessa velocità dichiarata possono impiegare tempi diversi per leggere tanti piccoli file. SDCardProbe 1.2.0 misura anche questa differenza direttamente sulla console.",
+    "requirements": "Il programma richiede una Switch 2 con kaiHEN già funzionante. Il firmware di riferimento è 23.0.1. Per misurare la scrittura crea un file temporaneo da 256 MiB sulla scheda.",
+    "details": "Oltre alla capacità e alle velocità sequenziali, il programma misura il tempo richiesto da 2.000 letture casuali da 4 KiB. Nelle prove del 24 dicembre, le schede sotto i 300 microsecondi di media hanno dato risultati migliori all’avvio di kaiHEN tramite Civilization VII rispetto a quelle sopra i 600.",
+    "limits": "Il confronto comprende appena 5–10 tentativi per scheda. I tempi osservati non bastano a prevedere il successo di un avvio né a certificare la sicurezza di una microSD.",
+    "repository": "https://github.com/kazumogux/sd-card-probe-ns2",
+    "releases": "https://github.com/kazumogux/sd-card-probe-ns2",
+    "checkedAt": "2026-12-25",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "Due microSD con la stessa velocità dichiarata possono impiegare tempi diversi per leggere tanti piccoli file. SDCardProbe 1.2.0 misura anche questa differenza direttamente sulla console."
+      }
+    ],
+    "cover": "images/covers/projects/sdcardprobe.svg",
+    "coverAlt": "SDCardProbe — Quanto risponde la microSD?"
+  },
+  {
+    "slug": "twinbridge",
+    "name": "TwinBridge",
+    "category": "pc-accessori",
+    "author": "Kumari-Yuuki",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "TwinBridge collega i Joy-Con 2 al PC via Bluetooth Low Energy e traduce i comandi per i giochi Windows. La console può restare spenta.",
+    "requirements": "Servono Windows 10 o 11, Bluetooth LE e controller compatibili. Per usare i Joy-Con 2 sul PC non occorre modificare Switch 2.",
+    "details": "Il programma può presentare al gioco un controller virtuale Xbox 360 oppure un Joy-Con. Oltre ai pulsanti, il progetto documenta il movimento dei sensori inerziali, la vibrazione e la possibilità di usare il sensore ottico come mouse.",
+    "limits": "Secondo l’autore si conserva l’associazione con la console. Non abbiamo provato il passaggio tra PC e Switch 2 né verificato tutte le versioni del firmware dei controller.",
+    "repository": "https://github.com/Kumari-Yuuki/TwinBridge",
+    "releases": "https://github.com/Kumari-Yuuki/TwinBridge",
+    "checkedAt": "2026-12-25",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "TwinBridge collega i Joy-Con 2 al PC via Bluetooth Low Energy e traduce i comandi per i giochi Windows. La console può restare spenta."
+      }
+    ],
+    "cover": "images/covers/projects/twinbridge.svg",
+    "coverAlt": "TwinBridge — Joy-Con 2 su Windows"
+  },
+  {
+    "slug": "devopsnx2",
+    "name": "DevOpsNX2",
+    "category": "homebrew",
+    "author": "amariscalc",
+    "version": "0.1.7 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Chi sviluppa homebrew può controllare dalla console se una compilazione su GitHub Actions è riuscita e individuare il passaggio che si è fermato. DevOpsNX2 offre questa funzione in anteprima nei sorgenti.",
+    "requirements": "Il progetto usa C++17, SDL2 e libounce. Serve un ambiente HBMenu già funzionante e una connessione per ottenere informazioni aggiornate da GitHub.",
+    "details": "Dalla lista delle esecuzioni si può scendere fino ai singoli lavori e ai rispettivi passaggi. La vista è in sola lettura. Il programma comprende anche strumenti di diagnostica di rete e un riferimento per i comandi consultabile offline.",
+    "limits": "La documentazione è già passata dalla 0.1.4 alla 0.1.7. Le immagini dimostrative e le prove sul computer di sviluppo lasciano da verificare il funzionamento su console.",
+    "repository": "https://github.com/amariscalc/DevOpsNX2",
+    "releases": "https://github.com/amariscalc/DevOpsNX2",
+    "checkedAt": "2026-12-25",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "Chi sviluppa homebrew può controllare dalla console se una compilazione su GitHub Actions è riuscita e individuare il passaggio che si è fermato. DevOpsNX2 offre questa funzione in anteprima nei sorgenti."
+      }
+    ],
+    "cover": "images/covers/projects/devopsnx2.svg",
+    "coverAlt": "DevOpsNX2 — Lo stato delle build su console"
+  },
+  {
+    "slug": "bivouac",
+    "name": "Bivouac",
+    "category": "pc-accessori",
+    "author": "boreale-labs",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Bivouac permette di consultare da browser un catalogo in 15 lingue che comprende Switch, Switch 2, PS4, PS5 e televisori LG e Samsung.",
+    "requirements": "Basta un browser per consultare le schede. I requisiti per eseguire un programma dipendono invece dalla piattaforma e dalla singola applicazione.",
+    "details": "Una persona valuta ogni nuova scheda. Un controllo automatico giornaliero consulta poi il repository del progetto e la sua ultima versione pubblicata. Il catalogo è disponibile anche in JSON per chi vuole riutilizzare i dati.",
+    "limits": "Il controllo dei file pubblicati non certifica che un homebrew funzioni sulla propria console. Prima di scegliere una versione conviene verificare la documentazione dello sviluppatore.",
+    "repository": "https://github.com/boreale-labs/Bivouac",
+    "releases": "https://github.com/boreale-labs/Bivouac",
+    "checkedAt": "2026-12-25",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "Bivouac permette di consultare da browser un catalogo in 15 lingue che comprende Switch, Switch 2, PS4, PS5 e televisori LG e Samsung."
+      }
+    ],
+    "cover": "images/covers/projects/bivouac.svg",
+    "coverAlt": "Bivouac — Un indice in 15 lingue"
   }
 ]

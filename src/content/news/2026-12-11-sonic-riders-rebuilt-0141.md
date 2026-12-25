@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: porting
 featured: false
 projects: ["sonic-riders-rebuilt"]
-sources: ["https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.4"]
+sources: ["https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0", "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1", "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.4", "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.7", "https://github.com/teclilla18/sonic-riders-recomp/blob/main/docs/SWITCH2-ALPHA.md"]
 cover: "images/covers/news/sonic-riders-rebuilt-0141.svg"
 coverAlt: "Riders Rebuilt 0.14.1 — Shadow online"
 ---
@@ -24,3 +24,11 @@ Il menu è stato riorganizzato in un pannello laterale e si possono usare brani 
 ## Aggiornamento del 12 dicembre — versione 0.14.4
 
 La release del 12 dicembre corregge la desincronizzazione online quando si selezionano Sonic's Shoes o Shadow's Shoes su dispositivi differenti. Gli aggiornamenti ricompilano solo le parti modificate su PC, Linux e setup Switch. Tutti i partecipanti devono usare la 0.14.4 (protocollo online 28). L'autore riferisce test PC/Linux e compilazione delle sette build, incluso il pacchetto sperimentale Switch 2, ma non nuovi test hardware sulla console.
+
+## Aggiornamento del 25 dicembre 2026 — Riders Rebuilt 0.15.7 include il setup per Switch 2
+
+La release del 23 dicembre aggiunge alla modalità storia lo schermo condiviso fino a quattro giocatori. Il pacchetto Switch 2 resta in alpha e consente soltanto il gioco offline. Gli autori confermano la compilazione, ma non hanno provato questa versione sulla console.
+
+Serve un PC per la preparazione e una copia personale della versione GameCube americana GXEE8P. La prova su firmware 23.0.1 con kaiHEN 20261117.1 riguarda una precedente alpha. Resta da verificare anche lo schermo condiviso su Switch 2.
+
+[Fonte 1](https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.7) · [Fonte 2](https://github.com/teclilla18/sonic-riders-recomp/blob/main/docs/SWITCH2-ALPHA.md)

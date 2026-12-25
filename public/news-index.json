@@ -15,7 +15,8 @@
         "https://github.com/3decker/3decker-NX",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.4.9",
-        "https://github.com/3decker/3decker-NX/releases/tag/v1.4.5"
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.4.5",
+        "https://github.com/3decker/3decker-NX/commit/bd8b6158002a86c4e15863430f246aab09fbbfb0"
       ],
       "eventIds": [],
       "repositories": [
@@ -39,6 +40,12 @@
           "type": "release",
           "identifier": "v1.4.5",
           "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.4.5"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "commit",
+          "identifier": "bd8b6158002a86c4e15863430f246aab09fbbfb0",
+          "url": "https://github.com/3decker/3decker-NX/commit/bd8b6158002a86c4e15863430f246aab09fbbfb0"
         }
       ],
       "versions": [
@@ -295,6 +302,26 @@
         "v0.2.1-pre",
         "v1.1.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-25-bivouac.md",
+      "slug": "bivouac",
+      "title": "Bivouac raccoglie gli homebrew per Switch 2 e altre piattaforme",
+      "description": "Bivouac permette di consultare da browser un catalogo in 15 lingue che comprende Switch, Switch 2, PS4, PS5 e televisori LG e Samsung.",
+      "date": "2026-12-25",
+      "category": "pc-accessori",
+      "projects": [
+        "bivouac"
+      ],
+      "sources": [
+        "https://github.com/boreale-labs/Bivouac"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/boreale-labs/bivouac"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-18-bl616-dualsense-switch2.md",
@@ -868,6 +895,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-25-devopsnx2.md",
+      "slug": "devopsnx2",
+      "title": "DevOpsNX2 mostra su Switch 2 dove si interrompe una build di GitHub",
+      "description": "Chi sviluppa homebrew può controllare dalla console se una compilazione su GitHub Actions è riuscita e individuare il passaggio che si è fermato. DevOpsNX2 offre questa funzione in anteprima nei sorgenti.",
+      "date": "2026-12-25",
+      "category": "homebrew",
+      "projects": [
+        "devopsnx2"
+      ],
+      "sources": [
+        "https://github.com/amariscalc/DevOpsNX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/amariscalc/devopsnx2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-dkb-recomp.md",
       "slug": "dkb-recomp",
       "title": "DKB Recomp 0.7.0: Bananza su PC con nuove opzioni grafiche",
@@ -1267,7 +1314,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261222",
         "https://github.com/Eglantine-Community/Eglantine/pull/1320",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225"
       ],
       "eventIds": [],
       "repositories": [
@@ -1327,6 +1375,12 @@
           "type": "release",
           "identifier": "daily-20261224",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261225",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225"
         }
       ],
       "versions": [
@@ -1335,6 +1389,7 @@
         "daily-20261222",
         "daily-20261223",
         "daily-20261224",
+        "daily-20261225",
         "v0.1.0",
         "v1.0.1",
         "v1.1.0"
@@ -1631,6 +1686,26 @@
       "versions": [
         "v0.3.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-25-fear-recomp.md",
+      "slug": "fear-recomp",
+      "title": "F.E.A.R. su Switch 2, l’autore riporta 58 fps medi a 720p",
+      "description": "Dopo il secondo capitolo, anche il primo F.E.A.R. ha un progetto dedicato a Switch 2. Hostility554 ha ricompilato per ARM64 il codice della versione PC del 2005.",
+      "date": "2026-12-25",
+      "category": "porting",
+      "projects": [
+        "fear-recomp"
+      ],
+      "sources": [
+        "https://github.com/Hostility554/FEAR-Recomp"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hostility554/fear-recomp"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-20-fear2-recomp.md",
@@ -1994,6 +2069,26 @@
           "url": "https://github.com/Garnet0115/gh-updater/commit/7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9"
         }
       ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-25-ghostship-switch2.md",
+      "slug": "ghostship-switch2",
+      "title": "Super Mario 64 su Switch 2 con Ghostship, fino a 120 fps in Full HD",
+      "description": "Pyro1992 ha presentato il 25 dicembre una versione nativa di Ghostship per Switch 2. Il port amatoriale di Super Mario 64 usa OpenGL e permette di allargare la visuale oltre i bordi dello schermo originale.",
+      "date": "2026-12-25",
+      "category": "porting",
+      "projects": [
+        "ghostship-switch2"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/ghostship-switch2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/ghostship-switch2"
+      ],
+      "events": [],
       "versions": []
     },
     {
@@ -3471,7 +3566,8 @@
         "https://github.com/ouncebrew/kaihen/pull/85",
         "https://github.com/sunnyqeen/kaihen/commit/834d3a184667bf5c4b29e9916fc954f4bce76af9",
         "https://github.com/ouncebrew/kaihen/pull/86",
-        "https://github.com/ppkantorski/light-salt"
+        "https://github.com/ppkantorski/light-salt",
+        "https://github.com/ouncebrew/kaihen/pull/87"
       ],
       "eventIds": [],
       "repositories": [
@@ -3717,6 +3813,12 @@
           "type": "pull",
           "identifier": "86",
           "url": "https://github.com/ouncebrew/kaihen/pull/86"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "87",
+          "url": "https://github.com/ouncebrew/kaihen/pull/87"
         }
       ],
       "versions": [
@@ -5826,7 +5928,7 @@
     {
       "file": "src/content/news/2026-12-10-n-launcher-045.md",
       "slug": "n-launcher-045",
-      "title": "N Launcher 0.0.48 corregge l’avvio di Xenoblade Chronicles su Switch 2",
+      "title": "N Launcher 0.0.52 permette di scegliere l’overlay per ogni gioco Switch in avvio diretto",
       "description": "La versione natalizia corregge la scelta del programma nelle edizioni Switch 2 che includono più eseguibili.",
       "date": "2026-12-10",
       "category": "loaders",
@@ -5840,7 +5942,9 @@
         "https://github.com/garza-eng/n-launcher-plus/commit/4d8b7570b2b568eb047eefb721b5d2f678e77b3d",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.48",
         "https://github.com/davidkalil10/n-launcher/pull/55",
-        "https://github.com/davidkalil10/n-launcher/commit/df665cc78e07a9b50e858201a4d0bb7ff1fa0662"
+        "https://github.com/davidkalil10/n-launcher/commit/df665cc78e07a9b50e858201a4d0bb7ff1fa0662",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.52",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.49"
       ],
       "eventIds": [],
       "repositories": [
@@ -5889,12 +5993,26 @@
           "type": "commit",
           "identifier": "df665cc78e07a9b50e858201a4d0bb7ff1fa0662",
           "url": "https://github.com/davidkalil10/n-launcher/commit/df665cc78e07a9b50e858201a4d0bb7ff1fa0662"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.52",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.52"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.49",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.49"
         }
       ],
       "versions": [
         "v0.0.44",
         "v0.0.45",
-        "v0.0.48"
+        "v0.0.48",
+        "v0.0.49",
+        "v0.0.52"
       ]
     },
     {
@@ -6765,7 +6883,13 @@
         "https://github.com/Olmectron/nx2-flow/pull/173",
         "https://github.com/Olmectron/nx2-flow/pull/175",
         "https://github.com/Olmectron/nx2-flow/pull/176",
-        "https://github.com/Olmectron/nx2-flow/pull/177"
+        "https://github.com/Olmectron/nx2-flow/pull/177",
+        "https://github.com/Olmectron/nx2-flow/pull/188",
+        "https://github.com/Olmectron/nx2-flow/pull/187",
+        "https://github.com/Olmectron/nx2-flow/pull/184",
+        "https://github.com/Olmectron/nx2-flow/pull/185",
+        "https://github.com/Olmectron/nx2-flow/pull/189",
+        "https://github.com/Olmectron/nx2-flow/pull/190"
       ],
       "eventIds": [],
       "repositories": [
@@ -6924,6 +7048,42 @@
           "type": "pull",
           "identifier": "177",
           "url": "https://github.com/Olmectron/nx2-flow/pull/177"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "188",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/188"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "187",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/187"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "184",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/184"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "185",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/185"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "189",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/189"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "190",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/190"
         }
       ],
       "versions": [
@@ -8326,7 +8486,9 @@
         "https://github.com/nyathea/ouncetube/commit/ae40d97d5fa54043d721373c70d32e546d7a34f8",
         "https://github.com/nyathea/ouncetube/commit/59807cf50979f3cd3020ac922b4469889a1f736f",
         "https://github.com/nyathea/ouncetube/commit/a837a4d4111a3747b9791007a063880c4160a0ec",
-        "https://github.com/nyathea/ouncetube/commit/645f7f375c1c1c3dfe4be015fe750f4a131fb085"
+        "https://github.com/nyathea/ouncetube/commit/645f7f375c1c1c3dfe4be015fe750f4a131fb085",
+        "https://github.com/nyathea/ouncetube/commit/4c0522ab59509629912e16a38f8ef0678eeb0989",
+        "https://github.com/nyathea/ouncetube/commit/355e091e8801f8cbef4b02e95d290598c3c9a10e"
       ],
       "eventIds": [],
       "repositories": [
@@ -8380,6 +8542,18 @@
           "type": "commit",
           "identifier": "645f7f375c1c1c3dfe4be015fe750f4a131fb085",
           "url": "https://github.com/nyathea/ouncetube/commit/645f7f375c1c1c3dfe4be015fe750f4a131fb085"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncetube",
+          "type": "commit",
+          "identifier": "4c0522ab59509629912e16a38f8ef0678eeb0989",
+          "url": "https://github.com/nyathea/ouncetube/commit/4c0522ab59509629912e16a38f8ef0678eeb0989"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncetube",
+          "type": "commit",
+          "identifier": "355e091e8801f8cbef4b02e95d290598c3c9a10e",
+          "url": "https://github.com/nyathea/ouncetube/commit/355e091e8801f8cbef4b02e95d290598c3c9a10e"
         }
       ],
       "versions": []
@@ -9445,6 +9619,26 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-25-sdcardprobe.md",
+      "slug": "sdcardprobe",
+      "title": "SDCardProbe misura la latenza della microSD su Switch 2",
+      "description": "Due microSD con la stessa velocità dichiarata possono impiegare tempi diversi per leggere tanti piccoli file. SDCardProbe 1.2.0 misura anche questa differenza direttamente sulla console.",
+      "date": "2026-12-25",
+      "category": "homebrew",
+      "projects": [
+        "sdcardprobe"
+      ],
+      "sources": [
+        "https://github.com/kazumogux/sd-card-probe-ns2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kazumogux/sd-card-probe-ns2"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-18-seedfusion.md",
       "slug": "seedfusion",
       "title": "SeedFusion: libreria giochi e supporto USB",
@@ -9875,7 +10069,9 @@
       "sources": [
         "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.0",
         "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.1",
-        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.4"
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.4",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.7",
+        "https://github.com/teclilla18/sonic-riders-recomp/blob/main/docs/SWITCH2-ALPHA.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -9899,12 +10095,19 @@
           "type": "release",
           "identifier": "v0.14.4",
           "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.4"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.15.7",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.15.7"
         }
       ],
       "versions": [
         "v0.14.0",
         "v0.14.1",
-        "v0.14.4"
+        "v0.14.4",
+        "v0.15.7"
       ]
     },
     {
@@ -11398,6 +11601,26 @@
         "v1.0.0",
         "v1.2.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-25-twinbridge.md",
+      "slug": "twinbridge",
+      "title": "TwinBridge porta su Windows il mouse ottico dei Joy-Con 2",
+      "description": "TwinBridge collega i Joy-Con 2 al PC via Bluetooth Low Energy e traduce i comandi per i giochi Windows. La console può restare spenta.",
+      "date": "2026-12-25",
+      "category": "pc-accessori",
+      "projects": [
+        "twinbridge"
+      ],
+      "sources": [
+        "https://github.com/Kumari-Yuuki/TwinBridge"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kumari-yuuki/twinbridge"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-24-twinjoy.md",
