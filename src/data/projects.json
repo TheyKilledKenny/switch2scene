@@ -7781,7 +7781,7 @@
     "limits": "Il primo episodio e La Camera dei Segreti richiedono port distinti.",
     "repository": "https://github.com/cyberpunkych/hp1-nx2",
     "releases": "https://github.com/cyberpunkych/hp1-nx2",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "history": [
       {
         "date": "2026-12-24",
@@ -7790,6 +7790,10 @@
       {
         "date": "2026-12-24",
         "text": "Un progetto separato per il secondo capitolo. Il 24 dicembre cyberpunkych ha pubblicato i sorgenti di [Flipendo HP2 per Switch 2](/switch2scene/news/hp2-nx2/). La Camera dei Segreti richiede i dati del secondo gioco PC e ha un proprio eseguibile."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Dialoghi completi fino all’ultimo fotogramma audio. Una correzione del 24 dicembre evita che la fine delle battute venga tagliata nei file MPEG privi di spazio aggiuntivo dopo l’ultimo fotogramma audio. I log sulla microSD sono ora disattivati per impostazione iniziale. La modifica riguarda il primo episodio."
       }
     ],
     "cover": "images/covers/projects/flipendo-nx2.svg",
@@ -7800,7 +7804,7 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "Sorgenti",
+    "version": "0.6.0 (codice)",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
     "requirements": "È una libreria da integrare nel proprio progetto. Le finestre sovrapposte al gioco richiedono un plugin kaiHEN compatibile.",
@@ -7808,7 +7812,7 @@
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
     "releases": "https://github.com/capibawa/nx2-imgui",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "history": [
       {
         "date": "2026-12-24",
@@ -7821,6 +7825,10 @@
       {
         "date": "2026-12-24",
         "text": "Un plugin FTP per i trasferimenti di file. Nel codice del 24 dicembre è comparso un server FTP sotto forma di plugin. La funzione è separata dai menu grafici e riguarda lo scambio di file in rete. Mancano ancora una verifica del pacchetto distribuito e una prova diretta sulla console."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "La 0.6.0 chiarisce il limite con Ultrahand. I pannelli di nx2-imgui e quelli di Ultrahand non possono restare attivi contemporaneamente. È una distinzione importante per chi vede sparire un menu durante il gioco. Il progetto indica come riferimento il codice di kaiHEN dal 19 dicembre in avanti. Il numero 0.6.0 compare nei sorgenti, senza conferma del pacchetto compilato."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -7969,7 +7977,7 @@
     "name": "OunceTube",
     "category": "homebrew",
     "author": "nyathea",
-    "version": "0.14.1 (codice)",
+    "version": "0.15.0 (codice)",
     "status": "In sviluppo",
     "description": "OunceTube riprende la versione per smart TV di YouTube e la adatta ai comandi di Switch 2. Il client è indipendente da Google e Nintendo.",
     "requirements": "Il progetto richiede una Switch 2 con kaiHEN. Per la ricerca vocale YouTube chiede il consenso a ricevere la registrazione del microfono.",
@@ -7977,7 +7985,7 @@
     "limits": "L’autore segnala che alcuni video possono risultare incompatibili quando YouTube li distribuisce in un formato protetto. Le risoluzioni dichiarate dipendono anche dal flusso disponibile.",
     "repository": "https://github.com/nyathea/ouncetube",
     "releases": "https://github.com/nyathea/ouncetube",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-25",
     "history": [
       {
         "date": "2026-12-24",
@@ -7990,6 +7998,10 @@
       {
         "date": "2026-12-24",
         "text": "Riproduzione senza account. Il codice della 0.14.1 interviene sulla riproduzione in modalità ospite. La compilazione standard mantiene il JIT. La presenza della modifica nei sorgenti non certifica la disponibilità di un nuovo pacchetto."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Comandi video e tastiera dei commenti. Con i video correlati nascosti, la freccia verso il basso non fa più sparire i comandi di riproduzione. La barra di avanzamento e i pulsanti restano in basso. Nella schermata dei commenti la tastiera a schermo si trova subito prima del comando vocale, anche durante una modifica. Queste correzioni seguono il passaggio alla 0.15.0 nei sorgenti."
       }
     ],
     "cover": "images/covers/projects/ouncetube.svg",

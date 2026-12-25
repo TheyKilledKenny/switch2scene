@@ -5,7 +5,7 @@ description: "OunceTube riprende la versione per smart TV di YouTube e la adatta
 date: "2026-12-24"
 category: homebrew
 projects: ["ouncetube"]
-sources: ["https://github.com/nyathea/ouncetube", "https://github.com/nyathea/ouncetube/commit/a34dcf008ad8a6676c14223668335de71d447fbc", "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78", "https://github.com/nyathea/ouncetube/commit/cea56b20804e5f3c2daa4d2aaf684a39286c96c8"]
+sources: ["https://github.com/nyathea/ouncetube", "https://github.com/nyathea/ouncetube/commit/a34dcf008ad8a6676c14223668335de71d447fbc", "https://github.com/nyathea/ouncetube/commit/fbcf30f9cb16f8da1f7733d0fbdef0b9ae396d78", "https://github.com/nyathea/ouncetube/commit/cea56b20804e5f3c2daa4d2aaf684a39286c96c8", "https://github.com/nyathea/ouncetube/commit/37a8494e95efb64dafda2a583860c3f0e0bd207d", "https://github.com/nyathea/ouncetube/commit/ae40d97d5fa54043d721373c70d32e546d7a34f8", "https://github.com/nyathea/ouncetube/commit/59807cf50979f3cd3020ac922b4469889a1f736f", "https://github.com/nyathea/ouncetube/commit/a837a4d4111a3747b9791007a063880c4160a0ec", "https://github.com/nyathea/ouncetube/commit/645f7f375c1c1c3dfe4be015fe750f4a131fb085"]
 cover: "images/covers/news/ouncetube.svg"
 coverAlt: "OunceTube — Dal televisore alla modalità portatile"
 ---
@@ -35,3 +35,9 @@ La configurazione di compilazione attiva il JIT, che traduce il codice durante l
 Il codice della 0.14.1 interviene sulla riproduzione in modalità ospite. La compilazione standard mantiene il JIT. La presenza della modifica nei sorgenti non certifica la disponibilità di un nuovo pacchetto.
 
 [Fonte 1](https://github.com/nyathea/ouncetube/commit/cea56b20804e5f3c2daa4d2aaf684a39286c96c8)
+
+## Aggiornamento del 25 dicembre 2026 — Comandi video e tastiera dei commenti
+
+Con i video correlati nascosti, la freccia verso il basso non fa più sparire i comandi di riproduzione. La barra di avanzamento e i pulsanti restano in basso. Nella schermata dei commenti la tastiera a schermo si trova subito prima del comando vocale, anche durante una modifica. Queste correzioni seguono il passaggio alla 0.15.0 nei sorgenti.
+
+[Fonte 1](https://github.com/nyathea/ouncetube/commit/37a8494e95efb64dafda2a583860c3f0e0bd207d) · [Fonte 2](https://github.com/nyathea/ouncetube/commit/ae40d97d5fa54043d721373c70d32e546d7a34f8) · [Fonte 3](https://github.com/nyathea/ouncetube/commit/59807cf50979f3cd3020ac922b4469889a1f736f) · [Fonte 4](https://github.com/nyathea/ouncetube/commit/a837a4d4111a3747b9791007a063880c4160a0ec) · [Fonte 5](https://github.com/nyathea/ouncetube/commit/645f7f375c1c1c3dfe4be015fe750f4a131fb085)
