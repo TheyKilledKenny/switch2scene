@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: homebrew
 featured: false
 projects: ["chlorine"]
-sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1","https://github.com/Ben216k/Chlorine","https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060","https://github.com/ouncebrew/kaihen/pull/77"]
+sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1", "https://github.com/Ben216k/Chlorine", "https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine", "https://github.com/ouncebrew/kaihen/pull/66", "https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060", "https://github.com/ouncebrew/kaihen/pull/77", "https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3", "https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52", "https://github.com/ouncebrew/kaihen/pull/89"]
 cover: "images/covers/news/chlorine-crash-reporter.svg"
 coverAlt: "Chlorine — Diagnostica dei crash"
 ---
@@ -36,3 +36,11 @@ La proposta **#77** di Ben216k porterebbe in kaiHEN la parte di Chlorine che scr
 La richiesta è ancora aperta al 21 dicembre. Il sistema proposto non copre gli arresti dei moduli KIP e la sua presenza nel codice in revisione non implica che sia incluso nella release ufficiale.
 
 [Fonte originale](https://github.com/ouncebrew/kaihen/pull/77)
+
+## Aggiornamento del 26 dicembre 2026 — Chlorine identifica i plugin nei rapporti di errore
+
+Il codice della 1.3.0 riconosce i nomi dei programmi di sistema e controlla la presenza delle funzioni di diagnostica di kaiHEN. Il 26 dicembre sono arrivati anche i nomi dei plugin nei rapporti e correzioni per i casi in cui mancava la sequenza delle chiamate.
+
+Serve una variante compatibile di kaiHEN. L’autore segnala rischi di ban legati alle modifiche dei moduli di sistema. La proposta 89 per integrare la funzione è ancora aperta. Non abbiamo confermato una distribuzione della 1.3.0 già compilata.
+
+[Fonte 1](https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3) · [Fonte 2](https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52) · [Fonte 3](https://github.com/ouncebrew/kaihen/pull/89)

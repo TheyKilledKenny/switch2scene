@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -89,6 +89,10 @@
       {
         "date": "2026-12-25",
         "text": "Scorciatoie per scegliere le mod all’avvio. La proposta 87 di sunnyqeen permetterebbe di associare combinazioni di tasti a profili LayeredFS diversi. Per esempio, due profili potrebbero puntare a cartelle differenti per lo stesso titolo. Si potrebbero anche raggruppare più identificativi di gioco."
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Un rapporto anche quando si blocca un plugin. Ben216k propone di inviare al servizio di diagnostica creport le informazioni sugli arresti dei plugin. Per provare la modifica ha provocato intenzionalmente un errore in un plugin di test e riferisce di aver ottenuto il rapporto previsto. Le proposte 89 e 77 risultano ancora aperte il 26 dicembre. La prova non estende la compatibilità di kaiHEN ad altri firmware."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -1833,7 +1837,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "1.1.0",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1893,6 +1897,10 @@
       {
         "date": "2026-12-25",
         "text": "Controller su Linux e ripresa delle partite. La build sperimentale del 25 dicembre corregge la gestione dei controller Switch 2 collegati via Bluetooth LE su Linux. Per Mario Kart World attiva di default il percorso grafico dedicato alle GPU AMD."
+      },
+      {
+        "date": "2026-12-26",
+        "text": "La build del 26 dicembre corregge gli arresti a schermo intero. La nuova anteprima per PC interviene sugli arresti associati alle finestre di dialogo e alla modalità a schermo intero di Windows. Corregge anche il disegno degli oggetti opachi e la misurazione del tempo impiegato dalla GPU. Una lettura più precisa dei tempi non implica, da sola, un aumento dei fotogrammi al secondo."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -3287,7 +3295,7 @@
     "name": "Chlorine",
     "author": "Ben216k",
     "category": "homebrew",
-    "version": "1.1.1",
+    "version": "1.3.0 (codice)",
     "status": "Release pubblica",
     "description": "Crash reporter non cifrato per sviluppatori Switch 2.",
     "requirements": "Switch 2 con fork kaiHEN 20261207.chlorine, basato sul commit 28e3044; firmware di riferimento della scena 23.0.1, non esplicitamente confermato per Chlorine.",
@@ -3295,7 +3303,7 @@
     "limits": "Sostituisce creport e scrive nella cronologia errori; rischio ban esplicitamente dichiarato. Non intercetta tutti i crash.",
     "repository": "https://github.com/Ben216k/Chlorine",
     "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-26",
     "history": [
       {
         "date": "2026-12-17",
@@ -3312,6 +3320,10 @@
       {
         "date": "2026-12-21",
         "text": "La proposta #77 di Ben216k porterebbe in kaiHEN la parte di Chlorine che scrive i rapporti di arresto. Chi segnala un problema potrebbe allegare un file di testo con i dettagli dell’errore. Chlorine 1.2.1 sa già leggere il formato proposto."
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Chlorine identifica i plugin nei rapporti di errore. Il codice della 1.3.0 riconosce i nomi dei programmi di sistema e controlla la presenza delle funzioni di diagnostica di kaiHEN. Il 26 dicembre sono arrivati anche i nomi dei plugin nei rapporti e correzioni per i casi in cui mancava la sequenza delle chiamate."
       }
     ],
     "cover": "images/covers/projects/chlorine.svg",
@@ -4118,7 +4130,7 @@
     "author": "thedavidweng",
     "category": "homebrew",
     "version": "0.1.0",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-26",
     "status": "Release pubblica (sperimentale)",
     "description": "Un gestore nativo per le applicazioni NRO, distinto da kaiHEN Updater.",
     "requirements": "Switch 2 con kaiHEN; test iniziali dichiarati su 23.0.1; Internet per aggiornamenti.",
@@ -4134,6 +4146,10 @@
       {
         "date": "2026-12-02",
         "text": "0.1.0: prima release pubblica."
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Meno lavoro per ricontrollare il catalogo. La modifica del 26 dicembre ottimizza la verifica del catalogo e la gestione dei dati già scaricati. L’app si occupa degli homebrew in formato NRO. Non aggiorna kaiHEN. Il cambiamento compare nei sorgenti e non indica una nuova release."
       }
     ],
     "cover": "images/covers/projects/kaiupdater.svg",
@@ -4786,9 +4802,13 @@
       {
         "date": "2026-12-24",
         "text": "Due nuovi titoli in preparazione. Il ramo di superzeldalink contiene modifiche per Metroid Prime 4 in edizione Switch 2 e Mewgenics. Il progetto ha anche separato la gestione dei file NUP da quella delle cartelle di gioco. Le modifiche riguardano il fork dedicato a Civilization VII. Per entrambi i titoli manca ancora una conferma di funzionamento in partita."
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Multiplayer da tavolo e nuove prove sui giochi. Il progetto riporta prove in modalità da tavolo con più giocatori per il titolo indicato come Nintendo Switch Sports Resort 1.1.0. Per Mewgenics è documentata una sessione di sei minuti con memoria aggiuntiva. Non basta per stabilire se si possa completare il gioco."
       }
     ],
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-26",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
@@ -5510,7 +5530,7 @@
     "limits": "Prestazioni dichiarate dall'autore, non verificate indipendentemente; firmware esatto non specificato.",
     "repository": "https://github.com/DarkEslariate/switch2-display",
     "releases": "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
     "history": [
       {
         "date": "2026-12-17",
@@ -5523,6 +5543,10 @@
       {
         "date": "2026-12-25",
         "text": "Touch, giroscopio e Joy-Con 2 per controllare Windows. Con la 1.2.0 la console può inviare al PC i tocchi sullo schermo e i comandi dei controller mentre mostra il desktop di Windows. Si può usare il Joy-Con 2 come mouse oppure presentare al gioco un controller virtuale Xbox 360 o DualShock 4."
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Una beta per estendere il desktop Linux. La beta 0.1.0 del programma per Linux crea uno schermo virtuale con VKMS e invia il video alla console in H.264. L’autore riporta una prova via USB su Switch 2 e indica fino a 120 fps a 1080p. È disponibile anche un collegamento Wi-Fi. Il supporto alle distribuzioni Linux resta parziale."
       }
     ],
     "cover": "images/covers/projects/switch2-display.svg",
@@ -7836,7 +7860,7 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "0.6.0 (codice)",
+    "version": "0.9.0 (in preparazione)",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
     "requirements": "È una libreria da integrare nel proprio progetto. Le finestre sovrapposte al gioco richiedono un plugin kaiHEN compatibile.",
@@ -7844,7 +7868,7 @@
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
     "releases": "https://github.com/capibawa/nx2-imgui",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
     "history": [
       {
         "date": "2026-12-24",
@@ -7861,6 +7885,10 @@
       {
         "date": "2026-12-25",
         "text": "La 0.6.0 chiarisce il limite con Ultrahand. I pannelli di nx2-imgui e quelli di Ultrahand non possono restare attivi contemporaneamente. È una distinzione importante per chi vede sparire un menu durante il gioco. Il progetto indica come riferimento il codice di kaiHEN dal 19 dicembre in avanti. Il numero 0.6.0 compare nei sorgenti, senza conferma del pacchetto compilato."
+      },
+      {
+        "date": "2026-12-26",
+        "text": "Il pannello ricorda le impostazioni di velocità. Le modifiche del 26 dicembre permettono di conservare le opzioni Game Speed e correggono la sincronizzazione alla chiusura del pannello. Sono state preparate le note della 0.9.0. La presenza di queste modifiche in un pacchetto pubblicato resta da confermare."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -8479,5 +8507,166 @@
     ],
     "cover": "images/covers/projects/bivouac.svg",
     "coverAlt": "Bivouac — Un indice in 15 lingue"
+  },
+  {
+    "slug": "ouncecontrol",
+    "name": "OunceControl",
+    "category": "homebrew",
+    "author": "rushinzz",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Avete un DualSense o un controller Xbox in casa? OunceControl punta a farli usare su Switch 2 insieme ad altri pad, con un massimo dichiarato di quattro dispositivi. Il primo codice pubblico risale al 26 dicembre.",
+    "requirements": "Serve una versione recente di kaiHEN. Il firmware di riferimento è 23.0.1. La compatibilità dei singoli controller va controllata nella documentazione.",
+    "details": "Il progetto di rushinzz gestisce collegamenti USB, Bluetooth e ricevitori a 2,4 GHz. I profili permettono di rimappare i tasti. Una schermata di prova mostra il movimento degli stick e la risposta dei grilletti. Il supporto al giroscopio dipende dal modello.",
+    "limits": "Per ora la vibrazione funziona nelle prove e negli homebrew compatibili. Nei giochi commerciali resta esclusa, così come il risveglio della console tramite controller Bluetooth di terze parti. Non abbiamo testato i pad su console.",
+    "repository": "https://github.com/rushinzz/OunceControl",
+    "releases": "https://github.com/rushinzz/OunceControl",
+    "checkedAt": "2026-12-26",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "text": "Avete un DualSense o un controller Xbox in casa? OunceControl punta a farli usare su Switch 2 insieme ad altri pad, con un massimo dichiarato di quattro dispositivi. Il primo codice pubblico risale al 26 dicembre."
+      }
+    ],
+    "cover": "images/covers/projects/ouncecontrol.svg",
+    "coverAlt": "OunceControl — Fino a quattro controller"
+  },
+  {
+    "slug": "ns2upload",
+    "name": "NS2Upload",
+    "category": "homebrew",
+    "author": "phantomptr",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "NS2Upload permette di gestire da browser i backup dei salvataggi di tutti i profili, delle mod e delle configurazioni. Dopo la prima copia, i backup incrementali evitano di duplicare i dati rimasti uguali. I giochi sono esclusi.",
+    "requirements": "La prova documentata riguarda il firmware 23.0.1 con kaiHEN 20261208.1. Il PC deve essere raggiungibile dalla console.",
+    "details": "Il 23 dicembre lo sviluppatore ha copiato 2,7 GiB in 172 secondi su una sola console e ha ripristinato una cartella e un salvataggio di prova. Per il ripristino occorre confermare sulla console. I dati viaggiano cifrati, ma le copie conservate sul PC restano in chiaro.",
+    "limits": "Mancano prove di ripristino dopo una vera interruzione di corrente e verifiche equivalenti su Windows e macOS. Prima di affidare al programma una partita importante, conservate una copia separata.",
+    "repository": "https://github.com/phantomptr/ns2upload",
+    "releases": "https://github.com/phantomptr/ns2upload",
+    "checkedAt": "2026-12-26",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "text": "NS2Upload permette di gestire da browser i backup dei salvataggi di tutti i profili, delle mod e delle configurazioni. Dopo la prima copia, i backup incrementali evitano di duplicare i dati rimasti uguali. I giochi sono esclusi."
+      }
+    ],
+    "cover": "images/covers/projects/ns2upload.svg",
+    "coverAlt": "NS2Upload — Backup incrementali sul PC"
+  },
+  {
+    "slug": "reforged-nx2",
+    "name": "Reforged NX2",
+    "category": "porting",
+    "author": "portyport",
+    "version": "Beta pubblica",
+    "status": "Beta",
+    "description": "Il progetto amatoriale Reforged NX2 permette di affrontare le campagne e caricare mappe personalizzate usando i dati della propria copia PC di Warcraft III Reforged. Sono previsti salvataggi e comandi con mouse e tastiera USB.",
+    "requirements": "Serve una copia PC della versione 3.0.1.24371 e occorrono circa 35 GB liberi sulla microSD. Il progetto richiede kaiHEN, con firmware di riferimento 23.0.1.",
+    "details": "Lo sviluppatore riporta 59–60 fps in modalità Performance e 30–54 in Quality nelle scene provate. Le prove coprono solo una parte delle missioni. Restano da verificare le battaglie più affollate e la possibilità di completare tutte le campagne.",
+    "limits": "La beta non comprende Battle.net né l’editor delle mappe. Le prestazioni indicate sono quelle riferite dall’autore.",
+    "repository": "https://github.com/portyport/ReforgedNX2",
+    "releases": "https://github.com/portyport/ReforgedNX2",
+    "checkedAt": "2026-12-26",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "text": "Il progetto amatoriale Reforged NX2 permette di affrontare le campagne e caricare mappe personalizzate usando i dati della propria copia PC di Warcraft III Reforged. Sono previsti salvataggi e comandi con mouse e tastiera USB."
+      }
+    ],
+    "cover": "images/covers/projects/reforged-nx2.svg",
+    "coverAlt": "Reforged NX2 — Strategia con mouse e tastiera"
+  },
+  {
+    "slug": "ounsu",
+    "name": "ounsu!",
+    "category": "porting",
+    "author": "NoelleTGS",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Nel port amatoriale di osu! lazer per Switch 2 si può ora provare un percorso alternativo per leggere i tasti USB mentre si punta con una tavoletta grafica.",
+    "requirements": "Il progetto richiede HBMenu e kaiHEN. Il firmware di riferimento è 23.0.1.",
+    "details": "Il codice del 25 dicembre punta a superare il limite di 125 letture al secondo del percorso standard. L’opzione è disattivata all’avvio. L’autore riporta prove con tre tastiere, senza quantificare il guadagno di latenza durante un brano.",
+    "limits": "I punteggi online e il multiplayer sono disabilitati. Lo sviluppatore segnala rischi per l’account. La modifica è documentata nei sorgenti, la disponibilità in un pacchetto compilato resta da verificare.",
+    "repository": "https://github.com/NoelleTGS/ounsu",
+    "releases": "https://github.com/NoelleTGS/ounsu",
+    "checkedAt": "2026-12-26",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "text": "Nel port amatoriale di osu! lazer per Switch 2 si può ora provare un percorso alternativo per leggere i tasti USB mentre si punta con una tavoletta grafica."
+      }
+    ],
+    "cover": "images/covers/projects/ounsu.svg",
+    "coverAlt": "ounsu! — Tastiera e tavoletta insieme"
+  },
+  {
+    "slug": "ouncerpc-vencord",
+    "name": "OunceRPC for Vencord",
+    "category": "pc-accessori",
+    "author": "DaanVanHorssen",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il plugin di DaanVanHorssen sostituisce il programma Python sul computer di chi usa OunceRPC. Una volta associata la console sulla rete locale, Vencord aggiorna lo stato di Discord con il titolo in esecuzione.",
+    "requirements": "Servono il modulo OunceRPC sulla console con kaiHEN e una compilazione di Vencord da sorgente sul PC. Il progetto non indica un firmware minimo specifico.",
+    "details": "L’autore dichiara di aver provato la comunicazione con una console e con un simulatore del protocollo. La ricerca delle immagini può comunicare gli identificativi dei giochi a servizi esterni.",
+    "limits": "Si tratta di un plugin non ufficiale. Le modifiche al client possono comportare rischi per l’account Discord. Non abbiamo verificato il pacchetto precompilato.",
+    "repository": "https://github.com/DaanVanHorssen/ouncerpc-vencord",
+    "releases": "https://github.com/DaanVanHorssen/ouncerpc-vencord",
+    "checkedAt": "2026-12-26",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "text": "Il plugin di DaanVanHorssen sostituisce il programma Python sul computer di chi usa OunceRPC. Una volta associata la console sulla rete locale, Vencord aggiorna lo stato di Discord con il titolo in esecuzione."
+      }
+    ],
+    "cover": "images/covers/projects/ouncerpc-vencord.svg",
+    "coverAlt": "OunceRPC for Vencord — Il gioco nello stato Discord"
+  },
+  {
+    "slug": "ultranx2-updater",
+    "name": "UltraNX2 Updater",
+    "category": "homebrew",
+    "author": "Ultra-NX",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. Permette di scegliere tra un file ZIP già presente sulla scheda e una versione pubblicata online.",
+    "requirements": "Serve una versione di kaiHEN con supporto alla ricarica a caldo. Il firmware di riferimento è 23.0.1, ma il solo numero del firmware non basta per stabilire se la funzione sia presente.",
+    "details": "L’utilità deriva dall’aggiornatore di kaiHEN. Dopo aver copiato i file può chiedere a kaiHEN di ricaricarsi senza un riavvio completo della console.",
+    "limits": "L’aggiornamento riguarda i file della raccolta. Il progetto non estende la compatibilità a nuovi firmware. La disponibilità del binario e il funzionamento su console non sono stati verificati direttamente.",
+    "repository": "https://github.com/Ultra-NX/UltraNX2-Updater",
+    "releases": "https://github.com/Ultra-NX/UltraNX2-Updater",
+    "checkedAt": "2026-12-26",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "text": "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. Permette di scegliere tra un file ZIP già presente sulla scheda e una versione pubblicata online."
+      }
+    ],
+    "cover": "images/covers/projects/ultranx2-updater.svg",
+    "coverAlt": "UltraNX2 Updater — Aggiornare la raccolta"
+  },
+  {
+    "slug": "ounze-quake",
+    "name": "oUnZe Quake",
+    "category": "porting",
+    "author": "nealcobu-1989",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Chi conserva i dati originali di Quake può scegliere quale edizione giocare su Switch 2. Il port amatoriale usa vkQuake e Vulkan e supporta le espansioni e le mod.",
+    "requirements": "Occorrono una copia personale del gioco e una Switch 2 in grado di eseguire homebrew. I dati del gioco sono esclusi dal port.",
+    "details": "Il progetto include la mira con il giroscopio. Tra i contenuti compatibili figurano anche Dimension of the Past e Dimension of the Machine. Le partite via rete IPv4 hanno ricevuto poche prove secondo la documentazione.",
+    "limits": "Il progetto offre anche codice per la prima Switch. Su quel modello gli autori non riferiscono prove su console. La data di una nuova versione compilata per Switch 2 resta da confermare.",
+    "repository": "https://github.com/nealcobu-1989/oUnZe-Quake",
+    "releases": "https://github.com/nealcobu-1989/oUnZe-Quake",
+    "checkedAt": "2026-12-26",
+    "history": [
+      {
+        "date": "2026-12-26",
+        "text": "Chi conserva i dati originali di Quake può scegliere quale edizione giocare su Switch 2. Il port amatoriale usa vkQuake e Vulkan e supporta le espansioni e le mod."
+      }
+    ],
+    "cover": "images/covers/projects/ounze-quake.svg",
+    "coverAlt": "oUnZe Quake — Quake con Vulkan"
   }
 ]

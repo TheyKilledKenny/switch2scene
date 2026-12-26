@@ -540,7 +540,10 @@
         "https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine",
         "https://github.com/ouncebrew/kaihen/pull/66",
         "https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060",
-        "https://github.com/ouncebrew/kaihen/pull/77"
+        "https://github.com/ouncebrew/kaihen/pull/77",
+        "https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3",
+        "https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52",
+        "https://github.com/ouncebrew/kaihen/pull/89"
       ],
       "eventIds": [],
       "repositories": [
@@ -578,6 +581,24 @@
           "type": "pull",
           "identifier": "77",
           "url": "https://github.com/ouncebrew/kaihen/pull/77"
+        },
+        {
+          "repository": "https://github.com/ben216k/chlorine",
+          "type": "commit",
+          "identifier": "323530c0f3a9413393aaa4d80af3ccb8a18e58c3",
+          "url": "https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3"
+        },
+        {
+          "repository": "https://github.com/ben216k/chlorine",
+          "type": "commit",
+          "identifier": "2bab81c184050f591a0e3de894d205e1338c9f52",
+          "url": "https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "89",
+          "url": "https://github.com/ouncebrew/kaihen/pull/89"
         }
       ],
       "versions": [
@@ -1315,7 +1336,8 @@
         "https://github.com/Eglantine-Community/Eglantine/pull/1320",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225",
+        "https://github.com/Eglantine-Community/Eglantine/releases"
       ],
       "eventIds": [],
       "repositories": [
@@ -3567,7 +3589,8 @@
         "https://github.com/sunnyqeen/kaihen/commit/834d3a184667bf5c4b29e9916fc954f4bce76af9",
         "https://github.com/ouncebrew/kaihen/pull/86",
         "https://github.com/ppkantorski/light-salt",
-        "https://github.com/ouncebrew/kaihen/pull/87"
+        "https://github.com/ouncebrew/kaihen/pull/87",
+        "https://github.com/ouncebrew/kaihen/pull/89"
       ],
       "eventIds": [],
       "repositories": [
@@ -3819,6 +3842,12 @@
           "type": "pull",
           "identifier": "87",
           "url": "https://github.com/ouncebrew/kaihen/pull/87"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "89",
+          "url": "https://github.com/ouncebrew/kaihen/pull/89"
         }
       ],
       "versions": [
@@ -4175,7 +4204,8 @@
       "sources": [
         "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0",
         "https://github.com/thedavidweng/kaiupdater",
-        "https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8"
+        "https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8",
+        "https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740"
       ],
       "eventIds": [],
       "repositories": [
@@ -4193,6 +4223,12 @@
           "type": "commit",
           "identifier": "3faebbdf7ea158d399ff161ff4c8403a789170e8",
           "url": "https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8"
+        },
+        {
+          "repository": "https://github.com/thedavidweng/kaiupdater",
+          "type": "commit",
+          "identifier": "72ba1a69306b2cc872d8aac0eee9868444618740",
+          "url": "https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740"
         }
       ],
       "versions": [
@@ -4522,6 +4558,23 @@
         "v0.1.0",
         "v0.1.1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-26-kernel-switch2-socankam.md",
+      "slug": "kernel-switch2-socankam",
+      "title": "Possibile exploit del kernel di Switch 2, perché il cambio di giudizio non basta",
+      "description": "SoulDBMiner rivede la sua valutazione sulla dichiarazione di SoCanKam. Mancano ancora una dimostrazione pubblica e una conferma indipendente.",
+      "date": "2026-12-26",
+      "category": "jailbreak",
+      "projects": [],
+      "sources": [
+        "https://bettergamingyt.com/news/2026-12-26-switch-2-kernel-exploit-claim",
+        "https://souldbminerr.github.io/blog/posts/2026-12/kernel_exploit/"
+      ],
+      "eventIds": [],
+      "repositories": [],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-11-kirikiroid2-nx2.md",
@@ -6166,6 +6219,42 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-26-ns2upload.md",
+      "slug": "ns2upload",
+      "title": "NS2Upload conserva più versioni dei salvataggi di Switch 2 sul PC",
+      "description": "NS2Upload permette di gestire da browser i backup dei salvataggi di tutti i profili, delle mod e delle configurazioni. Dopo la prima copia, i backup incrementali evitano di duplicare i dati rimasti uguali. I giochi sono esclusi.",
+      "date": "2026-12-26",
+      "category": "homebrew",
+      "projects": [
+        "ns2upload"
+      ],
+      "sources": [
+        "https://github.com/phantomptr/ns2upload",
+        "https://github.com/phantomptr/ns2upload/commit/a15d73f54ee2a8f6bec40977374c5777c94dc8b1",
+        "https://github.com/phantomptr/ns2upload/commit/6e86bbe6ef24183fd82d814b42c284c8316c97f5",
+        "https://github.com/phantomptr/ns2upload/blob/main/docs/TESTING.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/phantomptr/ns2upload"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "commit",
+          "identifier": "a15d73f54ee2a8f6bec40977374c5777c94dc8b1",
+          "url": "https://github.com/phantomptr/ns2upload/commit/a15d73f54ee2a8f6bec40977374c5777c94dc8b1"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "commit",
+          "identifier": "6e86bbe6ef24183fd82d814b42c284c8316c97f5",
+          "url": "https://github.com/phantomptr/ns2upload/commit/6e86bbe6ef24183fd82d814b42c284c8316c97f5"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-12-ns2xn64-enhanced.md",
       "slug": "ns2xn64-enhanced",
       "title": "NS2xN64-Enhanced 1.0.0: due core N64 e giochi da NAS",
@@ -7125,7 +7214,11 @@
         "https://github.com/capibawa/nx2-imgui/commit/539d00e1a69cb5bef5b2e116baf333bfc06a76aa",
         "https://github.com/capibawa/nx2-imgui/commit/61dc18f3ebf59683b3c67682c3a4ab3167ec2ebf",
         "https://github.com/capibawa/nx2-imgui/commit/bd44f27ba37e82d1789053a02a600a5618c38bec",
-        "https://github.com/capibawa/nx2-imgui/commit/27fac83671d98cbe18a642f1fbe75921c3cd00fd"
+        "https://github.com/capibawa/nx2-imgui/commit/27fac83671d98cbe18a642f1fbe75921c3cd00fd",
+        "https://github.com/capibawa/nx2-imgui/commit/80ed04bb9c410c61e5f50a44686d2bc51a9e9ece",
+        "https://github.com/capibawa/nx2-imgui/commit/bec2af33fd96c1747b84a1e3ef3a4fa59e9f9667",
+        "https://github.com/capibawa/nx2-imgui/commit/f1fbfd24e44d96c371fa9e06b2c129d5cc226a72",
+        "https://github.com/capibawa/nx2-imgui/commit/4aee0d642bfb86fce5c31b0467f063d2f8f29f8c"
       ],
       "eventIds": [],
       "repositories": [
@@ -7161,6 +7254,30 @@
           "type": "commit",
           "identifier": "27fac83671d98cbe18a642f1fbe75921c3cd00fd",
           "url": "https://github.com/capibawa/nx2-imgui/commit/27fac83671d98cbe18a642f1fbe75921c3cd00fd"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "80ed04bb9c410c61e5f50a44686d2bc51a9e9ece",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/80ed04bb9c410c61e5f50a44686d2bc51a9e9ece"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "bec2af33fd96c1747b84a1e3ef3a4fa59e9f9667",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/bec2af33fd96c1747b84a1e3ef3a4fa59e9f9667"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "f1fbfd24e44d96c371fa9e06b2c129d5cc226a72",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/f1fbfd24e44d96c371fa9e06b2c129d5cc226a72"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "4aee0d642bfb86fce5c31b0467f063d2f8f29f8c",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/4aee0d642bfb86fce5c31b0467f063d2f8f29f8c"
         }
       ],
       "versions": []
@@ -7247,7 +7364,8 @@
         "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-16c",
         "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-16",
         "https://github.com/superzeldalink/nx2-flow/commit/01b5e014036b7ceaf28abcc14f0e5befe377907a",
-        "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454"
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454",
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/508033c7742e7fb10faab75722c1afa223232a7a"
       ],
       "eventIds": [],
       "repositories": [
@@ -7315,6 +7433,12 @@
           "type": "commit",
           "identifier": "fae86ea63d941b1937f51592ab258e18b1586454",
           "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "commit",
+          "identifier": "508033c7742e7fb10faab75722c1afa223232a7a",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/508033c7742e7fb10faab75722c1afa223232a7a"
         }
       ],
       "versions": [
@@ -8301,6 +8425,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-26-ouncecontrol.md",
+      "slug": "ouncecontrol",
+      "title": "OunceControl porta i controller PlayStation e Xbox su Switch 2",
+      "description": "Avete un DualSense o un controller Xbox in casa? OunceControl punta a farli usare su Switch 2 insieme ad altri pad, con un massimo dichiarato di quattro dispositivi. Il primo codice pubblico risale al 26 dicembre.",
+      "date": "2026-12-26",
+      "category": "homebrew",
+      "projects": [
+        "ouncecontrol"
+      ],
+      "sources": [
+        "https://github.com/rushinzz/OunceControl",
+        "https://github.com/rushinzz/OunceControl/commit/17d4050b240ebb7d04a636d019136bec1157d655"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/rushinzz/ouncecontrol"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/rushinzz/ouncecontrol",
+          "type": "commit",
+          "identifier": "17d4050b240ebb7d04a636d019136bec1157d655",
+          "url": "https://github.com/rushinzz/OunceControl/commit/17d4050b240ebb7d04a636d019136bec1157d655"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-20-ouncecord.md",
       "slug": "ouncecord",
       "title": "OunceCord corregge la chat vocale di Discord e aggiunge le risposte ai messaggi",
@@ -8460,6 +8612,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-26-ouncerpc-vencord.md",
+      "slug": "ouncerpc-vencord",
+      "title": "OunceRPC mostra su Discord il gioco in corso su Switch 2 tramite Vencord",
+      "description": "Il plugin di DaanVanHorssen sostituisce il programma Python sul computer di chi usa OunceRPC. Una volta associata la console sulla rete locale, Vencord aggiorna lo stato di Discord con il titolo in esecuzione.",
+      "date": "2026-12-26",
+      "category": "pc-accessori",
+      "projects": [
+        "ouncerpc-vencord"
+      ],
+      "sources": [
+        "https://github.com/DaanVanHorssen/ouncerpc-vencord",
+        "https://github.com/DaanVanHorssen/ouncerpc-vencord/commit/8d41c83458aa1e8de0ccc16ae2006f029d9e1d78"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/daanvanhorssen/ouncerpc-vencord"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/daanvanhorssen/ouncerpc-vencord",
+          "type": "commit",
+          "identifier": "8d41c83458aa1e8de0ccc16ae2006f029d9e1d78",
+          "url": "https://github.com/DaanVanHorssen/ouncerpc-vencord/commit/8d41c83458aa1e8de0ccc16ae2006f029d9e1d78"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-ounceshell-vitashell-switch2.md",
       "slug": "ounceshell-vitashell-switch2",
       "title": "OunceShell: il progetto che porta VitaShell su Nintendo Switch 2",
@@ -8598,6 +8778,68 @@
           "url": "https://github.com/JMUtechnologies/OunceTV/commit/35f578e187f79710057822fd7f2971d996bb5f5d"
         }
       ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-26-ounsu.md",
+      "slug": "ounsu",
+      "title": "ounsu! sperimenta la lettura diretta della tastiera USB nei brani di osu!",
+      "description": "Nel port amatoriale di osu! lazer per Switch 2 si può ora provare un percorso alternativo per leggere i tasti USB mentre si punta con una tavoletta grafica.",
+      "date": "2026-12-26",
+      "category": "porting",
+      "projects": [
+        "ounsu"
+      ],
+      "sources": [
+        "https://github.com/NoelleTGS/ounsu",
+        "https://github.com/NoelleTGS/ounsu/commit/b716ab33aa6ee65f08616b5ec78a88aa47f5b8ee",
+        "https://github.com/NoelleTGS/ounsu/commit/be3c768d25850140ce2a36d28b14903f8e5fc3c3",
+        "https://github.com/NoelleTGS/ounsu/commit/3b9524cd01096ea93e9fb0c36aaa53dd2f29d70d"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/noelletgs/ounsu"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/noelletgs/ounsu",
+          "type": "commit",
+          "identifier": "b716ab33aa6ee65f08616b5ec78a88aa47f5b8ee",
+          "url": "https://github.com/NoelleTGS/ounsu/commit/b716ab33aa6ee65f08616b5ec78a88aa47f5b8ee"
+        },
+        {
+          "repository": "https://github.com/noelletgs/ounsu",
+          "type": "commit",
+          "identifier": "be3c768d25850140ce2a36d28b14903f8e5fc3c3",
+          "url": "https://github.com/NoelleTGS/ounsu/commit/be3c768d25850140ce2a36d28b14903f8e5fc3c3"
+        },
+        {
+          "repository": "https://github.com/noelletgs/ounsu",
+          "type": "commit",
+          "identifier": "3b9524cd01096ea93e9fb0c36aaa53dd2f29d70d",
+          "url": "https://github.com/NoelleTGS/ounsu/commit/3b9524cd01096ea93e9fb0c36aaa53dd2f29d70d"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-26-ounze-quake.md",
+      "slug": "ounze-quake",
+      "title": "oUnZe Quake porta su Switch 2 il classico del 1996 e la riedizione del 2021",
+      "description": "Chi conserva i dati originali di Quake può scegliere quale edizione giocare su Switch 2. Il port amatoriale usa vkQuake e Vulkan e supporta le espansioni e le mod.",
+      "date": "2026-12-26",
+      "category": "porting",
+      "projects": [
+        "ounze-quake"
+      ],
+      "sources": [
+        "https://github.com/nealcobu-1989/oUnZe-Quake"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nealcobu-1989/ounze-quake"
+      ],
+      "events": [],
       "versions": []
     },
     {
@@ -9318,6 +9560,26 @@
         "v0.25.6",
         "v0.25.9"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-26-reforged-nx2.md",
+      "slug": "reforged-nx2",
+      "title": "Warcraft III Reforged su Switch 2, la beta di Reforged NX2 supporta mouse e tastiera",
+      "description": "Il progetto amatoriale Reforged NX2 permette di affrontare le campagne e caricare mappe personalizzate usando i dati della propria copia PC di Warcraft III Reforged. Sono previsti salvataggi e comandi con mouse e tastiera USB.",
+      "date": "2026-12-26",
+      "category": "porting",
+      "projects": [
+        "reforged-nx2"
+      ],
+      "sources": [
+        "https://github.com/portyport/ReforgedNX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/portyport/reforgednx2"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-rehomm4.md",
@@ -10799,7 +11061,9 @@
         "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728",
         "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255",
         "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1",
-        "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd"
+        "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd",
+        "https://github.com/DarkEslariate/switch2-display/releases/tag/v0.1.0-beta",
+        "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -10829,10 +11093,24 @@
           "type": "commit",
           "identifier": "22b98618af3287896e9edb8fb6e6477a8a681cfd",
           "url": "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd"
+        },
+        {
+          "repository": "https://github.com/darkeslariate/switch2-display",
+          "type": "release",
+          "identifier": "v0.1.0-beta",
+          "url": "https://github.com/DarkEslariate/switch2-display/releases/tag/v0.1.0-beta"
+        },
+        {
+          "repository": "https://github.com/darkeslariate/switch2-display",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.2.0"
         }
       ],
       "versions": [
-        "v1.0.1"
+        "v0.1.0-beta",
+        "v1.0.1",
+        "v1.2.0"
       ]
     },
     {
@@ -11748,6 +12026,34 @@
       "versions": [
         "1.0-R1"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-26-ultranx2-updater.md",
+      "slug": "ultranx2-updater",
+      "title": "UltraNX2 Updater aggiorna la raccolta homebrew da un archivio locale",
+      "description": "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. Permette di scegliere tra un file ZIP già presente sulla scheda e una versione pubblicata online.",
+      "date": "2026-12-26",
+      "category": "homebrew",
+      "projects": [
+        "ultranx2-updater"
+      ],
+      "sources": [
+        "https://github.com/Ultra-NX/UltraNX2-Updater",
+        "https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ultra-nx/ultranx2-updater"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ultra-nx/ultranx2-updater",
+          "type": "commit",
+          "identifier": "ce0e27b6f4db59007a5f544598bd1a93589758e7",
+          "url": "https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-04-usb-tool-checkpoint-hozon-bunkatsu.md",

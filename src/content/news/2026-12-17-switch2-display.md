@@ -6,7 +6,7 @@ date: "2026-12-17"
 category: pc-accessori
 featured: false
 projects: ["switch2-display"]
-sources: ["https://github.com/DarkEslariate/switch2-display", "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1", "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728", "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255", "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1", "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd"]
+sources: ["https://github.com/DarkEslariate/switch2-display", "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.0.1", "https://github.com/DarkEslariate/switch2-display/commit/32e30568188508cdfa8732498800a83436bef728", "https://github.com/DarkEslariate/switch2-display/commit/3bea6078d2b7f42683a86ac4f2c83751064b6255", "https://github.com/DarkEslariate/switch2-display/tree/v1.1.1", "https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd", "https://github.com/DarkEslariate/switch2-display/releases/tag/v0.1.0-beta", "https://github.com/DarkEslariate/switch2-display/releases/tag/v1.2.0"]
 cover: "images/covers/news/switch2-display.svg"
 coverAlt: "Switch 2 Display — Secondo monitor Windows"
 ---
@@ -34,3 +34,11 @@ Con la 1.2.0 la console può inviare al PC i tocchi sullo schermo e i comandi de
 La modifica del 25 dicembre documenta anche giroscopio, vibrazione e collegamento USB. Il comportamento effettivo dipende dal programma Windows e dal tipo di controller che riconosce. Abbiamo verificato il tag della versione, senza prove dirette su hardware.
 
 [Fonte 1](https://github.com/DarkEslariate/switch2-display/commit/22b98618af3287896e9edb8fb6e6477a8a681cfd)
+
+## Aggiornamento del 26 dicembre 2026 — Una beta per estendere il desktop Linux
+
+La beta 0.1.0 del programma per Linux crea uno schermo virtuale con VKMS e invia il video alla console in H.264. L’autore riporta una prova via USB su Switch 2 e indica fino a 120 fps a 1080p. È disponibile anche un collegamento Wi-Fi. Il supporto alle distribuzioni Linux resta parziale.
+
+La numerazione è separata dalla 1.2.0 per Windows. Per quest’ultima occorre aggiornare insieme le due applicazioni, su PC e console, perché comunicano con la versione 5 del protocollo.
+
+[Fonte 1](https://github.com/DarkEslariate/switch2-display/releases/tag/v0.1.0-beta) · [Fonte 2](https://github.com/DarkEslariate/switch2-display/releases/tag/v1.2.0)
