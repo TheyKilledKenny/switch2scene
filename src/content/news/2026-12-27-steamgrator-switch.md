@@ -1,0 +1,27 @@
+---
+slug: "steamgrator-switch"
+title: "Steamgrator porta la libreria Steam su Switch 2. Per giocare serve anche Wine"
+description: "Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine."
+date: "2026-12-27"
+category: homebrew
+projects: ["steamgrator-switch"]
+sources: ["https://github.com/marcussacana/Steamgrator-Switch", "https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3", "https://github.com/marcussacana/Steamgrator-Wine"]
+cover: "images/covers/news/steamgrator-switch.svg"
+coverAlt: "Steamgrator Switch — La libreria Steam su console"
+---
+
+Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine.
+
+## La libreria Steam su console
+
+Il client documenta accesso tramite QR, obiettivi e salvataggi cloud. Un programma facoltativo sul PC può dare accesso ai file dei giochi già installati. In questo caso è la console a elaborare le immagini, mentre il computer mette a disposizione i dati. Il codice del 26 dicembre corregge un problema audio nei giochi con un buffer breve.
+
+## Che cosa serve
+
+Servono una Switch 2 in grado di eseguire homebrew e giochi compatibili della propria libreria. Il progetto non specifica un firmware minimo.
+
+Il client include componenti precompilati di cui non è disponibile il sorgente. Il proxy per PC non richiede autenticazione. Tenete conto dei rischi per la rete e per l’account prima di affidare il login a software di terze parti. Non abbiamo verificato direttamente prestazioni o compatibilità dei giochi.
+
+[Documentazione del progetto](https://github.com/marcussacana/Steamgrator-Switch)
+
+[Fonte 1](https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3) · [Fonte 2](https://github.com/marcussacana/Steamgrator-Wine)

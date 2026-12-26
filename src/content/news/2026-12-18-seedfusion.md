@@ -6,7 +6,7 @@ date: "2026-12-18"
 category: loaders
 featured: false
 projects: ["seedfusion"]
-sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1"]
+sources: ["https://github.com/yunwo-newbee/SeedFusion", "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9", "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49", "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10", "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1", "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146"]
 cover: "images/covers/news/seedfusion.svg"
 coverAlt: "SeedFusion — Gestione libreria e USB"
 ---
@@ -36,3 +36,9 @@ La **1.0.10** del progetto principale evita di riscrivere dati che non sono camb
 Queste modifiche appartengono al progetto di yunwo-newbee. La scrittura diretta nella memoria interna descritta nel precedente aggiornamento riguarda il fork di oopuuu.
 
 [Fonte originale](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10) · [Fonte complementare](https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1)
+
+## Aggiornamento del 27 dicembre 2026 — Gruppi personalizzati nella versione 1.1.1
+
+Il 26 dicembre SeedFusion ha introdotto nel codice della 1.1.1 la possibilità di creare gruppi con un nome, rinominarli o eliminarli. I dati del modulo SFCE sono organizzati per identificativo del gioco. La gestione della libreria, dei salvataggi e dei trasferimenti USB era già presente. Il progetto fa riferimento a un proprio ramo di kaiHEN.
+
+[Fonte 1](https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146)

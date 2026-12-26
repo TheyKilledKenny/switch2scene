@@ -5,7 +5,7 @@ description: "Due microSD con la stessa velocità dichiarata possono impiegare t
 date: "2026-12-25"
 category: homebrew
 projects: ["sdcardprobe"]
-sources: ["https://github.com/kazumogux/sd-card-probe-ns2"]
+sources: ["https://github.com/kazumogux/sd-card-probe-ns2", "https://github.com/kazumogux/sd-card-probe-ns2/commit/024b98c770d4cc26170d49a99eaa496d4568bdab", "https://github.com/kazumogux/sd-card-probe-ns2/commit/c9912adaab74bbeac9e23a925332ac25cc7aa018"]
 cover: "images/covers/news/sdcardprobe.svg"
 coverAlt: "SDCardProbe — Quanto risponde la microSD?"
 ---
@@ -23,3 +23,11 @@ Il programma richiede una Switch 2 con kaiHEN già funzionante. Il firmware di r
 Il confronto comprende appena 5–10 tentativi per scheda. I tempi osservati non bastano a prevedere il successo di un avvio né a certificare la sicurezza di una microSD.
 
 [Documentazione del progetto](https://github.com/kazumogux/sd-card-probe-ns2)
+
+## Aggiornamento del 27 dicembre 2026 — Un istogramma per capire quando la scheda rallenta
+
+La media da sola può nascondere poche letture molto lente. Il codice della 2.0.0 aggiunge un istogramma della latenza e grafici che si aggiornano durante la prova. La nuova interfaccia si controlla anche con il touchscreen ed è disponibile in inglese e giapponese.
+
+L’autore ha pubblicato il 26 dicembre immagini che dichiara di aver acquisito su console. Il campione di avvii di kaiHEN rimane limitato. I grafici non consentono di prevedere l’esito di ogni avvio.
+
+[Fonte 1](https://github.com/kazumogux/sd-card-probe-ns2/commit/024b98c770d4cc26170d49a99eaa496d4568bdab) · [Fonte 2](https://github.com/kazumogux/sd-card-probe-ns2/commit/c9912adaab74bbeac9e23a925332ac25cc7aa018)

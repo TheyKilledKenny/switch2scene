@@ -2114,6 +2114,62 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-gowcollectionnx2.md",
+      "slug": "gowcollectionnx2",
+      "title": "God of War I e II su Switch 2 con il port della Collection per PS Vita",
+      "description": "Un unico progetto amatoriale di Hope Goblin porta i primi due God of War su Switch 2. Questa volta la base è la raccolta per PS Vita. I due giochi condividono la stessa cartella di dati.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "gowcollectionnx2"
+      ],
+      "sources": [
+        "https://github.com/Hope-Goblin/GowCollectionNx2",
+        "https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hope-goblin/gowcollectionnx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hope-goblin/gowcollectionnx2",
+          "type": "commit",
+          "identifier": "32a571dc9ece71b022b1663802d77075a74be3a5",
+          "url": "https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-27-gowiiinx2.md",
+      "slug": "gowiiinx2",
+      "title": "God of War III Remastered su Switch 2, la 0.18 corregge la risoluzione dinamica",
+      "description": "Il 26 dicembre Hope Goblin ha integrato una correzione per il port amatoriale di God of War III Remastered. Il progetto parte dall’edizione PS4 e usa i dati della propria copia del gioco.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "gowiiinx2"
+      ],
+      "sources": [
+        "https://github.com/Hope-Goblin/GowIIINx2",
+        "https://github.com/Hope-Goblin/GowIIINx2/commit/f6a7cf1dbfdbefb1b700cc7f5d141c6ad55b5291"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hope-goblin/gowiiinx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hope-goblin/gowiiinx2",
+          "type": "commit",
+          "identifier": "f6a7cf1dbfdbefb1b700cc7f5d141c6ad55b5291",
+          "url": "https://github.com/Hope-Goblin/GowIIINx2/commit/f6a7cf1dbfdbefb1b700cc7f5d141c6ad55b5291"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-gr2port-nx2.md",
       "slug": "gr2port-nx2",
       "title": "Gravity Rush 2 su Switch 2: il porting nativo GR2Port-NX2",
@@ -5305,7 +5361,8 @@
         "https://longshot.magicbean.dev/news/longshot-4-3-0/",
         "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/tag/v2.3.0",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/2831",
-        "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/3802"
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/3802",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-1992-d7684033"
       ],
       "eventIds": [],
       "repositories": [
@@ -5609,7 +5666,9 @@
         "https://github.com/kiv9393/melonDS-NX2",
         "https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb",
         "https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84",
-        "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766"
+        "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8"
       ],
       "eventIds": [],
       "repositories": [
@@ -5652,6 +5711,18 @@
           "type": "commit",
           "identifier": "37bd0ae68bc8f6908ce45c48669f84b7a5a38766",
           "url": "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "2a2f88c100342b521a9494cc7432e929a6c1324c",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "a827157b44bb6167ba1a15ee563c8aa2e419f7f8",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8"
         }
       ],
       "versions": [
@@ -6169,6 +6240,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-ns2-homebrew-manager.md",
+      "slug": "ns2-homebrew-manager",
+      "title": "NS2 Homebrew Manager confronta le app sul PC con quelle sulla microSD",
+      "description": "NS2 Homebrew Manager riunisce in una pagina locale sul PC un catalogo di homebrew e gli strumenti per sincronizzare i file con Switch 2. Si possono trasferire solo i file cambiati.",
+      "date": "2026-12-27",
+      "category": "pc-accessori",
+      "projects": [
+        "ns2-homebrew-manager"
+      ],
+      "sources": [
+        "https://github.com/fsmirne/ns2-homebrew-manager",
+        "https://github.com/fsmirne/ns2-homebrew-manager/commit/d373499312a2c20735e16fa3f4989e98ce19ffe6",
+        "https://github.com/fsmirne/ns2-homebrew-store"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fsmirne/ns2-homebrew-manager",
+        "https://github.com/fsmirne/ns2-homebrew-store"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
+          "type": "commit",
+          "identifier": "d373499312a2c20735e16fa3f4989e98ce19ffe6",
+          "url": "https://github.com/fsmirne/ns2-homebrew-manager/commit/d373499312a2c20735e16fa3f4989e98ce19ffe6"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-18-ns2-savekit.md",
       "slug": "ns2-savekit",
       "title": "ns2-savekit: backup e verifica dei salvataggi",
@@ -6232,7 +6333,9 @@
         "https://github.com/phantomptr/ns2upload",
         "https://github.com/phantomptr/ns2upload/commit/a15d73f54ee2a8f6bec40977374c5777c94dc8b1",
         "https://github.com/phantomptr/ns2upload/commit/6e86bbe6ef24183fd82d814b42c284c8316c97f5",
-        "https://github.com/phantomptr/ns2upload/blob/main/docs/TESTING.md"
+        "https://github.com/phantomptr/ns2upload/blob/main/docs/TESTING.md",
+        "https://github.com/phantomptr/ns2upload/commit/ef0afd3d517516b17991d2099fe9a77015ade499",
+        "https://github.com/phantomptr/ns2upload/commit/94581a1a11b845a84fb482a62f616bf4dda21f5a"
       ],
       "eventIds": [],
       "repositories": [
@@ -6250,6 +6353,18 @@
           "type": "commit",
           "identifier": "6e86bbe6ef24183fd82d814b42c284c8316c97f5",
           "url": "https://github.com/phantomptr/ns2upload/commit/6e86bbe6ef24183fd82d814b42c284c8316c97f5"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "commit",
+          "identifier": "ef0afd3d517516b17991d2099fe9a77015ade499",
+          "url": "https://github.com/phantomptr/ns2upload/commit/ef0afd3d517516b17991d2099fe9a77015ade499"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "commit",
+          "identifier": "94581a1a11b845a84fb482a62f616bf4dda21f5a",
+          "url": "https://github.com/phantomptr/ns2upload/commit/94581a1a11b845a84fb482a62f616bf4dda21f5a"
         }
       ],
       "versions": []
@@ -7218,11 +7333,15 @@
         "https://github.com/capibawa/nx2-imgui/commit/80ed04bb9c410c61e5f50a44686d2bc51a9e9ece",
         "https://github.com/capibawa/nx2-imgui/commit/bec2af33fd96c1747b84a1e3ef3a4fa59e9f9667",
         "https://github.com/capibawa/nx2-imgui/commit/f1fbfd24e44d96c371fa9e06b2c129d5cc226a72",
-        "https://github.com/capibawa/nx2-imgui/commit/4aee0d642bfb86fce5c31b0467f063d2f8f29f8c"
+        "https://github.com/capibawa/nx2-imgui/commit/4aee0d642bfb86fce5c31b0467f063d2f8f29f8c",
+        "https://github.com/capibawa/nx2-imgui/commit/c1015006db87ce86c657681aa9c00331956f5f27",
+        "https://github.com/capibawa/nx2-imgui-starter",
+        "https://github.com/capibawa/nx2-imgui-starter/commit/c959a822777e1f256c2bc4146fefc50ac452826e"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/capibawa/nx2-imgui"
+        "https://github.com/capibawa/nx2-imgui",
+        "https://github.com/capibawa/nx2-imgui-starter"
       ],
       "events": [
         {
@@ -7278,6 +7397,18 @@
           "type": "commit",
           "identifier": "4aee0d642bfb86fce5c31b0467f063d2f8f29f8c",
           "url": "https://github.com/capibawa/nx2-imgui/commit/4aee0d642bfb86fce5c31b0467f063d2f8f29f8c"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "c1015006db87ce86c657681aa9c00331956f5f27",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/c1015006db87ce86c657681aa9c00331956f5f27"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui-starter",
+          "type": "commit",
+          "identifier": "c959a822777e1f256c2bc4146fefc50ac452826e",
+          "url": "https://github.com/capibawa/nx2-imgui-starter/commit/c959a822777e1f256c2bc4146fefc50ac452826e"
         }
       ],
       "versions": []
@@ -7537,6 +7668,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-nx2-stremio.md",
+      "slug": "nx2-stremio",
+      "title": "Stremio su Switch 2, come funziona il port della versione Android TV",
+      "description": "Il progetto non ufficiale nx2-stremio usa il codice ARM64 dell’app Android TV. Uno strato di compatibilità fornisce i servizi Android necessari e Chromium NX mette a disposizione l’ambiente Linux.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "nx2-stremio"
+      ],
+      "sources": [
+        "https://github.com/capibawa/nx2-stremio",
+        "https://github.com/capibawa/nx2-stremio/commit/795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/capibawa/nx2-stremio"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "commit",
+          "identifier": "795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d",
+          "url": "https://github.com/capibawa/nx2-stremio/commit/795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-19-nx2-virtual-pad.md",
       "slug": "nx2-virtual-pad",
       "title": "nx2-virtual-pad fa riconoscere i Joy-Con 2 ai giochi Windows",
@@ -7717,6 +7876,35 @@
         "cloud-builder-app",
         "nx2apple-shell"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-27-nx2emu.md",
+      "slug": "nx2emu",
+      "title": "nx2emu, un nuovo progetto in Rust per emulare Switch 2",
+      "description": "Il gruppo emuforge sta sviluppando nx2emu, un nucleo di emulazione per Switch 2 scritto in Rust. Il progetto distingue lo stato delle parti della console dai risultati ottenuti con i singoli giochi.",
+      "date": "2026-12-27",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2emu"
+      ],
+      "sources": [
+        "https://github.com/emuforge/nx2emu",
+        "https://github.com/emuforge/nx2emu/commit/6daa05af2cd7c9d9dfa1f438febbe1aa72c15ce7",
+        "https://github.com/emuforge/nx2emu/blob/main/docs/status.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/emuforge/nx2emu"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/emuforge/nx2emu",
+          "type": "commit",
+          "identifier": "6daa05af2cd7c9d9dfa1f438febbe1aa72c15ce7",
+          "url": "https://github.com/emuforge/nx2emu/commit/6daa05af2cd7c9d9dfa1f438febbe1aa72c15ce7"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-15-nx2harmony.md",
@@ -8843,6 +9031,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-ounze-rtcw.md",
+      "slug": "ounze-rtcw",
+      "title": "Return to Castle Wolfenstein su Switch 2 con mira giroscopica",
+      "description": "oUnZe RTCW porta la campagna per giocatore singolo di Return to Castle Wolfenstein su Switch 2. Si può usare il giroscopio per rifinire la mira.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "ounze-rtcw"
+      ],
+      "sources": [
+        "https://github.com/nealcobu-1989/oUnZe-RTCW",
+        "https://github.com/nealcobu-1989/oUnZe-RTCW/commit/082bb43006cea4452602e9e15abb9a8d2068bf24"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nealcobu-1989/ounze-rtcw"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nealcobu-1989/ounze-rtcw",
+          "type": "commit",
+          "identifier": "082bb43006cea4452602e9e15abb9a8d2068bf24",
+          "url": "https://github.com/nealcobu-1989/oUnZe-RTCW/commit/082bb43006cea4452602e9e15abb9a8d2068bf24"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-ounzedoom.md",
       "slug": "ounzedoom",
       "title": "oUnZeDoom 0.9.0: Doom nativo con Vulkan",
@@ -9502,6 +9718,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-27-rb3nx2.md",
+      "slug": "rb3nx2",
+      "title": "Rock Band 3 su Switch 2, RB3Nx2 aggiorna le anteprime dei brani",
+      "description": "Il 26 dicembre il progetto RB3Nx2 ha integrato il codice della 0.29.0. Il port amatoriale di Rock Band 3 parte dalla versione Xbox 360 e permette di sfogliare i brani ascoltandone un’anteprima.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "rb3nx2"
+      ],
+      "sources": [
+        "https://github.com/Hope-Goblin/RB3Nx2",
+        "https://github.com/Hope-Goblin/RB3Nx2/commit/cd7e812960fa2e92495db38903e27a69bc124b10"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hope-goblin/rb3nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hope-goblin/rb3nx2",
+          "type": "commit",
+          "identifier": "cd7e812960fa2e92495db38903e27a69bc124b10",
+          "url": "https://github.com/Hope-Goblin/RB3Nx2/commit/cd7e812960fa2e92495db38903e27a69bc124b10"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-14-recompia.md",
       "slug": "recompia",
       "title": "Recompia 0.25.4: mod per Pokopia 3.0.0",
@@ -9905,13 +10149,28 @@
         "sdcardprobe"
       ],
       "sources": [
-        "https://github.com/kazumogux/sd-card-probe-ns2"
+        "https://github.com/kazumogux/sd-card-probe-ns2",
+        "https://github.com/kazumogux/sd-card-probe-ns2/commit/024b98c770d4cc26170d49a99eaa496d4568bdab",
+        "https://github.com/kazumogux/sd-card-probe-ns2/commit/c9912adaab74bbeac9e23a925332ac25cc7aa018"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/kazumogux/sd-card-probe-ns2"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/kazumogux/sd-card-probe-ns2",
+          "type": "commit",
+          "identifier": "024b98c770d4cc26170d49a99eaa496d4568bdab",
+          "url": "https://github.com/kazumogux/sd-card-probe-ns2/commit/024b98c770d4cc26170d49a99eaa496d4568bdab"
+        },
+        {
+          "repository": "https://github.com/kazumogux/sd-card-probe-ns2",
+          "type": "commit",
+          "identifier": "c9912adaab74bbeac9e23a925332ac25cc7aa018",
+          "url": "https://github.com/kazumogux/sd-card-probe-ns2/commit/c9912adaab74bbeac9e23a925332ac25cc7aa018"
+        }
+      ],
       "versions": []
     },
     {
@@ -9929,7 +10188,8 @@
         "https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9",
         "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49",
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10",
-        "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1"
+        "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1",
+        "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146"
       ],
       "eventIds": [],
       "repositories": [
@@ -9960,6 +10220,12 @@
           "type": "commit",
           "identifier": "c9f7f19ccdca2969569668b65947979b46ae17c1",
           "url": "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "commit",
+          "identifier": "b7932d1f5103d7ce9395e85fc15c6340a4ecd146",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146"
         }
       ],
       "versions": [
@@ -10026,7 +10292,8 @@
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.8.0",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1",
-        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0"
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/commit/de918a39ca51ad90f008d9ffded7dc05691fe8b6"
       ],
       "eventIds": [],
       "repositories": [
@@ -10068,6 +10335,12 @@
           "type": "release",
           "identifier": "v1.11.0",
           "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "commit",
+          "identifier": "de918a39ca51ad90f008d9ffded7dc05691fe8b6",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/commit/de918a39ca51ad90f008d9ffded7dc05691fe8b6"
         }
       ],
       "versions": [
@@ -10524,6 +10797,36 @@
       "versions": [
         "v0.2.7"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-27-steamgrator-switch.md",
+      "slug": "steamgrator-switch",
+      "title": "Steamgrator porta la libreria Steam su Switch 2. Per giocare serve anche Wine",
+      "description": "Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "steamgrator-switch"
+      ],
+      "sources": [
+        "https://github.com/marcussacana/Steamgrator-Switch",
+        "https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3",
+        "https://github.com/marcussacana/Steamgrator-Wine"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/marcussacana/steamgrator-switch",
+        "https://github.com/marcussacana/steamgrator-wine"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "commit",
+          "identifier": "c2b4e2b7598f4978f56359e949b5ab09b4d00be3",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-06-store-homebrew-brewstore-sw2store.md",
