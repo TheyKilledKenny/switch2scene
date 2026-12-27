@@ -3702,7 +3702,8 @@
         "https://github.com/ouncebrew/kaihen/pull/86",
         "https://github.com/ppkantorski/light-salt",
         "https://github.com/ouncebrew/kaihen/pull/87",
-        "https://github.com/ouncebrew/kaihen/pull/89"
+        "https://github.com/ouncebrew/kaihen/pull/89",
+        "https://github.com/ouncebrew/kaihen/issues/90"
       ],
       "eventIds": [],
       "repositories": [
@@ -3960,6 +3961,12 @@
           "type": "pull",
           "identifier": "89",
           "url": "https://github.com/ouncebrew/kaihen/pull/89"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "90",
+          "url": "https://github.com/ouncebrew/kaihen/issues/90"
         }
       ],
       "versions": [
@@ -7428,7 +7435,11 @@
         "https://github.com/capibawa/nx2-imgui/commit/c1015006db87ce86c657681aa9c00331956f5f27",
         "https://github.com/capibawa/nx2-imgui-starter",
         "https://github.com/capibawa/nx2-imgui-starter/commit/c959a822777e1f256c2bc4146fefc50ac452826e",
-        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.9.1"
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.9.1",
+        "https://github.com/capibawa/nx2-imgui/commit/469c45b599963760f7df9b6883a338fe20d14c62",
+        "https://github.com/capibawa/nx2-imgui/commit/8640b12335b47074b6e3d9fd5112785afdd45215",
+        "https://github.com/capibawa/nx2-imgui/commit/a02ae8c2b9520d74bfd47e010010304796b43721",
+        "https://github.com/capibawa/nx2-imgui/commit/434999687cc65484cd45b61060086b4428987669"
       ],
       "eventIds": [],
       "repositories": [
@@ -7507,6 +7518,30 @@
           "type": "release",
           "identifier": "v0.9.1",
           "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.9.1"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "469c45b599963760f7df9b6883a338fe20d14c62",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/469c45b599963760f7df9b6883a338fe20d14c62"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "8640b12335b47074b6e3d9fd5112785afdd45215",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/8640b12335b47074b6e3d9fd5112785afdd45215"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "a02ae8c2b9520d74bfd47e010010304796b43721",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/a02ae8c2b9520d74bfd47e010010304796b43721"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "434999687cc65484cd45b61060086b4428987669",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/434999687cc65484cd45b61060086b4428987669"
         }
       ],
       "versions": [
@@ -10822,10 +10857,12 @@
         "smash-ldn"
       ],
       "sources": [
-        "https://github.com/Malev0/smash-ldn-exploit"
+        "https://github.com/Malev0/smash-ldn-exploit",
+        "https://github.com/DemoxDev/smash-ldn-kaihen/releases"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/demoxdev/smash-ldn-kaihen",
         "https://github.com/malev0/smash-ldn-exploit"
       ],
       "events": [],

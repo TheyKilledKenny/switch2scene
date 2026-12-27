@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-27",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -93,6 +93,10 @@
       {
         "date": "2026-12-26",
         "text": "Un rapporto anche quando si blocca un plugin. Ben216k propone di inviare al servizio di diagnostica creport le informazioni sugli arresti dei plugin. Per provare la modifica ha provocato intenzionalmente un errore in un plugin di test e riferisce di aver ottenuto il rapporto previsto. Le proposte 89 e 77 risultano ancora aperte il 26 dicembre. La prova non estende la compatibilità di kaiHEN ad altri firmware."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Una modalità sicura per i plugin che bloccano l’avvio. Se un plugin manda in crash la console ogni volta che kaiHEN lo carica, riavviare può riportare allo stesso punto. È il problema descritto il 26 dicembre da marcussacana nella segnalazione numero 90. L’idea è saltare al riavvio il plugin che non ha completato l’inizializzazione. I rapporti di errore proposti in precedenza aiuterebbero a capire la causa del blocco. Questa funzione servirebbe invece a evitare che il problema si ripeta. La proposta è ancora aperta e non c’è una modalità sicura da attivare sulla base di questa segnalazione."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -7566,11 +7570,15 @@
     "limits": "Non risultano dimostrati privilegi di sistema, accesso generale ai file o un jailbreak per i firmware 23.5.0 e 23.6.0. Mancano riscontri indipendenti.",
     "repository": "https://github.com/Malev0/smash-ldn-exploit",
     "releases": "https://github.com/Malev0/smash-ldn-exploit",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-22",
         "text": "Il ricercatore riferisce di aver eseguito codice dentro Smash Ultimate. La dimostrazione resta confinata al gioco."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "A che punto è il progetto di DemoxDev. DemoxDev ha avviato un progetto separato per studiare se la prova con Super Smash Bros. Ultimate possa portare all’avvio di kaiHEN. Nell’aggiornamento del 24 dicembre l’autore riferisce di aver effettuato test su console reale. Il risultato che interessa a chi vuole usare gli homebrew resta da dimostrare. Il progetto non documenta un avvio riuscito di kaiHEN e al 27 dicembre non ha pubblicato una release su GitHub. Nessuna nuova compatibilità firmware è confermata."
       }
     ],
     "cover": "images/covers/projects/smash-ldn.svg",
@@ -7929,6 +7937,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.9.1. La 0.9.1 corregge il lampo bianco alla chiusura del menu. Secondo lo sviluppatore, chi proviene dalla 0.9.0 può conservare i plugin già installati."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Trasferimenti FTP e chiusura dei plugin. Chi copia una cartella con tanti file piccoli può passare più tempo ad aspettare tra un file e l’altro che a trasferire i dati. Il 27 dicembre lo sviluppatore ha riscritto il server FTP per velocizzare questo caso. Se un caricamento fallisce, ora il server annulla l’operazione prima di rispondere al programma sul PC. Mancano misure indipendenti del tempo risparmiato. Cambia anche il lavoro di chi scrive plugin. Prima della chiusura il plugin può liberare le risorse che ha usato. Sono cambiati anche i nomi delle funzioni che gestiscono il menu e le informazioni in sovrimpressione. Queste modifiche sono nei sorgenti successivi alla versione 0.9.1 del 26 dicembre."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
