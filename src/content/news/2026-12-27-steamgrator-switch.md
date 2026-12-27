@@ -5,7 +5,7 @@ description: "Steamgrator è un client amatoriale che permette di consultare la 
 date: "2026-12-27"
 category: homebrew
 projects: ["steamgrator-switch"]
-sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/"]
+sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/","https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510","https://github.com/marcussacana/Steamgrator-Switch/pull/7"]
 cover: "images/covers/news/steamgrator-switch.svg"
 coverAlt: "Steamgrator Switch — La libreria Steam su console"
 ---
@@ -39,3 +39,11 @@ Nell’annuncio del 26 dicembre lo sviluppatore avverte che molti giochi possono
 L’autore propone di aggiungere la condivisione dei profili in una versione successiva. Nella prima anteprima questa funzione manca. Anche i risultati ottenuti con un gioco non si estendono automaticamente agli altri titoli della stessa libreria.
 
 [Fonte 1](https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/)
+
+## Aggiornamento del 27 dicembre 2026 — Avviso su un comando pubblicato nei commenti
+
+Il 26 dicembre marcussacana ha segnalato che un comando suggerito da terzi nella discussione su Hollow Knight installava malware. Non eseguire comandi copiati dalle risposte di utenti sconosciuti. L’avviso riguarda un commento e non dimostra che i pacchetti ufficiali di Steamgrator siano stati alterati.
+
+Separatamente, una proposta del 27 dicembre riguarda i DLC posseduti che Steam distribuisce in archivi separati. In una prova con CHAOS;HEAD NOAH ha risolto l’errore relativo a un file mancante. Per arrivare al menu sono servite anche modifiche a Wine. La proposta è ancora aperta.
+
+[Fonte 1](https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510) · [Fonte 2](https://github.com/marcussacana/Steamgrator-Switch/pull/7)

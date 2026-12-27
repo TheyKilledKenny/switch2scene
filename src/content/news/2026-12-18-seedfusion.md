@@ -6,7 +6,7 @@ date: "2026-12-18"
 category: loaders
 featured: false
 projects: ["seedfusion"]
-sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1"]
+sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2"]
 cover: "images/covers/news/seedfusion.svg"
 coverAlt: "SeedFusion — Gestione libreria e USB"
 ---
@@ -48,3 +48,11 @@ Il 26 dicembre SeedFusion ha introdotto nel codice della 1.1.1 la possibilità d
 Il pacchetto di SeedFusion e il convertitore per PC sono distribuiti separatamente. La versione del convertitore segue una numerazione propria.
 
 [Versione 1.1.1 su GitHub, 26 dicembre 2026](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1)
+
+## Aggiornamento del 27 dicembre 2026 — Nuovi formati e meno pause mentre si gioca
+
+SeedFusion 1.1.2 legge anche i file di testo dei codici nei formati Atmosphère e Lichii. La funzione è disattivata in origine. Il pannello in sovrimpressione ora visualizza anche caratteri cinesi.
+
+Per ridurre i piccoli scatti, gli sviluppatori hanno eliminato alcune letture periodiche della microSD e altre operazioni ripetute durante il gioco. Mancano confronti indipendenti sulla fluidità. La funzione in tempo reale richiede kaiHEN 20261219.1.
+
+[Fonte 1](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2)

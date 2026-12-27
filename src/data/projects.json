@@ -838,15 +838,15 @@
     "name": "ounce-mtp",
     "category": "homebrew",
     "author": "asuasu",
-    "version": "0.0.4",
-    "checkedAt": "2026-12-12",
+    "version": "0.0.5",
+    "checkedAt": "2026-12-27",
     "status": "Release pubblica",
     "description": "Server MTP USB per accedere a microSD e salvataggi da computer.",
     "requirements": "Switch 2 con kaiHEN, cavo dati USB; exFAT per file di almeno 4 GiB.",
     "details": "Trasferimento, lettura parziale, gestione file e cartelle. L'autore misura con macOS/libmtp 105–116 MiB/s in download e 100–103 MiB/s in upload su USB 3; la cartella Nintendo è protetta. I sorgenti attuali documentano accesso diretto ai salvataggi e gestione cache; test Windows dichiarati fino a 25 GB in download e 6 GB in upload. La release 0.0.4 del 12 dicembre rende disponibile il NRO con gestione dei salvataggi e delle cache descritta sopra. Effettuare backup prima delle modifiche; Linux e firmware specifico non confermati.",
     "limits": "Linux non testato; backup prima delle modifiche; firmware specifico non indicato.",
     "repository": "https://github.com/asuasu/ounce-mtp",
-    "releases": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4",
+    "releases": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.5",
     "history": [
       {
         "date": "2026-12-12",
@@ -867,6 +867,10 @@
       {
         "date": "2026-12-12",
         "text": "La release 0.0.4 del 12 dicembre rende disponibile il NRO con gestione dei salvataggi e delle cache descritta sopra. Effettuare backup prima delle modifiche; Linux e firmware specifico non confermati."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La 0.0.5 del 27 dicembre migliora il trasferimento di molti file piccoli via USB. È il caso di una cartella con centinaia di configurazioni o immagini, dove il tempo richiesto da ogni singola operazione si accumula. La nota di rilascio non quantifica il guadagno. Il risultato non permette di prevedere un aumento analogo nella copia di un singolo archivio di grandi dimensioni."
       }
     ],
     "cover": "images/covers/projects/ounce-mtp.svg",
@@ -1199,15 +1203,15 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.15.7 (alpha Switch 2)",
-    "checkedAt": "2026-12-25",
+    "version": "0.16.4",
+    "checkedAt": "2026-12-27",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione con gare online, nuovi personaggi e musica personalizzata.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
     "details": "0.14.0–0.14.1: Shadow's Shoes e Super Shadow online, CPU nelle gare, menu rinnovato e fix loop musicale. 0.14.4: Correzione della desincronizzazione online con Sonic's Shoes e Shadow's Shoes; aggiornamenti incrementali.",
     "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.14.4",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4",
     "history": [
       {
         "date": "2026-12-02",
@@ -1232,8 +1236,14 @@
       {
         "date": "2026-12-25",
         "text": "Riders Rebuilt 0.15.7 include il setup per Switch 2. La release del 23 dicembre aggiunge alla modalità storia lo schermo condiviso fino a quattro giocatori. Il pacchetto Switch 2 resta in alpha e consente soltanto il gioco offline. Gli autori confermano la compilazione, ma non hanno provato questa versione sulla console."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La versione 0.16.4 del 27 dicembre corregge un blocco durante la creazione di una stanza online o l’ingresso in quella di un altro giocatore. Se una richiesta va persa, il gioco riprova e segnala quando il server non risponde. Con i pacchetti di texture ad alta definizione torna visibile la barra del turbo di Running Gear. Fra i file della release sono presenti pacchetti distinti per la prima Switch e Switch 2."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/sonic-riders-rebuilt.svg",
+    "coverAlt": "Riders Rebuilt — Gare su hoverboard"
   },
   {
     "slug": "cheeky-nands",
@@ -1356,7 +1366,7 @@
     "author": "calbeeb",
     "category": "homebrew",
     "version": "1.0",
-    "checkedAt": "2026-12-08",
+    "checkedAt": "2026-12-27",
     "status": "Release pubblica (sperimentale)",
     "description": "Acquisizione e streaming video dei giochi Switch 2 verso PC.",
     "requirements": "kaiHEN 20261201.1; firmware di riferimento 23.0.1; fork inclusi di kaiHEN e ounce-hbloader.",
@@ -1372,6 +1382,10 @@
       {
         "date": "2026-12-08",
         "text": "1.0: patch globale, giochi Switch 1, homebrew, USB e riavvio plugin."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Nella variante di giorgiobrullo, il programma che riceve il video su macOS può usare VideoToolbox per decodificare il flusso H.264. Se il decoder hardware non è disponibile resta la decodifica software. Una seconda modifica misura il ritardo sul computer. Questo valore riguarda solo una parte del percorso del video. I due interventi del 27 dicembre appartengono al fork e non indicano una nuova versione del progetto originale."
       }
     ],
     "cover": "images/covers/projects/ouncedvr.svg",
@@ -4166,7 +4180,7 @@
     "author": "thedavidweng",
     "category": "homebrew",
     "version": "0.1.0",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-27",
     "status": "Release pubblica (sperimentale)",
     "description": "Un gestore nativo per le applicazioni NRO, distinto da kaiHEN Updater.",
     "requirements": "Switch 2 con kaiHEN; test iniziali dichiarati su 23.0.1; Internet per aggiornamenti.",
@@ -4186,6 +4200,10 @@
       {
         "date": "2026-12-26",
         "text": "Meno lavoro per ricontrollare il catalogo. La modifica del 26 dicembre ottimizza la verifica del catalogo e la gestione dei dati già scaricati. L’app si occupa degli homebrew in formato NRO. Non aggiorna kaiHEN. Il cambiamento compare nei sorgenti e non indica una nuova release."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Le modifiche del 27 dicembre raggruppano le scritture nella cache ed evitano di caricare più volte la stessa risorsa. Quando diverse voci condividono un’immagine, l’app può riutilizzarla. Il lavoro riguarda anche il modo in cui l’interfaccia aggiorna le singole righe dell’inventario. Sono modifiche ai sorgenti, senza una nuova release confermata."
       }
     ],
     "cover": "images/covers/projects/kaiupdater.svg",
@@ -4850,6 +4868,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre superzeldalink ha pubblicato una versione separata di nx2-flow per il progetto basato su Civilization VII. L’autore riporta una prova su console con Nidhogg 2, un titolo a 64 bit della prima Switch. Il risultato riguarda un solo gioco e una variante specifica del programma. Il progetto principale di nx2-flow non usa Civilization VII in questo modo. La versione sperimentale aggiunge anche la scelta della lingua per i giochi compatibili."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Nella prova della versione 1.1.0 di Metroid Prime 4: Beyond per Switch 2 la partita è proseguita per circa 70 minuti. Poi un filmato non è partito e il gioco è rimasto fermo. L’autore ha rettificato la lista di compatibilità. La modifica proposta nel fork di nx2-flow è stata provata soltanto in emulazione. Il rilascio del 27 dicembre di nx2-over-civ7 aggiorna la documentazione e lascia invariati i file di preparazione."
       }
     ],
     "checkedAt": "2026-12-27",
@@ -5647,14 +5669,14 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "status": "Sorgenti / sperimentale",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
     "details": "Avvio ottimizzato, gestione della cache e dei salvataggi su microSD.",
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
-    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1",
+    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -5680,6 +5702,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.1.1. Il pacchetto di SeedFusion e il convertitore per PC sono distribuiti separatamente. La versione del convertitore segue una numerazione propria."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "SeedFusion 1.1.2 legge anche i file di testo dei codici nei formati Atmosphère e Lichii. La funzione è disattivata in origine. Il pannello in sovrimpressione ora visualizza anche caratteri cinesi. Per ridurre i piccoli scatti, gli sviluppatori hanno eliminato alcune letture periodiche della microSD e altre operazioni ripetute durante il gioco. Mancano confronti indipendenti sulla fluidità. La funzione in tempo reale richiede kaiHEN 20261219.1."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -6607,6 +6633,10 @@
       {
         "date": "2026-12-27",
         "text": "La build sperimentale 2012 del 26 dicembre descrive separatamente il movimento dei capelli dei personaggi. Quando il gioco ricostruisce un’immagine a risoluzione più alta, può così tener conto anche delle ciocche che oscillano mentre la testa rimane ferma. Le note citano anche interventi sulla gestione delle texture in memoria e sullo strumento per le mod. La modifica riguarda il ramo sperimentale e non stabilisce un guadagno di prestazioni."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Un cambiamento nel ramo principale di Longshot permette agli autori di mod di ridurre o disattivare gli effetti a schermo del gioco tramite la funzione gfx.setPost. Una mod può così dosare un effetto invece di eliminarlo del tutto. La modifica è entrata nei sorgenti il 27 dicembre. Per usarla occorre una build che la includa e una mod che la richiami. Non è un’opzione già presente in tutte le versioni del gioco."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
@@ -7686,19 +7716,23 @@
     "name": "romM2NX",
     "category": "homebrew",
     "author": "porkchopkilla",
-    "version": "Sorgenti",
+    "version": "2.1.0",
     "status": "In sviluppo",
     "description": "Il client permette di sfogliare la raccolta personale su RomM, copiare un titolo sulla microSD e scegliere l’emulatore con cui aprirlo.",
     "requirements": "Server RomM personale raggiungibile in rete, contenuti propri, microSD e Switch 2 con kaiHEN.",
     "details": "Chi tiene la propria raccolta su un server RomM può scorrere i giochi dal divano e copiare sulla console solo quelli che intende usare. Una volta associata una piattaforma a un emulatore, romM2NX sa a quale programma passare il titolo selezionato.",
     "limits": "Il client non include giochi. La compatibilità di ogni titolo dipende dall’emulatore scelto.",
     "repository": "https://github.com/porkchopkilla/romM2NX-Switch2",
-    "releases": "https://github.com/porkchopkilla/romM2NX-Switch2",
-    "checkedAt": "2026-12-22",
+    "releases": "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.1.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-22",
         "text": "Il client permette di sfogliare la raccolta personale su RomM, copiare un titolo sulla microSD e scegliere l’emulatore con cui aprirlo."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "L’autore di romM2NX raccomanda di aggiornare dalla 2.0.0 e dalle versioni precedenti. Con file superiori a 32 MB alcuni dati potevano finire nella posizione sbagliata anche se il client indicava il download come completato. Se un titolo scaricato con una vecchia versione non si apre, l’autore consiglia di scaricarlo di nuovo con la 2.1.0. La release del 27 dicembre gestisce anche brevi cadute del Wi-Fi e corregge le copertine mancanti dopo i primi 256 elementi."
       }
     ],
     "cover": "images/covers/projects/romm2nx.svg",
@@ -8463,19 +8497,23 @@
     "name": "Ghostship Switch 2",
     "category": "porting",
     "author": "Pyro1992",
-    "version": "Sorgenti",
+    "version": "1.0.0",
     "status": "In sviluppo",
     "description": "Pyro1992 ha presentato il 25 dicembre una versione nativa di Ghostship per Switch 2. Il port amatoriale di Super Mario 64 usa OpenGL e permette di allargare la visuale oltre i bordi dello schermo originale.",
     "requirements": "Servono una Switch 2 predisposta per gli homebrew e i dati estratti dalla propria copia americana o giapponese di Super Mario 64. Il progetto non include il gioco.",
     "details": "Il progetto parte da Ghostship Nautilus Alfa 3.0.0. Lo sviluppatore indica fino a 120 fotogrammi al secondo a 1080p e una modalità sperimentale per TV a 4K e 60 fps. Chi preferisce rifinire i dettagli può provare i pacchetti di texture HD e il filtro MSAA per attenuare le scalettature.",
-    "limits": "Il README cita il pacchetto v1.0.0. Disponibilità del file e prestazioni su console non sono state verificate in modo indipendente. Il progetto non indica un firmware minimo.",
+    "limits": "I dati di gioco non sono inclusi. Il progetto non indica un firmware minimo. Le prestazioni su console non sono state verificate in modo indipendente.",
     "repository": "https://github.com/Pyro1992/ghostship-switch2",
-    "releases": "https://github.com/Pyro1992/ghostship-switch2",
-    "checkedAt": "2026-12-25",
+    "releases": "https://github.com/Pyro1992/ghostship-switch2/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-25",
         "text": "Pyro1992 ha presentato il 25 dicembre una versione nativa di Ghostship per Switch 2. Il port amatoriale di Super Mario 64 usa OpenGL e permette di allargare la visuale oltre i bordi dello schermo originale."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La release pubblicata il 25 dicembre include il port basato su Ghostship Nautilus Alfa 3.0.0. Restano necessari i dati di una propria copia del gioco. Il progetto indica fino a 120 fps a 1080p e un’opzione sperimentale per il televisore a 4K e 60 fps. Sono obiettivi dichiarati dallo sviluppatore, senza una misura indipendente della stabilità durante la partita."
       }
     ],
     "cover": "images/covers/projects/ghostship-switch2.svg",
@@ -8636,14 +8674,14 @@
     "name": "NS2Upload",
     "category": "homebrew",
     "author": "phantomptr",
-    "version": "0.0.1",
+    "version": "0.0.2",
     "status": "In sviluppo",
     "description": "NS2Upload permette di gestire da browser i backup dei salvataggi di tutti i profili, delle mod e delle configurazioni. Dopo la prima copia, i backup incrementali evitano di duplicare i dati rimasti uguali. I giochi sono esclusi.",
     "requirements": "La prova documentata riguarda il firmware 23.0.1 con kaiHEN 20261208.1. Il PC deve essere raggiungibile dalla console.",
     "details": "Il 23 dicembre lo sviluppatore ha copiato 2,7 GiB in 172 secondi su una sola console e ha ripristinato una cartella e un salvataggio di prova. Per il ripristino occorre confermare sulla console. I dati viaggiano cifrati, ma le copie conservate sul PC restano in chiaro.",
     "limits": "Mancano prove di ripristino dopo una vera interruzione di corrente e verifiche equivalenti su Windows e macOS. Prima di affidare al programma una partita importante, conservate una copia separata.",
     "repository": "https://github.com/phantomptr/ns2upload",
-    "releases": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1",
+    "releases": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.2",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -8661,6 +8699,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.0.1. Sono disponibili pacchetti per Linux, macOS e Windows. Chi conserva più copie dello stesso salvataggio può scegliere quale versione ripristinare."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Con NS2Upload 0.0.2, se un programma tiene aperto un file, il backup salta soltanto quel file e ne segnala il nome. Prima poteva mancare l’intera cartella, compresa quella delle configurazioni quando il menu homebrew era aperto. La versione del 27 dicembre riprende i trasferimenti anche dopo più interruzioni di rete. L’autore chiede di aggiornare sia il programma sul computer sia quello sulla console. Le impostazioni e i backup già creati restano disponibili."
       }
     ],
     "cover": "images/covers/projects/ns2upload.svg",
@@ -8827,6 +8869,10 @@
       {
         "date": "2026-12-27",
         "text": "Nell’annuncio del 26 dicembre lo sviluppatore avverte che molti giochi possono ancora andare in crash. Avere il titolo nella libreria e riuscire a scaricarlo sono solo i primi due passaggi. Per l’esecuzione può servire una configurazione specifica per quel gioco. L’autore propone di aggiungere la condivisione dei profili in una versione successiva. Nella prima anteprima questa funzione manca. Anche i risultati ottenuti con un gioco non si estendono automaticamente agli altri titoli della stessa libreria."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre marcussacana ha segnalato che un comando suggerito da terzi nella discussione su Hollow Knight installava malware. Non eseguire comandi copiati dalle risposte di utenti sconosciuti. L’avviso riguarda un commento e non dimostra che i pacchetti ufficiali di Steamgrator siano stati alterati. Separatamente, una proposta del 27 dicembre riguarda i DLC posseduti che Steam distribuisce in archivi separati. In una prova con CHAOS;HEAD NOAH ha risolto l’errore relativo a un file mancante. Per arrivare al menu sono servite anche modifiche a Wine. La proposta è ancora aperta."
       }
     ],
     "cover": "images/covers/projects/steamgrator-switch.svg",
@@ -8939,6 +8985,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 27 dicembre è uscita la versione 1.1.0. Il decoder hardware ora gestisce H.264 e VP9 in 4K, oltre ad AV1 e VP9 a 10 bit. I film in HDR possono mantenere la gamma dinamica originale su uno schermo compatibile. Le locandine restano sulla console tra una sessione e l’altra. Se una connessione non basta a caricare il video in tempo, il programma può aprirne una seconda. La qualità effettiva dipende ancora dal formato del film e dalla rete."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Una modifica del 27 dicembre permette di lasciare il film senza aspettare che il decoder abbia finito di chiudersi. Il vantaggio atteso è un ritorno più rapido alla schermata precedente. Il secondo intervento riduce le ricerche ripetute di funzioni dell’interfaccia. Entrambi i cambiamenti sono successivi alla pubblicazione della 1.1.0. Non è confermato che siano inclusi nel pacchetto già disponibile."
       }
     ],
     "cover": "images/covers/projects/nx2-stremio.svg",
@@ -9189,5 +9239,143 @@
     ],
     "cover": "images/covers/projects/rpynx-switch2.svg",
     "coverAlt": "rpynx-switch2 — Visual novel a 1080p"
+  },
+  {
+    "slug": "kaihen-remote-devtools",
+    "name": "kaiHEN Remote DevTools",
+    "category": "homebrew",
+    "author": "ItsNerisma",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un plugin può riavviarlo dal computer e catturare una schermata del gioco o della HOME senza passare ogni volta dai menu della console.",
+    "requirements": "La versione 0.1.0 del 27 dicembre richiede una build recente di kaiHEN. Lo sviluppatore specifica che la 20261201.1 è troppo vecchia. Sul computer serve Node.js 22 o successivo.",
+    "details": "Il progetto di ItsNerisma abbina un plugin per Switch 2 a un programma da terminale. Dal PC si possono controllare i plugin in esecuzione e trasferire file sulla microSD. I comandi consentono anche di cancellare intere cartelle.",
+    "limits": "Il servizio accetta comandi senza autenticazione. Chi riesce a raggiungerlo sulla rete può controllarlo. L’autore raccomanda di usarlo soltanto su reti fidate.",
+    "repository": "https://github.com/ItsNerisma/kaihen-remote-devtools",
+    "releases": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un plugin può riavviarlo dal computer e catturare una schermata del gioco o della HOME senza passare ogni volta dai menu della console."
+      }
+    ],
+    "cover": "images/covers/projects/kaihen-remote-devtools.svg",
+    "coverAlt": "kaiHEN Remote DevTools — Plugin e schermate dal PC"
+  },
+  {
+    "slug": "ldn-link",
+    "name": "LDN Link",
+    "category": "homebrew",
+    "author": "CL0SSIFY",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "Un gioco homebrew che prevede le partite in rete locale può richiedere un router anche quando i giocatori sono seduti uno accanto all’altro. LDN Link crea il collegamento direttamente fra le console.",
+    "requirements": "La versione 0.1.0 del 27 dicembre comprende due pacchetti distinti. Su Switch 2 serve kaiHEN, sulla prima Switch serve Atmosphère. Si sceglie dal pannello quale console ospita la rete.",
+    "details": "Nella prova descritta da CL0SSIFY, una Switch 2 ha ospitato la partita e una Switch della prima generazione si è collegata. Il progetto cita Jak X: Combat Racing su OpenGOAL tra i titoli verificati.",
+    "limits": "Il gioco deve già supportare la modalità LAN. Il collegamento non aggiunge una modalità multigiocatore ai titoli che ne sono privi. Mancano prove indipendenti sugli altri giochi.",
+    "repository": "https://github.com/CL0SSIFY/ldn-link",
+    "releases": "https://github.com/CL0SSIFY/ldn-link/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Un gioco homebrew che prevede le partite in rete locale può richiedere un router anche quando i giocatori sono seduti uno accanto all’altro. LDN Link crea il collegamento direttamente fra le console."
+      }
+    ],
+    "cover": "images/covers/projects/ldn-link.svg",
+    "coverAlt": "LDN Link — Due console senza router"
+  },
+  {
+    "slug": "ns2dock",
+    "name": "NS2Dock",
+    "category": "pc-accessori",
+    "author": "Tiomehsh",
+    "version": "1.1.1",
+    "status": "In sviluppo",
+    "description": "NS2Dock riunisce in un’app per Mac il controllo degli archivi e il trasferimento verso Switch 2. La versione 1.1.1 avvisa se un pacchetto contiene solo un aggiornamento e manca il gioco base.",
+    "requirements": "La release del 27 dicembre richiede un Mac con chip Apple e macOS 14 o successivo. Il progetto prevede sia il collegamento USB sia il trasferimento tramite FTP con un servizio compatibile sulla console.",
+    "details": "L’app distingue il titolo principale, gli aggiornamenti e i contenuti aggiuntivi. Può ordinare i file prima del trasferimento e mostrare nome e versione quando trova i dati nell’archivio.",
+    "limits": "La lettura dei metadati aiuta a individuare un pacchetto incompleto. La compatibilità del contenuto con la configurazione della console va verificata separatamente.",
+    "repository": "https://github.com/Tiomehsh/NS2Dock",
+    "releases": "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "NS2Dock riunisce in un’app per Mac il controllo degli archivi e il trasferimento verso Switch 2. La versione 1.1.1 avvisa se un pacchetto contiene solo un aggiornamento e manca il gioco base."
+      }
+    ],
+    "cover": "images/covers/projects/ns2dock.svg",
+    "coverAlt": "NS2Dock — Controlli sul Mac"
+  },
+  {
+    "slug": "openscreamer-switch2",
+    "name": "OpenScreamer per Switch 2",
+    "category": "porting",
+    "author": "Paskale84",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Paskale84 ha pubblicato le modifiche necessarie per compilare OpenScreamer su Switch 2. Il progetto riguarda i primi due capitoli della serie di corse arcade per PC.",
+    "requirements": "Sono richiesti kaiHEN e i dati della propria copia originale. La procedura di compilazione presuppone Linux o WSL con Docker.",
+    "details": "Il kit adatta il progetto OpenScreamer di ItsDanik e automatizza la compilazione. L’autore dichiara di aver eseguito il programma su una console reale. Non sono disponibili misure indipendenti sulla fluidità dei due giochi.",
+    "limits": "Al 27 dicembre il repository contiene gli script e le modifiche al codice. Il pacchetto non comprende un eseguibile già pronto né i dati dei giochi.",
+    "repository": "https://github.com/Paskale84/openscreamer-switch2-kit",
+    "releases": "https://github.com/Paskale84/openscreamer-switch2-kit",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Paskale84 ha pubblicato le modifiche necessarie per compilare OpenScreamer su Switch 2. Il progetto riguarda i primi due capitoli della serie di corse arcade per PC."
+      }
+    ],
+    "cover": "images/covers/projects/openscreamer-switch2.svg",
+    "coverAlt": "OpenScreamer per Switch 2 — Due classici delle corse"
+  },
+  {
+    "slug": "dethrace-switch2",
+    "name": "Dethrace per Switch 2",
+    "category": "porting",
+    "author": "Paskale84",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Con il primo adattamento di Dethrace il suono si interrompeva a tratti anche lasciando l’auto ferma. Il kit di Paskale84 modifica la gestione dell’audio per eliminare quelle brevi pause.",
+    "requirements": "Servono kaiHEN, i dati della propria copia di Carmageddon e la compilazione del programma a partire dai sorgenti. Il kit non specifica una versione minima del firmware.",
+    "details": "Il progetto parte dal port per la prima Switch e interviene sulla produzione del suono a 48 kHz. Nella documentazione aggiornata l’autore riferisce che il gioco gira su Switch 2 reale con audio pulito.",
+    "limits": "Il repository del 27 dicembre distribuisce le modifiche e gli script. Non offre un eseguibile pronto. La prova dichiarata non certifica il funzionamento di tutte le gare.",
+    "repository": "https://github.com/Paskale84/dethrace-switch2-kit",
+    "releases": "https://github.com/Paskale84/dethrace-switch2-kit",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Con il primo adattamento di Dethrace il suono si interrompeva a tratti anche lasciando l’auto ferma. Il kit di Paskale84 modifica la gestione dell’audio per eliminare quelle brevi pause."
+      }
+    ],
+    "cover": "images/covers/projects/dethrace-switch2.svg",
+    "coverAlt": "Dethrace per Switch 2 — Carmageddon e audio a 48 kHz"
+  },
+  {
+    "slug": "hopeops3",
+    "name": "hopeops3",
+    "category": "porting",
+    "author": "Hope-Goblin",
+    "version": "0.7.0",
+    "status": "In sviluppo",
+    "description": "hopeops3 porta su Switch 2 le partite contro i bot e la modalità Zombi di Call of Duty: Black Ops III. Si può dividere lo schermo fra un massimo di quattro giocatori sulla stessa console.",
+    "requirements": "La versione 0.7.0 del 26 dicembre richiede kaiHEN, una microSD exFAT, circa 20 GB liberi e i dati della propria copia Xbox 360 americana o europea.",
+    "details": "Nel primo test a due giocatori l’autore riferisce circa 60 fps. In una sessione Zombi a 1080p ha misurato una media di 57 fps con un minimo di 43. Mancano misure per le partite a tre o quattro persone.",
+    "limits": "La campagna è assente anche nell’edizione Xbox 360 da cui deriva il port. I dati sulle prestazioni provengono dal progetto e possono variare con la scena.",
+    "repository": "https://github.com/Hope-Goblin/hopeops3",
+    "releases": "https://github.com/Hope-Goblin/hopeops3/releases/tag/v0.7.0-sd",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "hopeops3 porta su Switch 2 le partite contro i bot e la modalità Zombi di Call of Duty: Black Ops III. Si può dividere lo schermo fra un massimo di quattro giocatori sulla stessa console."
+      }
+    ],
+    "cover": "images/covers/projects/hopeops3.svg",
+    "coverAlt": "hopeops3 — Zombi fino a quattro giocatori"
   }
 ]

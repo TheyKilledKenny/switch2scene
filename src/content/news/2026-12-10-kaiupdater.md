@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: homebrew
 featured: false
 projects: ["kaiupdater"]
-sources: ["https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0", "https://github.com/thedavidweng/kaiupdater", "https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8", "https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740"]
+sources: ["https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0","https://github.com/thedavidweng/kaiupdater","https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8","https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740","https://github.com/thedavidweng/kaiupdater/commit/3076cf5d5785c929c89e99e9e06dff9f81f47865","https://github.com/thedavidweng/kaiupdater/commit/79429c7a190170991a9edf26f6c6892cc9c9cc37"]
 cover: "images/covers/news/kaiupdater.svg"
 coverAlt: "KaiUpdater — 0.1.0"
 ---
@@ -28,3 +28,11 @@ La PR 37 separa la gestione dell'inventario dal thread di lavoro e introduce una
 La modifica del 26 dicembre ottimizza la verifica del catalogo e la gestione dei dati già scaricati. L’app si occupa degli homebrew in formato NRO. Non aggiorna kaiHEN. Il cambiamento compare nei sorgenti e non indica una nuova release.
 
 [Fonte 1](https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740)
+
+## Aggiornamento del 27 dicembre 2026 — Come cambia il caricamento del catalogo
+
+Le modifiche del 27 dicembre raggruppano le scritture nella cache ed evitano di caricare più volte la stessa risorsa. Quando diverse voci condividono un’immagine, l’app può riutilizzarla.
+
+Il lavoro riguarda anche il modo in cui l’interfaccia aggiorna le singole righe dell’inventario. Sono modifiche ai sorgenti, senza una nuova release confermata.
+
+[Fonte 1](https://github.com/thedavidweng/kaiupdater/commit/3076cf5d5785c929c89e99e9e06dff9f81f47865) · [Fonte 2](https://github.com/thedavidweng/kaiupdater/commit/79429c7a190170991a9edf26f6c6892cc9c9cc37)

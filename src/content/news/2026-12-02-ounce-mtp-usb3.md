@@ -6,7 +6,7 @@ date: "2026-12-02"
 category: homebrew
 featured: false
 projects: ["ounce-mtp"]
-sources: ["https://github.com/asuasu/ounce-mtp","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4"]
+sources: ["https://github.com/asuasu/ounce-mtp","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4","https://github.com/asuasu/ounce-mtp/releases/tag/0.0.5"]
 cover: "images/covers/news/ounce-mtp-usb3.svg"
 coverAlt: "ounce-mtp Salvataggi via USB — Gestione diretta da computer"
 ---
@@ -40,3 +40,11 @@ Prima di modificare un salvataggio, conservatene una copia e chiudete il gioco: 
 La release 0.0.4 del 12 dicembre rende disponibile il NRO con gestione dei salvataggi e delle cache descritta sopra. Effettuare backup prima delle modifiche; Linux e firmware specifico non confermati.
 
 [Release e download](https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4).
+
+## Aggiornamento del 27 dicembre 2026 — Meno attese quando si copiano cartelle piene di file
+
+La 0.0.5 del 27 dicembre migliora il trasferimento di molti file piccoli via USB. È il caso di una cartella con centinaia di configurazioni o immagini, dove il tempo richiesto da ogni singola operazione si accumula.
+
+La nota di rilascio non quantifica il guadagno. Il risultato non permette di prevedere un aumento analogo nella copia di un singolo archivio di grandi dimensioni.
+
+[Fonte 1](https://github.com/asuasu/ounce-mtp/releases/tag/0.0.5)

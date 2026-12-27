@@ -970,6 +970,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-dethrace-switch2.md",
+      "slug": "dethrace-switch2",
+      "title": "Carmageddon su Switch 2, il port di Dethrace corregge i vuoti nell’audio",
+      "description": "Con il primo adattamento di Dethrace il suono si interrompeva a tratti anche lasciando l’auto ferma. Il kit di Paskale84 modifica la gestione dell’audio per eliminare quelle brevi pause.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "dethrace-switch2"
+      ],
+      "sources": [
+        "https://github.com/Paskale84/dethrace-switch2-kit",
+        "https://github.com/Paskale84/dethrace-switch2-kit/commit/bbd6486fb6a8139dd2f1357cf3c778bbaa0b21d8"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/paskale84/dethrace-switch2-kit"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/paskale84/dethrace-switch2-kit",
+          "type": "commit",
+          "identifier": "bbd6486fb6a8139dd2f1357cf3c778bbaa0b21d8",
+          "url": "https://github.com/Paskale84/dethrace-switch2-kit/commit/bbd6486fb6a8139dd2f1357cf3c778bbaa0b21d8"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-24-devilutionx-nx2.md",
       "slug": "devilutionx-nx2",
       "title": "Diablo su Switch 2, DevilutionX porta Tristram sul touchscreen",
@@ -2196,14 +2224,24 @@
         "ghostship-switch2"
       ],
       "sources": [
-        "https://github.com/Pyro1992/ghostship-switch2"
+        "https://github.com/Pyro1992/ghostship-switch2",
+        "https://github.com/Pyro1992/ghostship-switch2/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/pyro1992/ghostship-switch2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/ghostship-switch2",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Pyro1992/ghostship-switch2/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-27-gowcollectionnx2.md",
@@ -2810,6 +2848,36 @@
         }
       ],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-27-hopeops3.md",
+      "slug": "hopeops3",
+      "title": "Black Ops III su Switch 2 con bot e Zombi a schermo condiviso",
+      "description": "hopeops3 porta su Switch 2 le partite contro i bot e la modalità Zombi di Call of Duty: Black Ops III. Si può dividere lo schermo fra un massimo di quattro giocatori sulla stessa console.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "hopeops3"
+      ],
+      "sources": [
+        "https://github.com/Hope-Goblin/hopeops3",
+        "https://github.com/Hope-Goblin/hopeops3/releases/tag/v0.7.0-sd"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hope-goblin/hopeops3"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hope-goblin/hopeops3",
+          "type": "release",
+          "identifier": "v0.7.0-sd",
+          "url": "https://github.com/Hope-Goblin/hopeops3/releases/tag/v0.7.0-sd"
+        }
+      ],
+      "versions": [
+        "v0.7.0-sd"
+      ]
     },
     {
       "file": "src/content/news/2026-12-19-horizon-nx2.md",
@@ -4030,6 +4098,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-27-kaihen-remote-devtools.md",
+      "slug": "kaihen-remote-devtools",
+      "title": "kaiHEN Remote DevTools permette di gestire i plugin dal PC",
+      "description": "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un plugin può riavviarlo dal computer e catturare una schermata del gioco o della HOME senza passare ogni volta dai menu della console.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "kaihen-remote-devtools"
+      ],
+      "sources": [
+        "https://github.com/ItsNerisma/kaihen-remote-devtools",
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsnerisma/kaihen-remote-devtools"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/itsnerisma/kaihen-remote-devtools",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-19-kaihen-tools.md",
       "slug": "kaihen-tools",
       "title": "kaiHEN Tools porta i comandi dei plugin nel pannello di gioco",
@@ -4378,7 +4476,9 @@
         "https://github.com/thedavidweng/kaiupdater/releases/tag/v0.1.0",
         "https://github.com/thedavidweng/kaiupdater",
         "https://github.com/thedavidweng/kaiupdater/commit/3faebbdf7ea158d399ff161ff4c8403a789170e8",
-        "https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740"
+        "https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740",
+        "https://github.com/thedavidweng/kaiupdater/commit/3076cf5d5785c929c89e99e9e06dff9f81f47865",
+        "https://github.com/thedavidweng/kaiupdater/commit/79429c7a190170991a9edf26f6c6892cc9c9cc37"
       ],
       "eventIds": [],
       "repositories": [
@@ -4402,6 +4502,18 @@
           "type": "commit",
           "identifier": "72ba1a69306b2cc872d8aac0eee9868444618740",
           "url": "https://github.com/thedavidweng/kaiupdater/commit/72ba1a69306b2cc872d8aac0eee9868444618740"
+        },
+        {
+          "repository": "https://github.com/thedavidweng/kaiupdater",
+          "type": "commit",
+          "identifier": "3076cf5d5785c929c89e99e9e06dff9f81f47865",
+          "url": "https://github.com/thedavidweng/kaiupdater/commit/3076cf5d5785c929c89e99e9e06dff9f81f47865"
+        },
+        {
+          "repository": "https://github.com/thedavidweng/kaiupdater",
+          "type": "commit",
+          "identifier": "79429c7a190170991a9edf26f6c6892cc9c9cc37",
+          "url": "https://github.com/thedavidweng/kaiupdater/commit/79429c7a190170991a9edf26f6c6892cc9c9cc37"
         }
       ],
       "versions": [
@@ -5019,6 +5131,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-27-ldn-link.md",
+      "slug": "ldn-link",
+      "title": "LDN Link collega Switch e Switch 2 per giocare in LAN senza router",
+      "description": "Un gioco homebrew che prevede le partite in rete locale può richiedere un router anche quando i giocatori sono seduti uno accanto all’altro. LDN Link crea il collegamento direttamente fra le console.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "ldn-link"
+      ],
+      "sources": [
+        "https://github.com/CL0SSIFY/ldn-link",
+        "https://github.com/CL0SSIFY/ldn-link/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cl0ssify/ldn-link"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cl0ssify/ldn-link",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/CL0SSIFY/ldn-link/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-17-lethal-company-switch2.md",
       "slug": "lethal-company-switch2",
       "title": "Lethal Company su Switch 2",
@@ -5501,7 +5643,8 @@
         "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/2831",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/3802",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-1992-d7684033",
-        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2012-eb6e84fb"
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2012-eb6e84fb",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/4768"
       ],
       "eventIds": [],
       "repositories": [
@@ -6490,6 +6633,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-ns2dock.md",
+      "slug": "ns2dock",
+      "title": "NS2Dock controlla i pacchetti NUP prima del trasferimento dal Mac",
+      "description": "NS2Dock riunisce in un’app per Mac il controllo degli archivi e il trasferimento verso Switch 2. La versione 1.1.1 avvisa se un pacchetto contiene solo un aggiornamento e manca il gioco base.",
+      "date": "2026-12-27",
+      "category": "pc-accessori",
+      "projects": [
+        "ns2dock"
+      ],
+      "sources": [
+        "https://github.com/Tiomehsh/NS2Dock",
+        "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/tiomehsh/ns2dock"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/tiomehsh/ns2dock",
+          "type": "release",
+          "identifier": "v1.1.1",
+          "url": "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1"
+        }
+      ],
+      "versions": [
+        "v1.1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-10-ns2mcp-040.md",
       "slug": "ns2mcp-040",
       "title": "NS2MCP 0.4.0: un server MCP per Switch 2",
@@ -6538,7 +6711,8 @@
         "https://github.com/phantomptr/ns2upload/commit/94581a1a11b845a84fb482a62f616bf4dda21f5a",
         "https://github.com/phantomptr/ava1",
         "https://github.com/phantomptr/ava1/commit/2a259581f33ea4cae5f389adc2e2b06452f3b029",
-        "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1"
+        "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1",
+        "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -6581,10 +6755,17 @@
           "type": "release",
           "identifier": "v0.0.1",
           "url": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "release",
+          "identifier": "v0.0.2",
+          "url": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.2"
         }
       ],
       "versions": [
-        "v0.0.1"
+        "v0.0.1",
+        "v0.0.2"
       ]
     },
     {
@@ -7776,7 +7957,8 @@
         "https://github.com/superzeldalink/nx2-flow/commit/01b5e014036b7ceaf28abcc14f0e5befe377907a",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/508033c7742e7fb10faab75722c1afa223232a7a",
-        "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-26"
+        "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-26",
+        "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-27"
       ],
       "eventIds": [],
       "repositories": [
@@ -7856,10 +8038,17 @@
           "type": "release",
           "identifier": "civ7-2026-12-26",
           "url": "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-26"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "release",
+          "identifier": "2026-12-27",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-27"
         }
       ],
       "versions": [
         "2026-12-16",
+        "2026-12-27",
         "civ7-2026-12-16c",
         "civ7-2026-12-26"
       ]
@@ -7968,7 +8157,9 @@
         "https://github.com/capibawa/nx2-stremio",
         "https://github.com/capibawa/nx2-stremio/commit/795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d",
         "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0",
-        "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0"
+        "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0",
+        "https://github.com/capibawa/nx2-stremio/commit/2e11f6d25031d006ec953dbdf90fffd1b7476f83",
+        "https://github.com/capibawa/nx2-stremio/commit/b208712a7e219c6b9ac16205202d3e6feda78b19"
       ],
       "eventIds": [],
       "repositories": [
@@ -7992,6 +8183,18 @@
           "type": "release",
           "identifier": "v1.1.0",
           "url": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "commit",
+          "identifier": "2e11f6d25031d006ec953dbdf90fffd1b7476f83",
+          "url": "https://github.com/capibawa/nx2-stremio/commit/2e11f6d25031d006ec953dbdf90fffd1b7476f83"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "commit",
+          "identifier": "b208712a7e219c6b9ac16205202d3e6feda78b19",
+          "url": "https://github.com/capibawa/nx2-stremio/commit/b208712a7e219c6b9ac16205202d3e6feda78b19"
         }
       ],
       "versions": [
@@ -8468,6 +8671,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-openscreamer-switch2.md",
+      "slug": "openscreamer-switch2",
+      "title": "Screamer e Screamer 2 su Switch 2, pubblicato il kit per compilare il port",
+      "description": "Paskale84 ha pubblicato le modifiche necessarie per compilare OpenScreamer su Switch 2. Il progetto riguarda i primi due capitoli della serie di corse arcade per PC.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "openscreamer-switch2"
+      ],
+      "sources": [
+        "https://github.com/Paskale84/openscreamer-switch2-kit",
+        "https://github.com/Paskale84/openscreamer-switch2-kit/commit/8059a0b07342dd81f2b9244e9102c7e9078789b2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/paskale84/openscreamer-switch2-kit"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/paskale84/openscreamer-switch2-kit",
+          "type": "commit",
+          "identifier": "8059a0b07342dd81f2b9244e9102c7e9078789b2",
+          "url": "https://github.com/Paskale84/openscreamer-switch2-kit/commit/8059a0b07342dd81f2b9244e9102c7e9078789b2"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-22-orbis-ounce-mele.md",
       "slug": "orbis-ounce-mele",
       "title": "Mass Effect Legendary Edition su Switch 2, i primi test riguardano il capitolo originale",
@@ -8643,7 +8874,8 @@
         "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.1",
         "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.2",
         "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.3",
-        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4"
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4",
+        "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -8673,13 +8905,20 @@
           "type": "release",
           "identifier": "0.0.4",
           "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.4"
+        },
+        {
+          "repository": "https://github.com/asuasu/ounce-mtp",
+          "type": "release",
+          "identifier": "0.0.5",
+          "url": "https://github.com/asuasu/ounce-mtp/releases/tag/0.0.5"
         }
       ],
       "versions": [
         "0.0.1",
         "0.0.2",
         "0.0.3",
-        "0.0.4"
+        "0.0.4",
+        "0.0.5"
       ]
     },
     {
@@ -9062,11 +9301,14 @@
         "https://github.com/calbeeb/OunceDVR/releases/tag/v0.5.1",
         "https://github.com/ouncebrew/libounce/pull/21",
         "https://github.com/ouncebrew/FFmpeg/commit/d598c6d553b32cf0d7825951c35ce3fb285eebc4",
-        "https://github.com/calbeeb/OunceDVR/releases/tag/v1.0"
+        "https://github.com/calbeeb/OunceDVR/releases/tag/v1.0",
+        "https://github.com/giorgiobrullo/OunceDVR/commit/3dc19a222867a69cb89480dce9dd04c90478160e",
+        "https://github.com/giorgiobrullo/OunceDVR/commit/767bbcff86d072cf7fd769b6b9ec80f06707bd37"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/calbeeb/ouncedvr",
+        "https://github.com/giorgiobrullo/ouncedvr",
         "https://github.com/ouncebrew/ffmpeg",
         "https://github.com/ouncebrew/libounce"
       ],
@@ -9094,6 +9336,18 @@
           "type": "release",
           "identifier": "v1.0",
           "url": "https://github.com/calbeeb/OunceDVR/releases/tag/v1.0"
+        },
+        {
+          "repository": "https://github.com/giorgiobrullo/ouncedvr",
+          "type": "commit",
+          "identifier": "3dc19a222867a69cb89480dce9dd04c90478160e",
+          "url": "https://github.com/giorgiobrullo/OunceDVR/commit/3dc19a222867a69cb89480dce9dd04c90478160e"
+        },
+        {
+          "repository": "https://github.com/giorgiobrullo/ouncedvr",
+          "type": "commit",
+          "identifier": "767bbcff86d072cf7fd769b6b9ec80f06707bd37",
+          "url": "https://github.com/giorgiobrullo/OunceDVR/commit/767bbcff86d072cf7fd769b6b9ec80f06707bd37"
         }
       ],
       "versions": [
@@ -10417,7 +10671,8 @@
       ],
       "sources": [
         "https://github.com/porkchopkilla/romM2NX-Switch2",
-        "https://github.com/porkchopkilla/romM2NX-Switch2/commit/1e6f40433593783a182a74c7d412c9c4469b6598"
+        "https://github.com/porkchopkilla/romM2NX-Switch2/commit/1e6f40433593783a182a74c7d412c9c4469b6598",
+        "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -10429,9 +10684,17 @@
           "type": "commit",
           "identifier": "1e6f40433593783a182a74c7d412c9c4469b6598",
           "url": "https://github.com/porkchopkilla/romM2NX-Switch2/commit/1e6f40433593783a182a74c7d412c9c4469b6598"
+        },
+        {
+          "repository": "https://github.com/porkchopkilla/romm2nx-switch2",
+          "type": "release",
+          "identifier": "V2.1.0",
+          "url": "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.1.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "V2.1.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-27-rpynx-switch2.md",
@@ -10680,7 +10943,8 @@
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10",
         "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1",
         "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146",
-        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1"
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1",
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -10723,11 +10987,18 @@
           "type": "release",
           "identifier": "v1.1.1",
           "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "release",
+          "identifier": "v1.1.2",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2"
         }
       ],
       "versions": [
         "v1.0.10",
-        "v1.1.1"
+        "v1.1.1",
+        "v1.1.2"
       ]
     },
     {
@@ -11095,7 +11366,8 @@
         "sonic-riders-rebuilt"
       ],
       "sources": [
-        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7"
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4"
       ],
       "eventIds": [],
       "repositories": [
@@ -11107,10 +11379,17 @@
           "type": "release",
           "identifier": "v0.13.7",
           "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.16.4",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4"
         }
       ],
       "versions": [
-        "v0.13.7"
+        "v0.13.7",
+        "v0.16.4"
       ]
     },
     {
@@ -11351,7 +11630,9 @@
         "https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3",
         "https://github.com/marcussacana/Steamgrator-Wine",
         "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19",
-        "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/"
+        "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/",
+        "https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510",
+        "https://github.com/marcussacana/Steamgrator-Switch/pull/7"
       ],
       "eventIds": [],
       "repositories": [
@@ -11370,6 +11651,18 @@
           "type": "release",
           "identifier": "1.0.19",
           "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "issue",
+          "identifier": "1",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "pull",
+          "identifier": "7",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/pull/7"
         }
       ],
       "versions": [
