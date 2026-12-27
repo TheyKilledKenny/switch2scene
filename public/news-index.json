@@ -10708,7 +10708,8 @@
       ],
       "sources": [
         "https://github.com/Tiomehsh/rpynx-switch2",
-        "https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33"
+        "https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33",
+        "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -10720,9 +10721,17 @@
           "type": "commit",
           "identifier": "2ef66febb00f4861c4e1a979bbd81b2953c9ca33",
           "url": "https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/rpynx-switch2",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-02-rpynx2-renpy-switch2.md",
