@@ -418,6 +418,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-boreale-probe.md",
+      "slug": "boreale-probe",
+      "title": "Boréale Probe confronta i risultati di due test su Switch 2",
+      "description": "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua console? Boréale Probe esegue i controlli che scegli e distingue ciò che è disponibile, ciò che è escluso e ciò che resta da misurare.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "boreale-probe"
+      ],
+      "sources": [
+        "https://github.com/boreale-labs/boreale-probe",
+        "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/boreale-labs/boreale-probe"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/boreale-labs/boreale-probe",
+          "type": "commit",
+          "identifier": "339d3fd2bded76a25fb3d6fd1068c82a8faf79a8",
+          "url": "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-20-botw-vietnamese.md",
       "slug": "botw-vietnamese",
       "title": "Breath of the Wild su Switch 2 ritrova i dialoghi in vietnamita",
@@ -6335,10 +6363,13 @@
         "https://github.com/phantomptr/ns2upload/commit/6e86bbe6ef24183fd82d814b42c284c8316c97f5",
         "https://github.com/phantomptr/ns2upload/blob/main/docs/TESTING.md",
         "https://github.com/phantomptr/ns2upload/commit/ef0afd3d517516b17991d2099fe9a77015ade499",
-        "https://github.com/phantomptr/ns2upload/commit/94581a1a11b845a84fb482a62f616bf4dda21f5a"
+        "https://github.com/phantomptr/ns2upload/commit/94581a1a11b845a84fb482a62f616bf4dda21f5a",
+        "https://github.com/phantomptr/ava1",
+        "https://github.com/phantomptr/ava1/commit/2a259581f33ea4cae5f389adc2e2b06452f3b029"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/phantomptr/ava1",
         "https://github.com/phantomptr/ns2upload"
       ],
       "events": [
@@ -6365,6 +6396,12 @@
           "type": "commit",
           "identifier": "94581a1a11b845a84fb482a62f616bf4dda21f5a",
           "url": "https://github.com/phantomptr/ns2upload/commit/94581a1a11b845a84fb482a62f616bf4dda21f5a"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ava1",
+          "type": "commit",
+          "identifier": "2a259581f33ea4cae5f389adc2e2b06452f3b029",
+          "url": "https://github.com/phantomptr/ava1/commit/2a259581f33ea4cae5f389adc2e2b06452f3b029"
         }
       ],
       "versions": []
@@ -8439,10 +8476,13 @@
         "https://github.com/jerbanpls/pkp2nx-rw/releases/tag/vPKP1.3.2",
         "https://github.com/jerbanpls/pkp2nx-rw/commit/69ce5c820ee98a4bd39e0c3449e8607265d9673b",
         "https://github.com/jerbanpls/pkp2nx-rw/commit/05e4e76bf9e1df3a88989327e6572bc1edcf663c",
-        "https://github.com/traumzip/Ounce2NX/commit/26325aa4f36d02e3d9458894a9d510ef5d4d7cec"
+        "https://github.com/traumzip/Ounce2NX/commit/26325aa4f36d02e3d9458894a9d510ef5d4d7cec",
+        "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld",
+        "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld/commit/de5e2f3f125084fbd83f3ea711f7f30761319f7c"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/bl3ff0/ounce2nx-mariokartworld",
         "https://github.com/jerbanpls/pkp2nx-rw",
         "https://github.com/ralphelmurr/ounce2nx-lsfg",
         "https://github.com/traumzip/ounce2nx"
@@ -8597,6 +8637,12 @@
           "type": "commit",
           "identifier": "26325aa4f36d02e3d9458894a9d510ef5d4d7cec",
           "url": "https://github.com/traumzip/Ounce2NX/commit/26325aa4f36d02e3d9458894a9d510ef5d4d7cec"
+        },
+        {
+          "repository": "https://github.com/bl3ff0/ounce2nx-mariokartworld",
+          "type": "commit",
+          "identifier": "de5e2f3f125084fbd83f3ea711f7f30761319f7c",
+          "url": "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld/commit/de5e2f3f125084fbd83f3ea711f7f30761319f7c"
         }
       ],
       "versions": [
@@ -9028,6 +9074,34 @@
         "https://github.com/nealcobu-1989/ounze-quake"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-27-ounze-raze.md",
+      "slug": "ounze-raze",
+      "title": "Duke Nukem 3D e Blood su Switch 2 con oUnZe Raze",
+      "description": "Con oUnZe Raze puoi passare da Duke Nukem 3D a Blood dallo stesso menu e rifinire la mira inclinando la console. Il port per Switch 2 usa Vulkan e riconosce anche le espansioni.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "ounze-raze"
+      ],
+      "sources": [
+        "https://github.com/nealcobu-1989/oUnZe-Raze",
+        "https://github.com/nealcobu-1989/oUnZe-Raze/commit/c1199535e29c01502fd0421ded6ea5e01e6d8878"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nealcobu-1989/ounze-raze"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nealcobu-1989/ounze-raze",
+          "type": "commit",
+          "identifier": "c1199535e29c01502fd0421ded6ea5e01e6d8878",
+          "url": "https://github.com/nealcobu-1989/oUnZe-Raze/commit/c1199535e29c01502fd0421ded6ea5e01e6d8878"
+        }
+      ],
       "versions": []
     },
     {

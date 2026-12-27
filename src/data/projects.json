@@ -2547,7 +2547,7 @@
     "author": "traumzip",
     "category": "porting",
     "version": "0.1.7.1",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-27",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
@@ -2603,6 +2603,10 @@
       {
         "date": "2026-12-25",
         "text": "Donkey Kong Bananza, risolti due arresti nei menu. Il changelog della 0.1.7.1 segnala una correzione per gli arresti nel guardaroba e nella scheda di stato. Per applicarla, gli sviluppatori chiedono di rigenerare le immagini dei menu con la nuova versione prima di ricostruire il titolo. Si possono conservare filmati e pacchetto shader della 0.1.7."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre bl3ff0 ha documentato un fork indipendente di Ounce2NX per Mario Kart World 1.0.0. Nella gara con 24 kart l’autore riporta 28,5–29,8 fps con uscita a 720p. Nelle sessioni lunghe il dato scende a 20–28 fps e peggiora anche la qualità dell’immagine. La prova riguarda una sola Switch OLED da 4 GB con frequenze aumentate. Mancano risultati alle frequenze standard, in modalità TV e su un intero trofeo. Non si può quindi estendere il risultato a tutte le Switch o alle versioni aggiornate del gioco."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
@@ -8577,6 +8581,10 @@
       {
         "date": "2026-12-27",
         "text": "La 0.0.1 aggiunge un controllo sul ripristino. Nell’annuncio del 26 dicembre lo sviluppatore descrive anche un plugin per automatizzare le copie. Una correzione riguarda la verifica del ripristino quando due file hanno la stessa data di modifica. La coincidenza degli orari non basta a stabilire che il contenuto sia uguale."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il programma sulla console e quello sul PC comunicano tramite AVA1. Il protocollo tiene traccia dei blocchi già scritti a destinazione, così alla ripresa può evitare di trasferire di nuovo l’intero archivio. Il 26 dicembre il progetto AVA1 ha corretto nella versione 1.0.29 un problema nella gestione dei file locali quando un trasferimento riparte da zero. La versione della libreria inclusa nel pacchetto di NS2Upload resta da verificare."
       }
     ],
     "cover": "images/covers/projects/ns2upload.svg",
@@ -8880,5 +8888,51 @@
     ],
     "cover": "images/covers/projects/nx2emu.svg",
     "coverAlt": "nx2emu — Un emulatore in Rust"
+  },
+  {
+    "slug": "ounze-raze",
+    "name": "oUnZe Raze",
+    "category": "porting",
+    "author": "nealcobu-1989",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Con oUnZe Raze puoi passare da Duke Nukem 3D a Blood dallo stesso menu e rifinire la mira inclinando la console. Il port per Switch 2 usa Vulkan e riconosce anche le espansioni.",
+    "requirements": "Servono i dati delle proprie copie e un ambiente homebrew funzionante. Il menu permette di scegliere risoluzione e frequenza dei fotogrammi.",
+    "details": "Il menu identifica i dati dei giochi e tiene separati i salvataggi. Se hai sia Duke it out in D.C. sia Caribbean, ad esempio, puoi scegliere l’espansione senza riorganizzare i file a ogni partita. La selezione comprende anche Shadow Warrior, Redneck Rampage, Exhumed (PowerSlave), NAM e World War II GI.",
+    "limits": "Il 25 dicembre lo sviluppatore ha aggiornato la preparazione del pacchetto. Dichiara prove su Switch 2 reale, ma restano da verificare le prestazioni dei singoli giochi e la disponibilità del binario. Non è indicato un firmware minimo preciso.",
+    "repository": "https://github.com/nealcobu-1989/oUnZe-Raze",
+    "releases": "https://github.com/nealcobu-1989/oUnZe-Raze",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Con oUnZe Raze puoi passare da Duke Nukem 3D a Blood dallo stesso menu e rifinire la mira inclinando la console. Il port per Switch 2 usa Vulkan e riconosce anche le espansioni."
+      }
+    ],
+    "cover": "images/covers/projects/ounze-raze.svg",
+    "coverAlt": "oUnZe Raze — Sette classici con il giroscopio"
+  },
+  {
+    "slug": "boreale-probe",
+    "name": "Boréale Probe",
+    "category": "homebrew",
+    "author": "boreale-labs",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua console? Boréale Probe esegue i controlli che scegli e distingue ciò che è disponibile, ciò che è escluso e ciò che resta da misurare.",
+    "requirements": "Esistono compilazioni separate per Switch e Switch 2. Serve un ambiente homebrew già funzionante e una scheda per conservare i risultati. PlayGuard e Pulka funzionano anche senza questa utilità.",
+    "details": "Con la modifica del 27 dicembre puoi confrontare due rapporti salvati sulla microSD. Se una funzione smette di rispondere dopo un cambio di configurazione, la scheda Compare permette di individuare le differenze senza scorrere due registri riga per riga.",
+    "limits": "Il rapporto descrive i servizi accessibili durante la prova. Un controllo saltato lascia la domanda aperta. La novità è documentata nei sorgenti, senza conferma del pacchetto compilato o di un firmware minimo.",
+    "repository": "https://github.com/boreale-labs/boreale-probe",
+    "releases": "https://github.com/boreale-labs/boreale-probe",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua console? Boréale Probe esegue i controlli che scegli e distingue ciò che è disponibile, ciò che è escluso e ciò che resta da misurare."
+      }
+    ],
+    "cover": "images/covers/projects/boreale-probe.svg",
+    "coverAlt": "Boréale Probe — Due rapporti a confronto"
   }
 ]
