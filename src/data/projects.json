@@ -8581,7 +8581,7 @@
       },
       {
         "date": "2026-12-27",
-        "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.0.0. Il primo pacchetto pubblico è destinato a kaiHEN. La compatibilità con un controller dipende anche dal modello e dal tipo di collegamento."
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.0.0. Il primo pacchetto pubblico è destinato a kaiHEN. La compatibilità con un controller dipende anche dal modello e dal tipo di collegamento. Su DualShock 3 via USB e sui controller Xbox 360 e XInput compatibili, OunceControl legge la corsa dei grilletti analogici. Puoi regolare la soglia di attivazione dal 5% al 90%. Su DualSense puoi anche scegliere fra tre profili di resistenza, Off, Click e Rigid. Queste opzioni riguardano il controller. La risposta progressiva dell’acceleratore o del freno dipende dal gioco."
       }
     ],
     "cover": "images/covers/projects/ouncecontrol.svg",

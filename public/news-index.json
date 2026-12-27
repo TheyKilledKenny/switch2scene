@@ -8752,7 +8752,8 @@
       "sources": [
         "https://github.com/rushinzz/OunceControl",
         "https://github.com/rushinzz/OunceControl/commit/17d4050b240ebb7d04a636d019136bec1157d655",
-        "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0"
+        "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0",
+        "https://github.com/rushinzz/OunceControl/blob/fb74b4f85dc64eb44ace992eff369e03047b61e8/README.md"
       ],
       "eventIds": [],
       "repositories": [
