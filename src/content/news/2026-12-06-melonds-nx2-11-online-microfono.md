@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: emulatori
 featured: true
 projects: ["melonds-nx2"]
-sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0","https://github.com/kiv9393/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb","https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84","https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766","https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c","https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1"]
+sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0","https://github.com/kiv9393/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb","https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84","https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766","https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c","https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1","https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511","https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395"]
 cover: "images/covers/news/melonds-nx2-11-online-microfono.svg"
 coverAlt: "melonDS NX2 1.1 — Online WFC, microfono e ZIP"
 ---
@@ -64,3 +64,11 @@ La 4.1 di melonDS NX2 mostra le animazioni dei giochi compatibili con DSi nella 
 È disponibile l’eseguibile della 4.1 con le icone animate dei titoli DSi.
 
 [Versione 4.1 su GitHub, 26 dicembre 2026](https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1)
+
+## Aggiornamento del 27 dicembre 2026 — Salvataggi interrotti e ripresa della partita
+
+Il 26 dicembre gli sviluppatori hanno corretto la gestione di un salvataggio rimasto incompleto durante la scrittura. Il programma cerca di preservare i dati disponibili anche quando la lettura del file fallisce.
+
+Una seconda correzione ripristina la disposizione della memoria condivisa quando si carica uno stato dell’emulatore. Le modifiche sono successive alla pubblicazione della 4.1. Non è confermato che siano incluse nel pacchetto di quella versione.
+
+[Fonte 1](https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511) · [Fonte 2](https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395)

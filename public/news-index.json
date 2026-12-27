@@ -16,7 +16,9 @@
         "https://github.com/3decker/3decker-NX/releases/tag/v1.3.9",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.4.9",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.4.5",
-        "https://github.com/3decker/3decker-NX/commit/bd8b6158002a86c4e15863430f246aab09fbbfb0"
+        "https://github.com/3decker/3decker-NX/commit/bd8b6158002a86c4e15863430f246aab09fbbfb0",
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.8.4",
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -46,12 +48,26 @@
           "type": "commit",
           "identifier": "bd8b6158002a86c4e15863430f246aab09fbbfb0",
           "url": "https://github.com/3decker/3decker-NX/commit/bd8b6158002a86c4e15863430f246aab09fbbfb0"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v1.8.4",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.8.4"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v1.8.3",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3"
         }
       ],
       "versions": [
         "v1.3.9",
         "v1.4.5",
-        "v1.4.9"
+        "v1.4.9",
+        "v1.8.3",
+        "v1.8.4"
       ]
     },
     {
@@ -213,6 +229,36 @@
       ],
       "versions": [
         "v1.0.9"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-27-autolang.md",
+      "slug": "autolang",
+      "title": "AutoLang propone anche l’italiano per i giochi sulle Switch 2 giapponesi",
+      "description": "Su una Switch 2 giapponese monolingua, un gioco può partire in giapponese anche quando contiene i testi italiani. AutoLang 0.2.0 permette di scegliere quale lingua segnalare ai giochi che seguono le impostazioni della console.",
+      "date": "2026-12-27",
+      "category": "modding",
+      "projects": [
+        "autolang"
+      ],
+      "sources": [
+        "https://github.com/Jecced/kaihen-auto-lang",
+        "https://github.com/Jecced/kaihen-auto-lang/releases/tag/v0.2.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/jecced/kaihen-auto-lang"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/jecced/kaihen-auto-lang",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/Jecced/kaihen-auto-lang/releases/tag/v0.2.0"
+        }
+      ],
+      "versions": [
+        "v0.2.0"
       ]
     },
     {
@@ -1375,7 +1421,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261223",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225",
-        "https://github.com/Eglantine-Community/Eglantine/releases"
+        "https://github.com/Eglantine-Community/Eglantine/releases",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261227"
       ],
       "eventIds": [],
       "repositories": [
@@ -1441,6 +1488,12 @@
           "type": "release",
           "identifier": "daily-20261225",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "daily-20261227",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261227"
         }
       ],
       "versions": [
@@ -1450,6 +1503,7 @@
         "daily-20261223",
         "daily-20261224",
         "daily-20261225",
+        "daily-20261227",
         "v0.1.0",
         "v1.0.1",
         "v1.1.0"
@@ -5074,7 +5128,10 @@
         "https://github.com/zortos293/Lichii/commit/3341d0d2c8be8b3823262a2aeaf956afaccab9f3",
         "https://github.com/zortos293/Lichii/releases/tag/build-753",
         "https://github.com/zortos293/Lichii/releases/tag/build-797",
-        "https://github.com/zortos293/Lichii/commit/c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1"
+        "https://github.com/zortos293/Lichii/commit/c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1",
+        "https://github.com/zortos293/Lichii/commit/3fbd590efeb383f69186a505edd9a290d551714c",
+        "https://github.com/zortos293/Lichii/commit/70970da10703d3e3b93057c789c19107a09c2aa8",
+        "https://github.com/zortos293/Lichii/commit/f876081134ba732186816d0969bab28d44527a0c"
       ],
       "eventIds": [],
       "repositories": [
@@ -5164,6 +5221,24 @@
           "type": "commit",
           "identifier": "c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1",
           "url": "https://github.com/zortos293/Lichii/commit/c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "3fbd590efeb383f69186a505edd9a290d551714c",
+          "url": "https://github.com/zortos293/Lichii/commit/3fbd590efeb383f69186a505edd9a290d551714c"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "70970da10703d3e3b93057c789c19107a09c2aa8",
+          "url": "https://github.com/zortos293/Lichii/commit/70970da10703d3e3b93057c789c19107a09c2aa8"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "f876081134ba732186816d0969bab28d44527a0c",
+          "url": "https://github.com/zortos293/Lichii/commit/f876081134ba732186816d0969bab28d44527a0c"
         }
       ],
       "versions": [
@@ -5425,7 +5500,8 @@
         "https://git.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/tag/v2.3.0",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/2831",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/3802",
-        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-1992-d7684033"
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-1992-d7684033",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2012-eb6e84fb"
       ],
       "eventIds": [],
       "repositories": [
@@ -5732,7 +5808,9 @@
         "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766",
         "https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c",
         "https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8",
-        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1"
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395"
       ],
       "eventIds": [],
       "repositories": [
@@ -5793,6 +5871,18 @@
           "type": "release",
           "identifier": "v4.1",
           "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "14ea456ea82e526f73a1bff481065c813c8e1511",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "a0fe1e29b12177e1e4fb362cef73d2ead087a395",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395"
         }
       ],
       "versions": [
@@ -5927,6 +6017,36 @@
       "versions": [
         "v0.2.0",
         "v0.2.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-27-model3nx2.md",
+      "slug": "model3nx2",
+      "title": "Model3NX2 porta i cabinati Sega su Switch 2 e li collega con GameShare",
+      "description": "La prima versione di Model3NX2 emula i giochi arcade Sega Model 3. La modalità più curiosa ricrea due cabinati collegati fra loro usando due Switch 2, ciascuna con il proprio schermo.",
+      "date": "2026-12-27",
+      "category": "emulatori",
+      "projects": [
+        "model3nx2"
+      ],
+      "sources": [
+        "https://github.com/porkchopkilla/Model3-NX2",
+        "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/porkchopkilla/model3-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/porkchopkilla/model3-nx2",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
       ]
     },
     {
@@ -6736,7 +6856,8 @@
       ],
       "sources": [
         "https://github.com/darkuser89/NUP-NX2",
-        "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1"
+        "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1",
+        "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13"
       ],
       "eventIds": [],
       "repositories": [
@@ -6748,9 +6869,17 @@
           "type": "commit",
           "identifier": "6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1",
           "url": "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1"
+        },
+        {
+          "repository": "https://github.com/darkuser89/nup-nx2",
+          "type": "release",
+          "identifier": "v1.5.13",
+          "url": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.5.13"
+      ]
     },
     {
       "file": "src/content/news/2026-12-21-nx2-amiibo.md",
@@ -7439,7 +7568,9 @@
         "https://github.com/capibawa/nx2-imgui/commit/469c45b599963760f7df9b6883a338fe20d14c62",
         "https://github.com/capibawa/nx2-imgui/commit/8640b12335b47074b6e3d9fd5112785afdd45215",
         "https://github.com/capibawa/nx2-imgui/commit/a02ae8c2b9520d74bfd47e010010304796b43721",
-        "https://github.com/capibawa/nx2-imgui/commit/434999687cc65484cd45b61060086b4428987669"
+        "https://github.com/capibawa/nx2-imgui/commit/434999687cc65484cd45b61060086b4428987669",
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.10.0",
+        "https://github.com/capibawa/nx2-imgui/commit/ebef9dcdd61cbf724b9ba69c388bc347d625d276"
       ],
       "eventIds": [],
       "repositories": [
@@ -7542,9 +7673,22 @@
           "type": "commit",
           "identifier": "434999687cc65484cd45b61060086b4428987669",
           "url": "https://github.com/capibawa/nx2-imgui/commit/434999687cc65484cd45b61060086b4428987669"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "release",
+          "identifier": "v0.10.0",
+          "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.10.0"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "ebef9dcdd61cbf724b9ba69c388bc347d625d276",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/ebef9dcdd61cbf724b9ba69c388bc347d625d276"
         }
       ],
       "versions": [
+        "v0.10.0",
         "v0.9.1"
       ]
     },
@@ -7631,7 +7775,8 @@
         "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-16",
         "https://github.com/superzeldalink/nx2-flow/commit/01b5e014036b7ceaf28abcc14f0e5befe377907a",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454",
-        "https://github.com/superzeldalink/nx2-over-civ7/commit/508033c7742e7fb10faab75722c1afa223232a7a"
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/508033c7742e7fb10faab75722c1afa223232a7a",
+        "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-26"
       ],
       "eventIds": [],
       "repositories": [
@@ -7705,11 +7850,18 @@
           "type": "commit",
           "identifier": "508033c7742e7fb10faab75722c1afa223232a7a",
           "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/508033c7742e7fb10faab75722c1afa223232a7a"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-flow",
+          "type": "release",
+          "identifier": "civ7-2026-12-26",
+          "url": "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-26"
         }
       ],
       "versions": [
         "2026-12-16",
-        "civ7-2026-12-16c"
+        "civ7-2026-12-16c",
+        "civ7-2026-12-26"
       ]
     },
     {
@@ -7815,7 +7967,8 @@
       "sources": [
         "https://github.com/capibawa/nx2-stremio",
         "https://github.com/capibawa/nx2-stremio/commit/795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d",
-        "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0"
+        "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0",
+        "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -7833,10 +7986,17 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0"
         }
       ],
       "versions": [
-        "v1.0.0"
+        "v1.0.0",
+        "v1.1.0"
       ]
     },
     {
@@ -8940,6 +9100,34 @@
         "v0.5.1",
         "v1.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-27-ounceknife.md",
+      "slug": "ounceknife",
+      "title": "OunceKnife riunisce tre strumenti per Switch 2. Quali dati modifica?",
+      "description": "OunceKnife di Herbrax riunisce il ripristino di pacchetti di salvataggio, la gestione del driver exFAT e quella delle restrizioni applicate ai giochi. Le tre funzioni intervengono su dati diversi.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "ounceknife"
+      ],
+      "sources": [
+        "https://github.com/Herbrax/OunceKnife",
+        "https://github.com/Herbrax/OunceKnife/commit/468c3cf9775888781724d648286ff7609e87146e"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/herbrax/ounceknife"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/herbrax/ounceknife",
+          "type": "commit",
+          "identifier": "468c3cf9775888781724d648286ff7609e87146e",
+          "url": "https://github.com/Herbrax/OunceKnife/commit/468c3cf9775888781724d648286ff7609e87146e"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-09-ouncemtp-100.md",
@@ -10246,6 +10434,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-rpynx-switch2.md",
+      "slug": "rpynx-switch2",
+      "title": "Un nuovo port di Ren’Py per Switch 2 punta alle visual novel a 1080p",
+      "description": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "rpynx-switch2"
+      ],
+      "sources": [
+        "https://github.com/Tiomehsh/rpynx-switch2",
+        "https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/tiomehsh/rpynx-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/tiomehsh/rpynx-switch2",
+          "type": "commit",
+          "identifier": "2ef66febb00f4861c4e1a979bbd81b2953c9ca33",
+          "url": "https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-rpynx2-renpy-switch2.md",
       "slug": "rpynx2-renpy-switch2",
       "title": "rpynx2: le visual novel Ren’Py puntano a Nintendo Switch 2",
@@ -11091,6 +11307,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-27-sshd-switch2.md",
+      "slug": "sshd-switch2",
+      "title": "sshd 1.0.1 velocizza le copie dalla microSD di Switch 2 al PC",
+      "description": "Con sshd la console diventa un server per trasferire file sulla rete locale. La versione 1.0.1 del 27 dicembre corregge le pause che rallentavano la copia dalla microSD al computer.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "sshd-switch2"
+      ],
+      "sources": [
+        "https://github.com/shubshub/sshd-switch2",
+        "https://github.com/shubshub/sshd-switch2/releases/tag/v1.0.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/shubshub/sshd-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/shubshub/sshd-switch2",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/shubshub/sshd-switch2/releases/tag/v1.0.1"
+        }
+      ],
+      "versions": [
+        "v1.0.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-27-steamgrator-switch.md",
       "slug": "steamgrator-switch",
       "title": "Steamgrator porta la libreria Steam su Switch 2. Per giocare serve anche Wine",
@@ -11104,7 +11350,8 @@
         "https://github.com/marcussacana/Steamgrator-Switch",
         "https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3",
         "https://github.com/marcussacana/Steamgrator-Wine",
-        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19"
+        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19",
+        "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/"
       ],
       "eventIds": [],
       "repositories": [

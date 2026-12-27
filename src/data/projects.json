@@ -352,6 +352,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 4.1. È disponibile l’eseguibile della 4.1 con le icone animate dei titoli DSi."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre gli sviluppatori hanno corretto la gestione di un salvataggio rimasto incompleto durante la scrittura. Il programma cerca di preservare i dati disponibili anche quando la lettura del file fallisce. Una seconda correzione ripristina la disposizione della memoria condivisa quando si carica uno stato dell’emulatore. Le modifiche sono successive alla pubblicazione della 4.1. Non è confermato che siano incluse nel pacchetto di quella versione."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -1849,7 +1853,7 @@
     "author": "Eglantine-Community",
     "category": "pc-accessori",
     "version": "1.1.0",
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-27",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
@@ -1913,6 +1917,10 @@
       {
         "date": "2026-12-26",
         "text": "La build del 26 dicembre corregge gli arresti a schermo intero. La nuova anteprima per PC interviene sugli arresti associati alle finestre di dialogo e alla modalità a schermo intero di Windows. Corregge anche il disegno degli oggetti opachi e la misurazione del tempo impiegato dalla GPU. Una lettura più precisa dei tempi non implica, da sola, un aumento dei fotogrammi al secondo."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La build sperimentale del 27 dicembre anticipa la preparazione delle operazioni grafiche e divide il lavoro fra più processi paralleli. L’obiettivo è ridurre le pause quando entra in scena un effetto nuovo. Mancano ancora misure indipendenti. In Mario Kart World l’emulatore conserva le informazioni sull’altezza del terreno anche quando perde una piccola parte dei dati. Su schede NVIDIA RTX compare anche una proposta per attivare il DLSS. La build giornaliera è separata dalla versione stabile."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -3204,9 +3212,13 @@
       {
         "date": "2026-12-25",
         "text": "Build 817, attenzione ai file personali prima di aggiornare. Chi ha già usato Restore Previous Version dovrebbe controllare la cartella .update-backup dentro la directory di Lichii. Su Linux è nascosta. Gli sviluppatori avvertono che il prossimo aggiornamento potrebbe cancellare i file rimasti lì. Se ci sono giochi, mod o file di ReShade, chiudete Lichii e salvatene una copia fuori dalla cartella prima di procedere."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "In una prova su GPU NVIDIA L4, gli sviluppatori riferiscono che la pausa nella piana di Hyrule è scesa da 14–15 secondi a circa 3 partendo con la cache vuota. È il tempo di una singola attesa, non una misura degli fps durante il gioco. Per Donkey Kong Bananza la preparazione anticipata degli shader del sistema di ricostruzione dell’immagine evita, secondo gli autori, due pause di circa un secondo. Le modifiche del 27 dicembre riguardano il ramo di sviluppo. Le prestazioni su altre GPU restano da verificare."
       }
     ],
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-27",
     "cover": "images/covers/projects/lichii.svg",
     "coverAlt": "Lichii — Emulazione su sistemi esterni"
   },
@@ -4717,15 +4729,15 @@
     "name": "NUP Studio",
     "author": "darkuser89",
     "category": "pc-accessori",
-    "version": "Progetto pubblico",
-    "checkedAt": "2026-12-24",
+    "version": "1.5.13",
+    "checkedAt": "2026-12-27",
     "status": "Progetto pubblico",
     "description": "Gestione NUP su macOS",
     "requirements": "Mac Apple Silicon, macOS 14 o successivo.",
     "details": "Applicazione SwiftUI per contenitori NUP del progetto a55uka/nup. Permette di esplorare pacchetti, modificare metadati, verificare SHA-256 e diagnosticare errori. Le riparazioni non ricostruiscono contenuti danneggiati inventando dati.",
     "limits": "App firmata ad hoc, non notarizzata; nessuna garanzia di recupero dei dati corrotti.",
     "repository": "https://github.com/darkuser89/NUP-NX2",
-    "releases": "https://github.com/darkuser89/NUP-NX2/releases",
+    "releases": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13",
     "history": [
       {
         "date": "2026-12-12",
@@ -4734,6 +4746,10 @@
       {
         "date": "2026-12-24",
         "text": "La stima della compressione diventa facoltativa. Nel codice della 1.5.10 per Mac con chip Apple si può chiedere una stima del livello Zstandard quando serve. Chi sta solo consultando il contenitore può evitare il calcolo. La modifica è documentata nel codice del 24 dicembre, senza una verifica del pacchetto binario."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "NUP Studio 1.5.13 per Mac con chip Apple riconosce le cartelle DLC vuote duplicate nelle tabelle aggiunte a un archivio. Propone la riparazione solo quando riesce ad associare ogni voce senza ambiguità. In caso di conflitto lascia il file invariato. Nella libreria un clic sul simbolo giallo mostra quali informazioni mancano. Si possono compilare a mano oppure recuperare dall’archivio. La versione del 27 dicembre richiede macOS 14 o successivo."
       }
     ],
     "cover": "images/covers/projects/nup-studio.svg",
@@ -4830,9 +4846,13 @@
       {
         "date": "2026-12-26",
         "text": "Multiplayer da tavolo e nuove prove sui giochi. Il progetto riporta prove in modalità da tavolo con più giocatori per il titolo indicato come Nintendo Switch Sports Resort 1.1.0. Per Mewgenics è documentata una sessione di sei minuti con memoria aggiuntiva. Non basta per stabilire se si possa completare il gioco."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre superzeldalink ha pubblicato una versione separata di nx2-flow per il progetto basato su Civilization VII. L’autore riporta una prova su console con Nidhogg 2, un titolo a 64 bit della prima Switch. Il risultato riguarda un solo gioco e una variante specifica del programma. Il progetto principale di nx2-flow non usa Civilization VII in questo modo. La versione sperimentale aggiunge anche la scelta della lingua per i giochi compatibili."
       }
     ],
-    "checkedAt": "2026-12-26",
+    "checkedAt": "2026-12-27",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
@@ -6354,15 +6374,15 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "1.8.1 (documentazione)",
+    "version": "1.8.4",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
     "details": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch. Solo la variante standard su Snapdragon include il supporto Switch 2.",
     "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.4.9",
-    "checkedAt": "2026-12-25",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.8.4",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-18",
@@ -6375,6 +6395,10 @@
       {
         "date": "2026-12-25",
         "text": "La 1.8.1 avvisa quando serve un altro APK. Su Android il controllo della variante dell’app arriva prima della preparazione del gioco. Un nuovo comando permette di rimuovere i dati generati durante la preparazione e ripartire da zero. Le pause più brevi durante i salvataggi riguardano i giochi della prima Switch. Le note del 25 dicembre non documentano un ampliamento della compatibilità Switch 2."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La versione 1.8.4 del 27 dicembre introduce un tutorial interattivo con immagini. Spiega come aggiungere i giochi, prepararli e scegliere il driver grafico. Dopo il primo avviso si ritrova nella sezione di aiuto delle impostazioni. La precedente 1.8.3 aveva già introdotto il salvataggio automatico ogni 30 secondi per le console classiche. Lo sviluppatore segnala anche meno arresti in fase di avvio, senza garantire lo stesso risultato su tutti i dispositivi."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -6579,6 +6603,10 @@
       {
         "date": "2026-12-27",
         "text": "Le mod hanno una voce nel menu iniziale. La versione sperimentale 1992 del 26 dicembre per Windows e Linux aggiunge un accesso diretto alle mod. Quando una modifica sposta un oggetto, il gioco ora tiene conto della nuova posizione anche per le collisioni. È stata corretta inoltre la visualizzazione sui monitor ultrawide."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La build sperimentale 2012 del 26 dicembre descrive separatamente il movimento dei capelli dei personaggi. Quando il gioco ricostruisce un’immagine a risoluzione più alta, può così tener conto anche delle ciocche che oscillano mentre la testa rimane ferma. Le note citano anche interventi sulla gestione delle texture in memoria e sullo strumento per le mod. La modifica riguarda il ramo sperimentale e non stabilisce un guadagno di prestazioni."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
@@ -7900,14 +7928,14 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "0.9.1",
+    "version": "0.10.0",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
     "requirements": "È una libreria da integrare nel proprio progetto. Le finestre sovrapposte al gioco richiedono un plugin kaiHEN compatibile.",
     "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller.",
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
-    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.9.1",
+    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.10.0",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -7941,6 +7969,10 @@
       {
         "date": "2026-12-27",
         "text": "Trasferimenti FTP e chiusura dei plugin. Chi copia una cartella con tanti file piccoli può passare più tempo ad aspettare tra un file e l’altro che a trasferire i dati. Il 27 dicembre lo sviluppatore ha riscritto il server FTP per velocizzare questo caso. Se un caricamento fallisce, ora il server annulla l’operazione prima di rispondere al programma sul PC. Mancano misure indipendenti del tempo risparmiato. Cambia anche il lavoro di chi scrive plugin. Prima della chiusura il plugin può liberare le risorse che ha usato. Sono cambiati anche i nomi delle funzioni che gestiscono il menu e le informazioni in sovrimpressione. Queste modifiche sono nei sorgenti successivi alla versione 0.9.1 del 26 dicembre."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Con la 0.10.0 il Joy-Con 2 diventa un mouse in tutti i menu. Appoggiandolo sul tavolo compare il puntatore. ZL e ZR servono per fare clic e lo stick permette di scorrere gli elenchi. Il pannello principale mostra anche i plugin attivi e permette di cercare aggiornamenti. La release del 27 dicembre include il nuovo server FTP. I plugin della 0.10.0 richiedono la libreria della stessa versione. Una modifica successiva nei sorgenti uniforma la velocità di scorrimento fra elenco e finestra."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -8791,6 +8823,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato l’anteprima 1.0.19. La 1.0.19 è una versione preliminare. Sono disponibili sia il client completo sia un aggiornamento riservato a chi ha già la 1.0.18. La presenza del client non garantisce che un gioco Windows si avvii."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Nell’annuncio del 26 dicembre lo sviluppatore avverte che molti giochi possono ancora andare in crash. Avere il titolo nella libreria e riuscire a scaricarlo sono solo i primi due passaggi. Per l’esecuzione può servire una configurazione specifica per quel gioco. L’autore propone di aggiungere la condivisione dei profili in una versione successiva. Nella prima anteprima questa funzione manca. Anche i risultati ottenuti con un gioco non si estendono automaticamente agli altri titoli della stessa libreria."
       }
     ],
     "cover": "images/covers/projects/steamgrator-switch.svg",
@@ -8882,14 +8918,14 @@
     "name": "Stremio per Switch 2",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "status": "In sviluppo",
     "description": "Il progetto non ufficiale nx2-stremio usa il codice ARM64 dell’app Android TV. Uno strato di compatibilità fornisce i servizi Android necessari e Chromium NX mette a disposizione l’ambiente Linux.",
     "requirements": "Occorrono kaiHEN e 400 MB liberi. È possibile usare il touchscreen. Il progetto non è sviluppato o supportato dal team ufficiale di Stremio.",
-    "details": "Il progetto dichiara uscita fino a 4K nel dock e 1080p in portatile. H.264, VP9 e AV1 a 8 bit sfruttano la decodifica hardware. Per HEVC e video a 10 bit il lavoro passa alla CPU, con possibili scatti nei filmati a bitrate elevato.",
-    "limits": "I contenuti HDR vengono convertiti in SDR. Non abbiamo misurato la fluidità né verificato la compatibilità con tutti i servizi video.",
+    "details": "Il progetto dichiara uscita fino a 4K nel dock e 1080p in portatile. Dalla 1.1.0 sono supportati HDR e decodifica hardware di VP9 e AV1 a 10 bit, oltre a H.264 e VP9 in 4K.",
+    "limits": "La fluidità dipende dal formato e dal bitrate. Non abbiamo verificato la compatibilità con tutti i servizi video.",
     "repository": "https://github.com/capibawa/nx2-stremio",
-    "releases": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0",
+    "releases": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -8899,6 +8935,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.0.0. Il port per la console e i sorgenti destinati agli sviluppatori sono due download distinti."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 27 dicembre è uscita la versione 1.1.0. Il decoder hardware ora gestisce H.264 e VP9 in 4K, oltre ad AV1 e VP9 a 10 bit. I film in HDR possono mantenere la gamma dinamica originale su uno schermo compatibile. Le locandine restano sulla console tra una sessione e l’altra. Se una connessione non basta a caricare il video in tempo, il programma può aprirne una seconda. La qualità effettiva dipende ancora dal formato del film e dalla rete."
       }
     ],
     "cover": "images/covers/projects/nx2-stremio.svg",
@@ -9034,5 +9074,120 @@
     ],
     "cover": "images/covers/projects/boreale-probe.svg",
     "coverAlt": "Boréale Probe — Due rapporti a confronto"
+  },
+  {
+    "slug": "autolang",
+    "name": "AutoLang",
+    "category": "modding",
+    "author": "Jecced",
+    "version": "0.2.0",
+    "status": "In sviluppo",
+    "description": "Su una Switch 2 giapponese monolingua, un gioco può partire in giapponese anche quando contiene i testi italiani. AutoLang 0.2.0 permette di scegliere quale lingua segnalare ai giochi che seguono le impostazioni della console.",
+    "requirements": "Occorrono kaiHEN e un gioco che includa la lingua desiderata. Se il titolo ha un selettore interno, il risultato può dipendere dalle sue impostazioni.",
+    "details": "Il plugin di Jecced, prima chiamato AutoZH, offre dieci opzioni. L’italiano è fra queste, ma per ora ha superato soltanto prove simulate. Sulla console giapponese con firmware 23.0.1 lo sviluppatore ha verificato il cinese semplificato e l’inglese americano.",
+    "limits": "Il menu HOME resta in giapponese. La modifica è temporanea e non aggiunge traduzioni ai giochi. La versione 0.2.0 è uscita il 27 dicembre.",
+    "repository": "https://github.com/Jecced/kaihen-auto-lang",
+    "releases": "https://github.com/Jecced/kaihen-auto-lang/releases/tag/v0.2.0",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Su una Switch 2 giapponese monolingua, un gioco può partire in giapponese anche quando contiene i testi italiani. AutoLang 0.2.0 permette di scegliere quale lingua segnalare ai giochi che seguono le impostazioni della console."
+      }
+    ],
+    "cover": "images/covers/projects/autolang.svg",
+    "coverAlt": "AutoLang — Dieci lingue per i giochi"
+  },
+  {
+    "slug": "model3nx2",
+    "name": "Model3NX2",
+    "category": "emulatori",
+    "author": "porkchopkilla",
+    "version": "1.0.0",
+    "status": "In sviluppo",
+    "description": "La prima versione di Model3NX2 emula i giochi arcade Sega Model 3. La modalità più curiosa ricrea due cabinati collegati fra loro usando due Switch 2, ciascuna con il proprio schermo.",
+    "requirements": "Il progetto deriva da Supermodel e SuperModel NX. La versione 1.0.0 del 27 dicembre supporta anche due giocatori sulla stessa console e permette di mirare con il giroscopio o con il Joy-Con 2 come mouse negli sparatutto. I giochi vanno forniti separatamente.",
+    "details": "Nella prova descritta dall’autore, una Switch 2 con kaiHEN e firmware 23.0.1 ha ospitato la partita. Una seconda Switch 2 senza modifiche, aggiornata alla 23.6.0, ha partecipato tramite GameShare. Il numero 23.6.0 riguarda soltanto la console ospite.",
+    "limits": "L’autore segnala un rischio di ban con GameShare. Restano da verificare la modalità TV e il collegamento in alcuni titoli, fra cui Daytona USA 2: Battle on the Edge.",
+    "repository": "https://github.com/porkchopkilla/Model3-NX2",
+    "releases": "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "La prima versione di Model3NX2 emula i giochi arcade Sega Model 3. La modalità più curiosa ricrea due cabinati collegati fra loro usando due Switch 2, ciascuna con il proprio schermo."
+      }
+    ],
+    "cover": "images/covers/projects/model3nx2.svg",
+    "coverAlt": "Model3NX2 — Due console, due cabinati"
+  },
+  {
+    "slug": "sshd-switch2",
+    "name": "sshd per Switch 2",
+    "category": "homebrew",
+    "author": "shubshub",
+    "version": "1.0.1",
+    "status": "In sviluppo",
+    "description": "Con sshd la console diventa un server per trasferire file sulla rete locale. La versione 1.0.1 del 27 dicembre corregge le pause che rallentavano la copia dalla microSD al computer.",
+    "requirements": "Servono kaiHEN, il menu homebrew e un computer con OpenSSH. L’accesso usa chiavi SSH. Il progetto non indica un firmware minimo specifico.",
+    "details": "Nel test Wi-Fi dello sviluppatore un file da 2 MB è passato dalla console al PC in 0,4 secondi contro i 12,5 precedenti. Con 256 MB la velocità dichiarata è di 11,5 MB/s. Il trasferimento nella direzione opposta resta invariato.",
+    "limits": "Chi aggiorna dalla 1.0.0 deve conservare il proprio file authorized_keys. Quello vuoto incluso nell’archivio completo può sostituirlo e impedire l’accesso. I tempi dipendono anche dalla rete.",
+    "repository": "https://github.com/shubshub/sshd-switch2",
+    "releases": "https://github.com/shubshub/sshd-switch2/releases/tag/v1.0.1",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Con sshd la console diventa un server per trasferire file sulla rete locale. La versione 1.0.1 del 27 dicembre corregge le pause che rallentavano la copia dalla microSD al computer."
+      }
+    ],
+    "cover": "images/covers/projects/sshd-switch2.svg",
+    "coverAlt": "sshd per Switch 2 — File via SFTP"
+  },
+  {
+    "slug": "ounceknife",
+    "name": "OunceKnife",
+    "category": "homebrew",
+    "author": "Herbrax",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "OunceKnife di Herbrax riunisce il ripristino di pacchetti di salvataggio, la gestione del driver exFAT e quella delle restrizioni applicate ai giochi. Le tre funzioni intervengono su dati diversi.",
+    "requirements": "Il progetto richiede un ambiente homebrew con kaiHEN. La documentazione indica il firmware 23.0.1 per la funzione exFAT. Questo dato non certifica la compatibilità delle altre operazioni.",
+    "details": "Il ripristino parte da un pacchetto preparato in precedenza. È importante conservare una copia separata della partita corrente prima di sostituirla. Le altre due funzioni interessano invece la configurazione della console.",
+    "limits": "Il 27 dicembre sono comparsi i sorgenti. Non risulta una release pubblica su GitHub. Mancano prove indipendenti sulla possibilità di recuperare i dati dopo un errore.",
+    "repository": "https://github.com/Herbrax/OunceKnife",
+    "releases": "https://github.com/Herbrax/OunceKnife",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "OunceKnife di Herbrax riunisce il ripristino di pacchetti di salvataggio, la gestione del driver exFAT e quella delle restrizioni applicate ai giochi. Le tre funzioni intervengono su dati diversi."
+      }
+    ],
+    "cover": "images/covers/projects/ounceknife.svg",
+    "coverAlt": "OunceKnife — Salvataggi e dati di sistema"
+  },
+  {
+    "slug": "rpynx-switch2",
+    "name": "rpynx-switch2",
+    "category": "porting",
+    "author": "Tiomehsh",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione.",
+    "requirements": "Il progetto deriva da rpynx di nixentric ed è distinto da rpynx2. Servono un ambiente homebrew e una copia legittima senza DRM della visual novel. Il firmware minimo non è indicato.",
+    "details": "La documentazione aggiornata il 27 dicembre indica Ren’Py 8.5.3 e Python 3.12.8. Il programma richiede una modalità a 120 Hz con frequenza variabile. Questo dato descrive il segnale richiesto al display e non garantisce 120 fotogrammi al secondo in ogni gioco.",
+    "limits": "Il progetto descrive un menu a 1080p e il supporto alla tastiera di sistema. Non risultano pacchetti pubblicati su GitHub né prove indipendenti sulla compatibilità dei singoli titoli.",
+    "repository": "https://github.com/Tiomehsh/rpynx-switch2",
+    "releases": "https://github.com/Tiomehsh/rpynx-switch2",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione."
+      }
+    ],
+    "cover": "images/covers/projects/rpynx-switch2.svg",
+    "coverAlt": "rpynx-switch2 — Visual novel a 1080p"
   }
 ]

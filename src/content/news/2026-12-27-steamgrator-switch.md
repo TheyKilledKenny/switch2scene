@@ -5,7 +5,7 @@ description: "Steamgrator è un client amatoriale che permette di consultare la 
 date: "2026-12-27"
 category: homebrew
 projects: ["steamgrator-switch"]
-sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19"]
+sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/"]
 cover: "images/covers/news/steamgrator-switch.svg"
 coverAlt: "Steamgrator Switch — La libreria Steam su console"
 ---
@@ -31,3 +31,11 @@ Il client include componenti precompilati di cui non è disponibile il sorgente.
 La 1.0.19 è una versione preliminare. Sono disponibili sia il client completo sia un aggiornamento riservato a chi ha già la 1.0.18. La presenza del client non garantisce che un gioco Windows si avvii.
 
 [Anteprima 1.0.19 su GitHub, 26 dicembre 2026](https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19)
+
+## Aggiornamento del 27 dicembre 2026 — Perché un gioco può fermarsi dopo il download
+
+Nell’annuncio del 26 dicembre lo sviluppatore avverte che molti giochi possono ancora andare in crash. Avere il titolo nella libreria e riuscire a scaricarlo sono solo i primi due passaggi. Per l’esecuzione può servire una configurazione specifica per quel gioco.
+
+L’autore propone di aggiungere la condivisione dei profili in una versione successiva. Nella prima anteprima questa funzione manca. Anche i risultati ottenuti con un gioco non si estendono automaticamente agli altri titoli della stessa libreria.
+
+[Fonte 1](https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/)
