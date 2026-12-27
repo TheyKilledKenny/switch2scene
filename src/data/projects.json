@@ -4747,7 +4747,7 @@
     "name": "NUP Studio",
     "author": "darkuser89",
     "category": "pc-accessori",
-    "version": "1.5.13",
+    "version": "1.5.14",
     "checkedAt": "2026-12-27",
     "status": "Progetto pubblico",
     "description": "Gestione NUP su macOS",
@@ -4755,7 +4755,7 @@
     "details": "Applicazione SwiftUI per contenitori NUP del progetto a55uka/nup. Permette di esplorare pacchetti, modificare metadati, verificare SHA-256 e diagnosticare errori. Le riparazioni non ricostruiscono contenuti danneggiati inventando dati.",
     "limits": "App firmata ad hoc, non notarizzata; nessuna garanzia di recupero dei dati corrotti.",
     "repository": "https://github.com/darkuser89/NUP-NX2",
-    "releases": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13",
+    "releases": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14",
     "history": [
       {
         "date": "2026-12-12",
@@ -4768,6 +4768,10 @@
       {
         "date": "2026-12-27",
         "text": "NUP Studio 1.5.13 per Mac con chip Apple riconosce le cartelle DLC vuote duplicate nelle tabelle aggiunte a un archivio. Propone la riparazione solo quando riesce ad associare ogni voce senza ambiguità. In caso di conflitto lascia il file invariato. Nella libreria un clic sul simbolo giallo mostra quali informazioni mancano. Si possono compilare a mano oppure recuperare dall’archivio. La versione del 27 dicembre richiede macOS 14 o successivo."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La versione 1.5.14 del 27 dicembre permette di rinominare archivi NUP e cartelle dei giochi anche su condivisioni SMB che non supportano la rinomina esclusiva. I dati dei giochi restano al loro posto sul NAS. Se il server assegna un nuovo identificativo al file, NUP Studio controlla se può ancora annullare la modifica. Salta i nomi già occupati e i file cambiati dopo la visualizzazione dell’anteprima."
       }
     ],
     "cover": "images/covers/projects/nup-studio.svg",
@@ -9120,6 +9124,10 @@
       {
         "date": "2026-12-27",
         "text": "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua console? Boréale Probe esegue i controlli che scegli e distingue ciò che è disponibile, ciò che è escluso e ciò che resta da misurare."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La documentazione distingue i controlli in sola lettura da undici prove che scrivono dati sulla console. Nessuna di queste ultime è selezionata in partenza e gli autori dichiarano di non averle ancora eseguite su Switch 2. Alcune operazioni sul controllo parentale non possono essere annullate. Per consultare la diagnostica è prudente limitarsi alle prove in sola lettura. Il rapporto salvato sulla microSD non è una copia di sicurezza della configurazione."
       }
     ],
     "cover": "images/covers/projects/boreale-probe.svg",
@@ -9381,5 +9389,120 @@
     ],
     "cover": "images/covers/projects/hopeops3.svg",
     "coverAlt": "hopeops3 — Zombi fino a quattro giocatori"
+  },
+  {
+    "slug": "tdu2-nx2",
+    "name": "TDU2-NX2",
+    "category": "porting",
+    "author": "vFxMz",
+    "version": "0.3.5",
+    "status": "In sviluppo",
+    "description": "Il 27 dicembre vFxMz ha pubblicato TDU2-NX2 0.3.5, un port sperimentale di Test Drive Unlimited 2. Il progetto traduce in anticipo il codice della versione Xbox 360 per i processori ARM e usa Vulkan per la grafica.",
+    "requirements": "La release include l’eseguibile. Occorrono una Switch 2 con kaiHEN, una copia personale del gioco per Xbox 360 e il secondo aggiornamento del titolo.",
+    "details": "All’avvio il programma sceglie fra due profili. In modalità TV ricostruisce l’immagine a 1080p con FSR 1, mentre in portatile punta a 720p. Gli autori riferiscono che il gioco mantiene spesso i 30 fps, con cali alla partenza delle gare affollate e nei caricamenti.",
+    "limits": "Le funzioni online sono assenti e il team non ha provato la frequenza di aggiornamento variabile. I risultati provengono dai test degli autori. Non è indicato un firmware minimo preciso.",
+    "repository": "https://github.com/vFxMz/TDU2-NX2",
+    "releases": "https://github.com/vFxMz/TDU2-NX2/releases/tag/0.3.5",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Il 27 dicembre vFxMz ha pubblicato TDU2-NX2 0.3.5, un port sperimentale di Test Drive Unlimited 2. Il progetto traduce in anticipo il codice della versione Xbox 360 per i processori ARM e usa Vulkan per la grafica."
+      }
+    ],
+    "cover": "images/covers/projects/tdu2-nx2.svg",
+    "coverAlt": "TDU2-NX2 — Ibiza e Oahu a 30 fps come obiettivo"
+  },
+  {
+    "slug": "fm4-switch2-kit",
+    "name": "FM4 Switch 2 Kit",
+    "category": "porting",
+    "author": "Paskale84",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Paskale84 ha pubblicato il 27 dicembre un kit per compilare una versione non ufficiale di Forza Motorsport 4 per Switch 2. L’autore riferisce che funzionano la carriera, i comandi e le auto del secondo disco.",
+    "requirements": "Il kit deriva da FH1-nx e contiene script e modifiche ai sorgenti. Per ottenere il programma serve una propria copia Xbox 360. Il gioco non è incluso.",
+    "details": "In modalità TV la partenza con dodici auto ha registrato fra 53 e 58 fps, con valori vicini a 60 nel resto della gara. In portatile la partenza è scesa a circa 38 fps, poi il gioco ha oscillato per lo più fra 50 e 60 fps.",
+    "limits": "Le misure riguardano una gara per modalità sulla pista delle Alpi. Le due prove usano revisioni diverse del port, la 46 in modalità TV e la 41 in portatile. Non consentono di isolare il solo effetto del dock.",
+    "repository": "https://github.com/Paskale84/fm4-switch2-kit",
+    "releases": "https://github.com/Paskale84/fm4-switch2-kit",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Paskale84 ha pubblicato il 27 dicembre un kit per compilare una versione non ufficiale di Forza Motorsport 4 per Switch 2. L’autore riferisce che funzionano la carriera, i comandi e le auto del secondo disco."
+      }
+    ],
+    "cover": "images/covers/projects/fm4-switch2-kit.svg",
+    "coverAlt": "FM4 Switch 2 Kit — Dodici auto sulle Alpi"
+  },
+  {
+    "slug": "switch2connect-plus",
+    "name": "Switch 2 Connect Plus",
+    "category": "pc-accessori",
+    "author": "Farslasher",
+    "version": "1.8.15-plus",
+    "status": "In sviluppo",
+    "description": "Switch 2 Connect Plus 1.8.15 è una variante indipendente di Switch2Connect 4.2 per usare il Pro Controller su PC. La modalità Bluetooth veloce richiede a Windows 11 di ricevere i dati del pad ogni 7,5 millisecondi.",
+    "requirements": "La versione del 27 dicembre include anche un turbo regolabile, disattivato in partenza. I test principali sono stati eseguiti con un Pro Controller su Surface Laptop 7 con Windows 11 per ARM.",
+    "details": "L’obiettivo è passare da circa 67 a 133 letture al secondo. L’app misura il risultato e torna alla modalità normale se non rileva miglioramenti. Il dato riguarda le comunicazioni del pad e non misura il ritardo complessivo fra la pressione e la risposta sullo schermo.",
+    "limits": "Il pacchetto del fork non è firmato. Lo sviluppatore segnala poche prove su altri computer e con i Joy-Con 2.",
+    "repository": "https://github.com/Farslasher/Switch2ConnectPlus",
+    "releases": "https://github.com/Farslasher/Switch2ConnectPlus/releases/tag/v1.8.15-plus",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Switch 2 Connect Plus 1.8.15 è una variante indipendente di Switch2Connect 4.2 per usare il Pro Controller su PC. La modalità Bluetooth veloce richiede a Windows 11 di ricevere i dati del pad ogni 7,5 millisecondi."
+      }
+    ],
+    "cover": "images/covers/projects/switch2connect-plus.svg",
+    "coverAlt": "Switch 2 Connect Plus — Bluetooth su Windows 11"
+  },
+  {
+    "slug": "ha-switch2-wake",
+    "name": "ha-switch2-wake",
+    "category": "pc-accessori",
+    "author": "Muulfz",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "Il progetto di Muulfz permette di includere il risveglio di Switch 2 in un’automazione domestica. La versione 0.1.0 usa il Bluetooth del sistema Linux su cui gira il servizio.",
+    "requirements": "Occorrono un adattatore Bluetooth compatibile e una console in modalità riposo. Il progetto ha pubblicato la prima versione il 27 dicembre.",
+    "details": "Il servizio riceve la richiesta tramite MQTT e trasmette un breve segnale Bluetooth Low Energy. Ignora i messaggi conservati dal server, così una vecchia richiesta non viene ripetuta quando il servizio riparte.",
+    "limits": "La conferma indica che il segnale è partito. La console non invia una risposta che certifichi il risveglio e la funzione non accende una Switch 2 completamente spenta.",
+    "repository": "https://github.com/Muulfz/ha-switch2-wake",
+    "releases": "https://github.com/Muulfz/ha-switch2-wake/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Il progetto di Muulfz permette di includere il risveglio di Switch 2 in un’automazione domestica. La versione 0.1.0 usa il Bluetooth del sistema Linux su cui gira il servizio."
+      }
+    ],
+    "cover": "images/covers/projects/ha-switch2-wake.svg",
+    "coverAlt": "ha-switch2-wake — Risveglio da Home Assistant"
+  },
+  {
+    "slug": "switch2-kits",
+    "name": "Switch 2 kits",
+    "category": "pc-accessori",
+    "author": "Gh107",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il 27 dicembre Gh107 ha raccolto 87 profili PNK per switch2-core. Il catalogo permette di associare ciascun profilo al gioco corrispondente tramite il suo identificativo.",
+    "requirements": "I profili richiedono switch2-core e i dati della propria copia del gioco. Non contengono i giochi.",
+    "details": "Il rapporto di compilazione distingue 85 profili generati e due preparati a mano. Per quelli generati riporta i progetti di origine, le versioni e le impostazioni escluse.",
+    "limits": "L’autore ha controllato che gli identificativi dei manifesti corrispondano al rapporto. Non ha verificato la giocabilità. Il numero di profili non equivale quindi al numero di titoli funzionanti.",
+    "repository": "https://github.com/Gh107/switch2-kits",
+    "releases": "https://github.com/Gh107/switch2-kits",
+    "checkedAt": "2026-12-27",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Il 27 dicembre Gh107 ha raccolto 87 profili PNK per switch2-core. Il catalogo permette di associare ciascun profilo al gioco corrispondente tramite il suo identificativo."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-kits.svg",
+    "coverAlt": "Switch 2 kits — 87 profili per switch2-core"
   }
 ]

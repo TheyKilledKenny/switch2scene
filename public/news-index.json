@@ -475,7 +475,8 @@
       ],
       "sources": [
         "https://github.com/boreale-labs/boreale-probe",
-        "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8"
+        "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8",
+        "https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -2102,6 +2103,34 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-fm4-switch2-kit.md",
+      "slug": "fm4-switch2-kit",
+      "title": "Forza Motorsport 4 su Switch 2, i primi test con dodici auto sulle Alpi",
+      "description": "Paskale84 ha pubblicato il 27 dicembre un kit per compilare una versione non ufficiale di Forza Motorsport 4 per Switch 2. L’autore riferisce che funzionano la carriera, i comandi e le auto del secondo disco.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "fm4-switch2-kit"
+      ],
+      "sources": [
+        "https://github.com/Paskale84/fm4-switch2-kit",
+        "https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/paskale84/fm4-switch2-kit"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/paskale84/fm4-switch2-kit",
+          "type": "commit",
+          "identifier": "8605f4e54500387a8996b108a13715e19385fb40",
+          "url": "https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-fo3ounce.md",
       "slug": "fo3ounce",
       "title": "Fallout 3 arriva su Switch 2 con fo3Ounce",
@@ -2450,6 +2479,36 @@
         }
       ],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-27-ha-switch2-wake.md",
+      "slug": "ha-switch2-wake",
+      "title": "Home Assistant può risvegliare Switch 2 via Bluetooth senza ESP32",
+      "description": "Il progetto di Muulfz permette di includere il risveglio di Switch 2 in un’automazione domestica. La versione 0.1.0 usa il Bluetooth del sistema Linux su cui gira il servizio.",
+      "date": "2026-12-27",
+      "category": "pc-accessori",
+      "projects": [
+        "ha-switch2-wake"
+      ],
+      "sources": [
+        "https://github.com/Muulfz/ha-switch2-wake",
+        "https://github.com/Muulfz/ha-switch2-wake/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/muulfz/ha-switch2-wake"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/muulfz/ha-switch2-wake",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/Muulfz/ha-switch2-wake/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-02-hamidashi-creative-semi-untethered.md",
@@ -7038,7 +7097,8 @@
       "sources": [
         "https://github.com/darkuser89/NUP-NX2",
         "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1",
-        "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13"
+        "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13",
+        "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14"
       ],
       "eventIds": [],
       "repositories": [
@@ -7056,10 +7116,17 @@
           "type": "release",
           "identifier": "v1.5.13",
           "url": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13"
+        },
+        {
+          "repository": "https://github.com/darkuser89/nup-nx2",
+          "type": "release",
+          "identifier": "v1.5.14",
+          "url": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14"
         }
       ],
       "versions": [
-        "v1.5.13"
+        "v1.5.13",
+        "v1.5.14"
       ]
     },
     {
@@ -12297,6 +12364,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-27-switch2-kits.md",
+      "slug": "switch2-kits",
+      "title": "Switch 2 kits raccoglie 87 profili per switch2-core. Che cosa è stato verificato?",
+      "description": "Il 27 dicembre Gh107 ha raccolto 87 profili PNK per switch2-core. Il catalogo permette di associare ciascun profilo al gioco corrispondente tramite il suo identificativo.",
+      "date": "2026-12-27",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-kits"
+      ],
+      "sources": [
+        "https://github.com/Gh107/switch2-kits",
+        "https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/gh107/switch2-kits"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/gh107/switch2-kits",
+          "type": "commit",
+          "identifier": "f79ea5ed6bd1b2c5698253e0b3a79056249c417e",
+          "url": "https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-switch2-lab.md",
       "slug": "switch2-lab",
       "title": "switch2-lab: tre esperimenti per sviluppatori kaiHEN",
@@ -12596,6 +12691,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-switch2connect-plus.md",
+      "slug": "switch2connect-plus",
+      "title": "Switch 2 Pro Controller su Windows 11, Connect Plus prova a raddoppiare la frequenza dei comandi",
+      "description": "Switch 2 Connect Plus 1.8.15 è una variante indipendente di Switch2Connect 4.2 per usare il Pro Controller su PC. La modalità Bluetooth veloce richiede a Windows 11 di ricevere i dati del pad ogni 7,5 millisecondi.",
+      "date": "2026-12-27",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2connect-plus"
+      ],
+      "sources": [
+        "https://github.com/Farslasher/Switch2ConnectPlus",
+        "https://github.com/Farslasher/Switch2ConnectPlus/releases/tag/v1.8.15-plus"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/farslasher/switch2connectplus"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/farslasher/switch2connectplus",
+          "type": "release",
+          "identifier": "v1.8.15-plus",
+          "url": "https://github.com/Farslasher/Switch2ConnectPlus/releases/tag/v1.8.15-plus"
+        }
+      ],
+      "versions": [
+        "v1.8.15-plus"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-switch2mobile-android-ios.md",
       "slug": "switch2mobile-android-ios",
       "title": "Switch2Mobile: homebrew Switch su Android e iOS",
@@ -12790,6 +12915,36 @@
         }
       ],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-27-tdu2-nx2.md",
+      "slug": "tdu2-nx2",
+      "title": "Test Drive Unlimited 2 arriva su Switch 2 con la prima versione pubblica di TDU2-NX2",
+      "description": "Il 27 dicembre vFxMz ha pubblicato TDU2-NX2 0.3.5, un port sperimentale di Test Drive Unlimited 2. Il progetto traduce in anticipo il codice della versione Xbox 360 per i processori ARM e usa Vulkan per la grafica.",
+      "date": "2026-12-27",
+      "category": "porting",
+      "projects": [
+        "tdu2-nx2"
+      ],
+      "sources": [
+        "https://github.com/vFxMz/TDU2-NX2",
+        "https://github.com/vFxMz/TDU2-NX2/releases/tag/0.3.5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/vfxmz/tdu2-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/vfxmz/tdu2-nx2",
+          "type": "release",
+          "identifier": "0.3.5",
+          "url": "https://github.com/vFxMz/TDU2-NX2/releases/tag/0.3.5"
+        }
+      ],
+      "versions": [
+        "0.3.5"
+      ]
     },
     {
       "file": "src/content/news/2026-12-13-tethersnap.md",

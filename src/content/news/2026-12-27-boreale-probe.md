@@ -5,7 +5,7 @@ description: "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua c
 date: "2026-12-27"
 category: homebrew
 projects: ["boreale-probe"]
-sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8"]
+sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8","https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md"]
 cover: "images/covers/news/boreale-probe.svg"
 coverAlt: "Boréale Probe — Due rapporti a confronto"
 ---
@@ -23,3 +23,11 @@ Esistono compilazioni separate per Switch e Switch 2. Serve un ambiente homebrew
 Il rapporto descrive i servizi accessibili durante la prova. Un controllo saltato lascia la domanda aperta. La novità è documentata nei sorgenti, senza conferma del pacchetto compilato o di un firmware minimo.
 
 [Progetto su GitHub](https://github.com/boreale-labs/boreale-probe) · [Modifica documentata](https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8)
+
+## Aggiornamento del 27 dicembre 2026 — Quali prove possono lasciare modifiche permanenti
+
+La documentazione distingue i controlli in sola lettura da undici prove che scrivono dati sulla console. Nessuna di queste ultime è selezionata in partenza e gli autori dichiarano di non averle ancora eseguite su Switch 2.
+
+Alcune operazioni sul controllo parentale non possono essere annullate. Per consultare la diagnostica è prudente limitarsi alle prove in sola lettura. Il rapporto salvato sulla microSD non è una copia di sicurezza della configurazione.
+
+[Fonte 1](https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md)

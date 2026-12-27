@@ -6,7 +6,7 @@ date: "2026-12-12"
 category: pc-accessori
 featured: false
 projects: ["nup-studio"]
-sources: ["https://github.com/darkuser89/NUP-NX2","https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13"]
+sources: ["https://github.com/darkuser89/NUP-NX2","https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14"]
 cover: "images/covers/news/nup-studio.svg"
 coverAlt: "NUP Studio — Gestione NUP su macOS"
 ---
@@ -38,3 +38,11 @@ NUP Studio 1.5.13 per Mac con chip Apple riconosce le cartelle DLC vuote duplica
 Nella libreria un clic sul simbolo giallo mostra quali informazioni mancano. Si possono compilare a mano oppure recuperare dall’archivio. La versione del 27 dicembre richiede macOS 14 o successivo.
 
 [Fonte 1](https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13)
+
+## Aggiornamento del 27 dicembre 2026 — Rinominare i file sul NAS senza ricopiarli
+
+La versione 1.5.14 del 27 dicembre permette di rinominare archivi NUP e cartelle dei giochi anche su condivisioni SMB che non supportano la rinomina esclusiva. I dati dei giochi restano al loro posto sul NAS.
+
+Se il server assegna un nuovo identificativo al file, NUP Studio controlla se può ancora annullare la modifica. Salta i nomi già occupati e i file cambiati dopo la visualizzazione dell’anteprima.
+
+[Fonte 1](https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14)
