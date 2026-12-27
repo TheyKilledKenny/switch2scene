@@ -303,7 +303,7 @@
     "name": "melonDS NX2",
     "category": "emulatori",
     "author": "Clutch0011",
-    "version": "4.1 (codice)",
+    "version": "4.1",
     "checkedAt": "2026-12-27",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
@@ -311,7 +311,7 @@
     "details": "JIT, rendering fino a 4×, touchscreen, FreeBIOS, save state compatibili con PC, server WFC alternativi, microfono reale e ROM ZIP. La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
     "limits": "DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
     "repository": "https://github.com/Clutch0011/melonDS-NX2",
-    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0",
+    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1",
     "history": [
       {
         "date": "2026-12-19",
@@ -344,6 +344,10 @@
       {
         "date": "2026-12-27",
         "text": "Le icone animate del DSi arrivano nella libreria. La 4.1 di melonDS NX2 mostra le animazioni dei giochi compatibili con DSi nella lista, nella scheda dei dettagli e nel menu durante la partita. I dati delle icone vengono letti in background e conservati per gli accessi successivi. La modifica del 26 dicembre riguarda l’interfaccia. Non dimostra cambiamenti nella compatibilità dei giochi."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 4.1. È disponibile l’eseguibile della 4.1 con le icone animate dei titoli DSi."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -3526,14 +3530,14 @@
     "name": "SeedSwap",
     "author": "Hinoaaaaaf212",
     "category": "loaders",
-    "version": "1.11.0",
+    "version": "1.13.0",
     "status": "Disponibile",
     "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
     "requirements": "Firmware 23.0.1 e kaiHEN 20261201.1 secondo README; giochi propri.",
     "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC.",
     "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente.",
     "repository": "https://github.com/Hinoaaaaaf212/SeedSwap",
-    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0",
+    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0",
     "history": [
       {
         "date": "2026-12-18",
@@ -3554,6 +3558,10 @@
       {
         "date": "2026-12-27",
         "text": "Corretto un errore al riavvio di kaiHEN. Una modifica del 22 dicembre affronta l’errore 2002-4058 che poteva impedire di riaprire dalla HOME i giochi Switch 2 dopo un riavvio di kaiHEN. La correzione è nei sorgenti del progetto principale. Il firmware di riferimento rimane 23.0.1 e restano i rischi per la console e l’account."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 22 dicembre il progetto ha pubblicato la versione 1.13.0. La 1.13.0 introduce il controllo degli aggiornamenti direttamente da SeedSwap. Prima del download mostra le novità e chiede conferma."
       }
     ],
     "checkedAt": "2026-12-27",
@@ -5615,14 +5623,14 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.1.1 (codice)",
+    "version": "1.1.1",
     "status": "Sorgenti / sperimentale",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
     "details": "Avvio ottimizzato, gestione della cache e dei salvataggi su microSD.",
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
-    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10",
+    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -5644,6 +5652,10 @@
       {
         "date": "2026-12-27",
         "text": "Gruppi personalizzati nella versione 1.1.1. Il 26 dicembre SeedFusion ha introdotto nel codice della 1.1.1 la possibilità di creare gruppi con un nome, rinominarli o eliminarli. I dati del modulo SFCE sono organizzati per identificativo del gioco. La gestione della libreria, dei salvataggi e dei trasferimenti USB era già presente. Il progetto fa riferimento a un proprio ramo di kaiHEN."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.1.1. Il pacchetto di SeedFusion e il convertitore per PC sono distribuiti separatamente. La versione del convertitore segue una numerazione propria."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -7880,14 +7892,14 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "0.9.0 (in preparazione)",
+    "version": "0.9.1",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
     "requirements": "È una libreria da integrare nel proprio progetto. Le finestre sovrapposte al gioco richiedono un plugin kaiHEN compatibile.",
     "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller.",
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
-    "releases": "https://github.com/capibawa/nx2-imgui",
+    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.9.1",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -7913,6 +7925,10 @@
       {
         "date": "2026-12-27",
         "text": "Scorciatoie nel menu e tre esempi per sviluppatori. Il 26 dicembre sono state aggiunte scorciatoie da controller nel menu dei trucchi. Per chi sviluppa, il progetto separato nx2-imgui starter raccoglie tre esempi basati sulla 0.9.1 della libreria. Si può partire da un’app autonoma, da un pannello in sovrimpressione o da una mod per un gioco."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.9.1. La 0.9.1 corregge il lampo bianco alla chiusura del menu. Secondo lo sviluppatore, chi proviene dalla 0.9.0 può conservare i plugin già installati."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -8100,19 +8116,23 @@
     "name": "DriveClub",
     "category": "porting",
     "author": "OverkillLabs3",
-    "version": "Sorgenti",
+    "version": "0.1.0",
     "status": "In sviluppo",
     "description": "Il port sperimentale di DriveClub per Switch 2 ha ora un primo codice pubblico. Il dato più interessante nelle prove di OverkillLabs3 è lo scarto fra la console collegata alla corrente e quella a batteria.",
     "requirements": "Il progetto richiede kaiHEN, circa 37 GB liberi sulla microSD e una copia personale della versione PS4 CUSA00093 con aggiornamento 1.28.",
     "details": "Su cinque circuiti con dodici auto e pioggia intensa, lo sviluppatore riporta 30 fps a 1080p con alimentazione esterna. Il profilo riduce alcuni dettagli, fra cui le ombre. A batteria riferisce circa 21 fps a 720p nella stessa situazione di gara.",
-    "limits": "La sigla 0.1.0 identifica il lavoro iniziale pubblicato il 24 dicembre. Non abbiamo verificato la disponibilità di un pacchetto pronto né ripetuto i test su console.",
+    "limits": "La sigla 0.1.0 identifica il lavoro iniziale pubblicato il 24 dicembre. Non abbiamo ripetuto i test su console.",
     "repository": "https://github.com/OverkillLabs3/driveclub-recomp-NX2",
-    "releases": "https://github.com/OverkillLabs3/driveclub-recomp-NX2",
-    "checkedAt": "2026-12-24",
+    "releases": "https://github.com/OverkillLabs3/driveclub-recomp-NX2/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-24",
         "text": "Il port sperimentale di DriveClub per Switch 2 ha ora un primo codice pubblico. Il dato più interessante nelle prove di OverkillLabs3 è lo scarto fra la console collegata alla corrente e quella a batteria."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 24 dicembre il progetto ha pubblicato la versione 0.1.0. Il primo eseguibile pubblico è destinato alla versione PS4 1.28. I dati del gioco vanno forniti separatamente."
       }
     ],
     "cover": "images/covers/projects/driveclub-nx2.svg",
@@ -8445,14 +8465,14 @@
     "name": "SDCardProbe",
     "category": "homebrew",
     "author": "kazumogux",
-    "version": "2.0.0 (codice)",
+    "version": "2.0.0",
     "status": "Versione documentata",
     "description": "Due microSD con la stessa velocità dichiarata possono impiegare tempi diversi per leggere tanti piccoli file. SDCardProbe 1.2.0 misura anche questa differenza direttamente sulla console.",
     "requirements": "Il programma richiede una Switch 2 con kaiHEN già funzionante. Il firmware di riferimento è 23.0.1. Per misurare la scrittura crea un file temporaneo da 256 MiB sulla scheda.",
     "details": "Oltre alla capacità e alle velocità sequenziali, il programma misura il tempo richiesto da 2.000 letture casuali da 4 KiB. Nelle prove del 24 dicembre, le schede sotto i 300 microsecondi di media hanno dato risultati migliori all’avvio di kaiHEN tramite Civilization VII rispetto a quelle sopra i 600.",
     "limits": "Il confronto comprende appena 5–10 tentativi per scheda. I tempi osservati non bastano a prevedere il successo di un avvio né a certificare la sicurezza di una microSD.",
     "repository": "https://github.com/kazumogux/sd-card-probe-ns2",
-    "releases": "https://github.com/kazumogux/sd-card-probe-ns2",
+    "releases": "https://github.com/kazumogux/sd-card-probe-ns2/releases/tag/v2.0.0",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -8462,6 +8482,10 @@
       {
         "date": "2026-12-27",
         "text": "Un istogramma per capire quando la scheda rallenta. La media da sola può nascondere poche letture molto lente. Il codice della 2.0.0 aggiunge un istogramma della latenza e grafici che si aggiornano durante la prova. La nuova interfaccia si controlla anche con il touchscreen ed è disponibile in inglese e giapponese."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 2.0.0. La versione con i grafici in tempo reale è ora disponibile anche in formato ZIP. Il risultato di una singola misurazione va interpretato insieme alle variazioni della latenza."
       }
     ],
     "cover": "images/covers/projects/sdcardprobe.svg",
@@ -8541,19 +8565,23 @@
     "name": "OunceControl",
     "category": "homebrew",
     "author": "rushinzz",
-    "version": "Sorgenti",
+    "version": "1.0.0",
     "status": "In sviluppo",
     "description": "Avete un DualSense o un controller Xbox in casa? OunceControl punta a farli usare su Switch 2 insieme ad altri pad, con un massimo dichiarato di quattro dispositivi. Il primo codice pubblico risale al 26 dicembre.",
     "requirements": "Serve una versione recente di kaiHEN. Il firmware di riferimento è 23.0.1. La compatibilità dei singoli controller va controllata nella documentazione.",
     "details": "Il progetto di rushinzz gestisce collegamenti USB, Bluetooth e ricevitori a 2,4 GHz. I profili permettono di rimappare i tasti. Una schermata di prova mostra il movimento degli stick e la risposta dei grilletti. Il supporto al giroscopio dipende dal modello.",
     "limits": "Per ora la vibrazione funziona nelle prove e negli homebrew compatibili. Nei giochi commerciali resta esclusa, così come il risveglio della console tramite controller Bluetooth di terze parti. Non abbiamo testato i pad su console.",
     "repository": "https://github.com/rushinzz/OunceControl",
-    "releases": "https://github.com/rushinzz/OunceControl",
-    "checkedAt": "2026-12-26",
+    "releases": "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-26",
         "text": "Avete un DualSense o un controller Xbox in casa? OunceControl punta a farli usare su Switch 2 insieme ad altri pad, con un massimo dichiarato di quattro dispositivi. Il primo codice pubblico risale al 26 dicembre."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.0.0. Il primo pacchetto pubblico è destinato a kaiHEN. La compatibilità con un controller dipende anche dal modello e dal tipo di collegamento."
       }
     ],
     "cover": "images/covers/projects/ouncecontrol.svg",
@@ -8564,14 +8592,14 @@
     "name": "NS2Upload",
     "category": "homebrew",
     "author": "phantomptr",
-    "version": "0.0.1 (annunciata)",
+    "version": "0.0.1",
     "status": "In sviluppo",
     "description": "NS2Upload permette di gestire da browser i backup dei salvataggi di tutti i profili, delle mod e delle configurazioni. Dopo la prima copia, i backup incrementali evitano di duplicare i dati rimasti uguali. I giochi sono esclusi.",
     "requirements": "La prova documentata riguarda il firmware 23.0.1 con kaiHEN 20261208.1. Il PC deve essere raggiungibile dalla console.",
     "details": "Il 23 dicembre lo sviluppatore ha copiato 2,7 GiB in 172 secondi su una sola console e ha ripristinato una cartella e un salvataggio di prova. Per il ripristino occorre confermare sulla console. I dati viaggiano cifrati, ma le copie conservate sul PC restano in chiaro.",
     "limits": "Mancano prove di ripristino dopo una vera interruzione di corrente e verifiche equivalenti su Windows e macOS. Prima di affidare al programma una partita importante, conservate una copia separata.",
     "repository": "https://github.com/phantomptr/ns2upload",
-    "releases": "https://github.com/phantomptr/ns2upload",
+    "releases": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1",
     "checkedAt": "2026-12-27",
     "history": [
       {
@@ -8585,6 +8613,10 @@
       {
         "date": "2026-12-27",
         "text": "Il programma sulla console e quello sul PC comunicano tramite AVA1. Il protocollo tiene traccia dei blocchi già scritti a destinazione, così alla ripresa può evitare di trasferire di nuovo l’intero archivio. Il 26 dicembre il progetto AVA1 ha corretto nella versione 1.0.29 un problema nella gestione dei file locali quando un trasferimento riparte da zero. La versione della libreria inclusa nel pacchetto di NS2Upload resta da verificare."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.0.1. Sono disponibili pacchetti per Linux, macOS e Windows. Chi conserva più copie dello stesso salvataggio può scegliere quale versione ripristinare."
       }
     ],
     "cover": "images/covers/projects/ns2upload.svg",
@@ -8595,19 +8627,23 @@
     "name": "Reforged NX2",
     "category": "porting",
     "author": "portyport",
-    "version": "Beta pubblica",
+    "version": "0.1.6",
     "status": "Beta",
     "description": "Il progetto amatoriale Reforged NX2 permette di affrontare le campagne e caricare mappe personalizzate usando i dati della propria copia PC di Warcraft III Reforged. Sono previsti salvataggi e comandi con mouse e tastiera USB.",
     "requirements": "Serve una copia PC della versione 3.0.1.24371 e occorrono circa 35 GB liberi sulla microSD. Il progetto richiede kaiHEN, con firmware di riferimento 23.0.1.",
     "details": "Lo sviluppatore riporta 59–60 fps in modalità Performance e 30–54 in Quality nelle scene provate. Le prove coprono solo una parte delle missioni. Restano da verificare le battaglie più affollate e la possibilità di completare tutte le campagne.",
     "limits": "La beta non comprende Battle.net né l’editor delle mappe. Le prestazioni indicate sono quelle riferite dall’autore.",
     "repository": "https://github.com/portyport/ReforgedNX2",
-    "releases": "https://github.com/portyport/ReforgedNX2",
-    "checkedAt": "2026-12-26",
+    "releases": "https://github.com/portyport/ReforgedNX2/releases/tag/v0.1.6",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-26",
         "text": "Il progetto amatoriale Reforged NX2 permette di affrontare le campagne e caricare mappe personalizzate usando i dati della propria copia PC di Warcraft III Reforged. Sono previsti salvataggi e comandi con mouse e tastiera USB."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.1.6. La 0.1.6 aggiunge la mira automatica opzionale per gli eroi e corregge voci e sottotitoli nelle scene della storia."
       }
     ],
     "cover": "images/covers/projects/reforged-nx2.svg",
@@ -8618,19 +8654,23 @@
     "name": "ounsu!",
     "category": "porting",
     "author": "NoelleTGS",
-    "version": "Sorgenti",
+    "version": "2026.1225.0",
     "status": "In sviluppo",
     "description": "Nel port amatoriale di osu! lazer per Switch 2 si può ora provare un percorso alternativo per leggere i tasti USB mentre si punta con una tavoletta grafica.",
     "requirements": "Il progetto richiede HBMenu e kaiHEN. Il firmware di riferimento è 23.0.1.",
     "details": "Il codice del 25 dicembre punta a superare il limite di 125 letture al secondo del percorso standard. L’opzione è disattivata all’avvio. L’autore riporta prove con tre tastiere, senza quantificare il guadagno di latenza durante un brano.",
     "limits": "I punteggi online e il multiplayer sono disabilitati. Lo sviluppatore segnala rischi per l’account. La modifica è documentata nei sorgenti, la disponibilità in un pacchetto compilato resta da verificare.",
     "repository": "https://github.com/NoelleTGS/ounsu",
-    "releases": "https://github.com/NoelleTGS/ounsu",
-    "checkedAt": "2026-12-26",
+    "releases": "https://github.com/NoelleTGS/ounsu/releases/tag/2026.1225.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-26",
         "text": "Nel port amatoriale di osu! lazer per Switch 2 si può ora provare un percorso alternativo per leggere i tasti USB mentre si punta con una tavoletta grafica."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 25 dicembre il progetto ha pubblicato la versione 2026.1225.0. La build natalizia è disponibile come archivio completo. Le prove sulla lettura diretta della tastiera USB restano distinte dalla disponibilità del pacchetto."
       }
     ],
     "cover": "images/covers/projects/ounsu.svg",
@@ -8641,19 +8681,23 @@
     "name": "OunceRPC for Vencord",
     "category": "pc-accessori",
     "author": "DaanVanHorssen",
-    "version": "Sorgenti",
+    "version": "0.1.0",
     "status": "In sviluppo",
     "description": "Il plugin di DaanVanHorssen sostituisce il programma Python sul computer di chi usa OunceRPC. Una volta associata la console sulla rete locale, Vencord aggiorna lo stato di Discord con il titolo in esecuzione.",
     "requirements": "Servono il modulo OunceRPC sulla console con kaiHEN e una compilazione di Vencord da sorgente sul PC. Il progetto non indica un firmware minimo specifico.",
     "details": "L’autore dichiara di aver provato la comunicazione con una console e con un simulatore del protocollo. La ricerca delle immagini può comunicare gli identificativi dei giochi a servizi esterni.",
-    "limits": "Si tratta di un plugin non ufficiale. Le modifiche al client possono comportare rischi per l’account Discord. Non abbiamo verificato il pacchetto precompilato.",
+    "limits": "Si tratta di un plugin non ufficiale. Le modifiche al client possono comportare rischi per l’account Discord. Non abbiamo provato il plugin.",
     "repository": "https://github.com/DaanVanHorssen/ouncerpc-vencord",
-    "releases": "https://github.com/DaanVanHorssen/ouncerpc-vencord",
-    "checkedAt": "2026-12-26",
+    "releases": "https://github.com/DaanVanHorssen/ouncerpc-vencord/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-26",
         "text": "Il plugin di DaanVanHorssen sostituisce il programma Python sul computer di chi usa OunceRPC. Una volta associata la console sulla rete locale, Vencord aggiorna lo stato di Discord con il titolo in esecuzione."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.1.0. La prima versione del plugin è disponibile per Vencord su computer. Sostituisce il programma di accompagnamento in Python."
       }
     ],
     "cover": "images/covers/projects/ouncerpc-vencord.svg",
@@ -8664,19 +8708,23 @@
     "name": "UltraNX2 Updater",
     "category": "homebrew",
     "author": "Ultra-NX",
-    "version": "Sorgenti",
+    "version": "1.2.0",
     "status": "In sviluppo",
     "description": "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. Permette di scegliere tra un file ZIP già presente sulla scheda e una versione pubblicata online.",
     "requirements": "Serve una versione di kaiHEN con supporto alla ricarica a caldo. Il firmware di riferimento è 23.0.1, ma il solo numero del firmware non basta per stabilire se la funzione sia presente.",
     "details": "L’utilità deriva dall’aggiornatore di kaiHEN. Dopo aver copiato i file può chiedere a kaiHEN di ricaricarsi senza un riavvio completo della console.",
-    "limits": "L’aggiornamento riguarda i file della raccolta. Il progetto non estende la compatibilità a nuovi firmware. La disponibilità del binario e il funzionamento su console non sono stati verificati direttamente.",
+    "limits": "L’aggiornamento riguarda i file della raccolta. Il progetto non estende la compatibilità a nuovi firmware. Non abbiamo provato il programma su console.",
     "repository": "https://github.com/Ultra-NX/UltraNX2-Updater",
-    "releases": "https://github.com/Ultra-NX/UltraNX2-Updater",
-    "checkedAt": "2026-12-26",
+    "releases": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-26",
         "text": "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. Permette di scegliere tra un file ZIP già presente sulla scheda e una versione pubblicata online."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.2.0. Il progetto distribuisce l’aggiornatore in formato NRO. La sua numerazione è indipendente da quella della raccolta UltraNX2."
       }
     ],
     "cover": "images/covers/projects/ultranx2-updater.svg",
@@ -8687,19 +8735,23 @@
     "name": "oUnZe Quake",
     "category": "porting",
     "author": "nealcobu-1989",
-    "version": "Sorgenti",
+    "version": "1.0.0",
     "status": "In sviluppo",
     "description": "Chi conserva i dati originali di Quake può scegliere quale edizione giocare su Switch 2. Il port amatoriale usa vkQuake e Vulkan e supporta le espansioni e le mod.",
     "requirements": "Occorrono una copia personale del gioco e una Switch 2 in grado di eseguire homebrew. I dati del gioco sono esclusi dal port.",
     "details": "Il progetto include la mira con il giroscopio. Tra i contenuti compatibili figurano anche Dimension of the Past e Dimension of the Machine. Le partite via rete IPv4 hanno ricevuto poche prove secondo la documentazione.",
     "limits": "Il progetto offre anche codice per la prima Switch. Su quel modello gli autori non riferiscono prove su console. La data di una nuova versione compilata per Switch 2 resta da confermare.",
     "repository": "https://github.com/nealcobu-1989/oUnZe-Quake",
-    "releases": "https://github.com/nealcobu-1989/oUnZe-Quake",
-    "checkedAt": "2026-12-26",
+    "releases": "https://github.com/nealcobu-1989/oUnZe-Quake/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-26",
         "text": "Chi conserva i dati originali di Quake può scegliere quale edizione giocare su Switch 2. Il port amatoriale usa vkQuake e Vulkan e supporta le espansioni e le mod."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 25 dicembre il progetto ha pubblicato la versione 1.0.0. La prima versione include il supporto all’edizione del 2021 e alle sue espansioni. I file del gioco restano necessari."
       }
     ],
     "cover": "images/covers/projects/ounze-quake.svg",
@@ -8710,19 +8762,23 @@
     "name": "Steamgrator Switch",
     "category": "homebrew",
     "author": "marcussacana",
-    "version": "Sorgenti",
+    "version": "1.0.19 (anteprima)",
     "status": "In sviluppo",
     "description": "Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine.",
     "requirements": "Servono una Switch 2 in grado di eseguire homebrew e giochi compatibili della propria libreria. Il progetto non specifica un firmware minimo.",
     "details": "Il client documenta accesso tramite QR, obiettivi e salvataggi cloud. Un programma facoltativo sul PC può dare accesso ai file dei giochi già installati. In questo caso è la console a elaborare le immagini, mentre il computer mette a disposizione i dati. Il codice del 26 dicembre corregge un problema audio nei giochi con un buffer breve.",
     "limits": "Il client include componenti precompilati di cui non è disponibile il sorgente. Il proxy per PC non richiede autenticazione. Tenete conto dei rischi per la rete e per l’account prima di affidare il login a software di terze parti. Non abbiamo verificato direttamente prestazioni o compatibilità dei giochi.",
     "repository": "https://github.com/marcussacana/Steamgrator-Switch",
-    "releases": "https://github.com/marcussacana/Steamgrator-Switch",
+    "releases": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato l’anteprima 1.0.19. La 1.0.19 è una versione preliminare. Sono disponibili sia il client completo sia un aggiornamento riservato a chi ha già la 1.0.18. La presenza del client non garantisce che un gioco Windows si avvii."
       }
     ],
     "cover": "images/covers/projects/steamgrator-switch.svg",
@@ -8733,19 +8789,23 @@
     "name": "GowIIINx2",
     "category": "porting",
     "author": "Hope-Goblin",
-    "version": "0.18 (codice)",
+    "version": "0.18",
     "status": "In sviluppo",
     "description": "Il 26 dicembre Hope Goblin ha integrato una correzione per il port amatoriale di God of War III Remastered. Il progetto parte dall’edizione PS4 e usa i dati della propria copia del gioco.",
     "requirements": "La documentazione indica una copia PS4 americana o europea aggiornata alla 01.02, un PC con Docker e una microSD exFAT con circa 52 GB disponibili. Serve kaiHEN del 27 novembre o successivo.",
     "details": "Quando cambia la risoluzione interna, le superfici usate per comporre la scena devono cambiare scala insieme. La modifica della 0.18 corregge i casi in cui queste dimensioni non coincidevano. Dal solo intervento non si può dedurre un aumento degli fps.",
     "limits": "Il codice della 0.18 è stato integrato nel ramo principale. Non abbiamo verificato il pacchetto compilato né completato il gioco su console.",
     "repository": "https://github.com/Hope-Goblin/GowIIINx2",
-    "releases": "https://github.com/Hope-Goblin/GowIIINx2",
+    "releases": "https://github.com/Hope-Goblin/GowIIINx2/releases/tag/v0.18-sd",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre Hope Goblin ha integrato una correzione per il port amatoriale di God of War III Remastered. Il progetto parte dall’edizione PS4 e usa i dati della propria copia del gioco."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.18. La pagina della 0.18 offre sia il pacchetto per microSD sia il singolo eseguibile. I dati del gioco restano a carico del giocatore."
       }
     ],
     "cover": "images/covers/projects/gowiiinx2.svg",
@@ -8756,19 +8816,23 @@
     "name": "GowCollectionNx2",
     "category": "porting",
     "author": "Hope-Goblin",
-    "version": "1.6 (documentazione)",
+    "version": "1.6",
     "status": "In sviluppo",
     "description": "Un unico progetto amatoriale di Hope Goblin porta i primi due God of War su Switch 2. Questa volta la base è la raccolta per PS Vita. I due giochi condividono la stessa cartella di dati.",
     "requirements": "Servono la propria copia americana per PS Vita in versione 1.00, un PC con Docker per la prima preparazione, kaiHEN e almeno 4 GB liberi su una scheda exFAT.",
     "details": "Il progetto offre la risoluzione automatica da 720 a 1440 linee e modalità a risoluzione fissa. Tra le opzioni ci sono le barre della salute dei nemici e il contatore dei fotogrammi. Il 26 dicembre gli autori hanno aggiornato la documentazione alla 1.6.",
     "limits": "La risoluzione selezionabile e il limite di 60 fps non garantiscono quella fluidità in tutte le scene. Non abbiamo verificato il pacchetto 1.6 su console.",
     "repository": "https://github.com/Hope-Goblin/GowCollectionNx2",
-    "releases": "https://github.com/Hope-Goblin/GowCollectionNx2",
+    "releases": "https://github.com/Hope-Goblin/GowCollectionNx2/releases/tag/v1.6-sd",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Un unico progetto amatoriale di Hope Goblin porta i primi due God of War su Switch 2. Questa volta la base è la raccolta per PS Vita. I due giochi condividono la stessa cartella di dati."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.6. È disponibile il pacchetto per microSD della 1.6. Resta necessario preparare i dati dei giochi dalle proprie copie."
       }
     ],
     "cover": "images/covers/projects/gowcollectionnx2.svg",
@@ -8779,19 +8843,23 @@
     "name": "RB3Nx2",
     "category": "porting",
     "author": "Hope-Goblin",
-    "version": "0.29.0 (codice)",
+    "version": "0.29.0",
     "status": "In sviluppo",
     "description": "Il 26 dicembre il progetto RB3Nx2 ha integrato il codice della 0.29.0. Il port amatoriale di Rock Band 3 parte dalla versione Xbox 360 e permette di sfogliare i brani ascoltandone un’anteprima.",
     "requirements": "Servono una copia personale di Rock Band 3 per Xbox 360, una versione compatibile di Rock Band 3 Deluxe e una scheda exFAT. Per il codice più recente occorre un PC.",
     "details": "La modifica corregge un blocco durante la riproduzione dei suoni dei menu e interviene sulla fluidità della selezione dei brani. La chitarra è lo strumento che ha ricevuto più prove. La funzione per cantare con il microfono resta da verificare su console.",
     "limits": "La documentazione distingue il pacchetto della 0.28.0 dalla 0.29.0 nei sorgenti. Gli autori segnalano che la nuova disposizione dei file sulla scheda non è ancora stata provata su hardware.",
     "repository": "https://github.com/Hope-Goblin/RB3Nx2",
-    "releases": "https://github.com/Hope-Goblin/RB3Nx2",
+    "releases": "https://github.com/Hope-Goblin/RB3Nx2/releases/tag/v0.29.0-sd",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto RB3Nx2 ha integrato il codice della 0.29.0. Il port amatoriale di Rock Band 3 parte dalla versione Xbox 360 e permette di sfogliare i brani ascoltandone un’anteprima."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.29.0. Il pacchetto per microSD raccoglie la versione con le anteprime dei brani. Resta da verificare su console la nuova disposizione dei file."
       }
     ],
     "cover": "images/covers/projects/rb3nx2.svg",
@@ -8802,19 +8870,23 @@
     "name": "Stremio per Switch 2",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "Sorgenti",
+    "version": "1.0.0",
     "status": "In sviluppo",
     "description": "Il progetto non ufficiale nx2-stremio usa il codice ARM64 dell’app Android TV. Uno strato di compatibilità fornisce i servizi Android necessari e Chromium NX mette a disposizione l’ambiente Linux.",
     "requirements": "Occorrono kaiHEN e 400 MB liberi. È possibile usare il touchscreen. Il progetto non è sviluppato o supportato dal team ufficiale di Stremio.",
     "details": "Il progetto dichiara uscita fino a 4K nel dock e 1080p in portatile. H.264, VP9 e AV1 a 8 bit sfruttano la decodifica hardware. Per HEVC e video a 10 bit il lavoro passa alla CPU, con possibili scatti nei filmati a bitrate elevato.",
     "limits": "I contenuti HDR vengono convertiti in SDR. Non abbiamo misurato la fluidità né verificato la compatibilità con tutti i servizi video.",
     "repository": "https://github.com/capibawa/nx2-stremio",
-    "releases": "https://github.com/capibawa/nx2-stremio",
+    "releases": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Il progetto non ufficiale nx2-stremio usa il codice ARM64 dell’app Android TV. Uno strato di compatibilità fornisce i servizi Android necessari e Chromium NX mette a disposizione l’ambiente Linux."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.0.0. Il port per la console e i sorgenti destinati agli sviluppatori sono due download distinti."
       }
     ],
     "cover": "images/covers/projects/nx2-stremio.svg",
@@ -8825,19 +8897,23 @@
     "name": "oUnZe RTCW",
     "category": "porting",
     "author": "nealcobu-1989",
-    "version": "Sorgenti",
+    "version": "1.0.0",
     "status": "In sviluppo",
     "description": "oUnZe RTCW porta la campagna per giocatore singolo di Return to Castle Wolfenstein su Switch 2. Si può usare il giroscopio per rifinire la mira.",
     "requirements": "Occorrono i dati della propria copia del gioco e una console con supporto homebrew. Il progetto non indica un firmware minimo preciso.",
     "details": "Il port deriva da iortcw e usa Zink per eseguire su Vulkan le operazioni grafiche OpenGL. Il menu di avvio è disponibile in undici lingue e permette di gestire le modifiche basate sui dati di gioco.",
-    "limits": "Restano esclusi multiplayer e mod che richiedono codice aggiuntivo. La compilazione degli shader può provocare brevi scatti. Non abbiamo verificato la disponibilità del pacchetto compilato.",
+    "limits": "Restano esclusi multiplayer e mod che richiedono codice aggiuntivo. La compilazione degli shader può provocare brevi scatti.",
     "repository": "https://github.com/nealcobu-1989/oUnZe-RTCW",
-    "releases": "https://github.com/nealcobu-1989/oUnZe-RTCW",
+    "releases": "https://github.com/nealcobu-1989/oUnZe-RTCW/releases/tag/v1.0.0",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "oUnZe RTCW porta la campagna per giocatore singolo di Return to Castle Wolfenstein su Switch 2. Si può usare il giroscopio per rifinire la mira."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 25 dicembre il progetto ha pubblicato la versione 1.0.0. La prima versione scaricabile è dedicata alla campagna in singolo. Per giocare servono ancora i dati originali."
       }
     ],
     "cover": "images/covers/projects/ounze-rtcw.svg",
@@ -8848,19 +8924,23 @@
     "name": "NS2 Homebrew Manager",
     "category": "pc-accessori",
     "author": "fsmirne",
-    "version": "0.1.0 (codice)",
+    "version": "0.1.1",
     "status": "In sviluppo",
     "description": "NS2 Homebrew Manager riunisce in una pagina locale sul PC un catalogo di homebrew e gli strumenti per sincronizzare i file con Switch 2. Si possono trasferire solo i file cambiati.",
     "requirements": "Il progetto documenta il collegamento MTP su Windows, Linux e macOS e la gestione diretta della microSD. Per eseguire le app sulla console serve un ambiente homebrew compatibile.",
     "details": "Il catalogo associato, NS2 Homebrew Store, prevede un aggiornamento ogni sei ore. Si possono anche importare file NRO, ZIP e OVL. Il 26 dicembre gli sviluppatori hanno corretto il riconoscimento delle unità di Windows durante la ricerca dei dispositivi MTP.",
     "limits": "La presenza di un’app nel catalogo non garantisce il funzionamento sulla propria configurazione. Il codice della 0.1.0 è pubblico. Non abbiamo provato il trasferimento su hardware.",
     "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
-    "releases": "https://github.com/fsmirne/ns2-homebrew-manager",
+    "releases": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "NS2 Homebrew Manager riunisce in una pagina locale sul PC un catalogo di homebrew e gli strumenti per sincronizzare i file con Switch 2. Si possono trasferire solo i file cambiati."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.1.1. La 0.1.1 include eseguibili per computer e un file di controllo. Scegli la variante per il sistema operativo e il processore del PC."
       }
     ],
     "cover": "images/covers/projects/ns2-homebrew-manager.svg",
@@ -8871,19 +8951,23 @@
     "name": "nx2emu",
     "category": "pc-accessori",
     "author": "emuforge",
-    "version": "Sorgenti",
+    "version": "b0fc193 (anteprima)",
     "status": "In sviluppo",
     "description": "Il gruppo emuforge sta sviluppando nx2emu, un nucleo di emulazione per Switch 2 scritto in Rust. Il progetto distingue lo stato delle parti della console dai risultati ottenuti con i singoli giochi.",
     "requirements": "È un progetto per computer in fase di sviluppo. Per valutare un gioco occorre consultare i risultati relativi al titolo e alla versione provata.",
     "details": "La documentazione descrive un interprete per le istruzioni della CPU e i componenti dedicati alla grafica. Il lavoro del 26 dicembre include chiarimenti sulle impostazioni di accuratezza della GPU.",
     "limits": "Gli sviluppatori considerano il programma instabile. Non abbiamo verificato l’avvio di giochi commerciali e dai progressi del singolo componente non si può dedurre la fluidità di un gioco.",
     "repository": "https://github.com/emuforge/nx2emu",
-    "releases": "https://github.com/emuforge/nx2emu",
+    "releases": "https://github.com/emuforge/nx2emu/releases/tag/b0fc193",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Il gruppo emuforge sta sviluppando nx2emu, un nucleo di emulazione per Switch 2 scritto in Rust. Il progetto distingue lo stato delle parti della console dai risultati ottenuti con i singoli giochi."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 26 dicembre il progetto ha pubblicato l’anteprima b0fc193. La build sperimentale comprende pacchetti per più piattaforme, fra cui Linux su ARM64. La sigla identifica una revisione del codice, senza garanzie di compatibilità con i giochi."
       }
     ],
     "cover": "images/covers/projects/nx2emu.svg",
@@ -8894,19 +8978,23 @@
     "name": "oUnZe Raze",
     "category": "porting",
     "author": "nealcobu-1989",
-    "version": "Sorgenti",
+    "version": "1.0.0",
     "status": "In sviluppo",
     "description": "Con oUnZe Raze puoi passare da Duke Nukem 3D a Blood dallo stesso menu e rifinire la mira inclinando la console. Il port per Switch 2 usa Vulkan e riconosce anche le espansioni.",
     "requirements": "Servono i dati delle proprie copie e un ambiente homebrew funzionante. Il menu permette di scegliere risoluzione e frequenza dei fotogrammi.",
     "details": "Il menu identifica i dati dei giochi e tiene separati i salvataggi. Se hai sia Duke it out in D.C. sia Caribbean, ad esempio, puoi scegliere l’espansione senza riorganizzare i file a ogni partita. La selezione comprende anche Shadow Warrior, Redneck Rampage, Exhumed (PowerSlave), NAM e World War II GI.",
-    "limits": "Il 25 dicembre lo sviluppatore ha aggiornato la preparazione del pacchetto. Dichiara prove su Switch 2 reale, ma restano da verificare le prestazioni dei singoli giochi e la disponibilità del binario. Non è indicato un firmware minimo preciso.",
+    "limits": "Il 25 dicembre lo sviluppatore ha aggiornato la preparazione del pacchetto. Dichiara prove su Switch 2 reale, ma restano da verificare le prestazioni dei singoli giochi. Non è indicato un firmware minimo preciso.",
     "repository": "https://github.com/nealcobu-1989/oUnZe-Raze",
-    "releases": "https://github.com/nealcobu-1989/oUnZe-Raze",
+    "releases": "https://github.com/nealcobu-1989/oUnZe-Raze/releases/tag/v1.0.0",
     "checkedAt": "2026-12-27",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Con oUnZe Raze puoi passare da Duke Nukem 3D a Blood dallo stesso menu e rifinire la mira inclinando la console. Il port per Switch 2 usa Vulkan e riconosce anche le espansioni."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "Il 25 dicembre il progetto ha pubblicato la versione 1.0.0. Il primo archivio riunisce il port e il menu di avvio. Le espansioni vengono riconosciute a partire dai dati della propria copia."
       }
     ],
     "cover": "images/covers/projects/ounze-raze.svg",

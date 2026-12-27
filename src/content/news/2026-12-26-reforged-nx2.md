@@ -5,7 +5,7 @@ description: "Il progetto amatoriale Reforged NX2 permette di affrontare le camp
 date: "2026-12-26"
 category: porting
 projects: ["reforged-nx2"]
-sources: ["https://github.com/portyport/ReforgedNX2"]
+sources: ["https://github.com/portyport/ReforgedNX2","https://github.com/portyport/ReforgedNX2/releases/tag/v0.1.6"]
 cover: "images/covers/news/reforged-nx2.svg"
 coverAlt: "Reforged NX2 — Strategia con mouse e tastiera"
 ---
@@ -23,3 +23,9 @@ Serve una copia PC della versione 3.0.1.24371 e occorrono circa 35 GB liberi sul
 La beta non comprende Battle.net né l’editor delle mappe. Le prestazioni indicate sono quelle riferite dall’autore.
 
 [Documentazione del progetto](https://github.com/portyport/ReforgedNX2)
+
+## Aggiornamento del 27 dicembre 2026 — Versione 0.1.6
+
+La 0.1.6 aggiunge la mira automatica opzionale per gli eroi e corregge voci e sottotitoli nelle scene della storia.
+
+[Versione 0.1.6 su GitHub, 26 dicembre 2026](https://github.com/portyport/ReforgedNX2/releases/tag/v0.1.6)

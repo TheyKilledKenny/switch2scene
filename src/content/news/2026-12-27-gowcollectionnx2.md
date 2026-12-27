@@ -5,7 +5,7 @@ description: "Un unico progetto amatoriale di Hope Goblin porta i primi due God 
 date: "2026-12-27"
 category: porting
 projects: ["gowcollectionnx2"]
-sources: ["https://github.com/Hope-Goblin/GowCollectionNx2", "https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5"]
+sources: ["https://github.com/Hope-Goblin/GowCollectionNx2","https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5","https://github.com/Hope-Goblin/GowCollectionNx2/releases/tag/v1.6-sd"]
 cover: "images/covers/news/gowcollectionnx2.svg"
 coverAlt: "GowCollectionNx2 — I primi due capitoli"
 ---
@@ -25,3 +25,9 @@ La risoluzione selezionabile e il limite di 60 fps non garantiscono quella fluid
 [Documentazione del progetto](https://github.com/Hope-Goblin/GowCollectionNx2)
 
 [Fonte 1](https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5)
+
+## Aggiornamento del 27 dicembre 2026 — Versione 1.6
+
+È disponibile il pacchetto per microSD della 1.6. Resta necessario preparare i dati dei giochi dalle proprie copie.
+
+[Versione 1.6 su GitHub, 26 dicembre 2026](https://github.com/Hope-Goblin/GowCollectionNx2/releases/tag/v1.6-sd)

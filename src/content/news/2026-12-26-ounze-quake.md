@@ -5,7 +5,7 @@ description: "Chi conserva i dati originali di Quake può scegliere quale edizio
 date: "2026-12-26"
 category: porting
 projects: ["ounze-quake"]
-sources: ["https://github.com/nealcobu-1989/oUnZe-Quake"]
+sources: ["https://github.com/nealcobu-1989/oUnZe-Quake","https://github.com/nealcobu-1989/oUnZe-Quake/releases/tag/v1.0.0"]
 cover: "images/covers/news/ounze-quake.svg"
 coverAlt: "oUnZe Quake — Quake con Vulkan"
 ---
@@ -23,3 +23,9 @@ Occorrono una copia personale del gioco e una Switch 2 in grado di eseguire home
 Il progetto offre anche codice per la prima Switch. Su quel modello gli autori non riferiscono prove su console. La data di una nuova versione compilata per Switch 2 resta da confermare.
 
 [Documentazione del progetto](https://github.com/nealcobu-1989/oUnZe-Quake)
+
+## Aggiornamento del 27 dicembre 2026 — Versione 1.0.0
+
+La prima versione include il supporto all’edizione del 2021 e alle sue espansioni. I file del gioco restano necessari.
+
+[Versione 1.0.0 su GitHub, 25 dicembre 2026](https://github.com/nealcobu-1989/oUnZe-Quake/releases/tag/v1.0.0)

@@ -1172,14 +1172,24 @@
         "driveclub-nx2"
       ],
       "sources": [
-        "https://github.com/OverkillLabs3/driveclub-recomp-NX2"
+        "https://github.com/OverkillLabs3/driveclub-recomp-NX2",
+        "https://github.com/OverkillLabs3/driveclub-recomp-NX2/releases/tag/v0.1.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/overkilllabs3/driveclub-recomp-nx2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/overkilllabs3/driveclub-recomp-nx2",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/OverkillLabs3/driveclub-recomp-NX2/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-17-dusklight-nx2.md",
@@ -2153,7 +2163,8 @@
       ],
       "sources": [
         "https://github.com/Hope-Goblin/GowCollectionNx2",
-        "https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5"
+        "https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5",
+        "https://github.com/Hope-Goblin/GowCollectionNx2/releases/tag/v1.6-sd"
       ],
       "eventIds": [],
       "repositories": [
@@ -2165,9 +2176,17 @@
           "type": "commit",
           "identifier": "32a571dc9ece71b022b1663802d77075a74be3a5",
           "url": "https://github.com/Hope-Goblin/GowCollectionNx2/commit/32a571dc9ece71b022b1663802d77075a74be3a5"
+        },
+        {
+          "repository": "https://github.com/hope-goblin/gowcollectionnx2",
+          "type": "release",
+          "identifier": "v1.6-sd",
+          "url": "https://github.com/Hope-Goblin/GowCollectionNx2/releases/tag/v1.6-sd"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.6-sd"
+      ]
     },
     {
       "file": "src/content/news/2026-12-27-gowiiinx2.md",
@@ -2181,7 +2200,8 @@
       ],
       "sources": [
         "https://github.com/Hope-Goblin/GowIIINx2",
-        "https://github.com/Hope-Goblin/GowIIINx2/commit/f6a7cf1dbfdbefb1b700cc7f5d141c6ad55b5291"
+        "https://github.com/Hope-Goblin/GowIIINx2/commit/f6a7cf1dbfdbefb1b700cc7f5d141c6ad55b5291",
+        "https://github.com/Hope-Goblin/GowIIINx2/releases/tag/v0.18-sd"
       ],
       "eventIds": [],
       "repositories": [
@@ -2193,9 +2213,17 @@
           "type": "commit",
           "identifier": "f6a7cf1dbfdbefb1b700cc7f5d141c6ad55b5291",
           "url": "https://github.com/Hope-Goblin/GowIIINx2/commit/f6a7cf1dbfdbefb1b700cc7f5d141c6ad55b5291"
+        },
+        {
+          "repository": "https://github.com/hope-goblin/gowiiinx2",
+          "type": "release",
+          "identifier": "v0.18-sd",
+          "url": "https://github.com/Hope-Goblin/GowIIINx2/releases/tag/v0.18-sd"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.18-sd"
+      ]
     },
     {
       "file": "src/content/news/2026-12-07-gr2port-nx2.md",
@@ -5696,7 +5724,8 @@
         "https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84",
         "https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766",
         "https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c",
-        "https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8"
+        "https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8",
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -5751,12 +5780,19 @@
           "type": "commit",
           "identifier": "a827157b44bb6167ba1a15ee563c8aa2e419f7f8",
           "url": "https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "release",
+          "identifier": "v4.1",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1"
         }
       ],
       "versions": [
         "v1.1",
         "v2.0",
-        "v3.0"
+        "v3.0",
+        "v4.1"
       ]
     },
     {
@@ -6280,7 +6316,8 @@
       "sources": [
         "https://github.com/fsmirne/ns2-homebrew-manager",
         "https://github.com/fsmirne/ns2-homebrew-manager/commit/d373499312a2c20735e16fa3f4989e98ce19ffe6",
-        "https://github.com/fsmirne/ns2-homebrew-store"
+        "https://github.com/fsmirne/ns2-homebrew-store",
+        "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -6293,9 +6330,17 @@
           "type": "commit",
           "identifier": "d373499312a2c20735e16fa3f4989e98ce19ffe6",
           "url": "https://github.com/fsmirne/ns2-homebrew-manager/commit/d373499312a2c20735e16fa3f4989e98ce19ffe6"
+        },
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
+          "type": "release",
+          "identifier": "v0.1.1",
+          "url": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.1.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-18-ns2-savekit.md",
@@ -6365,7 +6410,8 @@
         "https://github.com/phantomptr/ns2upload/commit/ef0afd3d517516b17991d2099fe9a77015ade499",
         "https://github.com/phantomptr/ns2upload/commit/94581a1a11b845a84fb482a62f616bf4dda21f5a",
         "https://github.com/phantomptr/ava1",
-        "https://github.com/phantomptr/ava1/commit/2a259581f33ea4cae5f389adc2e2b06452f3b029"
+        "https://github.com/phantomptr/ava1/commit/2a259581f33ea4cae5f389adc2e2b06452f3b029",
+        "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -6402,9 +6448,17 @@
           "type": "commit",
           "identifier": "2a259581f33ea4cae5f389adc2e2b06452f3b029",
           "url": "https://github.com/phantomptr/ava1/commit/2a259581f33ea4cae5f389adc2e2b06452f3b029"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "release",
+          "identifier": "v0.0.1",
+          "url": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.0.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-12-ns2xn64-enhanced.md",
@@ -7373,7 +7427,8 @@
         "https://github.com/capibawa/nx2-imgui/commit/4aee0d642bfb86fce5c31b0467f063d2f8f29f8c",
         "https://github.com/capibawa/nx2-imgui/commit/c1015006db87ce86c657681aa9c00331956f5f27",
         "https://github.com/capibawa/nx2-imgui-starter",
-        "https://github.com/capibawa/nx2-imgui-starter/commit/c959a822777e1f256c2bc4146fefc50ac452826e"
+        "https://github.com/capibawa/nx2-imgui-starter/commit/c959a822777e1f256c2bc4146fefc50ac452826e",
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.9.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -7446,9 +7501,17 @@
           "type": "commit",
           "identifier": "c959a822777e1f256c2bc4146fefc50ac452826e",
           "url": "https://github.com/capibawa/nx2-imgui-starter/commit/c959a822777e1f256c2bc4146fefc50ac452826e"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "release",
+          "identifier": "v0.9.1",
+          "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.9.1"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.9.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-12-nx2-local-updater-esp32.md",
@@ -7716,7 +7779,8 @@
       ],
       "sources": [
         "https://github.com/capibawa/nx2-stremio",
-        "https://github.com/capibawa/nx2-stremio/commit/795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d"
+        "https://github.com/capibawa/nx2-stremio/commit/795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d",
+        "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -7728,9 +7792,17 @@
           "type": "commit",
           "identifier": "795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d",
           "url": "https://github.com/capibawa/nx2-stremio/commit/795b0bc87a0e9d1be5103c4ad3ff17bcdac1ef9d"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-19-nx2-virtual-pad.md",
@@ -7927,7 +7999,8 @@
       "sources": [
         "https://github.com/emuforge/nx2emu",
         "https://github.com/emuforge/nx2emu/commit/6daa05af2cd7c9d9dfa1f438febbe1aa72c15ce7",
-        "https://github.com/emuforge/nx2emu/blob/main/docs/status.md"
+        "https://github.com/emuforge/nx2emu/blob/main/docs/status.md",
+        "https://github.com/emuforge/nx2emu/releases/tag/b0fc193"
       ],
       "eventIds": [],
       "repositories": [
@@ -7939,9 +8012,17 @@
           "type": "commit",
           "identifier": "6daa05af2cd7c9d9dfa1f438febbe1aa72c15ce7",
           "url": "https://github.com/emuforge/nx2emu/commit/6daa05af2cd7c9d9dfa1f438febbe1aa72c15ce7"
+        },
+        {
+          "repository": "https://github.com/emuforge/nx2emu",
+          "type": "release",
+          "identifier": "b0fc193",
+          "url": "https://github.com/emuforge/nx2emu/releases/tag/b0fc193"
         }
       ],
-      "versions": []
+      "versions": [
+        "b0fc193"
+      ]
     },
     {
       "file": "src/content/news/2026-12-15-nx2harmony.md",
@@ -8670,7 +8751,8 @@
       ],
       "sources": [
         "https://github.com/rushinzz/OunceControl",
-        "https://github.com/rushinzz/OunceControl/commit/17d4050b240ebb7d04a636d019136bec1157d655"
+        "https://github.com/rushinzz/OunceControl/commit/17d4050b240ebb7d04a636d019136bec1157d655",
+        "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -8682,9 +8764,17 @@
           "type": "commit",
           "identifier": "17d4050b240ebb7d04a636d019136bec1157d655",
           "url": "https://github.com/rushinzz/OunceControl/commit/17d4050b240ebb7d04a636d019136bec1157d655"
+        },
+        {
+          "repository": "https://github.com/rushinzz/ouncecontrol",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-20-ouncecord.md",
@@ -8857,7 +8947,8 @@
       ],
       "sources": [
         "https://github.com/DaanVanHorssen/ouncerpc-vencord",
-        "https://github.com/DaanVanHorssen/ouncerpc-vencord/commit/8d41c83458aa1e8de0ccc16ae2006f029d9e1d78"
+        "https://github.com/DaanVanHorssen/ouncerpc-vencord/commit/8d41c83458aa1e8de0ccc16ae2006f029d9e1d78",
+        "https://github.com/DaanVanHorssen/ouncerpc-vencord/releases/tag/v0.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -8869,9 +8960,17 @@
           "type": "commit",
           "identifier": "8d41c83458aa1e8de0ccc16ae2006f029d9e1d78",
           "url": "https://github.com/DaanVanHorssen/ouncerpc-vencord/commit/8d41c83458aa1e8de0ccc16ae2006f029d9e1d78"
+        },
+        {
+          "repository": "https://github.com/daanvanhorssen/ouncerpc-vencord",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/DaanVanHorssen/ouncerpc-vencord/releases/tag/v0.1.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.1.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-02-ounceshell-vitashell-switch2.md",
@@ -9028,7 +9127,8 @@
         "https://github.com/NoelleTGS/ounsu",
         "https://github.com/NoelleTGS/ounsu/commit/b716ab33aa6ee65f08616b5ec78a88aa47f5b8ee",
         "https://github.com/NoelleTGS/ounsu/commit/be3c768d25850140ce2a36d28b14903f8e5fc3c3",
-        "https://github.com/NoelleTGS/ounsu/commit/3b9524cd01096ea93e9fb0c36aaa53dd2f29d70d"
+        "https://github.com/NoelleTGS/ounsu/commit/3b9524cd01096ea93e9fb0c36aaa53dd2f29d70d",
+        "https://github.com/NoelleTGS/ounsu/releases/tag/2026.1225.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9052,9 +9152,17 @@
           "type": "commit",
           "identifier": "3b9524cd01096ea93e9fb0c36aaa53dd2f29d70d",
           "url": "https://github.com/NoelleTGS/ounsu/commit/3b9524cd01096ea93e9fb0c36aaa53dd2f29d70d"
+        },
+        {
+          "repository": "https://github.com/noelletgs/ounsu",
+          "type": "release",
+          "identifier": "2026.1225.0",
+          "url": "https://github.com/NoelleTGS/ounsu/releases/tag/2026.1225.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "2026.1225.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-26-ounze-quake.md",
@@ -9067,14 +9175,24 @@
         "ounze-quake"
       ],
       "sources": [
-        "https://github.com/nealcobu-1989/oUnZe-Quake"
+        "https://github.com/nealcobu-1989/oUnZe-Quake",
+        "https://github.com/nealcobu-1989/oUnZe-Quake/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/nealcobu-1989/ounze-quake"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/nealcobu-1989/ounze-quake",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/nealcobu-1989/oUnZe-Quake/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-27-ounze-raze.md",
@@ -9088,7 +9206,8 @@
       ],
       "sources": [
         "https://github.com/nealcobu-1989/oUnZe-Raze",
-        "https://github.com/nealcobu-1989/oUnZe-Raze/commit/c1199535e29c01502fd0421ded6ea5e01e6d8878"
+        "https://github.com/nealcobu-1989/oUnZe-Raze/commit/c1199535e29c01502fd0421ded6ea5e01e6d8878",
+        "https://github.com/nealcobu-1989/oUnZe-Raze/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9100,9 +9219,17 @@
           "type": "commit",
           "identifier": "c1199535e29c01502fd0421ded6ea5e01e6d8878",
           "url": "https://github.com/nealcobu-1989/oUnZe-Raze/commit/c1199535e29c01502fd0421ded6ea5e01e6d8878"
+        },
+        {
+          "repository": "https://github.com/nealcobu-1989/ounze-raze",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/nealcobu-1989/oUnZe-Raze/releases/tag/v1.0.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-27-ounze-rtcw.md",
@@ -9116,7 +9243,8 @@
       ],
       "sources": [
         "https://github.com/nealcobu-1989/oUnZe-RTCW",
-        "https://github.com/nealcobu-1989/oUnZe-RTCW/commit/082bb43006cea4452602e9e15abb9a8d2068bf24"
+        "https://github.com/nealcobu-1989/oUnZe-RTCW/commit/082bb43006cea4452602e9e15abb9a8d2068bf24",
+        "https://github.com/nealcobu-1989/oUnZe-RTCW/releases/tag/v1.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9128,9 +9256,17 @@
           "type": "commit",
           "identifier": "082bb43006cea4452602e9e15abb9a8d2068bf24",
           "url": "https://github.com/nealcobu-1989/oUnZe-RTCW/commit/082bb43006cea4452602e9e15abb9a8d2068bf24"
+        },
+        {
+          "repository": "https://github.com/nealcobu-1989/ounze-rtcw",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/nealcobu-1989/oUnZe-RTCW/releases/tag/v1.0.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-ounzedoom.md",
@@ -9803,7 +9939,8 @@
       ],
       "sources": [
         "https://github.com/Hope-Goblin/RB3Nx2",
-        "https://github.com/Hope-Goblin/RB3Nx2/commit/cd7e812960fa2e92495db38903e27a69bc124b10"
+        "https://github.com/Hope-Goblin/RB3Nx2/commit/cd7e812960fa2e92495db38903e27a69bc124b10",
+        "https://github.com/Hope-Goblin/RB3Nx2/releases/tag/v0.29.0-sd"
       ],
       "eventIds": [],
       "repositories": [
@@ -9815,9 +9952,17 @@
           "type": "commit",
           "identifier": "cd7e812960fa2e92495db38903e27a69bc124b10",
           "url": "https://github.com/Hope-Goblin/RB3Nx2/commit/cd7e812960fa2e92495db38903e27a69bc124b10"
+        },
+        {
+          "repository": "https://github.com/hope-goblin/rb3nx2",
+          "type": "release",
+          "identifier": "v0.29.0-sd",
+          "url": "https://github.com/Hope-Goblin/RB3Nx2/releases/tag/v0.29.0-sd"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.29.0-sd"
+      ]
     },
     {
       "file": "src/content/news/2026-12-14-recompia.md",
@@ -9890,14 +10035,24 @@
         "reforged-nx2"
       ],
       "sources": [
-        "https://github.com/portyport/ReforgedNX2"
+        "https://github.com/portyport/ReforgedNX2",
+        "https://github.com/portyport/ReforgedNX2/releases/tag/v0.1.6"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/portyport/reforgednx2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/portyport/reforgednx2",
+          "type": "release",
+          "identifier": "v0.1.6",
+          "url": "https://github.com/portyport/ReforgedNX2/releases/tag/v0.1.6"
+        }
+      ],
+      "versions": [
+        "v0.1.6"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-rehomm4.md",
@@ -10225,7 +10380,8 @@
       "sources": [
         "https://github.com/kazumogux/sd-card-probe-ns2",
         "https://github.com/kazumogux/sd-card-probe-ns2/commit/024b98c770d4cc26170d49a99eaa496d4568bdab",
-        "https://github.com/kazumogux/sd-card-probe-ns2/commit/c9912adaab74bbeac9e23a925332ac25cc7aa018"
+        "https://github.com/kazumogux/sd-card-probe-ns2/commit/c9912adaab74bbeac9e23a925332ac25cc7aa018",
+        "https://github.com/kazumogux/sd-card-probe-ns2/releases/tag/v2.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -10243,9 +10399,17 @@
           "type": "commit",
           "identifier": "c9912adaab74bbeac9e23a925332ac25cc7aa018",
           "url": "https://github.com/kazumogux/sd-card-probe-ns2/commit/c9912adaab74bbeac9e23a925332ac25cc7aa018"
+        },
+        {
+          "repository": "https://github.com/kazumogux/sd-card-probe-ns2",
+          "type": "release",
+          "identifier": "v2.0.0",
+          "url": "https://github.com/kazumogux/sd-card-probe-ns2/releases/tag/v2.0.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v2.0.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-18-seedfusion.md",
@@ -10263,7 +10427,8 @@
         "https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49",
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10",
         "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1",
-        "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146"
+        "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146",
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -10300,10 +10465,17 @@
           "type": "commit",
           "identifier": "b7932d1f5103d7ce9395e85fc15c6340a4ecd146",
           "url": "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "release",
+          "identifier": "v1.1.1",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1"
         }
       ],
       "versions": [
-        "v1.0.10"
+        "v1.0.10",
+        "v1.1.1"
       ]
     },
     {
@@ -10367,7 +10539,8 @@
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.9.0",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0",
-        "https://github.com/Hinoaaaaaf212/SeedSwap/commit/de918a39ca51ad90f008d9ffded7dc05691fe8b6"
+        "https://github.com/Hinoaaaaaf212/SeedSwap/commit/de918a39ca51ad90f008d9ffded7dc05691fe8b6",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -10415,11 +10588,18 @@
           "type": "commit",
           "identifier": "de918a39ca51ad90f008d9ffded7dc05691fe8b6",
           "url": "https://github.com/Hinoaaaaaf212/SeedSwap/commit/de918a39ca51ad90f008d9ffded7dc05691fe8b6"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v1.13.0",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0"
         }
       ],
       "versions": [
         "v1.10.1",
         "v1.11.0",
+        "v1.13.0",
         "v1.6.2",
         "v1.7.0",
         "v1.8.0",
@@ -10885,7 +11065,8 @@
       "sources": [
         "https://github.com/marcussacana/Steamgrator-Switch",
         "https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3",
-        "https://github.com/marcussacana/Steamgrator-Wine"
+        "https://github.com/marcussacana/Steamgrator-Wine",
+        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19"
       ],
       "eventIds": [],
       "repositories": [
@@ -10898,9 +11079,17 @@
           "type": "commit",
           "identifier": "c2b4e2b7598f4978f56359e949b5ab09b4d00be3",
           "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "release",
+          "identifier": "1.0.19",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19"
         }
       ],
-      "versions": []
+      "versions": [
+        "1.0.19"
+      ]
     },
     {
       "file": "src/content/news/2026-12-06-store-homebrew-brewstore-sw2store.md",
@@ -12416,7 +12605,8 @@
       ],
       "sources": [
         "https://github.com/Ultra-NX/UltraNX2-Updater",
-        "https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7"
+        "https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7",
+        "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -12428,9 +12618,17 @@
           "type": "commit",
           "identifier": "ce0e27b6f4db59007a5f544598bd1a93589758e7",
           "url": "https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7"
+        },
+        {
+          "repository": "https://github.com/ultra-nx/ultranx2-updater",
+          "type": "release",
+          "identifier": "1.2.0",
+          "url": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "1.2.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-04-usb-tool-checkpoint-hozon-bunkatsu.md",
