@@ -6185,19 +6185,23 @@
     "name": "NAS Game Shelf",
     "category": "loaders",
     "author": "bawanag",
-    "version": "0.1.0 preview",
-    "status": "Sorgenti sperimentali",
+    "version": "1.0.1",
+    "status": "Release pubblica",
     "description": "La preview permette di liberare spazio sulla scheda e tenere una copia verificata dei salvataggi sul NAS.",
-    "requirements": "Switch 2 homebrew, libreria nx2-relink, NAS SMB2 o SMB3 e rete locale isolata.",
+    "requirements": "Switch 2 con kaiHEN, nx2-relink o nx2-flow, NAS SMB2/3 o FTP e LAN isolata.",
     "details": "Il catalogo riunisce i titoli presenti in locale e sul NAS. I giochi si copiano sulla microSD prima di giocare.",
-    "limits": "Preview nei sorgenti. Nessuna release GitHub verificata o prova indipendente dei ripristini.",
+    "limits": "Nessuna prova indipendente dei ripristini. FTP in chiaro; conservare backup separati.",
     "repository": "https://github.com/bawanag/nas-game-shelf-switch2",
-    "releases": "https://github.com/bawanag/nas-game-shelf-switch2",
-    "checkedAt": "2026-12-19",
+    "releases": "https://github.com/bawanag/nas-game-shelf-switch2/releases/tag/1.0.1",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-19",
         "text": "Il catalogo riunisce i titoli presenti in locale e sul NAS. I giochi si copiano sulla microSD prima di giocare."
+      },
+      {
+        "date": "2026-12-27",
+        "text": "La 1.0.0 aggiunge sincronizzazione nx2-flow, FTP e avvio dal catalogo. La 1.0.1 del 27 dicembre verifica le cancellazioni sul NAS e migliora la gestione delle disconnessioni. FTP non cifra credenziali o dati; usare una LAN isolata. Nessun test indipendente dei ripristini."
       }
     ],
     "cover": "images/covers/projects/nas-game-shelf.svg",
@@ -9504,5 +9508,97 @@
     ],
     "cover": "images/covers/projects/switch2-kits.svg",
     "coverAlt": "Switch 2 kits — 87 profili per switch2-core"
+  },
+  {
+    "slug": "acnh-local-play-fix",
+    "name": "Animal Crossing Local Play Fix",
+    "category": "modding",
+    "author": "Pyro1992",
+    "version": "3.0.3",
+    "status": "Sorgenti sperimentali",
+    "description": "La modifica riduce a otto posti le lobby della Switch 2 Edition per renderle visibili alla prima Switch.",
+    "requirements": "kaiHEN; New Horizons Switch 2 Edition 3.0.3, build ID 66053DDDA16A4631BBDBDA7286BA7D72. Firmware di sistema non dichiarato.",
+    "details": "L'autore riferisce prove in entrambe le direzioni, inclusi viaggi fra isole. La prima Switch non richiede modifiche.",
+    "limits": "La modalità IPS non è stata testata dall'autore. Anche fra due Switch 2 il limite diventa otto giocatori. Fare backup separati dei salvataggi; nessuna verifica indipendente.",
+    "repository": "https://github.com/Pyro1992/acnh-local-play-fix",
+    "releases": "https://github.com/Pyro1992/acnh-local-play-fix",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "L'autore riferisce prove in entrambe le direzioni, inclusi viaggi fra isole. La prima Switch non richiede modifiche."
+      }
+    ],
+    "cover": "images/covers/projects/acnh-local-play-fix.svg",
+    "coverAlt": "Animal Crossing Local Play Fix — Lobby locali compatibili"
+  },
+  {
+    "slug": "sphaira-3dflow-nx2",
+    "name": "Sphaira 3DFlow NX2",
+    "category": "homebrew",
+    "author": "Pyro1992",
+    "version": "1.1.6-3dflow.1",
+    "status": "Release pubblica",
+    "description": "Un fork di Sphaira 1.1.6 separa giochi ed emulatori dagli altri homebrew e aggiunge quattro viste tridimensionali.",
+    "requirements": "Switch 2 con kaiHEN; firmware specifico non dichiarato.",
+    "details": "Cover Flow, Ring, Shelf e Stack; preferiti, statistiche di gioco, immagini locali e informazioni da Wikipedia. La prima release include sphaira.nro.",
+    "limits": "La ricerca online è attiva di default e trasmette i nomi dei programmi ai servizi esterni; si può disattivare. Nessuna prova indipendente su console.",
+    "repository": "https://github.com/Pyro1992/sphaira-3DFlow-NX2",
+    "releases": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Cover Flow, Ring, Shelf e Stack; preferiti, statistiche di gioco, immagini locali e informazioni da Wikipedia. La prima release include sphaira.nro."
+      }
+    ],
+    "cover": "images/covers/projects/sphaira-3dflow-nx2.svg",
+    "coverAlt": "Sphaira 3DFlow NX2 — Copertine 3D"
+  },
+  {
+    "slug": "ounce-vault",
+    "name": "OunceVault",
+    "category": "homebrew",
+    "author": "CATLANTERN",
+    "version": "2.0.0-b1",
+    "status": "Beta pubblica",
+    "description": "La beta per kaiHEN usa MTP via USB-C e include un companion per Mac, senza richiedere Wi-Fi.",
+    "requirements": "Switch 2 con kaiHEN; firmware specifico non dichiarato. Companion Mac con Python e libusb.",
+    "details": "Gestisce mod ZIP64, backup e ripristino dei salvataggi, copertine e plugin. L'autore dichiara trasferimenti diretti di NUP superiori a 13 GB su hardware reale senza una copia temporanea completa. La release contiene NRO e companion Mac.",
+    "limits": "Beta con operazioni di scrittura su console e salvataggi: mantenere backup indipendenti. Le protezioni dichiarate non equivalgono a una verifica di sicurezza.",
+    "repository": "https://github.com/345688646789-ui/ounce-vault",
+    "releases": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Gestisce mod ZIP64, backup e ripristino dei salvataggi, copertine e plugin. L'autore dichiara trasferimenti diretti di NUP superiori a 13 GB su hardware reale senza una copia temporanea completa. La release contiene NRO e companion Mac."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-vault.svg",
+    "coverAlt": "OunceVault — Gestione offline USB"
+  },
+  {
+    "slug": "nx2-toolkit",
+    "name": "NX2 Toolkit",
+    "category": "pc-accessori",
+    "author": "AugBye",
+    "version": "1.0.5",
+    "status": "Release pubblica",
+    "description": "La suite integra preparazione microSD e gestione degli aggiornamenti locali; il port Windows è ancora in sviluppo.",
+    "requirements": "Mac Apple Silicon, ESP32-S3 N16R8 e risorse locali fornite dall'utente; aggiornamento di sistema di riferimento 23.0.1.",
+    "details": "L'autore dichiara prove del flusso su Mac e della modalità USB per gli aggiornamenti dei giochi. La release contiene app Mac, sorgenti e checksum.",
+    "limits": "App Mac non notarizzata; Windows 10/11 x64 solo sorgenti e script, nessun eseguibile verificato. Wi-Fi sperimentale; la formattazione cancella la scheda. Nessun firmware di console o chiavi inclusi.",
+    "repository": "https://github.com/AugBye/NX2-Toolkit",
+    "releases": "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.5",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "L'autore dichiara prove del flusso su Mac e della modalità USB per gli aggiornamenti dei giochi. La release contiene app Mac, sorgenti e checksum."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-toolkit.svg",
+    "coverAlt": "NX2 Toolkit — Toolkit offline"
   }
 ]

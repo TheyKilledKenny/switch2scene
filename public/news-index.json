@@ -151,6 +151,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-27-acnh-local-play-fix.md",
+      "slug": "acnh-local-play-fix",
+      "title": "Animal Crossing: la patch per giocare in locale tra Switch e Switch 2",
+      "description": "La modifica riduce a otto posti le lobby della Switch 2 Edition per renderle visibili alla prima Switch.",
+      "date": "2026-12-27",
+      "category": "modding",
+      "projects": [
+        "acnh-local-play-fix"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/acnh-local-play-fix"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/acnh-local-play-fix"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-advanced-warfare-switch2.md",
       "slug": "advanced-warfare-switch2",
       "title": "Advanced Warfare su Switch 2: la ricompilazione nativa punta ai 60 fps",
@@ -6550,14 +6570,32 @@
         "nas-game-shelf"
       ],
       "sources": [
-        "https://github.com/bawanag/nas-game-shelf-switch2"
+        "https://github.com/bawanag/nas-game-shelf-switch2",
+        "https://github.com/bawanag/nas-game-shelf-switch2/releases/tag/1.0.0",
+        "https://github.com/bawanag/nas-game-shelf-switch2/releases/tag/1.0.1"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/bawanag/nas-game-shelf-switch2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/bawanag/nas-game-shelf-switch2",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/bawanag/nas-game-shelf-switch2/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/bawanag/nas-game-shelf-switch2",
+          "type": "release",
+          "identifier": "1.0.1",
+          "url": "https://github.com/bawanag/nas-game-shelf-switch2/releases/tag/1.0.1"
+        }
+      ],
+      "versions": [
+        "1.0.0",
+        "1.0.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-08-need-for-speed-underground-switch2.md",
@@ -8270,6 +8308,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-27-nx2-toolkit.md",
+      "slug": "nx2-toolkit",
+      "title": "NX2 Toolkit 1.0.5: strumenti offline per Mac ed ESP32-S3",
+      "description": "La suite integra preparazione microSD e gestione degli aggiornamenti locali; il port Windows è ancora in sviluppo.",
+      "date": "2026-12-27",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2-toolkit"
+      ],
+      "sources": [
+        "https://github.com/AugBye/NX2-Toolkit",
+        "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/augbye/nx2-toolkit"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/augbye/nx2-toolkit",
+          "type": "release",
+          "identifier": "v1.0.5",
+          "url": "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.5"
+        }
+      ],
+      "versions": [
+        "v1.0.5"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-19-nx2-virtual-pad.md",
       "slug": "nx2-virtual-pad",
       "title": "nx2-virtual-pad fa riconoscere i Joy-Con 2 ai giochi Windows",
@@ -9015,6 +9083,36 @@
         }
       ],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-27-ounce-vault.md",
+      "slug": "ounce-vault",
+      "title": "OunceVault 2.0 beta riunisce mod, salvataggi e trasferimenti USB",
+      "description": "La beta per kaiHEN usa MTP via USB-C e include un companion per Mac, senza richiedere Wi-Fi.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "ounce-vault"
+      ],
+      "sources": [
+        "https://github.com/345688646789-ui/ounce-vault",
+        "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/345688646789-ui/ounce-vault"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/345688646789-ui/ounce-vault",
+          "type": "release",
+          "identifier": "v2.0.0-b1",
+          "url": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1"
+        }
+      ],
+      "versions": [
+        "v2.0.0-b1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-07-ounce2nx-giochi-switch2-su-switch1.md",
@@ -11629,6 +11727,36 @@
       ],
       "versions": [
         "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-27-sphaira-3dflow-nx2.md",
+      "slug": "sphaira-3dflow-nx2",
+      "title": "Sphaira 3DFlow NX2: giochi ed emulatori con copertine 3D",
+      "description": "Un fork di Sphaira 1.1.6 separa giochi ed emulatori dagli altri homebrew e aggiunge quattro viste tridimensionali.",
+      "date": "2026-12-27",
+      "category": "homebrew",
+      "projects": [
+        "sphaira-3dflow-nx2"
+      ],
+      "sources": [
+        "https://github.com/Pyro1992/sphaira-3DFlow-NX2",
+        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pyro1992/sphaira-3dflow-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pyro1992/sphaira-3dflow-nx2",
+          "type": "release",
+          "identifier": "v1.1.6-3dflow.1",
+          "url": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1"
+        }
+      ],
+      "versions": [
+        "v1.1.6-3dflow.1"
       ]
     },
     {
