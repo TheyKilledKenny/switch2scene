@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: emulatori
 featured: true
 projects: ["melonds-nx2"]
-sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0","https://github.com/kiv9393/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb","https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84","https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766","https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c","https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1","https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511","https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395"]
+sources: ["https://github.com/Clutch0011/melonDS-NX2/releases/tag/v1.1","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v2.0","https://github.com/Clutch0011/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v3.0","https://github.com/kiv9393/melonDS-NX2","https://github.com/Clutch0011/melonDS-NX2/commit/04015e9b802aa91c6dde4dbdbb4a2e827c3cd8eb","https://github.com/Clutch0011/melonDS-NX2/commit/42f1bf014a96fa8483c68ad0a1aacdbc7a74ea84","https://github.com/Clutch0011/melonDS-NX2/commit/37bd0ae68bc8f6908ce45c48669f84b7a5a38766","https://github.com/Clutch0011/melonDS-NX2/commit/2a2f88c100342b521a9494cc7432e929a6c1324c","https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8","https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1","https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511","https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395","https://github.com/Clutch0011/melonDS-NX2/commit/0928586bf00f38ef78123cea63ed4e712ec8e686","https://github.com/Clutch0011/melonDS-NX2/commit/7aa8029578d22e23ef303d2532e66a12444d31df","https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616"]
 cover: "images/covers/news/melonds-nx2-11-online-microfono.svg"
 coverAlt: "melonDS NX2 1.1 — Online WFC, microfono e ZIP"
 ---
@@ -72,3 +72,11 @@ Il 26 dicembre gli sviluppatori hanno corretto la gestione di un salvataggio rim
 Una seconda correzione ripristina la disposizione della memoria condivisa quando si carica uno stato dell’emulatore. Le modifiche sono successive alla pubblicazione della 4.1. Non è confermato che siano incluse nel pacchetto di quella versione.
 
 [Fonte 1](https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511) · [Fonte 2](https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395)
+
+## Aggiornamento del 28 dicembre 2026 — Gli obiettivi si consultano prima di avviare il gioco
+
+Nei sorgenti del 28 dicembre si possono consultare gli obiettivi dalla lista dei giochi e dai titoli recenti. I dati locali sono visibili subito mentre il programma aggiorna le informazioni dal server.
+
+Altre modifiche estendono le tastiere disponibili e chiariscono quale partita verrà ripresa. Questi interventi sono successivi alla release 4.1 e non risultano distribuiti in un nuovo pacchetto.
+
+[Fonte 1](https://github.com/Clutch0011/melonDS-NX2/commit/0928586bf00f38ef78123cea63ed4e712ec8e686) · [Fonte 2](https://github.com/Clutch0011/melonDS-NX2/commit/7aa8029578d22e23ef303d2532e66a12444d31df) · [Fonte 3](https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616)

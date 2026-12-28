@@ -5,7 +5,7 @@ description: "Steamgrator è un client amatoriale che permette di consultare la 
 date: "2026-12-27"
 category: homebrew
 projects: ["steamgrator-switch"]
-sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/","https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510","https://github.com/marcussacana/Steamgrator-Switch/pull/7"]
+sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/","https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510","https://github.com/marcussacana/Steamgrator-Switch/pull/7","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1","https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab","https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b"]
 cover: "images/covers/news/steamgrator-switch.svg"
 coverAlt: "Steamgrator Switch — La libreria Steam su console"
 ---
@@ -47,3 +47,11 @@ Il 26 dicembre marcussacana ha segnalato che un comando suggerito da terzi nella
 Separatamente, una proposta del 27 dicembre riguarda i DLC posseduti che Steam distribuisce in archivi separati. In una prova con CHAOS;HEAD NOAH ha risolto l’errore relativo a un file mancante. Per arrivare al menu sono servite anche modifiche a Wine. La proposta è ancora aperta.
 
 [Fonte 1](https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510) · [Fonte 2](https://github.com/marcussacana/Steamgrator-Switch/pull/7)
+
+## Aggiornamento del 28 dicembre 2026 — Profili della community e libreria ordinabile
+
+Steamgrator 1.1.1 è disponibile in anteprima. I nuovi profili consigliati permettono di partire dalle impostazioni condivise dalla community per il singolo gioco. Dal menu di visualizzazione si può cambiare l’ordine dei titoli.
+
+Il progetto ha aggiunto un accesso Steam condiviso fra client e giochi tramite un plugin opzionale per kaiHEN. Il proxy per computer ha ora un download separato. Rimane importante valutare i rischi per l’account prima di usare software di terze parti.
+
+[Fonte 1](https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1) · [Fonte 2](https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab) · [Fonte 3](https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b)

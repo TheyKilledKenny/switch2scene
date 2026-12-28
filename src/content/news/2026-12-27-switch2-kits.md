@@ -5,7 +5,7 @@ description: "Il 27 dicembre Gh107 ha raccolto 87 profili PNK per switch2-core. 
 date: "2026-12-27"
 category: pc-accessori
 projects: ["switch2-kits"]
-sources: ["https://github.com/Gh107/switch2-kits","https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e"]
+sources: ["https://github.com/Gh107/switch2-kits","https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e","https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86"]
 cover: "images/covers/news/switch2-kits.svg"
 coverAlt: "Switch 2 kits — 87 profili per switch2-core"
 ---
@@ -23,3 +23,11 @@ I profili richiedono switch2-core e i dati della propria copia del gioco. Non co
 L’autore ha controllato che gli identificativi dei manifesti corrispondano al rapporto. Non ha verificato la giocabilità. Il numero di profili non equivale quindi al numero di titoli funzionanti.
 
 [Documentazione](https://github.com/Gh107/switch2-kits) · [Aggiornamento del progetto](https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e)
+
+## Aggiornamento del 28 dicembre 2026 — Sei profili aggiornati, invariato il numero di giochi
+
+La raccolta sale a 93 profili per 87 titoli. Le sei varianti 0.1.1 comprendono profili per Mario Kart World 1.9.0 e Pokémon Pokopia 3.0.0.
+
+Per distinguere le varianti dello stesso gioco conta anche la versione installata. La pubblicazione dei profili non certifica che i titoli siano giocabili.
+
+[Fonte 1](https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86)

@@ -6,7 +6,7 @@ date: "2026-12-18"
 category: loaders
 featured: false
 projects: ["seedfusion"]
-sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2"]
+sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5"]
 cover: "images/covers/news/seedfusion.svg"
 coverAlt: "SeedFusion — Gestione libreria e USB"
 ---
@@ -56,3 +56,11 @@ SeedFusion 1.1.2 legge anche i file di testo dei codici nei formati Atmosphère 
 Per ridurre i piccoli scatti, gli sviluppatori hanno eliminato alcune letture periodiche della microSD e altre operazioni ripetute durante il gioco. Mancano confronti indipendenti sulla fluidità. La funzione in tempo reale richiede kaiHEN 20261219.1.
 
 [Fonte 1](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2)
+
+## Aggiornamento del 28 dicembre 2026 — La versione 1.1.5 corregge la lista dei codici
+
+SeedFusion ora associa nomi e icone alla cartella del gioco corretto. In precedenza potevano comparire due voci per lo stesso slot oppure i dati del titolo usato come contenitore.
+
+La release del 28 dicembre interviene anche su un arresto all’avvio con alcune mod. Il requisito dichiarato per le funzioni in tempo reale resta kaiHEN 20261219.1.
+
+[Fonte 1](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5)

@@ -308,7 +308,7 @@
     "category": "emulatori",
     "author": "Clutch0011",
     "version": "4.1",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-28",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
@@ -356,6 +356,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre gli sviluppatori hanno corretto la gestione di un salvataggio rimasto incompleto durante la scrittura. Il programma cerca di preservare i dati disponibili anche quando la lettura del file fallisce. Una seconda correzione ripristina la disposizione della memoria condivisa quando si carica uno stato dell’emulatore. Le modifiche sono successive alla pubblicazione della 4.1. Non è confermato che siano incluse nel pacchetto di quella versione."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Nei sorgenti del 28 dicembre si possono consultare gli obiettivi dalla lista dei giochi e dai titoli recenti. I dati locali sono visibili subito mentre il programma aggiorna le informazioni dal server. Altre modifiche estendono le tastiere disponibili e chiariscono quale partita verrà ripresa. Questi interventi sono successivi alla release 4.1 e non risultano distribuiti in un nuovo pacchetto."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -444,6 +448,10 @@
       {
         "date": "2026-12-28",
         "text": "PR 28 aperta: proposta USB FAT32/exFAT e estrazione diretta; richiede fork kaiHEN USB, test combinato su console pendente."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Il progetto riporta una prova riuscita su console di Fallout 4: Anniversary Edition con N Launcher 0.0.52. La tabella aggiornata il 28 dicembre elenca 35 titoli Switch 2 verificati dagli sviluppatori. La raccolta Kingdom Hearts HD 1.5+2.5 ReMIX della prima Switch avvia il menu e crea i dati di salvataggio, ma il passaggio al programma del singolo gioco non funziona ancora."
       }
     ],
     "cover": "images/covers/projects/n-launcher.svg",
@@ -1870,15 +1878,15 @@
     "name": "Eglantine",
     "author": "Eglantine-Community",
     "category": "pc-accessori",
-    "version": "1.1.0",
-    "checkedAt": "2026-12-27",
+    "version": "1.2.0",
+    "checkedAt": "2026-12-28",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
     "details": "Percorso NVN selezionabile, frontend Ampere; daily-20261213 introduce ScarletNX opzionale accanto a Dynarmic.",
     "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
     "repository": "https://github.com/Eglantine-Community/Eglantine",
-    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.1.0",
+    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0",
     "history": [
       {
         "date": "2026-12-20",
@@ -1939,6 +1947,10 @@
       {
         "date": "2026-12-27",
         "text": "La build sperimentale del 27 dicembre anticipa la preparazione delle operazioni grafiche e divide il lavoro fra più processi paralleli. L’obiettivo è ridurre le pause quando entra in scena un effetto nuovo. Mancano ancora misure indipendenti. In Mario Kart World l’emulatore conserva le informazioni sull’altezza del terreno anche quando perde una piccola parte dei dati. Su schede NVIDIA RTX compare anche una proposta per attivare il DLSS. La build giornaliera è separata dalla versione stabile."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Con la release del 28 dicembre una procedura guidata accompagna chi apre l’emulatore per la prima volta. Permette di importare un profilo, indicare le cartelle dei giochi e configurare i controller. Anche le pagine delle impostazioni hanno una ricerca interna. Arriva anche il supporto nativo ai controller di Switch 2, incluso il mouse dei Joy-Con 2 e la vibrazione HD Rumble 2. Il percorso grafico VTX-HLE introduce opzioni per ridurre le scalettature, applicare effetti e generare fotogrammi intermedi."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -2960,7 +2972,7 @@
     "category": "pc-accessori",
     "author": "LNPANDY",
     "version": "1.5.5",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-28",
     "status": "Release pubblica",
     "description": "Port builder per dispositivi Apple.",
     "requirements": "iOS/iPadOS 26+; per NVN su Mac macOS 26.6+ e Xcode 27.2+.",
@@ -2980,6 +2992,10 @@
       {
         "date": "2026-12-25",
         "text": "Il fork Windows riallinea il launcher alla versione Mac. Il ramo di KanekiCuba0 riprende dalla versione macOS la presentazione della libreria, le finestre di dialogo, le impostazioni e la schermata iniziale. Cambia il programma usato per gestire i giochi. Il motore resta lo stesso e la modifica non dimostra la compatibilità con nuovi titoli."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "La variante 1.5.7 di 91vrvd incorpora nel processo di compilazione il supporto ai controller wireless per Mac, iPhone e iPad. Il progetto include anche una correzione per il ritorno al centro dello stick di alcuni Joy-Con sinistri di terze parti. Queste modifiche riguardano il fork. I giochi già preparati con un’altra versione non acquisiscono automaticamente le funzioni aggiunte durante la compilazione."
       }
     ],
     "cover": "images/covers/projects/nx2apple.svg",
@@ -3345,15 +3361,15 @@
     "name": "Chlorine",
     "author": "Ben216k",
     "category": "homebrew",
-    "version": "1.3.0 (codice)",
+    "version": "1.3.0",
     "status": "Release pubblica",
     "description": "Crash reporter non cifrato per sviluppatori Switch 2.",
     "requirements": "Switch 2 con fork kaiHEN 20261207.chlorine, basato sul commit 28e3044; firmware di riferimento della scena 23.0.1, non esplicitamente confermato per Chlorine.",
     "details": "Report con backtrace, registri e mappa memoria, esportabili su SD.",
     "limits": "Sostituisce creport e scrive nella cronologia errori; rischio ban esplicitamente dichiarato. Non intercetta tutti i crash.",
     "repository": "https://github.com/Ben216k/Chlorine",
-    "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1",
-    "checkedAt": "2026-12-26",
+    "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-17",
@@ -3374,6 +3390,10 @@
       {
         "date": "2026-12-26",
         "text": "Chlorine identifica i plugin nei rapporti di errore. Il codice della 1.3.0 riconosce i nomi dei programmi di sistema e controlla la presenza delle funzioni di diagnostica di kaiHEN. Il 26 dicembre sono arrivati anche i nomi dei plugin nei rapporti e correzioni per i casi in cui mancava la sequenza delle chiamate."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "La versione del 28 dicembre spiega quando non riuscirà a intercettare nuovi arresti. Legge anche i rapporti di kaihen-creport e mostra il nome dei programmi di sistema e dei plugin al posto degli identificativi numerici. La vista completa include errori raccolti da altri componenti. L’autore avverte che alcuni rapporti possono contenere il numero di serie della console e i nomi delle reti Wi-Fi. Evitate di pubblicare quei file."
       }
     ],
     "cover": "images/covers/projects/chlorine.svg",
@@ -5427,9 +5447,13 @@
       {
         "date": "2026-12-24",
         "text": "Un ramo dedicato ai chip MediaTek con GPU Mali. Il fork di Shade1994 riporta una prova di Blasphemous 2 su Redmi K50 con Dimensity 8100, GPU Mali-G610 e Android 13. L’autore dichiara da 30 a 40 FPS. È un risultato circoscritto a quel gioco e a quel telefono."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Nel progetto separato nx2Arm, rivolto ad Android e Linux ARM, il programma di preparazione ora riconosce gli archivi grafici di TT Games usati da LEGO Harry Potter Collection. La modifica riguarda la lettura degli shader. Superare questa fase non dimostra che la raccolta si avvii o sia giocabile sul telefono."
       }
     ],
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-28",
     "cover": "images/covers/projects/nx2android.svg",
     "coverAlt": "nx2android — Ricompilazione sperimentale Switch 1"
   },
@@ -5681,15 +5705,15 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.1.2",
+    "version": "1.1.5",
     "status": "Sorgenti / sperimentale",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
     "details": "Avvio ottimizzato, gestione della cache e dei salvataggi su microSD.",
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
-    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-18",
@@ -5718,6 +5742,10 @@
       {
         "date": "2026-12-27",
         "text": "SeedFusion 1.1.2 legge anche i file di testo dei codici nei formati Atmosphère e Lichii. La funzione è disattivata in origine. Il pannello in sovrimpressione ora visualizza anche caratteri cinesi. Per ridurre i piccoli scatti, gli sviluppatori hanno eliminato alcune letture periodiche della microSD e altre operazioni ripetute durante il gioco. Mancano confronti indipendenti sulla fluidità. La funzione in tempo reale richiede kaiHEN 20261219.1."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "SeedFusion ora associa nomi e icone alla cartella del gioco corretto. In precedenza potevano comparire due voci per lo stesso slot oppure i dati del titolo usato come contenitore. La release del 28 dicembre interviene anche su un arresto all’avvio con alcune mod. Il requisito dichiarato per le funzioni in tempo reale resta kaiHEN 20261219.1."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -6416,15 +6444,15 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "1.8.4",
+    "version": "1.9.5",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
     "details": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch. Solo la variante standard su Snapdragon include il supporto Switch 2.",
     "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.8.4",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-18",
@@ -6441,6 +6469,10 @@
       {
         "date": "2026-12-27",
         "text": "La versione 1.8.4 del 27 dicembre introduce un tutorial interattivo con immagini. Spiega come aggiungere i giochi, prepararli e scegliere il driver grafico. Dopo il primo avviso si ritrova nella sezione di aiuto delle impostazioni. La precedente 1.8.3 aveva già introdotto il salvataggio automatico ogni 30 secondi per le console classiche. Lo sviluppatore segnala anche meno arresti in fase di avvio, senza garantire lo stesso risultato su tutti i dispositivi."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "3decker-NX 1.9.5 mostra le copertine dei titoli Switch 2 nella Home e nella raccolta di tutte le console. In precedenza si vedeva soltanto la lettera iniziale. Dalle impostazioni si possono nascondere le console inutilizzate senza cancellare i dati. Quando si aggiunge un gioco per una piattaforma nascosta, la sua sezione ricompare automaticamente."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -7063,11 +7095,15 @@
     "limits": "Il progetto può bloccarsi e mostrare errori grafici. Mancano misure che colleghino l’ultima modifica a un aumento degli FPS.",
     "repository": "https://github.com/Mars7x/echora",
     "releases": "https://github.com/Mars7x/echora",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-20",
         "text": "Il progetto traduce in Rust il codice dell’edizione Switch 2. Gli sviluppatori hanno caricato un salvataggio e raggiunto le prime aree giocabili."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Nel progetto Linux per Ocarina of Time i rapporti delle esecuzioni fallite vengono ora separati dai risultati dei test di prestazioni. Un arresto durante una prova è così più facile da distinguere da un rallentamento. Le modifiche del 28 dicembre riguardano anche la misurazione del lavoro grafico. Non sono disponibili risultati sufficienti per attribuire alla modifica un guadagno di fps."
       }
     ],
     "cover": "images/covers/projects/echora.svg",
@@ -8864,15 +8900,15 @@
     "name": "Steamgrator Switch",
     "category": "homebrew",
     "author": "marcussacana",
-    "version": "1.0.19 (anteprima)",
+    "version": "1.1.1 (anteprima)",
     "status": "In sviluppo",
     "description": "Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine.",
     "requirements": "Servono una Switch 2 in grado di eseguire homebrew e giochi compatibili della propria libreria. Il progetto non specifica un firmware minimo.",
     "details": "Il client documenta accesso tramite QR, obiettivi e salvataggi cloud. Un programma facoltativo sul PC può dare accesso ai file dei giochi già installati. In questo caso è la console a elaborare le immagini, mentre il computer mette a disposizione i dati. Il codice del 26 dicembre corregge un problema audio nei giochi con un buffer breve.",
     "limits": "Il client include componenti precompilati di cui non è disponibile il sorgente. Il proxy per PC non richiede autenticazione. Tenete conto dei rischi per la rete e per l’account prima di affidare il login a software di terze parti. Non abbiamo verificato direttamente prestazioni o compatibilità dei giochi.",
     "repository": "https://github.com/marcussacana/Steamgrator-Switch",
-    "releases": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-27",
@@ -8889,6 +8925,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre marcussacana ha segnalato che un comando suggerito da terzi nella discussione su Hollow Knight installava malware. Non eseguire comandi copiati dalle risposte di utenti sconosciuti. L’avviso riguarda un commento e non dimostra che i pacchetti ufficiali di Steamgrator siano stati alterati. Separatamente, una proposta del 27 dicembre riguarda i DLC posseduti che Steam distribuisce in archivi separati. In una prova con CHAOS;HEAD NOAH ha risolto l’errore relativo a un file mancante. Per arrivare al menu sono servite anche modifiche a Wine. La proposta è ancora aperta."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Steamgrator 1.1.1 è disponibile in anteprima. I nuovi profili consigliati permettono di partire dalle impostazioni condivise dalla community per il singolo gioco. Dal menu di visualizzazione si può cambiare l’ordine dei titoli. Il progetto ha aggiunto un accesso Steam condiviso fra client e giochi tramite un plugin opzionale per kaiHEN. Il proxy per computer ha ora un download separato. Rimane importante valutare i rischi per l’account prima di usare software di terze parti."
       }
     ],
     "cover": "images/covers/projects/steamgrator-switch.svg",
@@ -8980,15 +9020,15 @@
     "name": "Stremio per Switch 2",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "status": "In sviluppo",
     "description": "Il progetto non ufficiale nx2-stremio usa il codice ARM64 dell’app Android TV. Uno strato di compatibilità fornisce i servizi Android necessari e Chromium NX mette a disposizione l’ambiente Linux.",
     "requirements": "Occorrono kaiHEN e 400 MB liberi. È possibile usare il touchscreen. Il progetto non è sviluppato o supportato dal team ufficiale di Stremio.",
     "details": "Il progetto dichiara uscita fino a 4K nel dock e 1080p in portatile. Dalla 1.1.0 sono supportati HDR e decodifica hardware di VP9 e AV1 a 10 bit, oltre a H.264 e VP9 in 4K.",
     "limits": "La fluidità dipende dal formato e dal bitrate. Non abbiamo verificato la compatibilità con tutti i servizi video.",
     "repository": "https://github.com/capibawa/nx2-stremio",
-    "releases": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.2.0",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-27",
@@ -9005,6 +9045,10 @@
       {
         "date": "2026-12-27",
         "text": "Una modifica del 27 dicembre permette di lasciare il film senza aspettare che il decoder abbia finito di chiudersi. Il vantaggio atteso è un ritorno più rapido alla schermata precedente. Il secondo intervento riduce le ricerche ripetute di funzioni dell’interfaccia. Entrambi i cambiamenti sono successivi alla pubblicazione della 1.1.0. Non è confermato che siano inclusi nel pacchetto già disponibile."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Con Stremio 1.2.0 basta tenere premuto A su una locandina per aprire un menu accanto al film. Le liste mantengono la selezione in posizione mentre si scorre e il ritorno da un video 4K non aspetta più la chiusura del decoder. Nei sorgenti del 28 dicembre compare già la sigla 1.2.1, con modifiche che riducono le operazioni ripetute sui testi e la frequenza della pulizia della memoria. Il pacchetto verificato su GitHub è la 1.2.0."
       }
     ],
     "cover": "images/covers/projects/nx2-stremio.svg",
@@ -9042,15 +9086,15 @@
     "name": "NS2 Homebrew Manager",
     "category": "pc-accessori",
     "author": "fsmirne",
-    "version": "0.1.1",
+    "version": "0.3.0",
     "status": "In sviluppo",
     "description": "NS2 Homebrew Manager riunisce in una pagina locale sul PC un catalogo di homebrew e gli strumenti per sincronizzare i file con Switch 2. Si possono trasferire solo i file cambiati.",
     "requirements": "Il progetto documenta il collegamento MTP su Windows, Linux e macOS e la gestione diretta della microSD. Per eseguire le app sulla console serve un ambiente homebrew compatibile.",
     "details": "Il catalogo associato, NS2 Homebrew Store, prevede un aggiornamento ogni sei ore. Si possono anche importare file NRO, ZIP e OVL. Il 26 dicembre gli sviluppatori hanno corretto il riconoscimento delle unità di Windows durante la ricerca dei dispositivi MTP.",
     "limits": "La presenza di un’app nel catalogo non garantisce il funzionamento sulla propria configurazione. Il codice della 0.1.0 è pubblico. Non abbiamo provato il trasferimento su hardware.",
     "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
-    "releases": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.3.0",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-27",
@@ -9059,6 +9103,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.1.1. La 0.1.1 include eseguibili per computer e un file di controllo. Scegli la variante per il sistema operativo e il processore del PC."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "NS2 Homebrew Manager 0.3.0 permette di aggiornare anche il gestore dal pannello sul computer. Prima di procedere si può distinguere la versione del programma da quelle delle app che compaiono nella libreria. Il catalogo associato al progetto viene aggiornato separatamente. Una modifica del 27 dicembre ha portato la raccolta a 226 app e introdotto ulteriori controlli sugli archivi ZIP."
       }
     ],
     "cover": "images/covers/projects/ns2-homebrew-manager.svg",
@@ -9461,11 +9509,15 @@
     "limits": "Il pacchetto del fork non è firmato. Lo sviluppatore segnala poche prove su altri computer e con i Joy-Con 2.",
     "repository": "https://github.com/Farslasher/Switch2ConnectPlus",
     "releases": "https://github.com/Farslasher/Switch2ConnectPlus/releases/tag/v1.8.15-plus",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Switch 2 Connect Plus 1.8.15 è una variante indipendente di Switch2Connect 4.2 per usare il Pro Controller su PC. La modalità Bluetooth veloce richiede a Windows 11 di ricevere i dati del pad ogni 7,5 millisecondi."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Switch2Connect Slim è un fork distinto da Plus. Nei sorgenti della 1.19 è possibile scegliere la modalità di RomM TV anche mentre il programma è aperto. La revisione 1.17 ha modificato la gestione dei tempi del Joy-Con quando arrivano pacchetti ripetuti o in ritardo. Questi cambiamenti non riguardano il pacchetto Plus presentato sopra."
       }
     ],
     "cover": "images/covers/projects/switch2connect-plus.svg",
@@ -9507,11 +9559,15 @@
     "limits": "L’autore ha controllato che gli identificativi dei manifesti corrispondano al rapporto. Non ha verificato la giocabilità. Il numero di profili non equivale quindi al numero di titoli funzionanti.",
     "repository": "https://github.com/Gh107/switch2-kits",
     "releases": "https://github.com/Gh107/switch2-kits",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Il 27 dicembre Gh107 ha raccolto 87 profili PNK per switch2-core. Il catalogo permette di associare ciascun profilo al gioco corrispondente tramite il suo identificativo."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "La raccolta sale a 93 profili per 87 titoli. Le sei varianti 0.1.1 comprendono profili per Mario Kart World 1.9.0 e Pokémon Pokopia 3.0.0. Per distinguere le varianti dello stesso gioco conta anche la versione installata. La pubblicazione dei profili non certifica che i titoli siano giocabili."
       }
     ],
     "cover": "images/covers/projects/switch2-kits.svg",
@@ -9545,19 +9601,23 @@
     "name": "Sphaira 3DFlow NX2",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.1.6-3dflow.1",
+    "version": "1.1.6-3dflow.2",
     "status": "Release pubblica",
     "description": "Un fork di Sphaira 1.1.6 separa giochi ed emulatori dagli altri homebrew e aggiunge quattro viste tridimensionali.",
     "requirements": "Switch 2 con kaiHEN; firmware specifico non dichiarato.",
     "details": "Cover Flow, Ring, Shelf e Stack; preferiti, statistiche di gioco, immagini locali e informazioni da Wikipedia. La prima release include sphaira.nro.",
     "limits": "La ricerca online è attiva di default e trasmette i nomi dei programmi ai servizi esterni; si può disattivare. Nessuna prova indipendente su console.",
     "repository": "https://github.com/Pyro1992/sphaira-3DFlow-NX2",
-    "releases": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1",
+    "releases": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.2",
     "checkedAt": "2026-12-28",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Cover Flow, Ring, Shelf e Stack; preferiti, statistiche di gioco, immagini locali e informazioni da Wikipedia. La prima release include sphaira.nro."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "La vista tridimensionale finora disponibile per giochi ed emulatori si estende alle applicazioni homebrew. Si può scegliere fra custodie alte e quadrate. La novità è disattivata in partenza. Chi preferisce la lista classica può mantenere la disposizione attuale anche dopo il passaggio alla 1.1.6-3dflow.2."
       }
     ],
     "cover": "images/covers/projects/sphaira-3dflow-nx2.svg",
@@ -9654,5 +9714,97 @@
     ],
     "cover": "images/covers/projects/switch2homebrew-v3.svg",
     "coverAlt": "Switch2Homebrew — Catalogo e compatibilità"
+  },
+  {
+    "slug": "switch2-input-display",
+    "name": "Switch2 Input Display",
+    "category": "pc-accessori",
+    "author": "yuri-wo-taisetuni",
+    "version": "1.0.0",
+    "status": "In sviluppo",
+    "description": "Per rivedere il tempismo di una combo o mostrare i comandi durante una diretta, Switch2 Input Display riproduce su Windows gli input del controller usato su Switch 2.",
+    "requirements": "La versione 1.0.0 del 28 dicembre include sia il programma per la scheda sia quello per Windows a 64 bit. Servono Bluetooth e Windows 11 o Windows 10 dalla versione 1903.",
+    "details": "Un Raspberry Pi Pico 2 W riceve il segnale Bluetooth del pad, lo inoltra via USB alla console e invia gli stessi comandi al programma per PC. Il gioco continua a girare su Switch 2.",
+    "limits": "L’interfaccia è in giapponese. L’autore indica il Pro Controller di Switch 2. La compatibilità con gli altri pad Bluetooth supportati da Bluepad32 resta da verificare.",
+    "repository": "https://github.com/yuri-wo-taisetuni/switch2-input-display",
+    "releases": "https://github.com/yuri-wo-taisetuni/switch2-input-display/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "Per rivedere il tempismo di una combo o mostrare i comandi durante una diretta, Switch2 Input Display riproduce su Windows gli input del controller usato su Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-input-display.svg",
+    "coverAlt": "Switch2 Input Display — I comandi in sovrimpressione"
+  },
+  {
+    "slug": "xornado",
+    "name": "XORnado",
+    "category": "pc-accessori",
+    "author": "Xenon-Hacks",
+    "version": "0.9.0",
+    "status": "In sviluppo",
+    "description": "XORnado 0.9.0 usa un conto alla rovescia per indicare quando premere i pulsanti durante la ricerca di un Pokémon su Switch e Switch 2. Il programma funziona sul computer, senza collegarsi alla console.",
+    "requirements": "La versione del 28 dicembre si usa offline. Su Windows basta il programma distribuito nella pagina delle release. Il giocatore deve comunque eseguire i comandi sul pad.",
+    "details": "Si scelgono specie, natura, valori individuali e variante cromatica. Se il tentativo produce un risultato diverso, inserendo il Pokémon ottenuto si può stimare di quanto si è anticipata o ritardata la pressione.",
+    "limits": "Il progetto è ancora in fase iniziale. Il calcolo non garantisce il risultato e non modifica il gioco o il salvataggio.",
+    "repository": "https://github.com/Xenon-Hacks/XORnado",
+    "releases": "https://github.com/Xenon-Hacks/XORnado/releases/tag/v0.9.0",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "XORnado 0.9.0 usa un conto alla rovescia per indicare quando premere i pulsanti durante la ricerca di un Pokémon su Switch e Switch 2. Il programma funziona sul computer, senza collegarsi alla console."
+      }
+    ],
+    "cover": "images/covers/projects/xornado.svg",
+    "coverAlt": "XORnado — Un conto alla rovescia sul PC"
+  },
+  {
+    "slug": "sw2-log-lib",
+    "name": "sw2-log-lib",
+    "category": "homebrew",
+    "author": "ItsNerisma",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Con sw2-log-lib gli sviluppatori di applicazioni basate su libounce possono conservare sulla microSD una cronologia dei messaggi prodotti dal proprio programma.",
+    "requirements": "Il codice pubblicato il 28 dicembre va integrato nello specifico homebrew. Non è un visualizzatore da installare per raccogliere i dati di tutte le app.",
+    "details": "La libreria di ItsNerisma assegna a ogni riga un orario UTC e separa i file per applicazione e per giorno. In questo modo è più semplice confrontare un problema segnalato da un giocatore con la sequenza di eventi che lo precede.",
+    "limits": "Se manca l’orologio o la scrittura fallisce, il programma prosegue senza salvare quella riga. I vecchi registri non vengono eliminati automaticamente.",
+    "repository": "https://github.com/ItsNerisma/sw2-log-lib",
+    "releases": "https://github.com/ItsNerisma/sw2-log-lib",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "Con sw2-log-lib gli sviluppatori di applicazioni basate su libounce possono conservare sulla microSD una cronologia dei messaggi prodotti dal proprio programma."
+      }
+    ],
+    "cover": "images/covers/projects/sw2-log-lib.svg",
+    "coverAlt": "sw2-log-lib — Un file di registro al giorno"
+  },
+  {
+    "slug": "nx2netoffline",
+    "name": "nx2netoffline",
+    "category": "homebrew",
+    "author": "mio-aotearoa",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "La prima prova di nx2netoffline mostra un piccolo canale di comunicazione bidirezionale fra una scheda ESP32-S3 e un’applicazione homebrew. La velocità dichiarata è di circa venti caratteri al secondo.",
+    "requirements": "Il prototipo richiede la scheda esterna e software dedicato. Il progetto è disponibile in forma di sorgenti e non indica un firmware minimo verificato.",
+    "details": "Il dato aiuta a capire la portata della dimostrazione del 28 dicembre. Il collegamento può trasmettere brevi messaggi di controllo, ma non trasporta il traffico Internet della console.",
+    "limits": "La prova non dimostra che la console sia isolata dai servizi online. Non sono disponibili verifiche indipendenti sull’efficacia del progetto come filtro di rete.",
+    "repository": "https://github.com/mio-aotearoa/nx2netoffline",
+    "releases": "https://github.com/mio-aotearoa/nx2netoffline",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "La prima prova di nx2netoffline mostra un piccolo canale di comunicazione bidirezionale fra una scheda ESP32-S3 e un’applicazione homebrew. La velocità dichiarata è di circa venti caratteri al secondo."
+      }
+    ],
+    "cover": "images/covers/projects/nx2netoffline.svg",
+    "coverAlt": "nx2netoffline — Un prototipo per brevi messaggi"
   }
 ]

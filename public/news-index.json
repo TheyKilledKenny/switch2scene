@@ -18,7 +18,8 @@
         "https://github.com/3decker/3decker-NX/releases/tag/v1.4.5",
         "https://github.com/3decker/3decker-NX/commit/bd8b6158002a86c4e15863430f246aab09fbbfb0",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.8.4",
-        "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3"
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3",
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -60,6 +61,12 @@
           "type": "release",
           "identifier": "v1.8.3",
           "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v1.9.5",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5"
         }
       ],
       "versions": [
@@ -67,7 +74,8 @@
         "v1.4.5",
         "v1.4.9",
         "v1.8.3",
-        "v1.8.4"
+        "v1.8.4",
+        "v1.9.5"
       ]
     },
     {
@@ -638,7 +646,8 @@
         "https://github.com/ouncebrew/kaihen/pull/77",
         "https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3",
         "https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52",
-        "https://github.com/ouncebrew/kaihen/pull/89"
+        "https://github.com/ouncebrew/kaihen/pull/89",
+        "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -694,11 +703,18 @@
           "type": "pull",
           "identifier": "89",
           "url": "https://github.com/ouncebrew/kaihen/pull/89"
+        },
+        {
+          "repository": "https://github.com/ben216k/chlorine",
+          "type": "release",
+          "identifier": "v1.3.0",
+          "url": "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0"
         }
       ],
       "versions": [
         "20261207.chlorine",
-        "v1.1.1"
+        "v1.1.1",
+        "v1.3.0"
       ]
     },
     {
@@ -1414,7 +1430,9 @@
       ],
       "sources": [
         "https://github.com/Mars7x/echora",
-        "https://github.com/Mars7x/echora/commit/61a2aab532a92833db82926558720a0fc34b2d9e"
+        "https://github.com/Mars7x/echora/commit/61a2aab532a92833db82926558720a0fc34b2d9e",
+        "https://github.com/Mars7x/echora/commit/925ef8c85d34c8c6d42cb8589b756d5ba0281224",
+        "https://github.com/Mars7x/echora/commit/6c4c0312765f2d806fd6782fbc677e04d2b72688"
       ],
       "eventIds": [],
       "repositories": [
@@ -1426,6 +1444,18 @@
           "type": "commit",
           "identifier": "61a2aab532a92833db82926558720a0fc34b2d9e",
           "url": "https://github.com/Mars7x/echora/commit/61a2aab532a92833db82926558720a0fc34b2d9e"
+        },
+        {
+          "repository": "https://github.com/mars7x/echora",
+          "type": "commit",
+          "identifier": "925ef8c85d34c8c6d42cb8589b756d5ba0281224",
+          "url": "https://github.com/Mars7x/echora/commit/925ef8c85d34c8c6d42cb8589b756d5ba0281224"
+        },
+        {
+          "repository": "https://github.com/mars7x/echora",
+          "type": "commit",
+          "identifier": "6c4c0312765f2d806fd6782fbc677e04d2b72688",
+          "url": "https://github.com/Mars7x/echora/commit/6c4c0312765f2d806fd6782fbc677e04d2b72688"
         }
       ],
       "versions": []
@@ -1502,7 +1532,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261224",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225",
         "https://github.com/Eglantine-Community/Eglantine/releases",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261227"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261227",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -1574,6 +1605,12 @@
           "type": "release",
           "identifier": "daily-20261227",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261227"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0"
         }
       ],
       "versions": [
@@ -1586,7 +1623,8 @@
         "daily-20261227",
         "v0.1.0",
         "v1.0.1",
-        "v1.1.0"
+        "v1.1.0",
+        "v1.2.0"
       ]
     },
     {
@@ -6084,7 +6122,10 @@
         "https://github.com/Clutch0011/melonDS-NX2/commit/a827157b44bb6167ba1a15ee563c8aa2e419f7f8",
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1",
         "https://github.com/Clutch0011/melonDS-NX2/commit/14ea456ea82e526f73a1bff481065c813c8e1511",
-        "https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395"
+        "https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/0928586bf00f38ef78123cea63ed4e712ec8e686",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/7aa8029578d22e23ef303d2532e66a12444d31df",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616"
       ],
       "eventIds": [],
       "repositories": [
@@ -6157,6 +6198,24 @@
           "type": "commit",
           "identifier": "a0fe1e29b12177e1e4fb362cef73d2ead087a395",
           "url": "https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "0928586bf00f38ef78123cea63ed4e712ec8e686",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/0928586bf00f38ef78123cea63ed4e712ec8e686"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "7aa8029578d22e23ef303d2532e66a12444d31df",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/7aa8029578d22e23ef303d2532e66a12444d31df"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "381cf571e585a3986a9285d328cf5fe32159d616",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616"
         }
       ],
       "versions": [
@@ -6541,7 +6600,9 @@
         "https://github.com/davidkalil10/n-launcher/commit/df665cc78e07a9b50e858201a4d0bb7ff1fa0662",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.52",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.49",
-        "https://github.com/davidkalil10/n-launcher/pull/28"
+        "https://github.com/davidkalil10/n-launcher/pull/28",
+        "https://github.com/davidkalil10/n-launcher/commit/2b1094a84cbfac6ff73e3095034779dd72f14d89",
+        "https://github.com/davidkalil10/n-launcher/commit/a4eef2e91e292c137c55ef361ded73a62a07413a"
       ],
       "eventIds": [],
       "repositories": [
@@ -6608,6 +6669,18 @@
           "type": "pull",
           "identifier": "28",
           "url": "https://github.com/davidkalil10/n-launcher/pull/28"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "commit",
+          "identifier": "2b1094a84cbfac6ff73e3095034779dd72f14d89",
+          "url": "https://github.com/davidkalil10/n-launcher/commit/2b1094a84cbfac6ff73e3095034779dd72f14d89"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "commit",
+          "identifier": "a4eef2e91e292c137c55ef361ded73a62a07413a",
+          "url": "https://github.com/davidkalil10/n-launcher/commit/a4eef2e91e292c137c55ef361ded73a62a07413a"
         }
       ],
       "versions": [
@@ -6743,7 +6816,10 @@
         "https://github.com/fsmirne/ns2-homebrew-manager",
         "https://github.com/fsmirne/ns2-homebrew-manager/commit/d373499312a2c20735e16fa3f4989e98ce19ffe6",
         "https://github.com/fsmirne/ns2-homebrew-store",
-        "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1"
+        "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1",
+        "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.3.0",
+        "https://github.com/fsmirne/ns2-homebrew-manager/commit/4f4f7f6dcaaa45c742e0b22c3b2fa2b83a480dbe",
+        "https://github.com/fsmirne/ns2-homebrew-store/commit/523198237e37154dc59ab83ddbf3f391324fa829"
       ],
       "eventIds": [],
       "repositories": [
@@ -6762,10 +6838,29 @@
           "type": "release",
           "identifier": "v0.1.1",
           "url": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1"
+        },
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
+          "type": "commit",
+          "identifier": "4f4f7f6dcaaa45c742e0b22c3b2fa2b83a480dbe",
+          "url": "https://github.com/fsmirne/ns2-homebrew-manager/commit/4f4f7f6dcaaa45c742e0b22c3b2fa2b83a480dbe"
+        },
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-store",
+          "type": "commit",
+          "identifier": "523198237e37154dc59ab83ddbf3f391324fa829",
+          "url": "https://github.com/fsmirne/ns2-homebrew-store/commit/523198237e37154dc59ab83ddbf3f391324fa829"
         }
       ],
       "versions": [
-        "v0.1.1"
+        "v0.1.1",
+        "v0.3.0"
       ]
     },
     {
@@ -8323,7 +8418,11 @@
         "https://github.com/capibawa/nx2-stremio/releases/tag/v1.0.0",
         "https://github.com/capibawa/nx2-stremio/releases/tag/v1.1.0",
         "https://github.com/capibawa/nx2-stremio/commit/2e11f6d25031d006ec953dbdf90fffd1b7476f83",
-        "https://github.com/capibawa/nx2-stremio/commit/b208712a7e219c6b9ac16205202d3e6feda78b19"
+        "https://github.com/capibawa/nx2-stremio/commit/b208712a7e219c6b9ac16205202d3e6feda78b19",
+        "https://github.com/capibawa/nx2-stremio/releases/tag/v1.2.0",
+        "https://github.com/capibawa/nx2-stremio/commit/074bcfa98e63997a6b48f35a06915ab7db4e1a6b",
+        "https://github.com/capibawa/nx2-stremio/commit/b2a2eb5680c2854c49cbc200d66e9ff2aad0f6b2",
+        "https://github.com/capibawa/nx2-stremio/commit/46b5a9ff306ae98ed20f1c3c6e129ab7aed3ac5d"
       ],
       "eventIds": [],
       "repositories": [
@@ -8359,11 +8458,36 @@
           "type": "commit",
           "identifier": "b208712a7e219c6b9ac16205202d3e6feda78b19",
           "url": "https://github.com/capibawa/nx2-stremio/commit/b208712a7e219c6b9ac16205202d3e6feda78b19"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/capibawa/nx2-stremio/releases/tag/v1.2.0"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "commit",
+          "identifier": "074bcfa98e63997a6b48f35a06915ab7db4e1a6b",
+          "url": "https://github.com/capibawa/nx2-stremio/commit/074bcfa98e63997a6b48f35a06915ab7db4e1a6b"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "commit",
+          "identifier": "b2a2eb5680c2854c49cbc200d66e9ff2aad0f6b2",
+          "url": "https://github.com/capibawa/nx2-stremio/commit/b2a2eb5680c2854c49cbc200d66e9ff2aad0f6b2"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-stremio",
+          "type": "commit",
+          "identifier": "46b5a9ff306ae98ed20f1c3c6e129ab7aed3ac5d",
+          "url": "https://github.com/capibawa/nx2-stremio/commit/46b5a9ff306ae98ed20f1c3c6e129ab7aed3ac5d"
         }
       ],
       "versions": [
         "v1.0.0",
-        "v1.1.0"
+        "v1.1.0",
+        "v1.2.0"
       ]
     },
     {
@@ -8429,12 +8553,14 @@
       "sources": [
         "https://github.com/shirai91/nx2android/commit/a4b132f436054030d545785a88587ad5cfe02489",
         "https://github.com/shirai91/nx2android/commit/f600f8e20924e9ab265ece928085c8dc26fc02b3",
-        "https://github.com/Shade1994/nx2android-mtk"
+        "https://github.com/Shade1994/nx2android-mtk",
+        "https://github.com/zFitness/nx2arm/commit/0177535c6dfd26582b8d709690ca9ff2baa0bebc"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/shade1994/nx2android-mtk",
-        "https://github.com/shirai91/nx2android"
+        "https://github.com/shirai91/nx2android",
+        "https://github.com/zfitness/nx2arm"
       ],
       "events": [
         {
@@ -8448,6 +8574,12 @@
           "type": "commit",
           "identifier": "f600f8e20924e9ab265ece928085c8dc26fc02b3",
           "url": "https://github.com/shirai91/nx2android/commit/f600f8e20924e9ab265ece928085c8dc26fc02b3"
+        },
+        {
+          "repository": "https://github.com/zfitness/nx2arm",
+          "type": "commit",
+          "identifier": "0177535c6dfd26582b8d709690ca9ff2baa0bebc",
+          "url": "https://github.com/zFitness/nx2arm/commit/0177535c6dfd26582b8d709690ca9ff2baa0bebc"
         }
       ],
       "versions": []
@@ -8468,10 +8600,12 @@
         "https://github.com/LNPANDY/NX2Apple/commit/e66506dc9fc445bb6357b769cd295639a5d2413e",
         "https://github.com/LNPANDY/NX2Apple/releases/tag/v1.5.5",
         "https://github.com/KanekiCuba0/NX2Apple/commit/a65487f86d095661971bf37a77e9c0f2967befc7",
-        "https://github.com/KanekiCuba0/NX2Apple/commit/c305bfc6bc7b9f18798fbb856d7dff99f2f7dc42"
+        "https://github.com/KanekiCuba0/NX2Apple/commit/c305bfc6bc7b9f18798fbb856d7dff99f2f7dc42",
+        "https://github.com/91vrvd/NX2Apple/releases/tag/v1.5.7"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/91vrvd/nx2apple",
         "https://github.com/kanekicuba0/nx2apple",
         "https://github.com/lnpandy/nx2apple"
       ],
@@ -8511,11 +8645,18 @@
           "type": "commit",
           "identifier": "c305bfc6bc7b9f18798fbb856d7dff99f2f7dc42",
           "url": "https://github.com/KanekiCuba0/NX2Apple/commit/c305bfc6bc7b9f18798fbb856d7dff99f2f7dc42"
+        },
+        {
+          "repository": "https://github.com/91vrvd/nx2apple",
+          "type": "release",
+          "identifier": "v1.5.7",
+          "url": "https://github.com/91vrvd/NX2Apple/releases/tag/v1.5.7"
         }
       ],
       "versions": [
         "v1.5.4",
-        "v1.5.5"
+        "v1.5.5",
+        "v1.5.7"
       ]
     },
     {
@@ -8694,6 +8835,34 @@
         "v0.5.1-local-rc1",
         "v0.5.5"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-28-nx2netoffline.md",
+      "slug": "nx2netoffline",
+      "title": "nx2netoffline sperimenta un collegamento USB fra Switch 2 ed ESP32-S3",
+      "description": "La prima prova di nx2netoffline mostra un piccolo canale di comunicazione bidirezionale fra una scheda ESP32-S3 e un’applicazione homebrew. La velocità dichiarata è di circa venti caratteri al secondo.",
+      "date": "2026-12-28",
+      "category": "homebrew",
+      "projects": [
+        "nx2netoffline"
+      ],
+      "sources": [
+        "https://github.com/mio-aotearoa/nx2netoffline",
+        "https://github.com/mio-aotearoa/nx2netoffline/commit/a3c980b87398405083ac39d2f2adcf345500ac15"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mio-aotearoa/nx2netoffline"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mio-aotearoa/nx2netoffline",
+          "type": "commit",
+          "identifier": "a3c980b87398405083ac39d2f2adcf345500ac15",
+          "url": "https://github.com/mio-aotearoa/nx2netoffline/commit/a3c980b87398405083ac39d2f2adcf345500ac15"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-20-nx2saria.md",
@@ -11177,7 +11346,8 @@
         "https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1",
         "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146",
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1",
-        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2"
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2",
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -11226,12 +11396,19 @@
           "type": "release",
           "identifier": "v1.1.2",
           "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "release",
+          "identifier": "v1.1.5",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5"
         }
       ],
       "versions": [
         "v1.0.10",
         "v1.1.1",
-        "v1.1.2"
+        "v1.1.2",
+        "v1.1.5"
       ]
     },
     {
@@ -11800,7 +11977,8 @@
       ],
       "sources": [
         "https://github.com/Pyro1992/sphaira-3DFlow-NX2",
-        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1"
+        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1",
+        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -11812,10 +11990,17 @@
           "type": "release",
           "identifier": "v1.1.6-3dflow.1",
           "url": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1"
+        },
+        {
+          "repository": "https://github.com/pyro1992/sphaira-3dflow-nx2",
+          "type": "release",
+          "identifier": "v1.1.6-3dflow.2",
+          "url": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.2"
         }
       ],
       "versions": [
-        "v1.1.6-3dflow.1"
+        "v1.1.6-3dflow.1",
+        "v1.1.6-3dflow.2"
       ]
     },
     {
@@ -11895,7 +12080,10 @@
         "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19",
         "https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/",
         "https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510",
-        "https://github.com/marcussacana/Steamgrator-Switch/pull/7"
+        "https://github.com/marcussacana/Steamgrator-Switch/pull/7",
+        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1",
+        "https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab",
+        "https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b"
       ],
       "eventIds": [],
       "repositories": [
@@ -11926,10 +12114,29 @@
           "type": "pull",
           "identifier": "7",
           "url": "https://github.com/marcussacana/Steamgrator-Switch/pull/7"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "release",
+          "identifier": "1.1.1",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "commit",
+          "identifier": "eb1c73c27fc841adfe7244c44536d7935bd618ab",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "commit",
+          "identifier": "b85c47374eb3be9ee28e283245503559ff095d7b",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b"
         }
       ],
       "versions": [
-        "1.0.19"
+        "1.0.19",
+        "1.1.1"
       ]
     },
     {
@@ -12006,6 +12213,34 @@
         "v2.15",
         "v2.9"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-28-sw2-log-lib.md",
+      "slug": "sw2-log-lib",
+      "title": "Una libreria comune per i registri degli homebrew su Switch 2",
+      "description": "Con sw2-log-lib gli sviluppatori di applicazioni basate su libounce possono conservare sulla microSD una cronologia dei messaggi prodotti dal proprio programma.",
+      "date": "2026-12-28",
+      "category": "homebrew",
+      "projects": [
+        "sw2-log-lib"
+      ],
+      "sources": [
+        "https://github.com/ItsNerisma/sw2-log-lib",
+        "https://github.com/ItsNerisma/sw2-log-lib/commit/ffc3214221cc37077f4ec95a1190eb8226bd18bc"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsnerisma/sw2-log-lib"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/itsnerisma/sw2-log-lib",
+          "type": "commit",
+          "identifier": "ffc3214221cc37077f4ec95a1190eb8226bd18bc",
+          "url": "https://github.com/ItsNerisma/sw2-log-lib/commit/ffc3214221cc37077f4ec95a1190eb8226bd18bc"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-06-sw2-nro-forwarder-111-menu-home.md",
@@ -12551,6 +12786,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-28-switch2-input-display.md",
+      "slug": "switch2-input-display",
+      "title": "Switch2 Input Display mostra in diretta sul PC i tasti premuti sul pad",
+      "description": "Per rivedere il tempismo di una combo o mostrare i comandi durante una diretta, Switch2 Input Display riproduce su Windows gli input del controller usato su Switch 2.",
+      "date": "2026-12-28",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-input-display"
+      ],
+      "sources": [
+        "https://github.com/yuri-wo-taisetuni/switch2-input-display",
+        "https://github.com/yuri-wo-taisetuni/switch2-input-display/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yuri-wo-taisetuni/switch2-input-display"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/yuri-wo-taisetuni/switch2-input-display",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/yuri-wo-taisetuni/switch2-input-display/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-27-switch2-kits.md",
       "slug": "switch2-kits",
       "title": "Switch 2 kits raccoglie 87 profili per switch2-core. Che cosa è stato verificato?",
@@ -12562,7 +12827,8 @@
       ],
       "sources": [
         "https://github.com/Gh107/switch2-kits",
-        "https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e"
+        "https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e",
+        "https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86"
       ],
       "eventIds": [],
       "repositories": [
@@ -12574,6 +12840,12 @@
           "type": "commit",
           "identifier": "f79ea5ed6bd1b2c5698253e0b3a79056249c417e",
           "url": "https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e"
+        },
+        {
+          "repository": "https://github.com/gh107/switch2-kits",
+          "type": "commit",
+          "identifier": "212b58aca8e335fe3ad73fc99ebb2ab107abff86",
+          "url": "https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86"
         }
       ],
       "versions": []
@@ -12889,11 +13161,14 @@
       ],
       "sources": [
         "https://github.com/Farslasher/Switch2ConnectPlus",
-        "https://github.com/Farslasher/Switch2ConnectPlus/releases/tag/v1.8.15-plus"
+        "https://github.com/Farslasher/Switch2ConnectPlus/releases/tag/v1.8.15-plus",
+        "https://github.com/GainzGoblin69/Switch2Connect-Slim/commit/7a4c316cba67fde874977ab2d39075e044df297e",
+        "https://github.com/GainzGoblin69/Switch2Connect-Slim/commit/efa4a42522fc9f9f5857a071abbabc0e622e3482"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/farslasher/switch2connectplus"
+        "https://github.com/farslasher/switch2connectplus",
+        "https://github.com/gainzgoblin69/switch2connect-slim"
       ],
       "events": [
         {
@@ -12901,6 +13176,18 @@
           "type": "release",
           "identifier": "v1.8.15-plus",
           "url": "https://github.com/Farslasher/Switch2ConnectPlus/releases/tag/v1.8.15-plus"
+        },
+        {
+          "repository": "https://github.com/gainzgoblin69/switch2connect-slim",
+          "type": "commit",
+          "identifier": "7a4c316cba67fde874977ab2d39075e044df297e",
+          "url": "https://github.com/GainzGoblin69/Switch2Connect-Slim/commit/7a4c316cba67fde874977ab2d39075e044df297e"
+        },
+        {
+          "repository": "https://github.com/gainzgoblin69/switch2connect-slim",
+          "type": "commit",
+          "identifier": "efa4a42522fc9f9f5857a071abbabc0e622e3482",
+          "url": "https://github.com/GainzGoblin69/Switch2Connect-Slim/commit/efa4a42522fc9f9f5857a071abbabc0e622e3482"
         }
       ],
       "versions": [
@@ -14076,6 +14363,36 @@
       "versions": [
         "0.0.3",
         "0.0.4"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-28-xornado.md",
+      "slug": "xornado",
+      "title": "XORnado aiuta a trovare il tempismo giusto in Pokémon Rosso Fuoco e Verde Foglia",
+      "description": "XORnado 0.9.0 usa un conto alla rovescia per indicare quando premere i pulsanti durante la ricerca di un Pokémon su Switch e Switch 2. Il programma funziona sul computer, senza collegarsi alla console.",
+      "date": "2026-12-28",
+      "category": "pc-accessori",
+      "projects": [
+        "xornado"
+      ],
+      "sources": [
+        "https://github.com/Xenon-Hacks/XORnado",
+        "https://github.com/Xenon-Hacks/XORnado/releases/tag/v0.9.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/xenon-hacks/xornado"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/xenon-hacks/xornado",
+          "type": "release",
+          "identifier": "v0.9.0",
+          "url": "https://github.com/Xenon-Hacks/XORnado/releases/tag/v0.9.0"
+        }
+      ],
+      "versions": [
+        "v0.9.0"
       ]
     },
     {
