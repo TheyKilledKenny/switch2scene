@@ -628,6 +628,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-chlorinate.md",
+      "slug": "chlorinate",
+      "title": "Chlorinate porta la cronologia degli errori di Switch 2 sulla microSD",
+      "description": "Il plugin di Ben216k sposta sulla microSD la registrazione degli errori mentre è attivo kaiHEN. Può inoltre estrarre i rapporti di arresto prodotti da Chlorine, così da trovarli più facilmente sulla scheda.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "chlorinate"
+      ],
+      "sources": [
+        "https://github.com/Ben216k/Chlorinate",
+        "https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ben216k/chlorinate"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ben216k/chlorinate",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-09-chlorine-crash-reporter.md",
       "slug": "chlorine-crash-reporter",
       "title": "Chlorine 1.1.1: crash report leggibili per chi sviluppa mod su Switch 2",
@@ -2305,6 +2335,37 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-29-gamenativepc-nx2.md",
+      "slug": "gamenativepc-nx2",
+      "title": "GameNativePC NX2 prova a eseguire giochi Windows senza il client Steam",
+      "description": "La build sperimentale 0.0.48 presenta una libreria con copertine e impostazioni separate per ogni gioco. Il progetto deriva da Steamgrator Wine e punta a eseguire titoli Windows a 64 bit direttamente sulla console.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "gamenativepc-nx2"
+      ],
+      "sources": [
+        "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
+        "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48",
+        "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/megaslavman/gamenativepc-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/megaslavman/gamenativepc-nx2",
+          "type": "release",
+          "identifier": "v0.0.48",
+          "url": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48"
+        }
+      ],
+      "versions": [
+        "v0.0.48"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-18-gh-updater.md",
       "slug": "gh-updater",
       "title": "gh-updater 1.0.3",
@@ -2908,7 +2969,8 @@
         "https://github.com/ouncebrew/hpak-repo/pull/3",
         "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1",
         "https://github.com/dadadush/switch2-homebrew-catalog",
-        "https://github.com/MarioMasta64/switch2-homebrew-catalog"
+        "https://github.com/MarioMasta64/switch2-homebrew-catalog",
+        "https://github.com/NaGaa95/sphaira/pull/517"
       ],
       "eventIds": [],
       "repositories": [
@@ -2959,6 +3021,12 @@
           "type": "release",
           "identifier": "0.0.1",
           "url": "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1"
+        },
+        {
+          "repository": "https://github.com/nagaa95/sphaira",
+          "type": "pull",
+          "identifier": "517",
+          "url": "https://github.com/NaGaa95/sphaira/pull/517"
         }
       ],
       "versions": [
@@ -3587,7 +3655,8 @@
       "sources": [
         "https://github.com/bokalmaga/kaiDockPerf",
         "https://github.com/bokalmaga/kaiDockPerf/commit/55b1e47dd734e467d7b7cc809c37b36bc6800476",
-        "https://www.reddit.com/r/switch2hacks/comments/1yonnvi/release_kaidockperf_fork_unlocked_switch_2/"
+        "https://www.reddit.com/r/switch2hacks/comments/1yonnvi/release_kaidockperf_fork_unlocked_switch_2/",
+        "https://github.com/bokalmaga/kaiDockPerf/releases/tag/v1.0.15-oc"
       ],
       "eventIds": [],
       "repositories": [
@@ -3599,9 +3668,17 @@
           "type": "commit",
           "identifier": "55b1e47dd734e467d7b7cc809c37b36bc6800476",
           "url": "https://github.com/bokalmaga/kaiDockPerf/commit/55b1e47dd734e467d7b7cc809c37b36bc6800476"
+        },
+        {
+          "repository": "https://github.com/bokalmaga/kaidockperf",
+          "type": "release",
+          "identifier": "v1.0.15-oc",
+          "url": "https://github.com/bokalmaga/kaiDockPerf/releases/tag/v1.0.15-oc"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.15-oc"
+      ]
     },
     {
       "file": "src/content/news/2026-12-21-kaidockperf-zaarourz.md",
@@ -3846,7 +3923,8 @@
         "https://github.com/ouncebrew/kaihen/pull/47",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta",
-        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta"
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta",
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta"
       ],
       "eventIds": [],
       "repositories": [
@@ -3908,6 +3986,12 @@
           "type": "release",
           "identifier": "v1.7.0-beta",
           "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "release",
+          "identifier": "v1.7.5-beta",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta"
         }
       ],
       "versions": [
@@ -3916,7 +4000,8 @@
         "v1.5",
         "v1.6.0-beta",
         "v1.6.1-beta",
-        "v1.7.0-beta"
+        "v1.7.0-beta",
+        "v1.7.5-beta"
       ]
     },
     {
@@ -3973,7 +4058,9 @@
         "https://github.com/ppkantorski/light-salt",
         "https://github.com/ouncebrew/kaihen/pull/87",
         "https://github.com/ouncebrew/kaihen/pull/89",
-        "https://github.com/ouncebrew/kaihen/issues/90"
+        "https://github.com/ouncebrew/kaihen/issues/90",
+        "https://github.com/ouncebrew/kaihen/pull/92",
+        "https://github.com/ouncebrew/kaihen/issues/91"
       ],
       "eventIds": [],
       "repositories": [
@@ -4237,6 +4324,18 @@
           "type": "issue",
           "identifier": "90",
           "url": "https://github.com/ouncebrew/kaihen/issues/90"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "92",
+          "url": "https://github.com/ouncebrew/kaihen/pull/92"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "issue",
+          "identifier": "91",
+          "url": "https://github.com/ouncebrew/kaihen/issues/91"
         }
       ],
       "versions": [
@@ -5353,7 +5452,8 @@
         "https://github.com/ouncebrew/libounce/pull/8",
         "https://github.com/ouncebrew/libounce",
         "https://github.com/ouncebrew/libounce/pull/25",
-        "https://github.com/ouncebrew/kaihen/pull/78"
+        "https://github.com/ouncebrew/kaihen/pull/78",
+        "https://github.com/ouncebrew/libounce/pull/26"
       ],
       "eventIds": [],
       "repositories": [
@@ -5390,6 +5490,12 @@
           "type": "pull",
           "identifier": "78",
           "url": "https://github.com/ouncebrew/kaihen/pull/78"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/libounce",
+          "type": "pull",
+          "identifier": "26",
+          "url": "https://github.com/ouncebrew/libounce/pull/26"
         }
       ],
       "versions": []
@@ -7381,6 +7487,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-nx2-autodev.md",
+      "slug": "nx2-autodev",
+      "title": "nx2-autodev registra lo schermo e ripete i comandi nei test su Switch 2",
+      "description": "La versione 1.5.0 di nx2-autodev permette a chi sviluppa homebrew di ripetere una sequenza di comandi e osservare il risultato sul PC. Il plugin comunica con il computer via USB.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "nx2-autodev"
+      ],
+      "sources": [
+        "https://github.com/cyberpunkych/nx2-autodev",
+        "https://github.com/cyberpunkych/nx2-autodev/releases/tag/v1.5.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyberpunkych/nx2-autodev"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cyberpunkych/nx2-autodev",
+          "type": "release",
+          "identifier": "v1.5.0",
+          "url": "https://github.com/cyberpunkych/nx2-autodev/releases/tag/v1.5.0"
+        }
+      ],
+      "versions": [
+        "v1.5.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-21-nx2-brerun.md",
       "slug": "nx2-brerun",
       "title": "NX2 BreRun 1.2 prova l’avvio diretto dei giochi della prima Switch",
@@ -8901,6 +9037,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-29-nx2upload.md",
+      "slug": "nx2upload",
+      "title": "nx2upload riunisce sul computer file, homebrew e schermate di Switch 2",
+      "description": "Con nx2upload si possono organizzare sul computer le schermate, le mod e i salvataggi della console. Il programma funziona su Windows, macOS e Linux e comunica via USB o sulla rete di casa.",
+      "date": "2026-12-29",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2upload"
+      ],
+      "sources": [
+        "https://github.com/nx2upload/nx2upload",
+        "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nx2upload/nx2upload"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nx2upload/nx2upload",
+          "type": "release",
+          "identifier": "v0.1.1",
+          "url": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.1"
+        }
+      ],
+      "versions": [
+        "v0.1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-22-nxnative-apple.md",
       "slug": "nxnative-apple",
       "title": "nxnative su Mac, come leggere le prove dei giochi Switch 2",
@@ -9109,7 +9275,8 @@
         "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2",
         "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa",
         "https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7",
-        "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3"
+        "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3",
+        "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9151,11 +9318,18 @@
           "type": "commit",
           "identifier": "4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3",
           "url": "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0"
         }
       ],
       "versions": [
         "v0.1.0",
-        "v0.2.2"
+        "v0.2.2",
+        "v1.2.0"
       ]
     },
     {
@@ -10626,6 +10800,44 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-probridge-s2.md",
+      "slug": "probridge-s2",
+      "title": "ProBridge-S2 usa una scheda RP2040 per collegare un pad 8BitDo a Switch 2",
+      "description": "ProBridge-S2 è un progetto per costruire un adattatore USB. Riceve i comandi di un pad 8BitDo in modalità XInput e si presenta alla console come un Pro Controller per Switch 2.",
+      "date": "2026-12-29",
+      "category": "pc-accessori",
+      "projects": [
+        "probridge-s2"
+      ],
+      "sources": [
+        "https://github.com/neur0ner25/ProBridge-S2",
+        "https://github.com/neur0ner25/ProBridge-S2/releases/tag/v1.1.0",
+        "https://github.com/OpenStickCommunity/GP2040-CE/pull/1916"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/neur0ner25/probridge-s2",
+        "https://github.com/openstickcommunity/gp2040-ce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/neur0ner25/probridge-s2",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/neur0ner25/ProBridge-S2/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/openstickcommunity/gp2040-ce",
+          "type": "pull",
+          "identifier": "1916",
+          "url": "https://github.com/OpenStickCommunity/GP2040-CE/pull/1916"
+        }
+      ],
+      "versions": [
+        "v1.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-21-project-spider.md",
       "slug": "project-spider",
       "title": "Project Spider prova i quattro universi di Shattered Dimensions su Switch 2",
@@ -11473,7 +11685,8 @@
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.10.1",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0",
         "https://github.com/Hinoaaaaaf212/SeedSwap/commit/de918a39ca51ad90f008d9ffded7dc05691fe8b6",
-        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0"
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/pull/98"
       ],
       "eventIds": [],
       "repositories": [
@@ -11527,6 +11740,12 @@
           "type": "release",
           "identifier": "v1.13.0",
           "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "pull",
+          "identifier": "98",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/pull/98"
         }
       ],
       "versions": [
@@ -12215,6 +12434,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-sw2-home-tiles.md",
+      "slug": "sw2-home-tiles",
+      "title": "Gli homebrew di Switch 2 si avviano dalla HOME con sw2-home-tiles",
+      "description": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "sw2-home-tiles"
+      ],
+      "sources": [
+        "https://github.com/ItsNerisma/sw2-home-tiles",
+        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsnerisma/sw2-home-tiles"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-28-sw2-log-lib.md",
       "slug": "sw2-log-lib",
       "title": "Una libreria comune per i registri degli homebrew su Switch 2",
@@ -12272,6 +12521,36 @@
       ],
       "versions": [
         "v1.1.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-sw2-webfile-manager.md",
+      "slug": "sw2-webfile-manager",
+      "title": "I file di Switch 2 si gestiscono dal browser con sw2-webfile-manager",
+      "description": "Un browser sulla rete di casa basta per sfogliare i file della console, trasferire cartelle e leggere i registri delle app. La versione 0.1.0 del 28 dicembre permette anche di modificare i file dei salvataggi.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "sw2-webfile-manager"
+      ],
+      "sources": [
+        "https://github.com/ItsNerisma/sw2-webfile-manager",
+        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsnerisma/sw2-webfile-manager"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/itsnerisma/sw2-webfile-manager",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
       ]
     },
     {
@@ -12828,10 +13107,12 @@
       "sources": [
         "https://github.com/Gh107/switch2-kits",
         "https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e",
-        "https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86"
+        "https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86",
+        "https://github.com/Gh107/switch2-core/releases/tag/v0.2.3-switch2.1"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/gh107/switch2-core",
         "https://github.com/gh107/switch2-kits"
       ],
       "events": [
@@ -12846,9 +13127,17 @@
           "type": "commit",
           "identifier": "212b58aca8e335fe3ad73fc99ebb2ab107abff86",
           "url": "https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86"
+        },
+        {
+          "repository": "https://github.com/gh107/switch2-core",
+          "type": "release",
+          "identifier": "v0.2.3-switch2.1",
+          "url": "https://github.com/Gh107/switch2-core/releases/tag/v0.2.3-switch2.1"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.2.3-switch2.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-switch2-lab.md",

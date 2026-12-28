@@ -6,7 +6,7 @@ date: "2026-12-04"
 category: homebrew
 featured: true
 projects: ["hbmenu-home","sphaira","brewstore","iz2s-cheese","hpak","screentester-ounce"]
-sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog"]
+sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog","https://github.com/NaGaa95/sphaira/pull/517"]
 cover: "images/covers/news/homebrew-menu-cataloghi-sphaira.svg"
 coverAlt: "Homebrew e cataloghi — Cheese e distribuzione"
 ---
@@ -22,3 +22,11 @@ HPAK ha integrato ScreenTester-Ounce il 3 dicembre: il progetto risale al 14 nov
 ## Aggiornamento dell'11 dicembre
 
 Il catalogo comunitario di dadadush offre un feed IZSTORE4 per Cheese 0.9.0 e successivi, con pacchetti ZIP e risorse, limite di 512 MiB per file e metadati SHA-256 per archivio e NRO. Il README dichiara controlli orari delle release GitHub. I feed precedenti restano disponibili per le versioni meno recenti di Cheese. Il repository MarioMasta64 rimanda al catalogo dadadush: non è una seconda novità indipendente.
+
+## Aggiornamento del 29 dicembre 2026 — Sphaira sperimenta il riavvio di kaiHEN dal menu
+
+Una proposta del 28 dicembre aggiunge al menu avanzato di Sphaira la possibilità di ricaricare kaiHEN senza spegnere la console. L’autore riporta una prova con la variante Chlorine.
+
+La proposta 517 è ancora aperta. Il test su una singola configurazione non certifica la compatibilità con tutte le versioni di kaiHEN.
+
+[Fonte 1](https://github.com/NaGaa95/sphaira/pull/517)

@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["libounce"]
-sources: ["https://github.com/ouncebrew/libounce/pull/19","https://github.com/ouncebrew/libounce/pull/22","https://github.com/ouncebrew/libounce/pull/8","https://github.com/ouncebrew/libounce","https://github.com/ouncebrew/libounce/pull/25","https://github.com/ouncebrew/kaihen/pull/78"]
+sources: ["https://github.com/ouncebrew/libounce/pull/19","https://github.com/ouncebrew/libounce/pull/22","https://github.com/ouncebrew/libounce/pull/8","https://github.com/ouncebrew/libounce","https://github.com/ouncebrew/libounce/pull/25","https://github.com/ouncebrew/kaihen/pull/78","https://github.com/ouncebrew/libounce/pull/26"]
 cover: "images/covers/news/libounce-gestione-file-lingua-giroscopio.svg"
 coverAlt: "libounce — File, lingue e giroscopio"
 ---
@@ -34,3 +34,11 @@ Le tre PR risultano integrate nel repository. Questo non significa che le applic
 Quanti fotogrammi mostra davvero un homebrew? La proposta **libounce #25**, aperta il 18 dicembre, completa la [PR #78 di kaiHEN](https://github.com/ouncebrew/kaihen/pull/78). Il problema è che diverse app condividono il processo del launcher. Con la modifica, la libreria può contare i fotogrammi presentati dalla singola app e un pannello come Status Monitor può leggerli.
 
 L’autore riferisce prove con homebrew e N Launcher. Senza il componente corrispondente in kaiHEN, il contatore rimane inattivo. Entrambe le proposte sono ancora aperte.
+
+## Aggiornamento del 29 dicembre 2026 — Un test a 720p per il ridimensionamento delle immagini
+
+La proposta 26 per libounce permette agli sviluppatori di delegare al motore video della console operazioni come ritaglio, conversione e ridimensionamento delle immagini.
+
+Nel test a 720p sul firmware 23.0.1 l’autore riporta circa 1,63 millisecondi contro i 30 della CPU. Il confronto riguarda una singola operazione grafica e non gli fps di un gioco. La proposta resta aperta.
+
+[Fonte 1](https://github.com/ouncebrew/libounce/pull/26)

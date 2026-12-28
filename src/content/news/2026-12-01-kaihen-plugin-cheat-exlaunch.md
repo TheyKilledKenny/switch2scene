@@ -6,7 +6,7 @@ date: "2026-12-01"
 category: modding
 featured: true
 projects: ["kaihen", "exlaunch-ounce", "civ-autoloader"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta"]
 cover: "images/covers/news/kaihen-plugin-cheat-exlaunch.svg"
 coverAlt: "kaiHEN — Plugin e avvio homebrew"
 ---
@@ -44,3 +44,11 @@ La beta introduce un gestore grafico dei salvataggi su Switch 2: selezione utent
 Da circa **35 a 14 secondi** sulla console di prova di SeanHeuc. Il dato riguarda la seconda fase di un avvio riuscito attraverso Civilization VII. Il tempo totale e la percentuale di tentativi riusciti sono due misure diverse, per cui quei 14 secondi da soli non dicono quanto si aspetterà a ogni partita.
 
 La [beta del 19 dicembre](https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta) corregge anche alcuni blocchi durante l’avvio e un problema nella pulizia del salvataggio. Il riferimento rimane il firmware **23.0.1**. kaiHEN è distribuito separatamente. Restano i rischi per i salvataggi e la memoria interna. Nessun test indipendente conferma i tempi o estende la compatibilità ai firmware più recenti.
+
+## Aggiornamento del 29 dicembre 2026 — Civ-Autoloader 1.7.5 beta è disponibile
+
+La release del 28 dicembre aggiorna i controlli sui file necessari prima dell’avvio. Il progetto indica kaiHEN 20261127.1 come requisito minimo e conferma il supporto al ramo ufficiale.
+
+Il pacchetto non comprende kaiHEN. La versione è ancora beta e le modifiche non dimostrano il supporto a nuovi firmware della console.
+
+[Fonte 1](https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta)

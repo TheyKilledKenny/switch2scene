@@ -5,7 +5,7 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "20261201.1",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-29",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Console compatibile e percorso di attivazione già funzionante.",
@@ -97,6 +97,10 @@
       {
         "date": "2026-12-27",
         "text": "Una modalità sicura per i plugin che bloccano l’avvio. Se un plugin manda in crash la console ogni volta che kaiHEN lo carica, riavviare può riportare allo stesso punto. È il problema descritto il 26 dicembre da marcussacana nella segnalazione numero 90. L’idea è saltare al riavvio il plugin che non ha completato l’inizializzazione. I rapporti di errore proposti in precedenza aiuterebbero a capire la causa del blocco. Questa funzione servirebbe invece a evitare che il problema si ripeta. La proposta è ancora aperta e non c’è una modalità sicura da attivare sulla base di questa segnalazione."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il 28 dicembre il progetto ha integrato la modifica numero 92. Il limite di sessioni contemporanee per una delle porte usate per caricare i moduli passa da quattro a otto. Una mod che mantiene aperte più sessioni rischia così meno di esaurire i posti disponibili per altri plugin. L’integrazione riguarda il codice principale. La proposta 75 sui permessi delle mod resta aperta. Anche le prove sulla frequenza variabile in modalità TV riguardano configurazioni specifiche e non dimostrano che il VRR funzioni con ogni gioco."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -720,8 +724,8 @@
   },
   {
     "slug": "civ-autoloader",
-    "version": "1.7.0-beta",
-    "checkedAt": "2026-12-19",
+    "version": "1.7.5-beta",
+    "checkedAt": "2026-12-29",
     "status": "Sperimentale",
     "description": "Strumento per riattivare kaiHEN attraverso Civilization VII dopo la preparazione iniziale.",
     "requirements": "Switch 2 su firmware 23.0.1 e Civilization VII su cartuccia 1.0.0. kaiHEN è separato.",
@@ -739,13 +743,17 @@
       {
         "date": "2026-12-19",
         "text": "1.7.0 beta del 19 dicembre. Ridotte le attese nella seconda fase e corretti alcuni blocchi in avvio."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La release del 28 dicembre aggiorna i controlli sui file necessari prima dell’avvio. Il progetto indica kaiHEN 20261127.1 come requisito minimo e conferma il supporto al ramo ufficiale. Il pacchetto non comprende kaiHEN. La versione è ancora beta e le modifiche non dimostrano il supporto a nuovi firmware della console."
       }
     ],
     "name": "Civ-Autoloader",
     "category": "jailbreak",
     "author": "SeanHeuc",
     "repository": "https://github.com/SeanHeuc/civ-autoloader",
-    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta",
+    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta",
     "cover": "images/covers/projects/civ-autoloader.svg",
     "coverAlt": "Civ-Autoloader — Gestore salvataggi"
   },
@@ -1409,7 +1417,7 @@
     "author": "ouncebrew",
     "category": "modding",
     "version": "",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-29",
     "status": "Sorgenti / WIP",
     "description": "SDK per homebrew Switch 2 e accesso ai servizi della console.",
     "requirements": "Toolchain ounce-devkit, ambiente compatibile.",
@@ -1429,6 +1437,10 @@
       {
         "date": "2026-12-04",
         "text": "PR #19, #22 e #8 integrate: percorsi troppo lunghi rifiutati, confronto codici lingua corretto, helper giroscopio PadPointer."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La proposta 26 per libounce permette agli sviluppatori di delegare al motore video della console operazioni come ritaglio, conversione e ridimensionamento delle immagini. Nel test a 720p sul firmware 23.0.1 l’autore riporta circa 1,63 millisecondi contro i 30 della CPU. Il confronto riguarda una singola operazione grafica e non gli fps di un gioco. La proposta resta aperta."
       }
     ],
     "cover": "images/covers/projects/libounce.svg",
@@ -1593,7 +1605,7 @@
     "author": "NaGaa95",
     "category": "homebrew",
     "version": "1.1.2",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-29",
     "status": "Release pubblica (sperimentale)",
     "description": "Homebrew menu con gestione titoli e file.",
     "requirements": "kaiHEN; usare solo copie proprie.",
@@ -1605,8 +1617,14 @@
       {
         "date": "2026-12-03",
         "text": "1.1.2: Homebrew menu con gestione titoli e file."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Una proposta del 28 dicembre aggiunge al menu avanzato di Sphaira la possibilità di ricaricare kaiHEN senza spegnere la console. L’autore riporta una prova con la variante Chlorine. La proposta 517 è ancora aperta. Il test su una singola configurazione non certifica la compatibilità con tutte le versioni di kaiHEN."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/sphaira.svg",
+    "coverAlt": "Sphaira — Il menu homebrew"
   },
   {
     "slug": "brewstore",
@@ -3620,9 +3638,13 @@
       {
         "date": "2026-12-27",
         "text": "Il 22 dicembre il progetto ha pubblicato la versione 1.13.0. La 1.13.0 introduce il controllo degli aggiornamenti direttamente da SeedSwap. Prima del download mostra le novità e chiede conferma."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La proposta 98 del 28 dicembre modifica il modo in cui il plugin di SeedSwap si chiude prima della ricarica di kaiHEN e si collega di nuovo alla fine. L’obiettivo è evitare che rimangano tracce della sessione precedente. Il contributo è ancora in revisione. Non è confermata una release che includa questa modifica."
       }
     ],
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-29",
     "cover": "images/covers/projects/seedswap.svg",
     "coverAlt": "SeedSwap — Gestione dei giochi su Switch 2"
   },
@@ -6860,19 +6882,23 @@
     "name": "kaiDockPerf",
     "category": "modding",
     "author": "bokalmaga",
-    "version": "",
+    "version": "1.0.15-oc",
     "status": "In sviluppo",
     "description": "Il fork di bokalmaga aggiunge profili sperimentali per CPU, GPU e memoria. La prova con Final Fantasy VII Rebirth copre solo una combinazione.",
     "requirements": "Switch 2 alimentata via cavo con kaiHEN 20261201.1, firmware 23.0.1.",
     "details": "Il plugin permette ai giochi di usare il profilo dock sullo schermo integrato. Il fork annunciato il 19 dicembre espone una frequenza GPU fino a 1.389,75 MHz. Nel test descritto da bokalmaga con Final Fantasy VII Rebirth la GPU era invece a 1.007,25 MHz, con CPU a 1.702,4 MHz e memoria a 3.750 MHz. Il 20 dicembre sono state corrette alcune sovrapposizioni nei menu.",
     "limits": "La stabilità alla frequenza GPU massima resta da dimostrare. I profili sperimentali possono causare calore eccessivo e crash.",
     "repository": "https://github.com/bokalmaga/kaiDockPerf",
-    "releases": "https://github.com/bokalmaga/kaiDockPerf",
-    "checkedAt": "2026-12-20",
+    "releases": "https://github.com/bokalmaga/kaiDockPerf/releases/tag/v1.0.15-oc",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-20",
         "text": "Il fork di bokalmaga aggiunge profili sperimentali per CPU, GPU e memoria. La prova con Final Fantasy VII Rebirth copre solo una combinazione."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Con la versione 1.0.15-oc del fork di bokalmaga si possono consultare i dati termici dal pannello Ultrahand senza uscire dal gioco. Il programma riconosce automaticamente anche i titoli della prima Switch eseguiti in retrocompatibilità. Il profilo su batteria può interrompersi alla soglia di carica scelta. Le protezioni previste dal programma non eliminano i rischi di surriscaldamento e instabilità. Il pacchetto del 28 dicembre non comprende kaiHEN o Ultrahand."
       }
     ],
     "cover": "images/covers/projects/kaidockperf-bokalmaga.svg",
@@ -7422,15 +7448,15 @@
     "name": "Orbit",
     "category": "pc-accessori",
     "author": "appleforever11",
-    "version": "1.0.1",
+    "version": "1.2.0",
     "status": "In sviluppo",
     "description": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.",
     "requirements": "macOS 13 o successivo su Apple Silicon oppure Linux x86-64 con glibc 2.39 o successiva. Accesso homebrew compatibile per la microSD.",
     "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB.",
     "limits": "L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati.",
     "repository": "https://github.com/appleforever11/orbit-switch",
-    "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2",
-    "checkedAt": "2026-12-25",
+    "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-21",
@@ -7443,6 +7469,10 @@
       {
         "date": "2026-12-25",
         "text": "La libreria si consulta anche a console scollegata. Orbit 1.0.1 consente di sfogliare 146 schede homebrew anche quando Switch 2 non è collegata al computer. Si possono cercare le app e preparare una selezione prima di accedere alla microSD. Il programma presenta i file da controllare prima dell’installazione."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Orbit 1.2.0 permette di tenere aperta l’anteprima del gioco mentre si sfoglia la microSD o si trasferiscono file. Non occorre più cambiare modalità USB fra le due operazioni. Per il video in diretta serve Orbit Combo su una Switch 2 compatibile. Il solo collegamento USB o il componente Orbit Link non bastano. Le funzioni disponibili dipendono anche dalla piattaforma del computer."
       }
     ],
     "cover": "images/covers/projects/orbit-switch.svg",
@@ -9559,7 +9589,7 @@
     "limits": "L’autore ha controllato che gli identificativi dei manifesti corrispondano al rapporto. Non ha verificato la giocabilità. Il numero di profili non equivale quindi al numero di titoli funzionanti.",
     "repository": "https://github.com/Gh107/switch2-kits",
     "releases": "https://github.com/Gh107/switch2-kits",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-27",
@@ -9568,6 +9598,10 @@
       {
         "date": "2026-12-28",
         "text": "La raccolta sale a 93 profili per 87 titoli. Le sei varianti 0.1.1 comprendono profili per Mario Kart World 1.9.0 e Pokémon Pokopia 3.0.0. Per distinguere le varianti dello stesso gioco conta anche la versione installata. La pubblicazione dei profili non certifica che i titoli siano giocabili."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il fork non ufficiale di Peanuts Native dedicato ai profili Switch 2 ha pubblicato la build 0.2.3-switch2.1. Fra gli interventi grafici citati ci sono modifiche per la schermata nera di Fast Fusion e per i menu sovrapposti alle scene tridimensionali. L’autore dichiara di non aver provato questa specifica build su telefono. La presenza di un profilo non è una conferma di giocabilità."
       }
     ],
     "cover": "images/covers/projects/switch2-kits.svg",
@@ -9806,5 +9840,166 @@
     ],
     "cover": "images/covers/projects/nx2netoffline.svg",
     "coverAlt": "nx2netoffline — Un prototipo per brevi messaggi"
+  },
+  {
+    "slug": "sw2-home-tiles",
+    "name": "sw2-home-tiles",
+    "category": "homebrew",
+    "author": "ItsNerisma",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew.",
+    "requirements": "La versione del 28 dicembre richiede una build recente di kaiHEN e un’applicazione installata compatibile. Lo sviluppatore specifica che kaiHEN 20261201.1 è troppo vecchio.",
+    "details": "Il plugin controlla la cartella switch sulla microSD e le sue sottocartelle immediate. Riconosce applicazioni NRO e NSO e permette di escludere quelle che non si vogliono vedere nella schermata principale.",
+    "limits": "Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni.",
+    "repository": "https://github.com/ItsNerisma/sw2-home-tiles",
+    "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew."
+      }
+    ],
+    "cover": "images/covers/projects/sw2-home-tiles.svg",
+    "coverAlt": "sw2-home-tiles — Una tessera per ogni app"
+  },
+  {
+    "slug": "sw2-webfile-manager",
+    "name": "sw2-webfile-manager",
+    "category": "homebrew",
+    "author": "ItsNerisma",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "Un browser sulla rete di casa basta per sfogliare i file della console, trasferire cartelle e leggere i registri delle app. La versione 0.1.0 del 28 dicembre permette anche di modificare i file dei salvataggi.",
+    "requirements": "Il gestore richiede una versione recente di kaiHEN. Lo sviluppatore offre anche una pagina opzionale accessibile dalla HOME.",
+    "details": "La memoria interna si può esplorare in sola lettura. Per i file modificabili sono disponibili operazioni multiple, fra cui spostamento e cancellazione. Prima di intervenire sui salvataggi conviene conservarne una copia separata.",
+    "limits": "Il servizio non usa password né cifratura. Chi lo raggiunge sulla rete può leggere, cambiare o eliminare file. L’autore raccomanda di usarlo soltanto su reti fidate.",
+    "repository": "https://github.com/ItsNerisma/sw2-webfile-manager",
+    "releases": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Un browser sulla rete di casa basta per sfogliare i file della console, trasferire cartelle e leggere i registri delle app. La versione 0.1.0 del 28 dicembre permette anche di modificare i file dei salvataggi."
+      }
+    ],
+    "cover": "images/covers/projects/sw2-webfile-manager.svg",
+    "coverAlt": "sw2-webfile-manager — File e salvataggi dal browser"
+  },
+  {
+    "slug": "nx2upload",
+    "name": "nx2upload",
+    "category": "pc-accessori",
+    "author": "nx2upload",
+    "version": "0.1.1",
+    "status": "In sviluppo",
+    "description": "Con nx2upload si possono organizzare sul computer le schermate, le mod e i salvataggi della console. Il programma funziona su Windows, macOS e Linux e comunica via USB o sulla rete di casa.",
+    "requirements": "La versione 0.1.1 è disponibile dal 29 dicembre, ora italiana. Serve una console su cui kaiHEN sia già funzionante.",
+    "details": "L’app desktop gestisce anche il componente nx2uploader Companion sulla console. Il nome ricorda NS2Upload di phantomptr, ma si tratta di due progetti indipendenti.",
+    "limits": "Gli sviluppatori raccomandano una copia dei salvataggi prima delle modifiche e segnalano il rischio di ban associato all’uso online degli homebrew.",
+    "repository": "https://github.com/nx2upload/nx2upload",
+    "releases": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.1",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Con nx2upload si possono organizzare sul computer le schermate, le mod e i salvataggi della console. Il programma funziona su Windows, macOS e Linux e comunica via USB o sulla rete di casa."
+      }
+    ],
+    "cover": "images/covers/projects/nx2upload.svg",
+    "coverAlt": "nx2upload — Gestione via USB o Wi-Fi"
+  },
+  {
+    "slug": "gamenativepc-nx2",
+    "name": "GameNativePC NX2",
+    "category": "homebrew",
+    "author": "MEGASLAVMAN",
+    "version": "0.0.48 (anteprima)",
+    "status": "In sviluppo",
+    "description": "La build sperimentale 0.0.48 presenta una libreria con copertine e impostazioni separate per ogni gioco. Il progetto deriva da Steamgrator Wine e punta a eseguire titoli Windows a 64 bit direttamente sulla console.",
+    "requirements": "Per la build del 28 dicembre servono un ambiente homebrew funzionante, i componenti Wine e i file dei propri giochi. Il solo eseguibile NRO non basta.",
+    "details": "Il test documentato riguarda Dale & Dawson. Lo sviluppatore mostra il menu principale, ma la lobby online dipende da Steam e non è disponibile nella prova. Non c’è ancora una lista estesa di giochi verificati.",
+    "limits": "Il progetto è distinto da Ounce86, mostrato da PLK in una dimostrazione separata. I giochi apparsi in quella dimostrazione non provano la compatibilità di GameNativePC.",
+    "repository": "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
+    "releases": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "La build sperimentale 0.0.48 presenta una libreria con copertine e impostazioni separate per ogni gioco. Il progetto deriva da Steamgrator Wine e punta a eseguire titoli Windows a 64 bit direttamente sulla console."
+      }
+    ],
+    "cover": "images/covers/projects/gamenativepc-nx2.svg",
+    "coverAlt": "GameNativePC NX2 — Una libreria locale su Switch 2"
+  },
+  {
+    "slug": "chlorinate",
+    "name": "Chlorinate",
+    "category": "homebrew",
+    "author": "Ben216k",
+    "version": "1.0.0",
+    "status": "In sviluppo",
+    "description": "Il plugin di Ben216k sposta sulla microSD la registrazione degli errori mentre è attivo kaiHEN. Può inoltre estrarre i rapporti di arresto prodotti da Chlorine, così da trovarli più facilmente sulla scheda.",
+    "requirements": "Per la deviazione della cronologia, la documentazione della 1.0.0 indica la variante exFAT del firmware 23.0.1 e almeno 128 MB liberi. Per estrarre i rapporti serve anche un componente compatibile che li generi.",
+    "details": "Chlorine raccoglie i dettagli del crash. Chlorinate si occupa di dove vengono scritti e di come recuperarli. La presenza di uno dei due componenti non garantisce che tutte le funzioni dell’altro siano attive.",
+    "limits": "Senza i requisiti per la deviazione, gli errori continuano a essere registrati nella memoria interna. Prima di condividere un rapporto è importante controllare se contiene informazioni personali.",
+    "repository": "https://github.com/Ben216k/Chlorinate",
+    "releases": "https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Il plugin di Ben216k sposta sulla microSD la registrazione degli errori mentre è attivo kaiHEN. Può inoltre estrarre i rapporti di arresto prodotti da Chlorine, così da trovarli più facilmente sulla scheda."
+      }
+    ],
+    "cover": "images/covers/projects/chlorinate.svg",
+    "coverAlt": "Chlorinate — I rapporti di errore sulla scheda"
+  },
+  {
+    "slug": "nx2-autodev",
+    "name": "nx2-autodev",
+    "category": "homebrew",
+    "author": "cyberpunkych",
+    "version": "1.5.0",
+    "status": "In sviluppo",
+    "description": "La versione 1.5.0 di nx2-autodev permette a chi sviluppa homebrew di ripetere una sequenza di comandi e osservare il risultato sul PC. Il plugin comunica con il computer via USB.",
+    "requirements": "La release del 28 dicembre richiede kaiHEN e lo strumento Python del progetto sul computer. Supporta anche il trasferimento di file sulla microSD.",
+    "details": "Il programma può simulare pressioni simultanee e prolungate, catturare immagini JPEG a 1280 × 720 e registrare video. In alternativa può recuperare le clip di 30 secondi già presenti nell’album.",
+    "limits": "Le immagini documentano il risultato sullo schermo. Per giudicare la riuscita di un test serve ancora un confronto con il comportamento atteso.",
+    "repository": "https://github.com/cyberpunkych/nx2-autodev",
+    "releases": "https://github.com/cyberpunkych/nx2-autodev/releases/tag/v1.5.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "La versione 1.5.0 di nx2-autodev permette a chi sviluppa homebrew di ripetere una sequenza di comandi e osservare il risultato sul PC. Il plugin comunica con il computer via USB."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-autodev.svg",
+    "coverAlt": "nx2-autodev — Prove ripetibili via USB"
+  },
+  {
+    "slug": "probridge-s2",
+    "name": "ProBridge-S2",
+    "category": "pc-accessori",
+    "author": "neur0ner25",
+    "version": "1.1.0",
+    "status": "In sviluppo",
+    "description": "ProBridge-S2 è un progetto per costruire un adattatore USB. Riceve i comandi di un pad 8BitDo in modalità XInput e si presenta alla console come un Pro Controller per Switch 2.",
+    "requirements": "Occorrono la scheda e un controller compatibile. Il firmware è destinato all’adattatore esterno.",
+    "details": "La versione 1.1.0 del 27 dicembre modifica la memorizzazione delle impostazioni e la gestione delle comunicazioni USB. Il progetto è destinato a una scheda Waveshare RP2040-Zero.",
+    "limits": "Una proposta separata per GP2040-CE riprende il lavoro sulla ricomposizione dei messaggi USB. La proposta è ancora aperta e non dimostra il supporto universale dei pad.",
+    "repository": "https://github.com/neur0ner25/ProBridge-S2",
+    "releases": "https://github.com/neur0ner25/ProBridge-S2/releases/tag/v1.1.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "ProBridge-S2 è un progetto per costruire un adattatore USB. Riceve i comandi di un pad 8BitDo in modalità XInput e si presenta alla console come un Pro Controller per Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/probridge-s2.svg",
+    "coverAlt": "ProBridge-S2 — Un adattatore per i pad 8BitDo"
   }
 ]

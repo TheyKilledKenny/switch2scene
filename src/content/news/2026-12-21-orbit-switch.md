@@ -5,7 +5,7 @@ description: "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti US
 date: "2026-12-21"
 category: pc-accessori
 projects: ["orbit-switch"]
-sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0", "https://github.com/appleforever11/orbit-switch/tree/v0.2.1", "https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd", "https://github.com/appleforever11/orbit-switch", "https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2", "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa", "https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7", "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3"]
+sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0","https://github.com/appleforever11/orbit-switch/tree/v0.2.1","https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd","https://github.com/appleforever11/orbit-switch","https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2","https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa","https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7","https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3","https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0"]
 cover: "images/covers/news/orbit-switch.svg"
 coverAlt: "Orbit — Switch e computer via USB"
 ---
@@ -37,3 +37,11 @@ Orbit 1.0.1 consente di sfogliare 146 schede homebrew anche quando Switch 2 non 
 Le schermate dedicate alla libreria personale e agli aggiornamenti possono mostrare una copia datata dell’ultima scansione. Per conoscere il contenuto attuale della scheda serve una nuova lettura. Su Mac il progetto documenta anche l’integrazione con Finder tramite FSKit.
 
 [Fonte 1](https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7) · [Fonte 2](https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3)
+
+## Aggiornamento del 29 dicembre 2026 — Video e file passano sullo stesso cavo USB-C
+
+Orbit 1.2.0 permette di tenere aperta l’anteprima del gioco mentre si sfoglia la microSD o si trasferiscono file. Non occorre più cambiare modalità USB fra le due operazioni.
+
+Per il video in diretta serve Orbit Combo su una Switch 2 compatibile. Il solo collegamento USB o il componente Orbit Link non bastano. Le funzioni disponibili dipendono anche dalla piattaforma del computer.
+
+[Fonte 1](https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0)

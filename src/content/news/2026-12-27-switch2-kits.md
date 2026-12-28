@@ -5,7 +5,7 @@ description: "Il 27 dicembre Gh107 ha raccolto 87 profili PNK per switch2-core. 
 date: "2026-12-27"
 category: pc-accessori
 projects: ["switch2-kits"]
-sources: ["https://github.com/Gh107/switch2-kits","https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e","https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86"]
+sources: ["https://github.com/Gh107/switch2-kits","https://github.com/Gh107/switch2-kits/commit/f79ea5ed6bd1b2c5698253e0b3a79056249c417e","https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86","https://github.com/Gh107/switch2-core/releases/tag/v0.2.3-switch2.1"]
 cover: "images/covers/news/switch2-kits.svg"
 coverAlt: "Switch 2 kits — 87 profili per switch2-core"
 ---
@@ -31,3 +31,11 @@ La raccolta sale a 93 profili per 87 titoli. Le sei varianti 0.1.1 comprendono p
 Per distinguere le varianti dello stesso gioco conta anche la versione installata. La pubblicazione dei profili non certifica che i titoli siano giocabili.
 
 [Fonte 1](https://github.com/Gh107/switch2-kits/commit/212b58aca8e335fe3ad73fc99ebb2ab107abff86)
+
+## Aggiornamento del 29 dicembre 2026 — Il motore switch2-core ha una prima build sperimentale
+
+Il fork non ufficiale di Peanuts Native dedicato ai profili Switch 2 ha pubblicato la build 0.2.3-switch2.1. Fra gli interventi grafici citati ci sono modifiche per la schermata nera di Fast Fusion e per i menu sovrapposti alle scene tridimensionali.
+
+L’autore dichiara di non aver provato questa specifica build su telefono. La presenza di un profilo non è una conferma di giocabilità.
+
+[Fonte 1](https://github.com/Gh107/switch2-core/releases/tag/v0.2.3-switch2.1)
