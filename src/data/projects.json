@@ -10001,5 +10001,28 @@
     ],
     "cover": "images/covers/projects/probridge-s2.svg",
     "coverAlt": "ProBridge-S2 — Un adattatore per i pad 8BitDo"
+  },
+  {
+    "slug": "project-cars-recomp",
+    "name": "Project CARS Recompiled",
+    "category": "porting",
+    "author": "Hostility554",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "Dopo le prime dimostrazioni, Hostility554 ha pubblicato Project CARS Recompiled 0.1.0. Il progetto parte dalla versione Steam a 32 bit e traduce il codice del gioco per eseguirlo sulla CPU ARM di Switch 2.",
+    "requirements": "La release del 28 dicembre offre due archivi, uno per la prima installazione e uno per chi ha già preparato i dati. Entrambi contengono lo stesso eseguibile. Servono un ambiente homebrew e una copia personale della versione PC.",
+    "details": "Con la console a batteria e il gioco a 720p, lo sviluppatore riporta 38–42 fps a strada libera e 25–30 fps nel traffico. La griglia di partenza è fra le scene più impegnative. Nelle prove su console sono state completate gare con avversari controllati dalla CPU.",
+    "limits": "La modalità online è assente e la compilazione degli shader può allungare il primo caricamento. Le prestazioni sono quelle dichiarate dal progetto. Il firmware minimo non è indicato nelle note di rilascio.",
+    "repository": "https://github.com/Hostility554/ProjectCars-Recomp",
+    "releases": "https://github.com/Hostility554/ProjectCars-Recomp/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Dopo le prime dimostrazioni, Hostility554 ha pubblicato Project CARS Recompiled 0.1.0. Il progetto parte dalla versione Steam a 32 bit e traduce il codice del gioco per eseguirlo sulla CPU ARM di Switch 2."
+      }
+    ],
+    "cover": "images/covers/projects/project-cars-recomp.svg",
+    "coverAlt": "Project CARS Recompiled — Quanto pesa il traffico in gara"
   }
 ]
