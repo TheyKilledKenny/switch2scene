@@ -9608,5 +9608,51 @@
     ],
     "cover": "images/covers/projects/nx2-toolkit.svg",
     "coverAlt": "NX2 Toolkit — Toolkit offline"
+  },
+  {
+    "slug": "coffeeport",
+    "name": "CoffeePort",
+    "category": "porting",
+    "author": "coldbreathAI",
+    "version": "0.4.36",
+    "status": "In sviluppo",
+    "description": "Un compilatore Windows e un launcher per creare port dei propri giochi Wii U.",
+    "requirements": "Windows x64, .NET Framework 4.8, copia personale completa del gioco, microSD e homebrew in modalità applicazione. Firmware non dichiarato.",
+    "details": "Il 27 dicembre è stato aperto il repository. Desktop 0.4.36 include compilatore e runtime; il launcher facoltativo 1.4.2 gestisce profili dock e portatile. L'autore riporta sezioni funzionanti di New Super Mario Bros. U, Batman Arkham Origins, Deus Ex Human Revolution, Epic Mickey 2 e DuckTales Remastered.",
+    "limits": "Super Mario 3D World e Ninja Gaiden 3 richiedono nuovi test. Niente servizi online Nintendo, infrarossi Wii Remote, fotocamera o tessellation attiva. Il nuovo comando Plus e Minus per tornare alla libreria ha superato test su PC, non ancora su console.",
+    "repository": "https://github.com/coldbreathAI/CoffeePort",
+    "releases": "https://github.com/coldbreathAI/CoffeePort/releases/tag/v0.4.36",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "Un compilatore Windows e un launcher per creare port dei propri giochi Wii U."
+      }
+    ],
+    "cover": "images/covers/projects/coffeeport.svg",
+    "coverAlt": "CoffeePort — Da Wii U a Switch 2"
+  },
+  {
+    "slug": "switch2homebrew-v3",
+    "name": "Switch2Homebrew",
+    "category": "pc-accessori",
+    "author": "coldbreathAI",
+    "version": "V3",
+    "status": "In sviluppo",
+    "description": "Il portale della community passa a 270 schede e aggiunge confronti, librerie personali e un hub kaiHEN.",
+    "requirements": "Browser web. I requisiti delle applicazioni elencate variano.",
+    "details": "Il 27 dicembre l'autore annuncia 83 nuove aggiunte, 76 schede riviste e 199 progetti con monitoraggio delle release. Il portale distingue sviluppatori, autori dei port e manutentori, permette confronti fra fork, raccolte personali e report di compatibilità con firmware e prestazioni.",
+    "limits": "Le segnalazioni della community non certificano la compatibilità. V3 riguarda il sito, non una nuova versione dell'app homebrew.",
+    "repository": "https://switch2homebrew.com/",
+    "releases": "https://switch2homebrew.com/",
+    "checkedAt": "2026-12-28",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "Il portale della community passa a 270 schede e aggiunge confronti, librerie personali e un hub kaiHEN."
+      }
+    ],
+    "cover": "images/covers/projects/switch2homebrew-v3.svg",
+    "coverAlt": "Switch2Homebrew — Catalogo e compatibilità"
   }
 ]

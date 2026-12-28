@@ -927,6 +927,37 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-28-coffeeport.md",
+      "slug": "coffeeport",
+      "title": "CoffeePort porta i giochi Wii U su Switch 2 con la ricompilazione nativa",
+      "description": "Un compilatore Windows e un launcher per creare port dei propri giochi Wii U.",
+      "date": "2026-12-28",
+      "category": "porting",
+      "projects": [
+        "coffeeport"
+      ],
+      "sources": [
+        "https://github.com/coldbreathAI/CoffeePort",
+        "https://github.com/coldbreathAI/CoffeePort/releases/tag/v0.4.36",
+        "https://switch2homebrew.com/coffeeport"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/coldbreathai/coffeeport"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/coldbreathai/coffeeport",
+          "type": "release",
+          "identifier": "v0.4.36",
+          "url": "https://github.com/coldbreathAI/CoffeePort/releases/tag/v0.4.36"
+        }
+      ],
+      "versions": [
+        "v0.4.36"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-10-cyberpunk-switch2-android.md",
       "slug": "cyberpunk-switch2-android",
       "title": "Cyberpunk 2077 Switch 2 su Android: esperimento nativo",
@@ -12875,6 +12906,25 @@
       "versions": [
         "v1.8.15-plus"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-28-switch2homebrew-v3.md",
+      "slug": "switch2homebrew-v3",
+      "title": "Switch2Homebrew V3: il catalogo cresce e introduce i report di compatibilità",
+      "description": "Il portale della community passa a 270 schede e aggiunge confronti, librerie personali e un hub kaiHEN.",
+      "date": "2026-12-28",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2homebrew-v3"
+      ],
+      "sources": [
+        "https://switch2homebrew.com/",
+        "https://www.reddit.com/r/switch2hacks/comments/1yv5wgr/switch2homebrew_v3_big_update/"
+      ],
+      "eventIds": [],
+      "repositories": [],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-switch2mobile-android-ios.md",
