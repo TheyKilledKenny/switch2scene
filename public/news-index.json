@@ -5352,7 +5352,10 @@
         "https://github.com/zortos293/Lichii/commit/c5b7649b02f62e48fe69edc5955a9fc3ebcc54d1",
         "https://github.com/zortos293/Lichii/commit/3fbd590efeb383f69186a505edd9a290d551714c",
         "https://github.com/zortos293/Lichii/commit/70970da10703d3e3b93057c789c19107a09c2aa8",
-        "https://github.com/zortos293/Lichii/commit/f876081134ba732186816d0969bab28d44527a0c"
+        "https://github.com/zortos293/Lichii/commit/f876081134ba732186816d0969bab28d44527a0c",
+        "https://github.com/zortos293/Lichii/commit/b473b4198d0b703e60f57b3ec29008956b93635e",
+        "https://github.com/zortos293/Lichii/commit/e4892a73fda5fcfcb348eeafaf4cb2c61becb23a",
+        "https://github.com/zortos293/Lichii/commit/5e8a152b3e3980f60aca1fd4f1f0bc879772b80e"
       ],
       "eventIds": [],
       "repositories": [
@@ -5460,6 +5463,24 @@
           "type": "commit",
           "identifier": "f876081134ba732186816d0969bab28d44527a0c",
           "url": "https://github.com/zortos293/Lichii/commit/f876081134ba732186816d0969bab28d44527a0c"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "b473b4198d0b703e60f57b3ec29008956b93635e",
+          "url": "https://github.com/zortos293/Lichii/commit/b473b4198d0b703e60f57b3ec29008956b93635e"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "e4892a73fda5fcfcb348eeafaf4cb2c61becb23a",
+          "url": "https://github.com/zortos293/Lichii/commit/e4892a73fda5fcfcb348eeafaf4cb2c61becb23a"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "5e8a152b3e3980f60aca1fd4f1f0bc879772b80e",
+          "url": "https://github.com/zortos293/Lichii/commit/5e8a152b3e3980f60aca1fd4f1f0bc879772b80e"
         }
       ],
       "versions": [
@@ -6488,7 +6509,8 @@
         "https://github.com/davidkalil10/n-launcher/pull/55",
         "https://github.com/davidkalil10/n-launcher/commit/df665cc78e07a9b50e858201a4d0bb7ff1fa0662",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.52",
-        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.49"
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.49",
+        "https://github.com/davidkalil10/n-launcher/pull/28"
       ],
       "eventIds": [],
       "repositories": [
@@ -6549,6 +6571,12 @@
           "type": "release",
           "identifier": "v0.0.49",
           "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.49"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "pull",
+          "identifier": "28",
+          "url": "https://github.com/davidkalil10/n-launcher/pull/28"
         }
       ],
       "versions": [

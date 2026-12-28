@@ -396,7 +396,7 @@
     "category": "loaders",
     "author": "davidkalil10",
     "version": "0.0.52",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-28",
     "status": "Release pubblica (sperimentale)",
     "description": "Game manager sperimentale con gestione salvataggi SD, mod e profili memoria.",
     "requirements": "kaiHEN compatibile; 20261201.1+ raccomandato per LayeredFS Switch 1 (20261128.1 minimo). Firmware numerico non dichiarato.",
@@ -440,6 +440,10 @@
       {
         "date": "2026-12-25",
         "text": "Avvio diretto e overlay per singolo gioco. Con la 0.0.52 chi usa l’avvio diretto può scegliere per ciascun gioco della prima Switch se attivare il pannello in sovrimpressione. La modalità diretta è opzionale e riguarda i titoli a 64 bit. È arrivata con la 0.0.51 e si basa sul lavoro di nx2-flow 0.9.2."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "PR 28 aperta: proposta USB FAT32/exFAT e estrazione diretta; richiede fork kaiHEN USB, test combinato su console pendente."
       }
     ],
     "cover": "images/covers/projects/n-launcher.svg",
@@ -3230,9 +3234,13 @@
       {
         "date": "2026-12-27",
         "text": "In una prova su GPU NVIDIA L4, gli sviluppatori riferiscono che la pausa nella piana di Hyrule è scesa da 14–15 secondi a circa 3 partendo con la cache vuota. È il tempo di una singola attesa, non una misura degli fps durante il gioco. Per Donkey Kong Bananza la preparazione anticipata degli shader del sistema di ricostruzione dell’immagine evita, secondo gli autori, due pause di circa un secondo. Le modifiche del 27 dicembre riguardano il ramo di sviluppo. Le prestazioni su altre GPU restano da verificare."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "Integrati LSFG 4.0 (Vulkan/SDR, opzionale, file Lossless Scaling posseduto), ottimizzazioni NVN e correzione DrawTexture nei sorgenti; nuova build non confermata."
       }
     ],
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-28",
     "cover": "images/covers/projects/lichii.svg",
     "coverAlt": "Lichii — Emulazione su sistemi esterni"
   },
