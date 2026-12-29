@@ -1,11 +1,11 @@
 ---
 slug: "sw2-webfile-manager"
 title: "I file di Switch 2 si gestiscono dal browser con sw2-webfile-manager"
-description: "Un browser sulla rete di casa basta per sfogliare i file della console, trasferire cartelle e leggere i registri delle app. La versione 0.1.0 del 28 dicembre permette anche di modificare i file dei salvataggi."
+description: "Il plugin mostra sulla console l’indirizzo da aprire nel browser per gestire file e salvataggi dalla rete locale."
 date: "2026-12-29"
 category: homebrew
 projects: ["sw2-webfile-manager"]
-sources: ["https://github.com/ItsNerisma/sw2-webfile-manager","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0"]
+sources: ["https://github.com/ItsNerisma/sw2-webfile-manager","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0"]
 cover: "images/covers/news/sw2-webfile-manager.svg"
 coverAlt: "sw2-webfile-manager — File e salvataggi dal browser"
 ---
@@ -23,3 +23,11 @@ Il gestore richiede una versione recente di kaiHEN. Lo sviluppatore offre anche 
 Il servizio non usa password né cifratura. Chi lo raggiunge sulla rete può leggere, cambiare o eliminare file. L’autore raccomanda di usarlo soltanto su reti fidate.
 
 [Documentazione](https://github.com/ItsNerisma/sw2-webfile-manager) · [Versione 0.1.0](https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0)
+
+## Aggiornamento del 29 dicembre 2026 — Le versioni 0.2.0 e 0.2.1 mostrano dove collegarsi
+
+Dalla 0.2.0, quando il server è pronto, una notifica sullo schermo indica l’indirizzo e la porta da aprire nel browser. Se la porta abituale è occupata compare quella effettiva. L’avviso appare una sola volta all’avvio e non si aggiorna automaticamente quando si cambia rete.
+
+Nella 0.2.1 la notifica può apparire insieme agli avvisi degli altri homebrew aggiornati grazie a sw2-notify-lib 0.2.0. La modifica riguarda il plugin. L’autore indica una build recente di kaiHEN e segnala che la vecchia 20261201.1 non è adatta.
+
+[Fonte 1](https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1) · [Fonte 2](https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0)

@@ -5336,6 +5336,27 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-kar-recomp.md",
+      "slug": "kar-recomp",
+      "title": "Kirby Air Riders su PC, che cosa offre il progetto kar-recomp",
+      "description": "Il progetto kar-recomp punta a ricompilare per PC il codice di Kirby Air Riders per Switch 2. Il gruppo indica Vulkan 1.3 come riferimento per la grafica.",
+      "date": "2026-12-29",
+      "category": "pc-accessori",
+      "projects": [
+        "kar-recomp"
+      ],
+      "sources": [
+        "https://gitlab.com/gooner-team/kar-recomp",
+        "https://gitlab.com/gooner-team/kar-recomp/-/blob/main/LEGAL.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://gitlab.com/gooner-team/kar-recomp"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-26-kernel-switch2-socankam.md",
       "slug": "kernel-switch2-socankam",
       "title": "Possibile exploit del kernel di Switch 2, perché il cambio di giudizio non basta",
@@ -9413,7 +9434,8 @@
       ],
       "sources": [
         "https://github.com/nx2upload/nx2upload",
-        "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.1"
+        "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.1",
+        "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -9425,10 +9447,17 @@
           "type": "release",
           "identifier": "v0.1.1",
           "url": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.1"
+        },
+        {
+          "repository": "https://github.com/nx2upload/nx2upload",
+          "type": "release",
+          "identifier": "v0.1.2",
+          "url": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.2"
         }
       ],
       "versions": [
-        "v0.1.1"
+        "v0.1.1",
+        "v0.1.2"
       ]
     },
     {
@@ -12999,7 +13028,7 @@
       "file": "src/content/news/2026-12-29-sw2-webfile-manager.md",
       "slug": "sw2-webfile-manager",
       "title": "I file di Switch 2 si gestiscono dal browser con sw2-webfile-manager",
-      "description": "Un browser sulla rete di casa basta per sfogliare i file della console, trasferire cartelle e leggere i registri delle app. La versione 0.1.0 del 28 dicembre permette anche di modificare i file dei salvataggi.",
+      "description": "Il plugin mostra sulla console l’indirizzo da aprire nel browser per gestire file e salvataggi dalla rete locale.",
       "date": "2026-12-29",
       "category": "homebrew",
       "projects": [
@@ -13007,7 +13036,9 @@
       ],
       "sources": [
         "https://github.com/ItsNerisma/sw2-webfile-manager",
-        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0"
+        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0",
+        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1",
+        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -13019,10 +13050,24 @@
           "type": "release",
           "identifier": "v0.1.0",
           "url": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-webfile-manager",
+          "type": "release",
+          "identifier": "v0.2.1",
+          "url": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-webfile-manager",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0"
         }
       ],
       "versions": [
-        "v0.1.0"
+        "v0.1.0",
+        "v0.2.0",
+        "v0.2.1"
       ]
     },
     {
