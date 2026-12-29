@@ -6,7 +6,7 @@ date: "2026-12-04"
 category: homebrew
 featured: true
 projects: ["hbmenu-home","sphaira","brewstore","iz2s-cheese","hpak","screentester-ounce"]
-sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog","https://github.com/NaGaa95/sphaira/pull/517","https://github.com/BluBallZ/switch2homebrew-hpak","https://github.com/fsmirne/ns2-homebrew-store","https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0","https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943"]
+sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog","https://github.com/NaGaa95/sphaira/pull/517","https://github.com/BluBallZ/switch2homebrew-hpak","https://github.com/fsmirne/ns2-homebrew-store","https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0","https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943","https://github.com/ouncebrew/hpak/releases/tag/1.0.1","https://github.com/ouncebrew/hpak/pull/3","https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1"]
 cover: "images/covers/news/homebrew-menu-cataloghi-sphaira.svg"
 coverAlt: "Homebrew e cataloghi — Cheese e distribuzione"
 ---
@@ -44,3 +44,9 @@ Il progetto prevede un aggiornamento giornaliero. Altri cataloghi seguono regole
 Cheese 1.0, pubblicato il 28 dicembre, permette di scegliere una versione precedente di un homebrew e confermare il rollback. Il catalogo resta navigabile mentre vengono caricate le immagini e verificati i file; gli aggiornamenti normali non effettuano downgrade automatici. Il limite per download e singolo file estratto sale a 4 GiB meno un byte. La release contiene NRO, ZIP e checksum; funziona con IZ2S Platform e kaiHEN. Prima di tornare a una versione precedente, salvare una copia dei dati: i formati dei salvataggi potrebbero differire.
 
 [Fonte originale e download](https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0).
+
+## Aggiornamento del 30 dicembre 2026 — HPAK 1.0.1
+
+Il gestore pacchetti di ouncebrew ha pubblicato la [versione 1.0.1](https://github.com/ouncebrew/hpak/releases/tag/1.0.1) il 29 dicembre alle 18:21 UTC, con file NRO disponibili. La [PR #3](https://github.com/ouncebrew/hpak/pull/3) corregge un blocco durante lo scorrimento verso l'alto, la perdita di richieste di caricamento delle icone e il doppio prefisso v nelle etichette delle versioni.
+
+Un [commit successivo](https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1) prepara inoltre modifiche per l'autoaggiornamento. Non va confuso con le funzionalità confermate nelle note della 1.0.1: il suo funzionamento su console non è ancora verificato. Il firmware specifico delle prove non è dichiarato.

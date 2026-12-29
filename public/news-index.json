@@ -3223,7 +3223,10 @@
         "https://github.com/BluBallZ/switch2homebrew-hpak",
         "https://github.com/fsmirne/ns2-homebrew-store",
         "https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0",
-        "https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943"
+        "https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943",
+        "https://github.com/ouncebrew/hpak/releases/tag/1.0.1",
+        "https://github.com/ouncebrew/hpak/pull/3",
+        "https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1"
       ],
       "eventIds": [],
       "repositories": [
@@ -3294,10 +3297,29 @@
           "type": "commit",
           "identifier": "f681fe5833c4345ef0dc6ee0f31804d5f9e14943",
           "url": "https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak",
+          "type": "release",
+          "identifier": "1.0.1",
+          "url": "https://github.com/ouncebrew/hpak/releases/tag/1.0.1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak",
+          "type": "pull",
+          "identifier": "3",
+          "url": "https://github.com/ouncebrew/hpak/pull/3"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak",
+          "type": "commit",
+          "identifier": "ba263f66410c540263de65b866b274dab192c2f1",
+          "url": "https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1"
         }
       ],
       "versions": [
         "0.0.1",
+        "1.0.1",
         "1.1.2",
         "1.4.0",
         "v0.9.0",
@@ -4500,7 +4522,13 @@
         "https://github.com/ouncebrew/kaihen/commit/66213ec12610ddbad60aa46a879843168e976faa",
         "https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48",
         "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef",
-        "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0"
+        "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
+        "https://github.com/ouncebrew/kaihen/pull/96",
+        "https://github.com/ouncebrew/kaihen/pull/97",
+        "https://github.com/ouncebrew/kaihen/pull/98",
+        "https://github.com/ouncebrew/kaihen/pull/99",
+        "https://github.com/ouncebrew/kaihen/pull/100",
+        "https://github.com/ouncebrew/kaihen/pull/101"
       ],
       "eventIds": [],
       "repositories": [
@@ -4818,6 +4846,42 @@
           "type": "release",
           "identifier": "1.0.0",
           "url": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "96",
+          "url": "https://github.com/ouncebrew/kaihen/pull/96"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "97",
+          "url": "https://github.com/ouncebrew/kaihen/pull/97"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "98",
+          "url": "https://github.com/ouncebrew/kaihen/pull/98"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "99",
+          "url": "https://github.com/ouncebrew/kaihen/pull/99"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "100",
+          "url": "https://github.com/ouncebrew/kaihen/pull/100"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "101",
+          "url": "https://github.com/ouncebrew/kaihen/pull/101"
         }
       ],
       "versions": [
