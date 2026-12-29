@@ -20,7 +20,8 @@
         "https://github.com/3decker/3decker-NX/releases/tag/v1.8.4",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5",
-        "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3"
+        "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3",
+        "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4"
       ],
       "eventIds": [],
       "repositories": [
@@ -74,6 +75,12 @@
           "type": "release",
           "identifier": "v2.0.3",
           "url": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v2.0.4",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4"
         }
       ],
       "versions": [
@@ -83,7 +90,8 @@
         "v1.8.3",
         "v1.8.4",
         "v1.9.5",
-        "v2.0.3"
+        "v2.0.3",
+        "v2.0.4"
       ]
     },
     {
@@ -2004,6 +2012,35 @@
       "versions": [
         "v0.3.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-fable2-switch2.md",
+      "slug": "fable2-switch2",
+      "title": "Fable II su Switch 2: il porting nativo arriva alla revisione 0.1.21",
+      "description": "Il progetto di nealcobu ricompila il gioco Xbox 360: l’autore riferisce 30–40 FPS a 720p nelle prime ore, ma non una campagna completa.",
+      "date": "2026-12-29",
+      "category": "porting",
+      "projects": [
+        "fable2-switch2"
+      ],
+      "sources": [
+        "https://github.com/nealcobu-1989/Fable2-Switch2",
+        "https://github.com/nealcobu-1989/Fable2-Switch2/commit/223024d74170ef94233c5efb8de174d09f0498f0",
+        "https://github.com/nealcobu-1989/Fable2-Switch2/blob/223024d74170ef94233c5efb8de174d09f0498f0/docs/changelog-switch2.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nealcobu-1989/fable2-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nealcobu-1989/fable2-switch2",
+          "type": "commit",
+          "identifier": "223024d74170ef94233c5efb8de174d09f0498f0",
+          "url": "https://github.com/nealcobu-1989/Fable2-Switch2/commit/223024d74170ef94233c5efb8de174d09f0498f0"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-25-fear-recomp.md",
@@ -3974,7 +4011,8 @@
       ],
       "sources": [
         "https://github.com/ouncebrew/kaihen/pull/80",
-        "https://github.com/ouncebrew/kaihen"
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316"
       ],
       "eventIds": [],
       "repositories": [
@@ -3986,6 +4024,12 @@
           "type": "pull",
           "identifier": "80",
           "url": "https://github.com/ouncebrew/kaihen/pull/80"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "e4006efc2264f46fea6f303a1cbeb8dc5441a316",
+          "url": "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316"
         }
       ],
       "versions": []
@@ -4336,7 +4380,9 @@
         "https://github.com/ouncebrew/kaihen/issues/90",
         "https://github.com/ouncebrew/kaihen/pull/92",
         "https://github.com/ouncebrew/kaihen/issues/91",
-        "https://github.com/ouncebrew/kaihen/pull/93"
+        "https://github.com/ouncebrew/kaihen/pull/93",
+        "https://github.com/ouncebrew/kaihen/commit/fc233a0618d8b3b5e1fbdfd3e2056612798c0f17",
+        "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316"
       ],
       "eventIds": [],
       "repositories": [
@@ -4618,6 +4664,18 @@
           "type": "pull",
           "identifier": "93",
           "url": "https://github.com/ouncebrew/kaihen/pull/93"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "fc233a0618d8b3b5e1fbdfd3e2056612798c0f17",
+          "url": "https://github.com/ouncebrew/kaihen/commit/fc233a0618d8b3b5e1fbdfd3e2056612798c0f17"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "e4006efc2264f46fea6f303a1cbeb8dc5441a316",
+          "url": "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316"
         }
       ],
       "versions": [

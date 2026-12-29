@@ -105,6 +105,10 @@
       {
         "date": "2026-12-29",
         "text": "Il 28 dicembre il progetto ha integrato la modifica 86 per i plugin nei giochi e l’accesso multicore predefinito. Il modulo separato per gli FPS è stato rimosso. Il cambiamento riguarda il codice del progetto e non identifica una nuova release stabile. La proposta 93 prova a ridurre i blocchi all’avvio condividendo le sessioni di accesso ai file. L’autore riporta una prova con sette plugin. Restano aperte anche le proposte 77 e 89 sulla raccolta dei rapporti di crash."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Integrate in main le PR #76 (congelamento delle applet con mod RomFS) e #80 (crash durante enumerazione dei moduli attach). Non equivalgono a una nuova release stabile."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -6524,14 +6528,14 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "2.0.3",
+    "version": "2.0.4",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
     "details": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch. Solo la variante standard su Snapdragon include il supporto Switch 2.",
     "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4",
     "checkedAt": "2026-12-29",
     "history": [
       {
@@ -6557,6 +6561,10 @@
       {
         "date": "2026-12-29",
         "text": "Il fork Android di Peanuts Native prova a risolvere la chiusura del gioco all’avvio. Le note descrivono anche modifiche alla memoria e agli shader. L’autore ha provato nove giochi su un Galaxy Z Fold 6. La verifica copre soltanto parte delle modifiche e lascia aperta la questione delle GPU Mali."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La 2.0.4 aggiunge 57 giochi ed edizioni Switch 1 da provare e correzioni sperimentali per texture e luci UE5 su Switch 2. Mario Kart World invariato sul Galaxy Z Fold 6; Legacy e Mali non testati."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -10495,5 +10503,28 @@
     ],
     "cover": "images/covers/projects/kaihen-manager.svg",
     "coverAlt": "KaiHEN Manager — Gestione di kaiHEN e plugin"
+  },
+  {
+    "slug": "fable2-switch2",
+    "name": "Fable II Switch 2",
+    "category": "porting",
+    "author": "nealcobu",
+    "version": "0.1.21",
+    "status": "In sviluppo",
+    "description": "Il progetto di nealcobu ricompila il gioco Xbox 360: l’autore riferisce 30–40 FPS a 720p nelle prime ore, ma non una campagna completa.",
+    "requirements": "Switch 2 con kaiHEN, copia originale Xbox 360 Game of the Year, Linux o WSL per la compilazione. Firmware numerico non dichiarato.",
+    "details": "Ricompilazione nativa derivata dal lavoro di Ad0ky e StevensND. L’autore riferisce menu, prologo, salvataggi e 30–40 FPS a 720p in portatile a Bowerstone.",
+    "limits": "Un solo tester, prime ore di gioco; campagna e DLC non verificati, pochi test in dock e possibili pause per shader. Solo sorgenti, nessun NRO pronto.",
+    "repository": "https://github.com/nealcobu-1989/Fable2-Switch2",
+    "releases": "https://github.com/nealcobu-1989/Fable2-Switch2",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Revisione 0.1.21: rinnovato il menu iniziale; documentati i primi test in portatile e le correzioni grafiche delle revisioni precedenti."
+      }
+    ],
+    "cover": "images/covers/projects/fable2-switch2.svg",
+    "coverAlt": "Fable II — Ricompilazione da Xbox 360"
   }
 ]
