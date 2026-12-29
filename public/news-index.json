@@ -577,6 +577,38 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-29-cachalote.md",
+      "slug": "cachalote",
+      "title": "Cachalote: GameCube e Wii su Switch 2 con ricompilazione direttamente sulla console",
+      "description": "Il nuovo progetto di Olmectron traduce il codice dei giochi direttamente sulla console prima dell'avvio. La prima release include un pacchetto sperimentale per Switch 2.",
+      "date": "2026-12-29",
+      "category": "emulatori",
+      "projects": [
+        "cachalote"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/cachalote/releases/tag/v0.1.2",
+        "https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/Switch-2.md",
+        "https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/What-works.md",
+        "https://github.com/Olmectron/cachalote"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/cachalote"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/cachalote",
+          "type": "release",
+          "identifier": "v0.1.2",
+          "url": "https://github.com/Olmectron/cachalote/releases/tag/v0.1.2"
+        }
+      ],
+      "versions": [
+        "v0.1.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-12-cemu-nx2-nas.md",
       "slug": "cemu-nx2-nas",
       "title": "Cemu-NX2 NAS: Wii U dal NAS",
@@ -3086,7 +3118,9 @@
         "https://github.com/MarioMasta64/switch2-homebrew-catalog",
         "https://github.com/NaGaa95/sphaira/pull/517",
         "https://github.com/BluBallZ/switch2homebrew-hpak",
-        "https://github.com/fsmirne/ns2-homebrew-store"
+        "https://github.com/fsmirne/ns2-homebrew-store",
+        "https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0",
+        "https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943"
       ],
       "eventIds": [],
       "repositories": [
@@ -3145,6 +3179,18 @@
           "type": "pull",
           "identifier": "517",
           "url": "https://github.com/NaGaa95/sphaira/pull/517"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-cheese",
+          "type": "release",
+          "identifier": "v1.0",
+          "url": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-cheese",
+          "type": "commit",
+          "identifier": "f681fe5833c4345ef0dc6ee0f31804d5f9e14943",
+          "url": "https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943"
         }
       ],
       "versions": [
@@ -3152,6 +3198,7 @@
         "1.1.2",
         "1.4.0",
         "v0.9.0",
+        "v1.0",
         "v2.1.0"
       ]
     },
@@ -6440,7 +6487,10 @@
         "https://github.com/Clutch0011/melonDS-NX2/commit/a0fe1e29b12177e1e4fb362cef73d2ead087a395",
         "https://github.com/Clutch0011/melonDS-NX2/commit/0928586bf00f38ef78123cea63ed4e712ec8e686",
         "https://github.com/Clutch0011/melonDS-NX2/commit/7aa8029578d22e23ef303d2532e66a12444d31df",
-        "https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616"
+        "https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616",
+        "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v5.0",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/6be9de12f83caffa450bbccac66dbe0c447c37f2",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/936c14dd616dd3820079cf1456ae02ebdff7c158"
       ],
       "eventIds": [],
       "repositories": [
@@ -6531,13 +6581,32 @@
           "type": "commit",
           "identifier": "381cf571e585a3986a9285d328cf5fe32159d616",
           "url": "https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "release",
+          "identifier": "v5.0",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v5.0"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "6be9de12f83caffa450bbccac66dbe0c447c37f2",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/6be9de12f83caffa450bbccac66dbe0c447c37f2"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "936c14dd616dd3820079cf1456ae02ebdff7c158",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/936c14dd616dd3820079cf1456ae02ebdff7c158"
         }
       ],
       "versions": [
         "v1.1",
         "v2.0",
         "v3.0",
-        "v4.1"
+        "v4.1",
+        "v5.0"
       ]
     },
     {
@@ -9519,7 +9588,8 @@
         "https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa",
         "https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7",
         "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3",
-        "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0"
+        "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0",
+        "https://github.com/appleforever11/orbit-switch/blob/0b25608b9b8fda27e8a72b1610f225af97ef30ff/docs/Orbit-1.2.0.md"
       ],
       "eventIds": [],
       "repositories": [

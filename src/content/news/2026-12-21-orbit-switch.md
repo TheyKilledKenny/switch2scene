@@ -5,7 +5,7 @@ description: "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti US
 date: "2026-12-21"
 category: pc-accessori
 projects: ["orbit-switch"]
-sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0","https://github.com/appleforever11/orbit-switch/tree/v0.2.1","https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd","https://github.com/appleforever11/orbit-switch","https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2","https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa","https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7","https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3","https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0"]
+sources: ["https://github.com/appleforever11/orbit-switch/releases/tag/v0.1.0","https://github.com/appleforever11/orbit-switch/tree/v0.2.1","https://github.com/appleforever11/orbit-switch/commit/66aa70053f588fb3641563c61dfbb315946258dd","https://github.com/appleforever11/orbit-switch","https://github.com/appleforever11/orbit-switch/releases/tag/v0.2.2","https://github.com/appleforever11/orbit-switch/commit/186ad0953508b9f4672e775b0456fe03005cceaa","https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7","https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3","https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0","https://github.com/appleforever11/orbit-switch/blob/0b25608b9b8fda27e8a72b1610f225af97ef30ff/docs/Orbit-1.2.0.md"]
 cover: "images/covers/news/orbit-switch.svg"
 coverAlt: "Orbit — Switch e computer via USB"
 ---
@@ -45,3 +45,9 @@ Orbit 1.2.0 permette di tenere aperta l’anteprima del gioco mentre si sfoglia 
 Per il video in diretta serve Orbit Combo su una Switch 2 compatibile. Il solo collegamento USB o il componente Orbit Link non bastano. Le funzioni disponibili dipendono anche dalla piattaforma del computer.
 
 [Fonte 1](https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0)
+
+## Integrazione del 29 dicembre 2026 — Registrazione, replay e controllo MCP
+
+La documentazione della 1.2.0 precisa che Capture Studio può registrare in MP4 H.264 con audio stereo e salvare replay da 30, 60 o 120 secondi (la memoria disponibile può ridurre la durata effettiva). Il supporto MCP offre 25 strumenti con permessi separati per osservazione, input, registrazione e file, inizialmente disattivati e azzerati alla disconnessione. Sono funzioni riservate ai Mac Apple Silicon con Orbit Combo su console compatibile; non bastano una Switch 2 stock e un cavo USB. L'autore riferisce un replay di Zelda di 1.800 frame in 30 secondi senza frame persi dall'encoder, e trasferimenti simultanei a 720p60; segnala invece stalli nei trasferimenti a 1080p. Sono test dichiarati, non misure indipendenti.
+
+[Documentazione Orbit 1.2.0](https://github.com/appleforever11/orbit-switch/blob/0b25608b9b8fda27e8a72b1610f225af97ef30ff/docs/Orbit-1.2.0.md).

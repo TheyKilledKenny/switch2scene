@@ -321,15 +321,15 @@
     "name": "melonDS NX2",
     "category": "emulatori",
     "author": "Clutch0011",
-    "version": "4.1",
-    "checkedAt": "2026-12-28",
+    "version": "5.0",
+    "checkedAt": "2026-12-29",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
-    "details": "JIT, rendering fino a 4×, touchscreen, FreeBIOS, save state compatibili con PC, server WFC alternativi, microfono reale e ROM ZIP. La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
+    "details": "JIT, rendering fino a 4×, touchscreen, FreeBIOS, save state compatibili con PC, server WFC alternativi, microfono reale e ROM ZIP. La versione 2.0 del 12 dicembre aggiunge lo slot GBA e accessori DS emulati, tra cui Rumble Pak, Memory Expansion Pak, sensore solare e Guitar Grip. Migliora il rendering OpenGL 2D e introduce un indicatore fast-forward. L'autore dichiara test su hardware 23.0.1, in dock e portatile. DSi sperimentale; sessioni online complete e multiplayer LAN non confermati. La 5.0 integra aggiornamenti dall'app e RetroAchievements casual per DS.",
     "limits": "DSi sperimentale; sessioni online complete e multiplayer LAN non confermati.",
     "repository": "https://github.com/Clutch0011/melonDS-NX2",
-    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v4.1",
+    "releases": "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v5.0",
     "history": [
       {
         "date": "2026-12-19",
@@ -374,6 +374,10 @@
       {
         "date": "2026-12-28",
         "text": "Nei sorgenti del 28 dicembre si possono consultare gli obiettivi dalla lista dei giochi e dai titoli recenti. I dati locali sono visibili subito mentre il programma aggiorna le informazioni dal server. Altre modifiche estendono le tastiere disponibili e chiariscono quale partita verrà ripresa. Questi interventi sono successivi alla release 4.1 e non risultano distribuiti in un nuovo pacchetto."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La release 5.0 del 29 dicembre (14:48 UTC) introduce gli aggiornamenti dall'app: il controllo su GitHub può essere disattivato, l'installazione richiede conferma e la versione precedente viene conservata fino al corretto avvio della nuova. RetroAchievements è disponibile in modalità casual nei giochi DS, con notifiche, progressi e sincronizzazione successiva per gli obiettivi ottenuti offline dopo un primo avvio connesso. Non sono supportati modalità hardcore, classifiche o DSi; le ROM non riconosciute dal servizio non offrono obiettivi. Il core upstream resta quello della 4.1. Il file NRO è presente nella release, ma non abbiamo effettuato prove indipendenti."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -1690,15 +1694,15 @@
     "name": "IZ2S Cheese",
     "author": "byizmysh",
     "category": "homebrew",
-    "version": "0.9.6",
-    "checkedAt": "2026-12-18",
+    "version": "1.0",
+    "checkedAt": "2026-12-29",
     "status": "Release pubblica (sperimentale)",
     "description": "Hub per cataloghi homebrew IZ2S e kaiHEN.",
-    "requirements": "Runtime IZ2S aggiornato o hbmenu/kaiHEN.",
-    "details": "ZIP con risorse, catalogo IZSTORE4, rilevamento rebuild, cache e verifica SHA. Coda fino a 16 operazioni, riparazione ZIP, cache e verifica SHA-256.",
-    "limits": "Limite 512 MiB per file; verificare sorgente dei pacchetti.",
+    "requirements": "IZ2S Platform o kaiHEN; NRO standalone.",
+    "details": "Catalogo IZSTORE4, coda di installazione, verifica SHA-256, scelta delle versioni e rollback con conferma; caricamento delle immagini e controlli dei file in background.",
+    "limits": "4 GiB meno un byte per download e file estratto. Fare backup dei salvataggi prima di un downgrade; verificare fonti dei pacchetti e accesso di rete.",
     "repository": "https://github.com/byizmysh/iz2s-cheese",
-    "releases": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6",
+    "releases": "https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0",
     "history": [
       {
         "date": "2026-12-18",
@@ -1711,8 +1715,14 @@
       {
         "date": "2026-12-14",
         "text": "Coda fino a 16 operazioni, riparazione ZIP, cache e verifica SHA-256."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Cheese 1.0, pubblicato il 28 dicembre, permette di scegliere una versione precedente di un homebrew e confermare il rollback. Il catalogo resta navigabile mentre vengono caricate le immagini e verificati i file; gli aggiornamenti normali non effettuano downgrade automatici. Il limite per download e singolo file estratto sale a 4 GiB meno un byte. La release contiene NRO, ZIP e checksum; funziona con IZ2S Platform e kaiHEN. Prima di tornare a una versione precedente, salvare una copia dei dati: i formati dei salvataggi potrebbero differire."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/iz2s-cheese.svg",
+    "coverAlt": "IZ2S Cheese — Cataloghi homebrew"
   },
   {
     "slug": "screentester-ounce",
@@ -7499,9 +7509,9 @@
     "version": "1.2.0",
     "status": "In sviluppo",
     "description": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.",
-    "requirements": "macOS 13 o successivo su Apple Silicon oppure Linux x86-64 con glibc 2.39 o successiva. Accesso homebrew compatibile per la microSD.",
-    "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB.",
-    "limits": "L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati.",
+    "requirements": "macOS 13+ su Apple Silicon o Linux x86-64 con glibc 2.39+; cattura, replay e MCP della 1.2.0 solo su Mac con Orbit Combo e console compatibile.",
+    "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB. La 1.2.0 aggiunge registrazione MP4, replay e 25 strumenti MCP con permessi distinti.",
+    "limits": "L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati. L'autore segnala stalli a 1080p durante i trasferimenti; consiglia 720p60.",
     "repository": "https://github.com/appleforever11/orbit-switch",
     "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0",
     "checkedAt": "2026-12-29",
@@ -7521,6 +7531,10 @@
       {
         "date": "2026-12-29",
         "text": "Orbit 1.2.0 permette di tenere aperta l’anteprima del gioco mentre si sfoglia la microSD o si trasferiscono file. Non occorre più cambiare modalità USB fra le due operazioni. Per il video in diretta serve Orbit Combo su una Switch 2 compatibile. Il solo collegamento USB o il componente Orbit Link non bastano. Le funzioni disponibili dipendono anche dalla piattaforma del computer."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La documentazione della 1.2.0 precisa che Capture Studio può registrare in MP4 H.264 con audio stereo e salvare replay da 30, 60 o 120 secondi (la memoria disponibile può ridurre la durata effettiva). Il supporto MCP offre 25 strumenti con permessi separati per osservazione, input, registrazione e file, inizialmente disattivati e azzerati alla disconnessione. Sono funzioni riservate ai Mac Apple Silicon con Orbit Combo su console compatibile; non bastano una Switch 2 stock e un cavo USB. L'autore riferisce un replay di Zelda di 1.800 frame in 30 secondi senza frame persi dall'encoder, e trasferimenti simultanei a 720p60; segnala invece stalli nei trasferimenti a 1080p. Sono test dichiarati, non misure indipendenti."
       }
     ],
     "cover": "images/covers/projects/orbit-switch.svg",
@@ -10365,5 +10379,28 @@
     ],
     "cover": "images/covers/projects/iz2s-cardputer-adv.svg",
     "coverAlt": "IZ2S ADV — Loader su Cardputer ADV"
+  },
+  {
+    "slug": "cachalote",
+    "name": "Cachalote",
+    "author": "Olmectron",
+    "category": "emulatori",
+    "version": "0.1.2",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il nuovo progetto di Olmectron traduce il codice dei giochi direttamente sulla console prima dell'avvio. La prima release include un pacchetto sperimentale per Switch 2.",
+    "requirements": "Switch 2: firmware 23.0.1, kaiHEN 20261208.1, homebrew con memoria completa e dump personali. Pacchetto distinto da Switch 1.",
+    "details": "Ricompilazione statica direttamente sulla console; GameCube e Wii sperimentali su Switch 2, Wii U in sviluppo.",
+    "limits": "Prestazioni dichiarate dall'autore, nessun test indipendente; assenti save state e diverse funzioni originali.",
+    "repository": "https://github.com/Olmectron/cachalote",
+    "releases": "https://github.com/Olmectron/cachalote/releases/tag/v0.1.2",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Prima release 0.1.2 con archivi Switch e Switch 2 e checksum."
+      }
+    ],
+    "cover": "images/covers/projects/cachalote.svg",
+    "coverAlt": "Cachalote — Ricompilazione sulla console"
   }
 ]
