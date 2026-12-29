@@ -6,7 +6,9 @@ date: "2026-12-04"
 category: homebrew
 featured: false
 projects: ["iz2s","kaihen","nx2-brerun"]
-sources: ["https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6","https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2"]
+sources: ["https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6","https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"]
+cover: "images/covers/news/iz2s-dualboot-kaihen.svg"
+coverAlt: "IZ2S e kaiHEN — Due ambienti homebrew"
 ---
 
 Il 2 dicembre byizmysh ha pubblicato IZ2S Platform 0.5.0, con una novità importante: la possibilità di scegliere fra IZ2S e kaiHEN nello stesso ambiente homebrew.
@@ -30,3 +32,13 @@ Cheese 0.9.6, incluso nel pacchetto, aggiunge una coda fino a 16 operazioni, rip
 Il codice corregge crash IZA durante l'ordinamento dei membri ZIP e delle risorse, sostituendo il confronto dei nomi con una routine che non richiama import SDK. Release binaria non verificata.
 
 [Fonte](https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2).
+
+## Aggiornamento del 29 dicembre 2026 — IZ2S 0.7.0
+
+La release del 28 dicembre porta il trasferimento USB MTP direttamente nel launcher, senza dover usare il pannello PC per ogni operazione. La sezione Tools riunisce gestione dei file, galleria, backup e ripristino dei salvataggi per profilo, analisi dello spazio, rete e manutenzione.
+
+La condivisione via browser è temporanea e pensata per reti fidate; SMB e WebDAV consentono di scaricare file da cartelle remote sulla microSD. Il pacchetto console include kaiHEN 20261219.1 (fork SeanHeuc), NX2 BreRun 1.3 e IZ2S Cheese 1.0. Sono presenti anche archivi Linux Full e Lite e checksum.
+
+Resta il percorso di attivazione esistente, con firmware di riferimento 23.0.1; la 0.7.0 non dimostra un bypass dei firmware successivi. Non sovrapporre indiscriminatamente versioni diverse e conservare un backup. Le funzionalità sono descritte dallo sviluppatore, non testate indipendentemente.
+
+[Release IZ2S Platform 0.7.0](https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0)

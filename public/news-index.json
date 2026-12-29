@@ -3597,7 +3597,8 @@
         "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0",
         "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0",
         "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6",
-        "https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2"
+        "https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2",
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -3630,11 +3631,18 @@
           "type": "commit",
           "identifier": "5573d82802c6582b6c87c4a83a7c36b83db3b9c2",
           "url": "https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-platform",
+          "type": "release",
+          "identifier": "v0.7.0",
+          "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
         }
       ],
       "versions": [
         "v0.5.0",
         "v0.6.0",
+        "v0.7.0",
         "v0.9.6"
       ]
     },
