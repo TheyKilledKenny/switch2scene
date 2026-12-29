@@ -4,15 +4,15 @@
     "name": "kaiHEN",
     "category": "jailbreak",
     "author": "ouncebrew",
-    "version": "20261201.1",
+    "version": "1.0.0",
     "checkedAt": "2026-12-29",
-    "status": "Sperimentale",
+    "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
-    "requirements": "Console compatibile e percorso di attivazione già funzionante.",
-    "details": "API per memoria dei giochi, accesso al processo FS per plugin, RomFS integrale e immagini suddivise FAT32, configurazione INI, fino a 4096 mappature JIT e hbmenu da titoli Switch 1 compatibili. Nel ramo principale dal 6 dicembre, gestione dinamica dei plugin (non ancora confermata in una release binaria). Proposte aperte per ricarica HEN, CodeFS delle applet e stabilità dell'override. Dal 10 dicembre il ramo principale notifica ai plugin l'identificativo dell'applicazione attiva. Dal giorno 11 dicembre, PR #71 integrata: versioni semantiche per kaiHEN e correzione del blocco di hbmenu con R. PR #73 aperta: cartelle individuali, avvio automatico e priorità dei plugin.",
-    "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Verificare firmware, componenti e fork; riavviare prima di cambiare build. Issue #68: alcune mod di codice Switch 1 richiedono adattamenti al layout dei moduli; soluzione generale non disponibile.",
+    "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
+    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew.",
+    "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Non è confermato un bypass per firmware 23.5.0 o 23.6.0; verificare la compatibilità dei loader e dei plugin prima di aggiornare. Nessuna prova indipendente della nuova release.",
     "repository": "https://github.com/ouncebrew/kaihen",
-    "releases": "https://github.com/ouncebrew/kaihen/releases",
+    "releases": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
     "history": [
       {
         "date": "2026-12-18",
@@ -113,6 +113,10 @@
       {
         "date": "2026-12-29",
         "text": "Integrate #93 (sessioni FS condivise), #77 (crash report) e #89 (segnalazione crash dei plugin) in main il 29 dicembre. Non una nuova release stabile né supporto a nuovi firmware."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Release ufficiale 1.0.0 (19:32 UTC): hot reload, plugin multicore e memoria condivisa, crash report, nuovo hbmenu e hpak incluso. SmileBASIC 4 unico metodo ufficialmente supportato; Civ VII e Minecraft possono richiedere modifiche. Asset ZIP elencato nella release."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -10569,5 +10573,28 @@
     ],
     "cover": "images/covers/projects/swfence.svg",
     "coverAlt": "SWFence — Filtro di rete per OpenWrt"
+  },
+  {
+    "slug": "drasticds-nx",
+    "name": "DraSticDS_nx",
+    "category": "emulatori",
+    "author": "NaGaa95",
+    "version": "1.3.3",
+    "checkedAt": "2026-12-29",
+    "status": "Release pubblica",
+    "description": "Port nativo del core Android ARM64 di DraStic per Switch e Switch 2.",
+    "requirements": "Ambiente homebrew con memoria piena e JIT; giochi e file BIOS/firmware DS propri. Firmware Switch 2 esatto non dichiarato.",
+    "details": "NRO dedicato Switch 2, sfondo ambientale, Mesa 26.3.3, correzioni Deko3D ed EEPROM, launcher TV 1080p, scansione più rapida, copie in background e SMB.",
+    "limits": "Compatibilità e prestazioni non verificate indipendentemente. Nessun nuovo exploit o supporto firmware 23.5/23.6 dimostrato.",
+    "repository": "https://github.com/NaGaa95/DrasticDS_nx",
+    "releases": "https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "1.3.3 introduce supporto Switch 2. Asset DrasticDS-NX2.nro e DrasticDS.nro elencati nella release ufficiale."
+      }
+    ],
+    "cover": "images/covers/projects/drasticds-nx.svg",
+    "coverAlt": "DraSticDS_nx — Emulazione Nintendo DS"
   }
 ]

@@ -1404,6 +1404,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-drasticds-nx.md",
+      "slug": "drasticds-nx",
+      "title": "DraSticDS_nx 1.3.3 porta l'emulatore Nintendo DS su Switch 2",
+      "description": "Il port di DraStic introduce un NRO dedicato alla nuova console, migliorie grafiche, correzioni ai salvataggi e un launcher TV a 1080p.",
+      "date": "2026-12-29",
+      "category": "emulatori",
+      "projects": [
+        "drasticds-nx"
+      ],
+      "sources": [
+        "https://github.com/NaGaa95/DrasticDS_nx",
+        "https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nagaa95/drasticds_nx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nagaa95/drasticds_nx",
+          "type": "release",
+          "identifier": "1.3.3",
+          "url": "https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3"
+        }
+      ],
+      "versions": [
+        "1.3.3"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-24-driveclub-nx2.md",
       "slug": "driveclub-nx2",
       "title": "DriveClub su Switch 2, quanto cambia fra alimentatore e batteria",
@@ -4014,6 +4044,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-kaihen-100.md",
+      "slug": "kaihen-100",
+      "title": "kaiHEN 1.0.0 è ufficiale: meno riavvii, plugin rinnovati e nuovo hbmenu",
+      "description": "La release del 29 dicembre introduce hot reload, crash report e hpak integrato. Attenzione: molti autoloader devono essere adattati.",
+      "date": "2026-12-29",
+      "category": "jailbreak",
+      "projects": [
+        "kaihen"
+      ],
+      "sources": [
+        "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ouncebrew/kaihen"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0"
+        }
+      ],
+      "versions": [
+        "1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-21-kaihen-crash-splatoon-3.md",
       "slug": "kaihen-crash-splatoon-3",
       "title": "kaiHEN, una correzione in prova per i crash di Splatoon 3 e Silksong",
@@ -4399,7 +4459,8 @@
         "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316",
         "https://github.com/ouncebrew/kaihen/commit/66213ec12610ddbad60aa46a879843168e976faa",
         "https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48",
-        "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
+        "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef",
+        "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -4711,9 +4772,16 @@
           "type": "commit",
           "identifier": "ae516940b287d0f4e4a44e48d5fa7180f12f08ef",
           "url": "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0"
         }
       ],
       "versions": [
+        "1.0.0",
         "20261201.1",
         "20261219.1",
         "v1.0.0"
