@@ -1210,7 +1210,10 @@
       "sources": [
         "https://github.com/Lucas-blip-png/dkb-pc-recomp",
         "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.0",
-        "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1"
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1",
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3",
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp/pull/848",
+        "https://github.com/Lucas-blip-png/dkb-pc-recomp/pull/849"
       ],
       "eventIds": [],
       "repositories": [
@@ -1228,11 +1231,30 @@
           "type": "release",
           "identifier": "v0.7.1",
           "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1"
+        },
+        {
+          "repository": "https://github.com/lucas-blip-png/dkb-pc-recomp",
+          "type": "release",
+          "identifier": "v0.7.3",
+          "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3"
+        },
+        {
+          "repository": "https://github.com/lucas-blip-png/dkb-pc-recomp",
+          "type": "pull",
+          "identifier": "848",
+          "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/pull/848"
+        },
+        {
+          "repository": "https://github.com/lucas-blip-png/dkb-pc-recomp",
+          "type": "pull",
+          "identifier": "849",
+          "url": "https://github.com/Lucas-blip-png/dkb-pc-recomp/pull/849"
         }
       ],
       "versions": [
         "v0.7.0",
-        "v0.7.1"
+        "v0.7.1",
+        "v0.7.3"
       ]
     },
     {
@@ -3835,14 +3857,24 @@
         "joycon2android"
       ],
       "sources": [
-        "https://github.com/JoeGeC/joycon2android"
+        "https://github.com/JoeGeC/joycon2android",
+        "https://github.com/JoeGeC/joycon2android/releases/tag/v3.6.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/joegec/joycon2android"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/joegec/joycon2android",
+          "type": "release",
+          "identifier": "v3.6.0",
+          "url": "https://github.com/JoeGeC/joycon2android/releases/tag/v3.6.0"
+        }
+      ],
+      "versions": [
+        "v3.6.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-22-joycon2mac.md",
@@ -6888,6 +6920,43 @@
       ],
       "versions": [
         "v0.1.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-mkw-pit-stop.md",
+      "slug": "mkw-pit-stop",
+      "title": "Mario Kart World: Pit Stop, la ricompilazione PS5 migliora le gare a quattro giocatori",
+      "description": "Un nuovo intervento nel fork PS5 di mkw-recomp riduce il lavoro sul thread principale. Il test riguarda sei gare, non una nuova release.",
+      "date": "2026-12-29",
+      "category": "porting",
+      "projects": [
+        "mkw-pit-stop"
+      ],
+      "sources": [
+        "https://github.com/exploitizm/mkw-pit-stop",
+        "https://github.com/exploitizm/mkw-pit-stop/releases/tag/ps5-0.5.0",
+        "https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/exploitizm/mkw-pit-stop"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/exploitizm/mkw-pit-stop",
+          "type": "release",
+          "identifier": "ps5-0.5.0",
+          "url": "https://github.com/exploitizm/mkw-pit-stop/releases/tag/ps5-0.5.0"
+        },
+        {
+          "repository": "https://github.com/exploitizm/mkw-pit-stop",
+          "type": "commit",
+          "identifier": "65e2709da772f51865b836f85ffe3c9540577662",
+          "url": "https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662"
+        }
+      ],
+      "versions": [
+        "ps5-0.5.0"
       ]
     },
     {

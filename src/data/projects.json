@@ -5697,14 +5697,14 @@
     "name": "DKB Recomp",
     "author": "Lucas-blip-png",
     "category": "porting",
-    "version": "0.7.1",
+    "version": "0.7.3",
     "status": "Release pubblica (sperimentale)",
     "description": "La ricompilazione nativa aggiunge occlusione ambientale, XeSS, Reflex e frame generation su Linux.",
     "requirements": "Dump personale 1.0.0 o 3.2.0, PC compatibile Vulkan; Windows o Linux, macOS sperimentale.",
-    "details": "Ricompilazione statica ARM64 verso PC con renderer Vulkan; DLSS su Linux e frame generation FSR4 su Linux.",
+    "details": "Ricompilazione statica ARM64 verso PC con renderer Vulkan; DLSS su Linux e frame generation FSR4 su Linux. La 0.7.3 introduce ricompilazione incrementale negli aggiornamenti successivi, launcher con impostazioni, obiettivi e Linux AArch64. Le PR 848 e 849 integrate il 29/12 aggiungono stereo 3D e mod con moduli propri, disattivati per impostazione iniziale.",
     "limits": "Progetto sperimentale, crash ancora aperti e problemi grafici AMD. Nessun test indipendente.",
     "repository": "https://github.com/Lucas-blip-png/dkb-pc-recomp",
-    "releases": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.1",
+    "releases": "https://github.com/Lucas-blip-png/dkb-pc-recomp/releases/tag/v0.7.3",
     "history": [
       {
         "date": "2026-12-18",
@@ -5713,9 +5713,17 @@
       {
         "date": "2026-12-12",
         "text": "La ricompilazione nativa aggiunge occlusione ambientale, XeSS, Reflex e frame generation su Linux."
+      },
+      {
+        "date": "2026-12-23",
+        "text": "0.7.3 pubblicata il 23 dicembre, con aggiornamenti incrementali, launcher rinnovato, localizzazione, NVIDIA Reflex 2 Frame Warp e Linux AArch64. Il primo aggiornamento alla 0.7.3 richiede ancora la ricompilazione completa."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "PR 848 e 849 integrate: stereo 3D disattivato di default, test solo delle viste affiancate; mod con moduli aggiuntivi opzionali, test con modulo interno su gioco 3.2.0, non con mod pubblicata. Sorgenti successivi alla 0.7.3."
       }
     ],
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-29",
     "cover": "images/covers/projects/dkb-recomp.svg",
     "coverAlt": "DKB Recomp — Donkey Kong Bananza su PC"
   },
@@ -5933,19 +5941,23 @@
     "name": "Joycon2Android",
     "author": "JoeGeC",
     "category": "pc-accessori",
-    "version": "Non verificata",
-    "status": "Sorgenti / sperimentale",
+    "version": "3.6.0",
+    "status": "Release pubblica",
     "description": "Joy-Con 2, Pro Controller e controller GameCube NSO come gamepad Android.",
     "requirements": "Android 7 o successivo, BLE; Shizuku per gamepad virtuali.",
-    "details": "Il README descrive fino a otto giocatori, vibrazione HD, DSU per il movimento di quattro giocatori e configurazione Eden e Dolphin. Supporta anche il puntatore tramite Joy-Con 2.",
-    "limits": "Versione e data della release non accertate; nessun test indipendente. Richiede SYNC a ogni connessione.",
+    "details": "Il README descrive fino a otto giocatori, vibrazione HD, DSU per il movimento di quattro giocatori e configurazione Eden e Dolphin. Supporta anche il puntatore tramite Joy-Con 2. La 3.6.0 aggiunge orientamento verticale del singolo Joy-Con, combinazioni di tasti, passaggio fra puntatore in mano e mouse da tavolo, comandi menu e dettatura con Shizuku.",
+    "limits": "Nessun test indipendente. Richiede SYNC a ogni connessione; alcune nuove funzioni richiedono Shizuku.",
     "repository": "https://github.com/JoeGeC/joycon2android",
-    "releases": "https://github.com/JoeGeC/joycon2android/releases",
-    "checkedAt": "2026-12-18",
+    "releases": "https://github.com/JoeGeC/joycon2android/releases/tag/v3.6.0",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Il README descrive fino a otto giocatori, vibrazione HD, DSU per il movimento di quattro giocatori e configurazione Eden e Dolphin. Supporta anche il puntatore tramite Joy-Con 2."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "3.6.0 pubblicata il 29 dicembre con APK, nuovi orientamenti e combinazioni, controlli dei menu, scansione rapida e miglioramenti al mouse."
       }
     ],
     "cover": "images/covers/projects/joycon2android.svg",
@@ -10596,5 +10608,32 @@
     ],
     "cover": "images/covers/projects/drasticds-nx.svg",
     "coverAlt": "DraSticDS_nx — Emulazione Nintendo DS"
+  },
+  {
+    "slug": "mkw-pit-stop",
+    "name": "Mario Kart World: Pit Stop",
+    "author": "exploitizm",
+    "category": "porting",
+    "version": "0.5.0",
+    "checkedAt": "2026-12-29",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Fork di mkw-recomp dedicato alla ricompilazione nativa del gioco Switch 2 su PS5.",
+    "requirements": "PS5 compatibile e modificata; copia propria del gioco 1.0.0, 1.8.0 o 1.9.0. Firmware PS5 preciso non verificato.",
+    "details": "La 0.5.0 del 10 dicembre introduce supporto 1.9.0, DualSense fino a quattro giocatori, mod, salvataggi e trofei. Nei sorgenti del 29 dicembre un thread separato riduce il lavoro di copia delle mappe GPU sul thread principale.",
+    "limits": "Nessun gioco incluso; nessun test indipendente. Il benchmark del 29 dicembre riguarda sei gare a quattro giocatori, non altri scenari; non è una nuova release.",
+    "repository": "https://github.com/exploitizm/mkw-pit-stop",
+    "releases": "https://github.com/exploitizm/mkw-pit-stop/releases/tag/ps5-0.5.0",
+    "history": [
+      {
+        "date": "2026-12-10",
+        "text": "0.5.0: supporto 1.9.0 e DualSense, mod, backup salvataggi e trofei."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Commit 65e2709: benchmark dichiarato con tempo di frame ridotto di circa 0,92 ms in sei gare a quattro giocatori. Modifica ai sorgenti, non release."
+      }
+    ],
+    "cover": "images/covers/projects/mkw-pit-stop.svg",
+    "coverAlt": "Mario Kart World: Pit Stop — Ricompilazione nativa PS5"
   }
 ]
