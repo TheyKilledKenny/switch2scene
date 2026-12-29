@@ -5,7 +5,7 @@ description: "La 0.4.0 avvia anche il gioco base senza aggiornamento 327680. Lo 
 date: "2026-12-19"
 category: porting
 projects: ["mtf-recomp"]
-sources: ["https://github.com/AngeloAscheri/mario-tennis-fever-recomp","https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0","https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0"]
+sources: ["https://github.com/AngeloAscheri/mario-tennis-fever-recomp","https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0","https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0","https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.5"]
 cover: "images/covers/news/mtf-recomp.svg"
 coverAlt: "MTF Recomp — Shader e FSR 3 su Linux"
 ---
@@ -29,3 +29,11 @@ Con la **0.4.0** chi ha la copia base di Mario Tennis Fever può arrivare in cam
 Il filmato iniziale ora conserva entrambi i canali audio. Per chi aveva già configurato la versione precedente cambiano anche i nomi dell’eseguibile e del file delle preferenze, ora `mtf` e `mtf.ini`.
 
 [Note della versione 0.4.0](https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0).
+
+## Aggiornamento del 29 dicembre 2026 — I pulsanti seguono il controller, migliorano gli effetti
+
+La 0.4.5, pubblicata il 27 dicembre, adatta le icone ai controller Xbox, PlayStation, Nintendo e alla tastiera, rispettando le associazioni dei tasti. Corregge anche l'effetto delle palle di fuoco della racchetta. La 0.4.4 aveva reso effettiva l'impostazione della risoluzione interna e ridotto il costo delle ombre.
+
+Nei test dello sviluppatore su Fedora 45 con Radeon RX 6700 XT, le partite libere con il gioco base e l'aggiornamento 327680 si mantengono intorno a 59–60 FPS, con un calo a 49,6 in condizioni di carico concorrente. Le prove delle icone usano controller simulati; la campagna non è stata completata e Steam Deck non è stato misurato. È disponibile un AppImage Linux x86-64; nessun pacchetto Windows o ARM. Serve una copia personale del gioco.
+
+[Fonte originale](https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.5).

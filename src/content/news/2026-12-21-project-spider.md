@@ -5,7 +5,7 @@ description: "Il port sperimentale parte dal gioco Xbox 360. L’autore riporta 
 date: "2026-12-21"
 category: porting
 projects: ["project-spider"]
-sources: ["https://github.com/345688646789-ui/project-spider-nx2","https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9","https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a"]
+sources: ["https://github.com/345688646789-ui/project-spider-nx2","https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9","https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a","https://github.com/345688646789-ui/project-spider-nx2/commit/49fe6b2d4b782bf7d883f31d88c499c978c2f36b","https://github.com/345688646789-ui/project-spider-nx2/blob/49fe6b2d4b782bf7d883f31d88c499c978c2f36b/marvel-spider-man-ps4/README.md"]
 cover: "images/covers/news/project-spider.svg"
 coverAlt: "Project Spider — Shattered Dimensions"
 ---
@@ -29,3 +29,11 @@ La versione **1.2.0** dei sorgenti aggiunge AMD FSR 1.0 e un menu per le imposta
 Il gioco continua a elaborare la scena a circa 30 FPS. Le immagini intermedie rendono più fluido il movimento senza raddoppiare la frequenza con cui il gioco risponde ai comandi.
 
 [Fonte originale](https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a) · [Fonte complementare](https://github.com/345688646789-ui/project-spider-nx2)
+
+## Aggiornamento del 29 dicembre 2026 — La V47 di Shattered Dimensions e lo stato del port PS4
+
+Il commit del 29 dicembre porta i sorgenti di Shattered Dimensions alla 1.3.0 (BUILD_V47). Arrivano antialiasing MSAA 2× con ripiego a 4× se necessario, cache per le letture dei file, una correzione per le risorse dei thread e misure GPU più dettagliate. L'audit alla base delle modifiche è stato eseguito su Linux x86-64. Il README riferisce anche 30 FPS a batteria con V47 e preset che comprende la generazione dei fotogrammi: non è una misura dei soli FPS nativi né un benchmark indipendente.
+
+Il progetto ospita inoltre un port distinto, **Marvel's Spider-Man per PS4**, ancora in alpha. Il README dettagliato indica 7–10 FPS nella Manhattan aperta con V35 e, per la V36 provata il 23 dicembre, circa 8,4 minuti per caricare il salvataggio e un nuovo crash GPU. Le prestazioni delle build precedenti non vanno attribuite alla V36. Il riferimento dei test è firmware 23.0.1 con kaiHEN; non ci sono binari pronti e servono copie personali dei rispettivi giochi.
+
+[Fonte originale](https://github.com/345688646789-ui/project-spider-nx2/commit/49fe6b2d4b782bf7d883f31d88c499c978c2f36b) · [Stato del port PS4](https://github.com/345688646789-ui/project-spider-nx2/blob/49fe6b2d4b782bf7d883f31d88c499c978c2f36b/marvel-spider-man-ps4/README.md).

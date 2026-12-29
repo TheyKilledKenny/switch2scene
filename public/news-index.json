@@ -5774,7 +5774,8 @@
         "https://github.com/zortos293/Lichii/commit/f876081134ba732186816d0969bab28d44527a0c",
         "https://github.com/zortos293/Lichii/commit/b473b4198d0b703e60f57b3ec29008956b93635e",
         "https://github.com/zortos293/Lichii/commit/e4892a73fda5fcfcb348eeafaf4cb2c61becb23a",
-        "https://github.com/zortos293/Lichii/commit/5e8a152b3e3980f60aca1fd4f1f0bc879772b80e"
+        "https://github.com/zortos293/Lichii/commit/5e8a152b3e3980f60aca1fd4f1f0bc879772b80e",
+        "https://github.com/zortos293/Lichii/releases/tag/build-861"
       ],
       "eventIds": [],
       "repositories": [
@@ -5900,6 +5901,12 @@
           "type": "commit",
           "identifier": "5e8a152b3e3980f60aca1fd4f1f0bc879772b80e",
           "url": "https://github.com/zortos293/Lichii/commit/5e8a152b3e3980f60aca1fd4f1f0bc879772b80e"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "build-861",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/build-861"
         }
       ],
       "versions": [
@@ -5908,7 +5915,8 @@
         "build-715",
         "build-731",
         "build-753",
-        "build-797"
+        "build-797",
+        "build-861"
       ]
     },
     {
@@ -6845,7 +6853,8 @@
       "sources": [
         "https://github.com/AngeloAscheri/mario-tennis-fever-recomp",
         "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.3.0",
-        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0"
+        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0",
+        "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.5"
       ],
       "eventIds": [],
       "repositories": [
@@ -6863,11 +6872,18 @@
           "type": "release",
           "identifier": "v0.4.0",
           "url": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.0"
+        },
+        {
+          "repository": "https://github.com/angeloascheri/mario-tennis-fever-recomp",
+          "type": "release",
+          "identifier": "v0.4.5",
+          "url": "https://github.com/AngeloAscheri/mario-tennis-fever-recomp/releases/tag/v0.4.5"
         }
       ],
       "versions": [
         "v0.3.0",
-        "v0.4.0"
+        "v0.4.0",
+        "v0.4.5"
       ]
     },
     {
@@ -7601,6 +7617,44 @@
         "v1.0.2-Stable",
         "v1.0.3-RC1",
         "v1.0.5"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-nsd.md",
+      "slug": "nsd",
+      "title": "NSD: un nuovo formato per archiviare giochi Switch e Switch 2",
+      "description": "Ben216k propone un archivio a blocchi con aggiornamenti delta e supporto ai titoli multiprogramma. È già disponibile una prima versione degli strumenti, ma la specifica è ancora in evoluzione.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "nsd"
+      ],
+      "sources": [
+        "https://github.com/Ben216k/NSD",
+        "https://github.com/Ben216k/NSD/blob/cc96893f4dc01670b5d5fec18bc4a694f1a48c75/SPEC.md",
+        "https://github.com/Ben216k/NSD/commit/cc96893f4dc01670b5d5fec18bc4a694f1a48c75",
+        "https://github.com/Ben216k/NSD/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ben216k/nsd"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ben216k/nsd",
+          "type": "commit",
+          "identifier": "cc96893f4dc01670b5d5fec18bc4a694f1a48c75",
+          "url": "https://github.com/Ben216k/NSD/commit/cc96893f4dc01670b5d5fec18bc4a694f1a48c75"
+        },
+        {
+          "repository": "https://github.com/ben216k/nsd",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Ben216k/NSD/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
       ]
     },
     {
@@ -8941,7 +8995,8 @@
       ],
       "sources": [
         "https://github.com/AugBye/NX2-Toolkit",
-        "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.5"
+        "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.5",
+        "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.9"
       ],
       "eventIds": [],
       "repositories": [
@@ -8953,10 +9008,17 @@
           "type": "release",
           "identifier": "v1.0.5",
           "url": "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.5"
+        },
+        {
+          "repository": "https://github.com/augbye/nx2-toolkit",
+          "type": "release",
+          "identifier": "v1.0.9",
+          "url": "https://github.com/AugBye/NX2-Toolkit/releases/tag/v1.0.9"
         }
       ],
       "versions": [
-        "v1.0.5"
+        "v1.0.5",
+        "v1.0.9"
       ]
     },
     {
@@ -11252,7 +11314,9 @@
       "sources": [
         "https://github.com/345688646789-ui/project-spider-nx2",
         "https://github.com/345688646789-ui/project-spider-nx2/commit/df9ea0c8be19e28340bd6764fc7f279cdc9a83a9",
-        "https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a"
+        "https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a",
+        "https://github.com/345688646789-ui/project-spider-nx2/commit/49fe6b2d4b782bf7d883f31d88c499c978c2f36b",
+        "https://github.com/345688646789-ui/project-spider-nx2/blob/49fe6b2d4b782bf7d883f31d88c499c978c2f36b/marvel-spider-man-ps4/README.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -11270,6 +11334,12 @@
           "type": "commit",
           "identifier": "755591505ead56628af9cd25e5ca5d1c85b7b49a",
           "url": "https://github.com/345688646789-ui/project-spider-nx2/commit/755591505ead56628af9cd25e5ca5d1c85b7b49a"
+        },
+        {
+          "repository": "https://github.com/345688646789-ui/project-spider-nx2",
+          "type": "commit",
+          "identifier": "49fe6b2d4b782bf7d883f31d88c499c978c2f36b",
+          "url": "https://github.com/345688646789-ui/project-spider-nx2/commit/49fe6b2d4b782bf7d883f31d88c499c978c2f36b"
         }
       ],
       "versions": []
