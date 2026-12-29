@@ -4113,6 +4113,62 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-29-kaihen-manager.md",
+      "slug": "kaihen-manager",
+      "title": "KaiHEN Manager 2.3.0 gestisce versioni, backup e plugin direttamente su Switch 2",
+      "description": "Il fork indipendente di kaiHEN Updater introduce un'interfaccia per scegliere le versioni di kaiHEN e gestire i plugin. La nuova schermata non è ancora stata provata sulla console.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "kaihen-manager",
+        "kaihen-updater"
+      ],
+      "sources": [
+        "https://github.com/kusan-reveur/kaihen-manager",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kusan-reveur/kaihen-manager",
+        "https://github.com/ouncebrew/kaihen-updater"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "2.3.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "2.2.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "2.1.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "2.0.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0"
+        }
+      ],
+      "versions": [
+        "2.0.0",
+        "2.1.0",
+        "2.2.0",
+        "2.3.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-01-kaihen-plugin-cheat-exlaunch.md",
       "slug": "kaihen-plugin-cheat-exlaunch",
       "title": "kaiHEN apre ai cheat engine: plugin, mod del codice e homebrew dai giochi Switch 1",

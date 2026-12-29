@@ -10472,5 +10472,28 @@
     ],
     "cover": "images/covers/projects/kar-recomp.svg",
     "coverAlt": "kar-recomp — La ricompilazione per PC"
+  },
+  {
+    "slug": "kaihen-manager",
+    "name": "KaiHEN Manager",
+    "author": "kusan-reveur",
+    "category": "homebrew",
+    "version": "2.3.0",
+    "checkedAt": "2026-12-29",
+    "status": "Release sperimentale",
+    "description": "Il fork indipendente di kaiHEN Updater introduce un'interfaccia per scegliere le versioni di kaiHEN e gestire i plugin. La nuova schermata non è ancora stata provata sulla console.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu già funzionanti. Firmware di riferimento della scena: 23.0.1; il README non indica un firmware numerico testato per questo programma. Nessun supporto dimostrato per 23.5.0 o 23.6.0.",
+    "details": "Fork indipendente di kaiHEN Updater: selezione delle versioni e dei fork, backup verificato dei file di kaiHEN, ricarica a caldo quando supportata, gestione dei plugin e lettura della blacklist locale. La 2.3.0 mostra le versioni dei plugin quando disponibili.",
+    "limits": "Software beta: l'autore riferisce che la 2.0.0 funziona sulla propria console; la schermata plugin delle versioni successive non è stata verificata su hardware. Rischi di brick, ban e perdita di dati; i backup interni non comprendono i plugin.",
+    "repository": "https://github.com/kusan-reveur/kaihen-manager",
+    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Pubblicate le versioni 2.0.0–2.3.0 con interfaccia ridisegnata e gestione dei plugin; la release 2.3.0 include il file NRO."
+      }
+    ],
+    "cover": "images/covers/projects/kaihen-manager.svg",
+    "coverAlt": "KaiHEN Manager — Gestione di kaiHEN e plugin"
   }
 ]
