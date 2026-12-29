@@ -725,7 +725,9 @@
         "https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3",
         "https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52",
         "https://github.com/ouncebrew/kaihen/pull/89",
-        "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0"
+        "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0",
+        "https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48",
+        "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
       ],
       "eventIds": [],
       "repositories": [
@@ -787,6 +789,18 @@
           "type": "release",
           "identifier": "v1.3.0",
           "url": "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "87c460fadfa3f4c54484d4d24d2d5e271935cb48",
+          "url": "https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "ae516940b287d0f4e4a44e48d5fa7180f12f08ef",
+          "url": "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
         }
       ],
       "versions": [
@@ -4382,7 +4396,10 @@
         "https://github.com/ouncebrew/kaihen/issues/91",
         "https://github.com/ouncebrew/kaihen/pull/93",
         "https://github.com/ouncebrew/kaihen/commit/fc233a0618d8b3b5e1fbdfd3e2056612798c0f17",
-        "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316"
+        "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316",
+        "https://github.com/ouncebrew/kaihen/commit/66213ec12610ddbad60aa46a879843168e976faa",
+        "https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48",
+        "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
       ],
       "eventIds": [],
       "repositories": [
@@ -4676,6 +4693,24 @@
           "type": "commit",
           "identifier": "e4006efc2264f46fea6f303a1cbeb8dc5441a316",
           "url": "https://github.com/ouncebrew/kaihen/commit/e4006efc2264f46fea6f303a1cbeb8dc5441a316"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "66213ec12610ddbad60aa46a879843168e976faa",
+          "url": "https://github.com/ouncebrew/kaihen/commit/66213ec12610ddbad60aa46a879843168e976faa"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "87c460fadfa3f4c54484d4d24d2d5e271935cb48",
+          "url": "https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "ae516940b287d0f4e4a44e48d5fa7180f12f08ef",
+          "url": "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
         }
       ],
       "versions": [

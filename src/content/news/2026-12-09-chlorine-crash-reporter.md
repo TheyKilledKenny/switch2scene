@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: homebrew
 featured: false
 projects: ["chlorine"]
-sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1","https://github.com/Ben216k/Chlorine","https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060","https://github.com/ouncebrew/kaihen/pull/77","https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3","https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52","https://github.com/ouncebrew/kaihen/pull/89","https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0"]
+sources: ["https://github.com/Ben216k/Chlorine/releases/tag/v1.1.1","https://github.com/Ben216k/Chlorine","https://github.com/Ben216k/kaihen/releases/tag/20261207.chlorine","https://github.com/ouncebrew/kaihen/pull/66","https://github.com/Ben216k/Chlorine/commit/730e1ea9680c550ee756f6bff8b8f2038a95f060","https://github.com/ouncebrew/kaihen/pull/77","https://github.com/Ben216k/Chlorine/commit/323530c0f3a9413393aaa4d80af3ccb8a18e58c3","https://github.com/Ben216k/Chlorine/commit/2bab81c184050f591a0e3de894d205e1338c9f52","https://github.com/ouncebrew/kaihen/pull/89","https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0","https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48","https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"]
 cover: "images/covers/news/chlorine-crash-reporter.svg"
 coverAlt: "Chlorine — Diagnostica dei crash"
 ---
@@ -52,3 +52,9 @@ La versione del 28 dicembre spiega quando non riuscirà a intercettare nuovi arr
 La vista completa include errori raccolti da altri componenti. L’autore avverte che alcuni rapporti possono contenere il numero di serie della console e i nomi delle reti Wi-Fi. Evitate di pubblicare quei file.
 
 [Fonte 1](https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0)
+
+## Aggiornamento del 29 dicembre 2026 — La diagnostica entra nel codice upstream di kaiHEN
+
+Le proposte [#77](https://github.com/ouncebrew/kaihen/pull/77) e [#89](https://github.com/ouncebrew/kaihen/pull/89) sono state integrate nel ramo principale alle 18:09 UTC del 29 dicembre: la prima riguarda i rapporti di crash integrati, la seconda la segnalazione degli arresti dei plugin. Chlorine resta uno strumento distinto per consultare i rapporti. Le nuove funzioni non sono ancora confermate nella release stabile di kaiHEN e non intercettano ogni arresto; resta valido l'avviso sui dati potenzialmente sensibili nei log. Firmware di riferimento della scena 23.0.1, nessun nuovo firmware supportato dimostrato.
+
+[Merge della diagnostica](https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48) · [Merge dei report plugin](https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef)

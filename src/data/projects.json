@@ -109,6 +109,10 @@
       {
         "date": "2026-12-29",
         "text": "Integrate in main le PR #76 (congelamento delle applet con mod RomFS) e #80 (crash durante enumerazione dei moduli attach). Non equivalgono a una nuova release stabile."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Integrate #93 (sessioni FS condivise), #77 (crash report) e #89 (segnalazione crash dei plugin) in main il 29 dicembre. Non una nuova release stabile né supporto a nuovi firmware."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -3437,7 +3441,7 @@
     "limits": "Sostituisce creport e scrive nella cronologia errori; rischio ban esplicitamente dichiarato. Non intercetta tutti i crash.",
     "repository": "https://github.com/Ben216k/Chlorine",
     "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-17",
@@ -3462,6 +3466,10 @@
       {
         "date": "2026-12-28",
         "text": "La versione del 28 dicembre spiega quando non riuscirà a intercettare nuovi arresti. Legge anche i rapporti di kaihen-creport e mostra il nome dei programmi di sistema e dei plugin al posto degli identificativi numerici. La vista completa include errori raccolti da altri componenti. L’autore avverte che alcuni rapporti possono contenere il numero di serie della console e i nomi delle reti Wi-Fi. Evitate di pubblicare quei file."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Integrate le PR upstream kaiHEN #77 e #89; diagnostica nel codice main, non ancora in una nuova release stabile. Chlorine resta un visualizzatore distinto."
       }
     ],
     "cover": "images/covers/projects/chlorine.svg",
@@ -10538,5 +10546,28 @@
     ],
     "cover": "images/covers/projects/fable2-switch2.svg",
     "coverAlt": "Fable II — Ricompilazione da Xbox 360"
+  },
+  {
+    "slug": "swfence",
+    "name": "SWFence",
+    "category": "pc-accessori",
+    "author": "byizmysh",
+    "version": "0.4.0",
+    "status": "Release pubblica",
+    "description": "Filtro di rete per Nintendo Switch e Switch 2 su router OpenWrt.",
+    "requirements": "OpenWrt 24.10.x oppure 25.12.x, firewall4/nftables e LuCI; router in grado di vedere il MAC originale della console.",
+    "details": "Consente accesso alla rete locale e blocca per impostazione predefinita il traffico Internet dei dispositivi registrati. Supporta eccezioni IPv4 e domini, diagnostica e rollback della configurazione.",
+    "limits": "Non è una garanzia contro ban o aggiornamenti. Protezione limitata al router configurato; NAT a valle, accelerazione, VLAN e percorsi alternativi richiedono verifiche specifiche. Nessun test indipendente.",
+    "repository": "https://github.com/byizmysh/SWFence",
+    "releases": "https://github.com/byizmysh/SWFence/releases/tag/v0.4.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-11-16",
+        "text": "Release 0.4.0: correzioni dell'applicazione delle impostazioni in LuCI e della diagnostica HTTP locale."
+      }
+    ],
+    "cover": "images/covers/projects/swfence.svg",
+    "coverAlt": "SWFence — Filtro di rete per OpenWrt"
   }
 ]
