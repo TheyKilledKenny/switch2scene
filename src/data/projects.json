@@ -5445,14 +5445,14 @@
     "name": "XC2 NS2 Recomp",
     "author": "weile10000",
     "category": "porting",
-    "version": "v0.5.0",
+    "version": "v0.6.1",
     "status": "Release",
     "description": "Nuove texture, armi e grafica su PC",
     "requirements": "Dump retail 3.0.1; Windows 11 x64",
-    "details": "XC2 NS2 Recomp 0.4.1",
-    "limits": "Linux e Windows 10 best effort",
+    "details": "0.6.1: cache texture Vulkan, stabilità e HUD ultrawide regolabile.",
+    "limits": "Windows 10 e Linux best effort; compatibilità GPU non universale.",
     "repository": "https://github.com/weile10000/xc2-ns2-recomp",
-    "releases": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.0",
+    "releases": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.6.1",
     "history": [
       {
         "date": "2026-12-20",
@@ -5465,9 +5465,13 @@
       {
         "date": "2026-12-20",
         "text": "Dal 20 dicembre la ricompilazione per PC identifica automaticamente il tipo di materiale prima di applicare i riflessi. Se manca una corrispondenza, torna al metodo precedente. La modifica nei sorgenti punta a ridurre gli effetti metallici fuori posto."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La release del 29 dicembre migliora il riutilizzo delle texture Vulkan per ridurre i blocchi durante l'esplorazione e corregge problemi della resa grafica e del passaggio dal controllo di una Blade al combattimento. Sugli schermi 21:9 e 32:9, gli elementi dell'interfaccia si adattano ai bordi e la scala dell'HUD è regolabile; alcuni elementi richiedono ancora ritocchi. Le note descrivono anche correzioni per la stabilità del renderer e del launcher."
       }
     ],
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-29",
     "cover": "images/covers/projects/xc2-ns2-recomp.svg",
     "coverAlt": "XC2 NS2 Recomp — Nuove texture, armi e grafica su PC"
   },
@@ -6136,15 +6140,15 @@
     "name": "Swap2-Native",
     "author": "mamcjr",
     "category": "porting",
-    "version": "0.2.7-beta",
+    "version": "0.2.8-beta",
     "status": "Sperimentale",
     "description": "Giochi Switch 2 nativi su Android",
     "requirements": "Android 13+, ARM64, dump personale compatibile; requisiti GPU e RAM variabili.",
-    "details": "Fork di Banana Native con esecuzione ARM64 e NVN2 su Vulkan. Il progetto Turnip associato offre un driver Adreno personalizzato.",
-    "limits": "Beta sperimentale; test Mali dichiarato dall'autore, compatibilità non generalizzabile.",
+    "details": "Beta 0.2.8: correzioni grafiche, memoria e shader; nuovi profili sperimentali.",
+    "limits": "Test dichiarato su POCO F7 Ultra con Ocarina e Bananza; RE Requiem e FFVII Rebirth non giocabili. Ricostruzione shader al primo avvio.",
     "repository": "https://github.com/mamcjr/Swap2-Native",
-    "releases": "https://github.com/mamcjr/Swap2-Native/releases",
-    "checkedAt": "2026-12-18",
+    "releases": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-18",
@@ -6153,6 +6157,10 @@
       {
         "date": "2026-12-18",
         "text": "Beta 0.2.7: conversione texture per Mali/Xclipse e riduzione memoria dichiarata per Pokopia 3.0.0."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La beta del 29 dicembre interviene sui blocchi iniziali di Donkey Kong Bananza, sullo sfarfallio della vegetazione in Ocarina of Time e su una scena nera di Yoshi. Cambia il formato degli shader: al primo avvio ogni gioco deve ricostruire la propria cache. Il sistema gestisce meglio la pressione sulla memoria e alcuni limiti delle GPU Mali."
       }
     ],
     "cover": "images/covers/projects/swap2-native.svg",
@@ -7060,15 +7068,15 @@
     "name": "Recompia",
     "category": "porting",
     "author": "Dittobyte",
-    "version": "0.25.9",
+    "version": "0.28.10",
     "status": "In sviluppo",
     "description": "Ricompilazione di Pokémon Pokopia per PC e Android.",
     "requirements": "Dati della propria copia di Pokopia per Switch 2.",
-    "details": "Supporto per mod e obiettivi.",
-    "limits": "La compatibilità multiplayer dipende dalle versioni usate.",
+    "details": "0.28.10: correzioni co-op, input Android e diagnostica.",
+    "limits": "Server e client co-op vanno aggiornati insieme; nessun test indipendente.",
     "repository": "https://github.com/Dittobyte/Recompia",
-    "releases": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9",
-    "checkedAt": "2026-12-20",
+    "releases": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-20",
@@ -7077,6 +7085,10 @@
       {
         "date": "2026-12-20",
         "text": "Release 0.25.9 confermata. Controllo delle mod ufficiali all’avvio e progressi degli obiettivi separati per giocatore."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il 29 dicembre il progetto ha pubblicato una release che corregge diversi problemi della modalità cooperativa: dialoghi con i commercianti, associazione delle amicizie nel Pokédex, completamento della missione di Eevee e interazioni con i Pokémon. Le note chiedono di aggiornare insieme server e giocatori. Su Android sono stati corretti i trigger ZL/ZR dei controller che li espongono come pulsanti digitali; migliorano anche i log di uscita e la gestione delle texture su alcune GPU Mali."
       }
     ],
     "cover": "images/covers/projects/recompia.svg",

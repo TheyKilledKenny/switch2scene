@@ -6799,7 +6799,8 @@
         "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.25",
         "https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622",
         "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.26",
-        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27"
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27",
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.28"
       ],
       "eventIds": [],
       "repositories": [
@@ -6829,12 +6830,19 @@
           "type": "release",
           "identifier": "v0.1.27",
           "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27"
+        },
+        {
+          "repository": "https://github.com/adriadam10/mkw-recomp",
+          "type": "release",
+          "identifier": "v0.1.28",
+          "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.28"
         }
       ],
       "versions": [
         "v0.1.25",
         "v0.1.26",
-        "v0.1.27"
+        "v0.1.27",
+        "v0.1.28"
       ]
     },
     {
@@ -11677,7 +11685,8 @@
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.5",
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.6",
         "https://github.com/Dittobyte/Recompia/commit/a4cc2203a1b3ef3100e58c79a8076a3a6055ede1",
-        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9"
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9",
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10"
       ],
       "eventIds": [],
       "repositories": [
@@ -11713,13 +11722,20 @@
           "type": "release",
           "identifier": "v0.25.9",
           "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9"
+        },
+        {
+          "repository": "https://github.com/dittobyte/recompia",
+          "type": "release",
+          "identifier": "v0.28.10",
+          "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10"
         }
       ],
       "versions": [
         "v0.25.4",
         "v0.25.5",
         "v0.25.6",
-        "v0.25.9"
+        "v0.25.9",
+        "v0.28.10"
       ]
     },
     {
@@ -13431,7 +13447,8 @@
       "sources": [
         "https://github.com/mamcjr/Swap2-Native",
         "https://github.com/mamcjr/Swap2-Turnip",
-        "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta"
+        "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta",
+        "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta"
       ],
       "eventIds": [],
       "repositories": [
@@ -13444,10 +13461,17 @@
           "type": "release",
           "identifier": "v0.2.7-beta",
           "url": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta"
+        },
+        {
+          "repository": "https://github.com/mamcjr/swap2-native",
+          "type": "release",
+          "identifier": "v0.2.8-beta",
+          "url": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta"
         }
       ],
       "versions": [
-        "v0.2.7-beta"
+        "v0.2.7-beta",
+        "v0.2.8-beta"
       ]
     },
     {
@@ -15320,7 +15344,8 @@
       "sources": [
         "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.4.1",
         "https://github.com/weile10000/xc2-ns2-recomp/commit/71cac71765802b7cf9fa0ee6097d6bc021bbeef8",
-        "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.0"
+        "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.0",
+        "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.6.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -15344,11 +15369,18 @@
           "type": "release",
           "identifier": "v0.5.0",
           "url": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.5.0"
+        },
+        {
+          "repository": "https://github.com/weile10000/xc2-ns2-recomp",
+          "type": "release",
+          "identifier": "v0.6.1",
+          "url": "https://github.com/weile10000/xc2-ns2-recomp/releases/tag/v0.6.1"
         }
       ],
       "versions": [
         "v0.4.1",
-        "v0.5.0"
+        "v0.5.0",
+        "v0.6.1"
       ]
     },
     {
