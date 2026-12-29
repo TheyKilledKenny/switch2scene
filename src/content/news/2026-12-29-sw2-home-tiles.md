@@ -5,7 +5,7 @@ description: "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere 
 date: "2026-12-29"
 category: homebrew
 projects: ["sw2-home-tiles"]
-sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0"]
+sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0"]
 cover: "images/covers/news/sw2-home-tiles.svg"
 coverAlt: "sw2-home-tiles — Una tessera per ogni app"
 ---
@@ -27,3 +27,9 @@ Il rilevamento di un programma durante la scansione non garantisce che la sua ic
 ## Aggiornamento del 29 dicembre 2026 — Precisazione sui requisiti e sul database HOME
 
 Le note originali della 0.1.0 indicano espressamente il firmware 23.0.1 e una build kaiHEN con protocollo 14 e arresto cooperativo dei plugin. La modifica agisce sul filesystem in memoria e scrive nel database dei titoli: l'autore raccomanda il backup della configurazione e sconsiglia l'uso simultaneo del vecchio mounter CivSwitchNativeLoader. Dopo uno spegnimento normale le tessere scompaiono, ma il contenuto installato resta sulla console. I test su PC simulano i servizi della console e non dimostrano il comportamento della HOME su hardware reale.
+
+## Aggiornamento del 29 dicembre 2026 — La 0.3.0 corregge l'avvio dei giochi
+
+La release 0.3.0 del 29 dicembre (19:45 UTC) corregge un problema che impediva l'avvio di alcune cartucce con aggiornamenti e di alcuni titoli installati mentre Home Tiles era attivo. Gli NRO ricevono ora un ambiente, una gestione della memoria e un'interfaccia simili a quelli di hbloader. Il plugin elimina soltanto il salvataggio vuoto che ha creato, preservando quelli utilizzati da giochi e homebrew. Sono disponibili il plugin NSO e il gestore NRO opzionale. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main; non dichiara esplicitamente un test con la nuova 1.0.0. Le correzioni non sono state verificate indipendentemente. Restano valide le precauzioni relative al database dei titoli.
+
+[Release 0.3.0]( https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0)

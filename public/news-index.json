@@ -9888,6 +9888,38 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-29-openscreamer-rally-switch2.md",
+      "slug": "openscreamer-rally-switch2",
+      "title": "Screamer Rally su Switch 2: il port Vulkan punta ai 60 FPS",
+      "description": "Un nuovo kit porta su Switch 2 la variante 3Dfx di Screamer Rally. L'autore dichiara gare a 60 FPS e grafica 3D a 1280 × 960.",
+      "date": "2026-12-29",
+      "category": "porting",
+      "projects": [
+        "openscreamer-rally-switch2"
+      ],
+      "sources": [
+        "https://github.com/Paskale84/openscreamer-rally-switch2-kit",
+        "https://github.com/Paskale84/openscreamer-rally-switch2-kit/commit/10f9d0f39878d2d91e82f6765b626ae2bc5e74af",
+        "https://github.com/Zer0one/openscreamer",
+        "https://github.com/ItsDanik/openscreamer"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsdanik/openscreamer",
+        "https://github.com/paskale84/openscreamer-rally-switch2-kit",
+        "https://github.com/zer0one/openscreamer"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/paskale84/openscreamer-rally-switch2-kit",
+          "type": "commit",
+          "identifier": "10f9d0f39878d2d91e82f6765b626ae2bc5e74af",
+          "url": "https://github.com/Paskale84/openscreamer-rally-switch2-kit/commit/10f9d0f39878d2d91e82f6765b626ae2bc5e74af"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-27-openscreamer-switch2.md",
       "slug": "openscreamer-switch2",
       "title": "Screamer e Screamer 2 su Switch 2, pubblicato il kit per compilare il port",
@@ -12562,6 +12594,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-segarally-switch2.md",
+      "slug": "segarally-switch2",
+      "title": "Sega Rally Championship: l'arcade del 1995 gira su Switch 2 con Vulkan",
+      "description": "Il kit adatta sega-rally-recomp a Switch 2. L'autore dichiara 57,5 FPS stabili, formato panoramico e vibrazione su console reale.",
+      "date": "2026-12-29",
+      "category": "porting",
+      "projects": [
+        "segarally-switch2"
+      ],
+      "sources": [
+        "https://github.com/Paskale84/segarally-switch2-kit",
+        "https://github.com/Paskale84/segarally-switch2-kit/commit/316e3efce4b2af45ffc3deb6cb73995c06b91460",
+        "https://github.com/LaurentGarcia/sega-rally-recomp"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/laurentgarcia/sega-rally-recomp",
+        "https://github.com/paskale84/segarally-switch2-kit"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/paskale84/segarally-switch2-kit",
+          "type": "commit",
+          "identifier": "316e3efce4b2af45ffc3deb6cb73995c06b91460",
+          "url": "https://github.com/Paskale84/segarally-switch2-kit/commit/316e3efce4b2af45ffc3deb6cb73995c06b91460"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-19-simpleftp-ounce.md",
       "slug": "simpleftp-ounce",
       "title": "SimpleFTP-Ounce apre la microSD al PC via FTP. Occhio a chi è in rete",
@@ -13248,7 +13310,8 @@
       ],
       "sources": [
         "https://github.com/ItsNerisma/sw2-home-tiles",
-        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0"
+        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0",
+        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -13260,10 +13323,17 @@
           "type": "release",
           "identifier": "v0.1.0",
           "url": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0"
         }
       ],
       "versions": [
-        "v0.1.0"
+        "v0.1.0",
+        "v0.3.0"
       ]
     },
     {

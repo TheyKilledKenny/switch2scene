@@ -8165,7 +8165,7 @@
     "version": "0.11.1",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
-    "requirements": "È una libreria da integrare nel proprio progetto. Le finestre sovrapposte al gioco richiedono un plugin kaiHEN compatibile.",
+    "requirements": "Le note della 0.11.1 indicano kaiHEN 1.0.0 o successivo; Lite Salt per il contatore FPS sulle nuove build. Incompatibile con Ultrahand in modalità overlay.",
     "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller.",
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
@@ -8211,6 +8211,10 @@
       {
         "date": "2026-12-29",
         "text": "Nelle build di kaiHEN successive alla rimozione del contatore integrato, nx2-imgui ora legge i fotogrammi da Lite Salt. Funziona anche con i giochi a 64 bit della prima Switch. In questa configurazione manca la lettura del carico CPU. La combinazione ZL, ZR e meno apre sempre la lista dei plugin, anche quando soltanto uno ha un menu. Con le vecchie build di kaiHEN la gestione degli FPS rimane invariata. Ultrahand e nx2-imgui in modalità overlay restano incompatibili tra loro."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Le note della release 0.11.1 confermano il pacchetto ZIP pubblicato il 29 dicembre alle 08:00 UTC e indicano ora kaiHEN 1.0.0 o successivo come requisito. Il salvataggio dei codici non sovrascrive più un file danneggiato o illeggibile; il menu segnala la riga problematica. Con Lite Salt tornano gli FPS, ma non il carico CPU; restano visibili temperatura, batteria e carico GPU. L'overlay non può convivere con Ultrahand. Non abbiamo effettuato test sulla console."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -9996,14 +10000,14 @@
     "name": "sw2-home-tiles",
     "category": "homebrew",
     "author": "ItsNerisma",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "status": "In sviluppo",
     "description": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew.",
-    "requirements": "Firmware 23.0.1, kaiHEN recente con protocollo 14 e arresto cooperativo dei plugin; 20261201.1 insufficiente.",
-    "details": "Il plugin controlla la cartella switch sulla microSD e le sue sottocartelle immediate. Riconosce applicazioni NRO e NSO e permette di escludere quelle che non si vogliono vedere nella schermata principale.",
+    "requirements": "Firmware 23.0.1 e build recente kaiHEN main; compatibilità con 1.0.0 non esplicitamente testata nelle note.",
+    "details": "La 0.3.0 migliora la compatibilità NRO e corregge l'avvio di alcuni titoli installati e cartucce aggiornate; non lascia più salvataggi vuoti propri.",
     "limits": "Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni. Scrive nel database titoli: backup della configurazione consigliato; il contenuto resta installato dopo lo spegnimento.",
     "repository": "https://github.com/ItsNerisma/sw2-home-tiles",
-    "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0",
+    "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0",
     "checkedAt": "2026-12-29",
     "history": [
       {
@@ -10013,6 +10017,10 @@
       {
         "date": "2026-12-29",
         "text": "Precisati firmware 23.0.1, kaiHEN protocollo 14, scrittura sul database titoli e backup. Nessuna release 0.1.1 confermata."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La release 0.3.0 del 29 dicembre (19:45 UTC) corregge un problema che impediva l'avvio di alcune cartucce con aggiornamenti e di alcuni titoli installati mentre Home Tiles era attivo. Gli NRO ricevono ora un ambiente, una gestione della memoria e un'interfaccia simili a quelli di hbloader. Il plugin elimina soltanto il salvataggio vuoto che ha creato, preservando quelli utilizzati da giochi e homebrew. Sono disponibili il plugin NSO e il gestore NRO opzionale. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main; non dichiara esplicitamente un test con la nuova 1.0.0. Le correzioni non sono state verificate indipendentemente. Restano valide le precauzioni relative al database dei titoli."
       }
     ],
     "cover": "images/covers/projects/sw2-home-tiles.svg",
@@ -10635,5 +10643,51 @@
     ],
     "cover": "images/covers/projects/mkw-pit-stop.svg",
     "coverAlt": "Mario Kart World: Pit Stop — Ricompilazione nativa PS5"
+  },
+  {
+    "slug": "segarally-switch2",
+    "name": "Sega Rally Championship per Switch 2",
+    "category": "porting",
+    "author": "Paskale84",
+    "version": "Sorgenti (0.4)",
+    "status": "In sviluppo",
+    "description": "Il kit adatta sega-rally-recomp a Switch 2. L'autore dichiara 57,5 FPS stabili, formato panoramico e vibrazione su console reale.",
+    "requirements": "kaiHEN, ROM originali della revisione B di Sega Rally Championship, Linux o WSL con Docker per compilare. Firmware numerico non specificato.",
+    "details": "Adattamento della ricompilazione statica di LaurentGarcia: grafica 3D Vulkan, tre core dedicati a gioco, audio e video, formato 16:9 non stirato e vibrazione direzionale.",
+    "limits": "Nessun binario o ROM nel repository. Misura di 57,5 FPS riferita alla 0.3 e dichiarata dall'autore; la 0.4 è dichiarata testata. In 16:9 alcuni elementi possono comparire ai lati. Nessun test indipendente.",
+    "repository": "https://github.com/Paskale84/segarally-switch2-kit",
+    "releases": "https://github.com/Paskale84/segarally-switch2-kit",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Il kit adatta sega-rally-recomp a Switch 2. L'autore dichiara 57,5 FPS stabili, formato panoramico e vibrazione su console reale."
+      }
+    ],
+    "cover": "images/covers/projects/segarally-switch2.svg",
+    "coverAlt": "Sega Rally Championship — Arcade Model 2 su Switch 2"
+  },
+  {
+    "slug": "openscreamer-rally-switch2",
+    "name": "OpenScreamer Rally per Switch 2",
+    "category": "porting",
+    "author": "Paskale84",
+    "version": "Sorgenti (0.3.0)",
+    "status": "In sviluppo",
+    "description": "Un nuovo kit porta su Switch 2 la variante 3Dfx di Screamer Rally. L'autore dichiara gare a 60 FPS e grafica 3D a 1280 × 960.",
+    "requirements": "kaiHEN, dati del gioco originale, Linux o WSL con Docker. Firmware numerico non indicato.",
+    "details": "Kit derivato dal fork OpenScreamer di Zer0one, grafica 3Dfx via Vulkan a 1280 × 960, visuale laterale e posteriore con stick destro, vibrazione direzionale.",
+    "limits": "Solo sorgenti e patch; non contiene giochi o binari. Solo giocatore singolo provato dall'autore; rete non disponibile. HUD, specchietto e immagini 2D restano a 640 × 480. Nessuna verifica indipendente.",
+    "repository": "https://github.com/Paskale84/openscreamer-rally-switch2-kit",
+    "releases": "https://github.com/Paskale84/openscreamer-rally-switch2-kit",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Un nuovo kit porta su Switch 2 la variante 3Dfx di Screamer Rally. L'autore dichiara gare a 60 FPS e grafica 3D a 1280 × 960."
+      }
+    ],
+    "cover": "images/covers/projects/openscreamer-rally-switch2.svg",
+    "coverAlt": "Screamer Rally — Grafica 3Dfx via Vulkan"
   }
 ]
