@@ -3544,6 +3544,44 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-iz2s-cardputer-adv.md",
+      "slug": "iz2s-cardputer-adv",
+      "title": "IZ2S ADV: un piccolo Cardputer per la scena Switch 2",
+      "description": "Firmware per M5Stack Cardputer ADV che integra il loader IZ2S e kaiHEN con il percorso di attivazione già esistente. Installer per Windows, Linux e macOS.",
+      "date": "2026-12-29",
+      "category": "pc-accessori",
+      "projects": [
+        "iz2s-cardputer-adv"
+      ],
+      "sources": [
+        "https://github.com/byizmysh/IZ2S-Cardputer-ADV",
+        "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0",
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/byizmysh/iz2s-cardputer-adv",
+        "https://github.com/byizmysh/iz2s-platform"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/byizmysh/iz2s-cardputer-adv",
+          "type": "release",
+          "identifier": "v0.7.0",
+          "url": "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-platform",
+          "type": "release",
+          "identifier": "v0.7.0",
+          "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
+        }
+      ],
+      "versions": [
+        "v0.7.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-iz2s-dualboot-kaihen.md",
       "slug": "iz2s-dualboot-kaihen",
       "title": "IZ2S 0.5.0: due ambienti homebrew sulla stessa Switch 2",
@@ -15088,6 +15126,34 @@
       "versions": [
         "v0.9.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-yadt.md",
+      "slug": "yadt",
+      "title": "YADT 0.5.0: backup e dati di sistema, ma è ancora un prototipo",
+      "description": "Un prototipo per conservare i propri dati e salvataggi su SD, USB o rete. La versione 0.5.0 amplia le funzioni di lettura, ancora da collaudare sulla console.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "yadt"
+      ],
+      "sources": [
+        "https://github.com/porwao/YADT",
+        "https://github.com/porwao/YADT/commit/6a66a9052d11194643f27bebbf2886ce895e9de2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/porwao/yadt"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/porwao/yadt",
+          "type": "commit",
+          "identifier": "6a66a9052d11194643f27bebbf2886ce895e9de2",
+          "url": "https://github.com/porwao/YADT/commit/6a66a9052d11194643f27bebbf2886ce895e9de2"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-20-zelda-notes-offline-nx2.md",

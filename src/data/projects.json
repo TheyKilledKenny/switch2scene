@@ -823,12 +823,12 @@
   },
   {
     "slug": "iz2s",
-    "version": "0.6.0",
-    "checkedAt": "2026-12-14",
+    "version": "0.7.0",
+    "checkedAt": "2026-12-29",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con launcher e pannello di gestione PC.",
     "requirements": "Firmware 23.0.1, fork kaiHEN 20261208.1 di SeanHeuc; edizione Civ VII con cartuccia Switch 1 versione 1.0.0.",
-    "details": "LayeredFS, app library, FTP, PC Link; include BreRun 0.9.0. Modalità IZ2S, kaiHEN o DualBoot; titoli Switch 1 e Switch 2 compatibili sulla Switch 2, avvio e rendering ottimizzati. Launcher sopra il fork kaiHEN 20261208.1 di SeanHeuc; firmware 23.0.1, libreria rinnovata, Split/Float e companion Linux x64/ARM64. Migrazione pulita con backup.",
+    "details": "LayeredFS, app library, FTP, PC Link; include BreRun 0.9.0. Modalità IZ2S, kaiHEN o DualBoot; titoli Switch 1 e Switch 2 compatibili sulla Switch 2, avvio e rendering ottimizzati. Launcher sopra il fork kaiHEN 20261208.1 di SeanHeuc; firmware 23.0.1, libreria rinnovata, Split/Float e companion Linux x64/ARM64. Migrazione pulita con backup. La versione 0.7.0 aggiunge MTP USB, gestione file, backup salvataggi per profilo, analisi memoria, condivisione locale e download SMB/WebDAV. Il pacchetto include kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0.",
     "limits": "Il runtime integrato ha proprie versioni: non confondere con gli aggiornamenti autonomi di BreRun e kaiHEN.",
     "history": [
       {
@@ -842,13 +842,17 @@
       {
         "date": "2026-12-14",
         "text": "Launcher sopra il fork kaiHEN 20261208.1 di SeanHeuc; firmware 23.0.1, libreria rinnovata, Split/Float e companion Linux x64/ARM64. Migrazione pulita con backup."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "0.7.0: MTP USB integrato, Tools per file e salvataggi, gestione memoria e rete."
       }
     ],
     "name": "IZ2S Platform",
     "category": "homebrew",
     "author": "byizmysh",
     "repository": "https://github.com/byizmysh/IZ2S-Platform",
-    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0"
+    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
   },
   {
     "slug": "remanga-nxkit",
@@ -10313,5 +10317,51 @@
     ],
     "cover": "images/covers/projects/switch2recomp-turbo-u0705666.svg",
     "coverAlt": "Switch2RECOMP Turbo — Video e suono su PC"
+  },
+  {
+    "slug": "yadt",
+    "name": "YADT",
+    "category": "homebrew",
+    "author": "porwao",
+    "version": "0.5.0 (sorgenti)",
+    "status": "Sperimentale",
+    "description": "Un prototipo per conservare i propri dati e salvataggi su SD, USB o rete. La versione 0.5.0 amplia le funzioni di lettura, ancora da collaudare sulla console.",
+    "requirements": "kaiHEN o OkaiHEN; firmware preciso non indicato dall’autore.",
+    "details": "Il progetto distingue lettura dei dati di sistema e salvataggi già provati sulla console dalle funzioni nuove, testate soltanto su PC con un ambiente simulato. La NAND è accessibile in sola lettura.",
+    "limits": "Non ripristina la NAND. I backup possono contenere dati personali e non vanno condivisi. La versione 0.1.0 può bloccare HOME; nessuna release binaria pubblica verificata.",
+    "repository": "https://github.com/porwao/YADT",
+    "releases": "https://github.com/porwao/YADT",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Commit 0.5.0: nuove funzioni di lettura, supporto NSD e browser NAND sperimentale; nessuna prova hardware delle novità."
+      }
+    ],
+    "cover": "images/covers/projects/yadt.svg",
+    "coverAlt": "YADT — Backup sperimentali"
+  },
+  {
+    "slug": "iz2s-cardputer-adv",
+    "name": "IZ2S ADV",
+    "category": "pc-accessori",
+    "author": "byizmysh",
+    "version": "0.7.0",
+    "status": "Sperimentale",
+    "description": "Firmware per M5Stack Cardputer ADV che integra il loader IZ2S e kaiHEN con il percorso di attivazione già esistente. Installer per Windows, Linux e macOS.",
+    "requirements": "Cardputer ADV ESP32-S3FN8, PC, microSD, Civilization VII 1.0.0; firmware Switch 2 di riferimento 23.0.1. Nessuna estensione dimostrata ai firmware successivi.",
+    "details": "La release del 28 dicembre comprende quattro installer e checksum. Il pacchetto console separato IZ2S Platform 0.7.0 comprende kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0.",
+    "limits": "Non è un exploit nuovo. La prima installazione può cancellare i dati del Cardputer; backup indispensabile. Nessun test indipendente.",
+    "repository": "https://github.com/byizmysh/IZ2S-Cardputer-ADV",
+    "releases": "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "Prima release 0.7.0 per Cardputer ADV con installer multipiattaforma."
+      }
+    ],
+    "cover": "images/covers/projects/iz2s-cardputer-adv.svg",
+    "coverAlt": "IZ2S ADV — Loader su Cardputer ADV"
   }
 ]
