@@ -5,7 +5,7 @@ description: "La prima versione di FF XIII-2 recomp combina il progetto FNXF XII
 date: "2026-12-29"
 category: porting
 projects: ["ffxiii-2-switch2"]
-sources: ["https://github.com/wesleyxdz/ffxiii-2-switch2","https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0"]
+sources: ["https://github.com/wesleyxdz/ffxiii-2-switch2","https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0","https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md"]
 cover: "images/covers/news/ffxiii-2-switch2.svg"
 coverAlt: "Final Fantasy XIII-2 — I primi test su una console"
 ---
@@ -23,3 +23,11 @@ Il progetto richiede kaiHEN e una copia Xbox 360 con Media ID 02E81F15 e Title U
 Un solo tester ha provato la parte iniziale su una console. L’autore avverte di possibili crash, scatti e disallineamenti dell’immagine durante i filmati.
 
 [Documentazione](https://github.com/wesleyxdz/ffxiii-2-switch2) · [Versione 1.0](https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0)
+
+## Aggiornamento del 29 dicembre 2026 — Il primo boss e i limiti della prova
+
+Il tester riferisce di aver superato il primo boss e di aver salvato la partita. Il contatore interno ha mostrato 60 fps nella sequenza iniziale in TV. I filmati possono comunque procedere a scatti.
+
+La prova riguarda una console con firmware 23.0.1 e il fork di kaiHEN 20261208.1 di SeanHeuc. Il resto della campagna e i contenuti aggiuntivi rimangono da verificare.
+
+[Fonte 1](https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md)

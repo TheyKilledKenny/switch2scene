@@ -5,7 +5,7 @@ description: "Paskale84 ha pubblicato il 27 dicembre un kit per compilare una ve
 date: "2026-12-27"
 category: porting
 projects: ["fm4-switch2-kit"]
-sources: ["https://github.com/Paskale84/fm4-switch2-kit","https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40"]
+sources: ["https://github.com/Paskale84/fm4-switch2-kit","https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40","https://github.com/Paskale84/fm4-switch2-kit/commit/94a76779faf771a64f2d8e61375da14057f418d9"]
 cover: "images/covers/news/fm4-switch2-kit.svg"
 coverAlt: "FM4 Switch 2 Kit — Dodici auto sulle Alpi"
 ---
@@ -23,3 +23,11 @@ Il kit deriva da FH1-nx e contiene script e modifiche ai sorgenti. Per ottenere 
 Le misure riguardano una gara per modalità sulla pista delle Alpi. Le due prove usano revisioni diverse del port, la 46 in modalità TV e la 41 in portatile. Non consentono di isolare il solo effetto del dock.
 
 [Documentazione](https://github.com/Paskale84/fm4-switch2-kit) · [Aggiornamento del progetto](https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40)
+
+## Aggiornamento del 29 dicembre 2026 — La revisione 48 corregge il bordo bianco in TV
+
+Il 29 dicembre Paskale84 ha corretto una linea bianca visibile sul lato sinistro dello schermo con la console nel dock.
+
+Le misure pubblicate riguardano ancora le revisioni 46 in TV e 41 in portatile. Per la 48 manca una nuova rilevazione delle prestazioni.
+
+[Fonte 1](https://github.com/Paskale84/fm4-switch2-kit/commit/94a76779faf771a64f2d8e61375da14057f418d9)

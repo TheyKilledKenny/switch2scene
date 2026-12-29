@@ -2096,7 +2096,8 @@
       ],
       "sources": [
         "https://github.com/wesleyxdz/ffxiii-2-switch2",
-        "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0"
+        "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0",
+        "https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -2287,7 +2288,8 @@
       ],
       "sources": [
         "https://github.com/Paskale84/fm4-switch2-kit",
-        "https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40"
+        "https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40",
+        "https://github.com/Paskale84/fm4-switch2-kit/commit/94a76779faf771a64f2d8e61375da14057f418d9"
       ],
       "eventIds": [],
       "repositories": [
@@ -2299,6 +2301,12 @@
           "type": "commit",
           "identifier": "8605f4e54500387a8996b108a13715e19385fb40",
           "url": "https://github.com/Paskale84/fm4-switch2-kit/commit/8605f4e54500387a8996b108a13715e19385fb40"
+        },
+        {
+          "repository": "https://github.com/paskale84/fm4-switch2-kit",
+          "type": "commit",
+          "identifier": "94a76779faf771a64f2d8e61375da14057f418d9",
+          "url": "https://github.com/Paskale84/fm4-switch2-kit/commit/94a76779faf771a64f2d8e61375da14057f418d9"
         }
       ],
       "versions": []
@@ -5795,8 +5803,8 @@
     {
       "file": "src/content/news/2026-12-25-light-salt.md",
       "slug": "light-salt",
-      "title": "Light Salt misura gli FPS dei giochi su Switch 2. Cosa manca per usarlo?",
-      "description": "Light Salt nasce per mostrare quanti fotogrammi produce un gioco e a quale risoluzione disegna la scena. Il progetto di ppkantorski sposta il lavoro di misura dentro il gioco e lascia a un pannello come Status Monitor il compito di mostrare i dati.",
+      "title": "Lite Salt misura FPS e risoluzione dei giochi su Switch 2",
+      "description": "Lite Salt fornisce i dati agli overlay dopo la rimozione del contatore FPS da kaiHEN. Il progetto distribuisce i sorgenti.",
       "date": "2026-12-25",
       "category": "homebrew",
       "projects": [
@@ -5804,11 +5812,15 @@
       ],
       "sources": [
         "https://github.com/ppkantorski/light-salt",
-        "https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30"
+        "https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30",
+        "https://github.com/ppkantorski/Lite-Salt",
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/ppkantorski/light-salt"
+        "https://github.com/capibawa/nx2-imgui",
+        "https://github.com/ppkantorski/light-salt",
+        "https://github.com/ppkantorski/lite-salt"
       ],
       "events": [
         {
@@ -5816,9 +5828,17 @@
           "type": "commit",
           "identifier": "99461a3d52d7080aa3f21e76f0c92bfd39203f30",
           "url": "https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "release",
+          "identifier": "v0.11.1",
+          "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.11.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-02-loader-donor-main-npdm.md",
@@ -8279,12 +8299,15 @@
         "https://github.com/capibawa/nx2-imgui/commit/a02ae8c2b9520d74bfd47e010010304796b43721",
         "https://github.com/capibawa/nx2-imgui/commit/434999687cc65484cd45b61060086b4428987669",
         "https://github.com/capibawa/nx2-imgui/releases/tag/v0.10.0",
-        "https://github.com/capibawa/nx2-imgui/commit/ebef9dcdd61cbf724b9ba69c388bc347d625d276"
+        "https://github.com/capibawa/nx2-imgui/commit/ebef9dcdd61cbf724b9ba69c388bc347d625d276",
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1",
+        "https://github.com/ppkantorski/Lite-Salt"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/capibawa/nx2-imgui",
-        "https://github.com/capibawa/nx2-imgui-starter"
+        "https://github.com/capibawa/nx2-imgui-starter",
+        "https://github.com/ppkantorski/lite-salt"
       ],
       "events": [
         {
@@ -8394,10 +8417,17 @@
           "type": "commit",
           "identifier": "ebef9dcdd61cbf724b9ba69c388bc347d625d276",
           "url": "https://github.com/capibawa/nx2-imgui/commit/ebef9dcdd61cbf724b9ba69c388bc347d625d276"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "release",
+          "identifier": "v0.11.1",
+          "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1"
         }
       ],
       "versions": [
         "v0.10.0",
+        "v0.11.1",
         "v0.9.1"
       ]
     },
@@ -13885,6 +13915,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-switch2recomp-turbo-u0705666.md",
+      "slug": "switch2recomp-turbo-u0705666",
+      "title": "Xenoblade Chronicles 2, filmati con audio nel fork di Switch2RECOMP Turbo",
+      "description": "Il 29 dicembre u0705666 ha integrato nel proprio fork di Switch2RECOMP Turbo una modifica per riprodurre i filmati di Xenoblade Chronicles 2 con il loro audio.",
+      "date": "2026-12-29",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2recomp-turbo-u0705666"
+      ],
+      "sources": [
+        "https://github.com/u0705666/Switch2RECOMP-turbo",
+        "https://github.com/u0705666/Switch2RECOMP-turbo/commit/b2a5dccf3977d71d81bbdd1a29542d58129e4c85"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/u0705666/switch2recomp-turbo"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/u0705666/switch2recomp-turbo",
+          "type": "commit",
+          "identifier": "b2a5dccf3977d71d81bbdd1a29542d58129e4c85",
+          "url": "https://github.com/u0705666/Switch2RECOMP-turbo/commit/b2a5dccf3977d71d81bbdd1a29542d58129e4c85"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-06-switch2wake-esp32-home-assistant.md",
       "slug": "switch2wake-esp32-home-assistant",
       "title": "Switch2Wake: risvegliare Switch 2 con ESP32 e Home Assistant",
@@ -14334,8 +14392,8 @@
     {
       "file": "src/content/news/2026-12-09-ultrahand-overlay-switch2.md",
       "slug": "ultrahand-overlay-switch2",
-      "title": "Ultrahand Overlay prepara il debutto su Switch 2",
-      "description": "L'autore mostra il porting su kaiHEN: overlay a 1080p e UltraGB ricompilato, ma nessuna release Switch 2 ancora disponibile.",
+      "title": "Ultrahand Overlay 2.7.0 arriva su Switch 2 in anteprima",
+      "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ancora in attesa di release.",
       "date": "2026-12-09",
       "category": "modding",
       "projects": [
@@ -14344,10 +14402,13 @@
       "sources": [
         "https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/",
         "https://github.com/ppkantorski/Ultrahand-Overlay",
-        "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5"
+        "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5",
+        "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0",
+        "https://github.com/ouncebrew/kaihen/releases"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/ouncebrew/kaihen",
         "https://github.com/ppkantorski/ultrahand-overlay"
       ],
       "events": [
@@ -14356,10 +14417,17 @@
           "type": "release",
           "identifier": "v2.6.5",
           "url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5"
+        },
+        {
+          "repository": "https://github.com/ppkantorski/ultrahand-overlay",
+          "type": "release",
+          "identifier": "v2.7.0",
+          "url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0"
         }
       ],
       "versions": [
-        "v2.6.5"
+        "v2.6.5",
+        "v2.7.0"
       ]
     },
     {

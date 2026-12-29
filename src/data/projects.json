@@ -3536,21 +3536,25 @@
     "name": "Ultrahand Overlay",
     "author": "ppkantorski",
     "category": "modding",
-    "version": "",
-    "status": "Sorgenti / WIP",
-    "description": "Ambiente overlay e pacchetti di comandi in adattamento a Switch 2.",
-    "requirements": "kaiHEN; firmware numerico non dichiarato per il porting.",
-    "details": "Annuncio del 9 dicembre: rendering 1080p, 32 MB riservati agli overlay e UltraGB ricompilato.",
-    "limits": "Nessuna release Switch 2 verificata; test dichiarati dall'autore, effetto vetro sfocato ancora in sviluppo.",
+    "version": "2.7.0 (anteprima)",
+    "status": "In sviluppo",
+    "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ancora in attesa di release.",
+    "requirements": "kaiHEN 1.0.0 o successivo secondo il progetto.",
+    "details": "Il progetto distribuisce per la prima volta un pacchetto ufficiale per Switch 2. Le note richiedono kaiHEN 1.0.0 o successivo e segnalano che la release richiesta è ancora in attesa di pubblicazione. Gli overlay della prima Switch vanno ricompilati.",
+    "limits": "Tenendo premuto C per mezzo secondo si apre il pannello. La modalità ad alta definizione porta il testo a 672 × 1080 e si disattiva se la memoria scarseggia. Si possono riservare da 32 a 64 MB, con 48 MB come valore iniziale.",
     "repository": "https://github.com/ppkantorski/Ultrahand-Overlay",
-    "releases": "https://github.com/ppkantorski/Ultrahand-Overlay",
+    "releases": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0",
     "history": [
       {
         "date": "2026-12-09",
         "text": "Annunciato il porting sperimentale su kaiHEN."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il progetto distribuisce per la prima volta un pacchetto ufficiale per Switch 2. Le note richiedono kaiHEN 1.0.0 o successivo e segnalano che la release richiesta è ancora in attesa di pubblicazione. Gli overlay della prima Switch vanno ricompilati. Tenendo premuto C per mezzo secondo si apre il pannello. La modalità ad alta definizione porta il testo a 672 × 1080 e si disattiva se la memoria scarseggia. Si possono riservare da 32 a 64 MB, con 48 MB come valore iniziale."
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-29",
     "cover": "images/covers/projects/ultrahand-overlay-switch2.svg",
     "coverAlt": "Ultrahand Overlay — Ambiente overlay"
   },
@@ -8078,15 +8082,15 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "0.10.0",
+    "version": "0.11.1",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
     "requirements": "È una libreria da integrare nel proprio progetto. Le finestre sovrapposte al gioco richiedono un plugin kaiHEN compatibile.",
     "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller.",
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
-    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.10.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-24",
@@ -8123,6 +8127,10 @@
       {
         "date": "2026-12-27",
         "text": "Con la 0.10.0 il Joy-Con 2 diventa un mouse in tutti i menu. Appoggiandolo sul tavolo compare il puntatore. ZL e ZR servono per fare clic e lo stick permette di scorrere gli elenchi. Il pannello principale mostra anche i plugin attivi e permette di cercare aggiornamenti. La release del 27 dicembre include il nuovo server FTP. I plugin della 0.10.0 richiedono la libreria della stessa versione. Una modifica successiva nei sorgenti uniforma la velocità di scorrimento fra elenco e finestra."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Nelle build di kaiHEN successive alla rimozione del contatore integrato, nx2-imgui ora legge i fotogrammi da Lite Salt. Funziona anche con i giochi a 64 bit della prima Switch. In questa configurazione manca la lettura del carico CPU. La combinazione ZL, ZR e meno apre sempre la lista dei plugin, anche quando soltanto uno ha un menu. Con le vecchie build di kaiHEN la gestione degli FPS rimane invariata. Ultrahand e nx2-imgui in modalità overlay restano incompatibili tra loro."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -8564,22 +8572,26 @@
   },
   {
     "slug": "light-salt",
-    "name": "Light Salt",
+    "name": "Lite Salt",
     "category": "homebrew",
     "author": "ppkantorski",
     "version": "Sorgenti",
     "status": "In sviluppo",
-    "description": "Light Salt nasce per mostrare quanti fotogrammi produce un gioco e a quale risoluzione disegna la scena. Il progetto di ppkantorski sposta il lavoro di misura dentro il gioco e lascia a un pannello come Status Monitor il compito di mostrare i dati.",
-    "requirements": "La proposta 86 di kaiHEN descrive il supporto ai plugin nei giochi a 64 bit delle due generazioni. Dipende da altre due modifiche ancora in revisione. Il firmware di riferimento per kaiHEN è 23.0.1.",
-    "details": "Un gioco può mantenere la stessa frequenza dei fotogrammi abbassando la risoluzione nelle scene più pesanti. Per questo leggere entrambi i valori è utile. Il progetto registra anche la durata degli ultimi dieci fotogrammi, così si possono individuare brevi irregolarità che una media nasconderebbe.",
-    "limits": "I sorgenti sono pubblici. La proposta è ancora aperta e la verifica su console resta da completare. Chi usa la versione ufficiale di kaiHEN non può dare per scontata la disponibilità di queste funzioni.",
-    "repository": "https://github.com/ppkantorski/light-salt",
-    "releases": "https://github.com/ppkantorski/light-salt",
-    "checkedAt": "2026-12-25",
+    "description": "Lite Salt fornisce i dati agli overlay dopo la rimozione del contatore FPS da kaiHEN. Il progetto distribuisce i sorgenti.",
+    "requirements": "kaiHEN 1.0.0 o successivo secondo il progetto.",
+    "details": "La modifica 86 è entrata nel codice di kaiHEN il 28 dicembre. Sulle nuove build il conteggio degli FPS passa a Lite Salt. Il modulo misura anche le risoluzioni utilizzate dal gioco, mentre un overlay come Status Monitor mostra i dati sullo schermo.",
+    "limits": "Il repository indica kaiHEN 1.0.0 o successivo. Al 29 dicembre sono disponibili i sorgenti di Lite Salt, senza pacchetti nella sezione release. Con nx2-imgui 0.11.1 si recupera il contatore FPS, ma manca ancora il valore del carico CPU.",
+    "repository": "https://github.com/ppkantorski/Lite-Salt",
+    "releases": "https://github.com/ppkantorski/Lite-Salt",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-25",
         "text": "Light Salt nasce per mostrare quanti fotogrammi produce un gioco e a quale risoluzione disegna la scena. Il progetto di ppkantorski sposta il lavoro di misura dentro il gioco e lascia a un pannello come Status Monitor il compito di mostrare i dati."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La modifica 86 è entrata nel codice di kaiHEN il 28 dicembre. Sulle nuove build il conteggio degli FPS passa a Lite Salt. Il modulo misura anche le risoluzioni utilizzate dal gioco, mentre un overlay come Status Monitor mostra i dati sullo schermo. Il repository indica kaiHEN 1.0.0 o successivo. Al 29 dicembre sono disponibili i sorgenti di Lite Salt, senza pacchetti nella sezione release. Con nx2-imgui 0.11.1 si recupera il contatore FPS, ma manca ancora il valore del carico CPU."
       }
     ],
     "cover": "images/covers/projects/light-salt.svg",
@@ -9554,11 +9566,15 @@
     "limits": "Le misure riguardano una gara per modalità sulla pista delle Alpi. Le due prove usano revisioni diverse del port, la 46 in modalità TV e la 41 in portatile. Non consentono di isolare il solo effetto del dock.",
     "repository": "https://github.com/Paskale84/fm4-switch2-kit",
     "releases": "https://github.com/Paskale84/fm4-switch2-kit",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Paskale84 ha pubblicato il 27 dicembre un kit per compilare una versione non ufficiale di Forza Motorsport 4 per Switch 2. L’autore riferisce che funzionano la carriera, i comandi e le auto del secondo disco."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il 29 dicembre Paskale84 ha corretto una linea bianca visibile sul lato sinistro dello schermo con la console nel dock. Le misure pubblicate riguardano ancora le revisioni 46 in TV e 41 in portatile. Per la 48 manca una nuova rilevazione delle prestazioni."
       }
     ],
     "cover": "images/covers/projects/fm4-switch2-kit.svg",
@@ -10154,6 +10170,10 @@
       {
         "date": "2026-12-29",
         "text": "La prima versione di FF XIII-2 recomp combina il progetto FNXF XIII-2 di recomp-nx con il codice di Gungnir per Switch 2. La distribuzione contiene solo sorgenti e strumenti di compilazione."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il tester riferisce di aver superato il primo boss e di aver salvato la partita. Il contatore interno ha mostrato 60 fps nella sequenza iniziale in TV. I filmati possono comunque procedere a scatti. La prova riguarda una console con firmware 23.0.1 e il fork di kaiHEN 20261208.1 di SeanHeuc. Il resto della campagna e i contenuti aggiuntivi rimangono da verificare."
       }
     ],
     "cover": "images/covers/projects/ffxiii-2-switch2.svg",
@@ -10250,5 +10270,28 @@
     ],
     "cover": "images/covers/projects/fuzeounce.svg",
     "coverAlt": "FuzeOunce — I limiti della prova"
+  },
+  {
+    "slug": "switch2recomp-turbo-u0705666",
+    "name": "Switch2RECOMP Turbo",
+    "category": "pc-accessori",
+    "author": "u0705666",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il 29 dicembre u0705666 ha integrato nel proprio fork di Switch2RECOMP Turbo una modifica per riprodurre i filmati di Xenoblade Chronicles 2 con il loro audio.",
+    "requirements": "Turbo ricompila il codice dei giochi per PC Windows e Linux a partire dai dati della propria copia. Il progetto di u0705666 è un ramo distinto da quello di ChrisColeTech.",
+    "details": "La modifica riguarda anche la diagnostica. Quando una richiesta riceve una risposta vuota, il rapporto di crash ora aiuta a individuare la richiesta interessata. È una novità utile per distinguere errori diversi che prima lasciavano la stessa traccia.",
+    "limits": "L’aggiornamento riguarda il codice del fork. La correzione dei filmati da sola non dimostra che la campagna sia completabile o che il progetto principale includa già la stessa modifica.",
+    "repository": "https://github.com/u0705666/Switch2RECOMP-turbo",
+    "releases": "https://github.com/u0705666/Switch2RECOMP-turbo",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Il 29 dicembre u0705666 ha integrato nel proprio fork di Switch2RECOMP Turbo una modifica per riprodurre i filmati di Xenoblade Chronicles 2 con il loro audio."
+      }
+    ],
+    "cover": "images/covers/projects/switch2recomp-turbo-u0705666.svg",
+    "coverAlt": "Switch2RECOMP Turbo — Video e suono su PC"
   }
 ]

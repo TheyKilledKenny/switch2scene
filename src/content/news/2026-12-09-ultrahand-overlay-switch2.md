@@ -1,15 +1,19 @@
 ---
 slug: "ultrahand-overlay-switch2"
-title: "Ultrahand Overlay prepara il debutto su Switch 2"
-description: "L'autore mostra il porting su kaiHEN: overlay a 1080p e UltraGB ricompilato, ma nessuna release Switch 2 ancora disponibile."
+title: "Ultrahand Overlay 2.7.0 arriva su Switch 2 in anteprima"
+description: "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ancora in attesa di release."
 date: "2026-12-09"
 category: modding
 featured: true
 projects: ["ultrahand-overlay-switch2"]
-sources: ["https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/","https://github.com/ppkantorski/Ultrahand-Overlay","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5"]
+sources: ["https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/","https://github.com/ppkantorski/Ultrahand-Overlay","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0","https://github.com/ouncebrew/kaihen/releases"]
 cover: "images/covers/news/ultrahand-overlay-switch2.svg"
 coverAlt: "Ultrahand su Switch 2 — Anteprima kaiHEN"
 ---
+
+Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ancora in attesa di release.
+
+## Anteprima del 9 dicembre 2026
 
 Il 9 dicembre lo sviluppatore di Ultrahand ha annunciato su Reddit i primi risultati del porting su Switch 2. Riferisce che l'ambiente overlay funziona stabilmente con kaiHEN e che ha già ricompilato UltraGB senza riscontrare problemi nelle proprie prove. È un'anteprima, non una nuova release o un nuovo jailbreak.
 
@@ -22,3 +26,11 @@ Rispetto ai 720p della prima Switch, l'autore indica una risoluzione di 1080p pe
 L'autore prevede la distribuzione dopo Ultrahand 2.6.6. Nei commenti indica branch separati per libultrahand e nx-ovlloader, con integrazione ancora preliminare e senza istruzioni definitive. Al 9 dicembre la pagina delle release ufficiali mostra ancora la 2.6.5 del 6 dicembre: non è una release Switch 2 verificata. Il firmware esatto del test non è dichiarato e non ci sono prove indipendenti di compatibilità o stabilità. Non installare la release esistente presumendo che supporti Switch 2.
 
 [Annuncio originale](https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/) · [Repository](https://github.com/ppkantorski/Ultrahand-Overlay).
+
+## Aggiornamento del 29 dicembre 2026 — Ultrahand 2.7.0 in anteprima per Switch 2
+
+Il progetto distribuisce per la prima volta un pacchetto ufficiale per Switch 2. Le note richiedono kaiHEN 1.0.0 o successivo e segnalano che la release richiesta è ancora in attesa di pubblicazione. Gli overlay della prima Switch vanno ricompilati.
+
+Tenendo premuto C per mezzo secondo si apre il pannello. La modalità ad alta definizione porta il testo a 672 × 1080 e si disattiva se la memoria scarseggia. Si possono riservare da 32 a 64 MB, con 48 MB come valore iniziale.
+
+[Fonte 1](https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0) · [Fonte 2](https://github.com/ouncebrew/kaihen/releases)
