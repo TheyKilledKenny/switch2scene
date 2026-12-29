@@ -6,7 +6,7 @@ date: "2026-12-04"
 category: homebrew
 featured: true
 projects: ["hbmenu-home","sphaira","brewstore","iz2s-cheese","hpak","screentester-ounce"]
-sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog","https://github.com/NaGaa95/sphaira/pull/517"]
+sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog","https://github.com/NaGaa95/sphaira/pull/517","https://github.com/BluBallZ/switch2homebrew-hpak","https://github.com/fsmirne/ns2-homebrew-store"]
 cover: "images/covers/news/homebrew-menu-cataloghi-sphaira.svg"
 coverAlt: "Homebrew e cataloghi — Cheese e distribuzione"
 ---
@@ -30,3 +30,11 @@ Una proposta del 28 dicembre aggiunge al menu avanzato di Sphaira la possibilit�
 La proposta 517 è ancora aperta. Il test su una singola configurazione non certifica la compatibilità con tutte le versioni di kaiHEN.
 
 [Fonte 1](https://github.com/NaGaa95/sphaira/pull/517)
+
+## Aggiornamento del 29 dicembre 2026 — Il catalogo Switch2Homebrew arriva in hpak
+
+Il progetto di BluBallZ converte le schede nel formato libget accettato da hpak. Il conteggio pubblicato è di 72 pacchetti installabili e 65 icone. Il totale delle schede sul sito di partenza è quindi un indicatore diverso dal numero di programmi disponibili in hpak.
+
+Il progetto prevede un aggiornamento giornaliero. Altri cataloghi seguono regole proprie. Lo store di ns2-homebrew-manager consulta GitHub e GitLab ogni sei ore, mentre il catalogo IZSTORE4 per Cheese 0.9.0 e successivi accetta file fino a 512 MiB.
+
+[Fonte 1](https://github.com/BluBallZ/switch2homebrew-hpak) · [Fonte 2](https://github.com/fsmirne/ns2-homebrew-store) · [Fonte 3](https://github.com/dadadush/switch2-homebrew-catalog)

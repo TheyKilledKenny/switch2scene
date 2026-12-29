@@ -6,7 +6,7 @@ date: "2026-12-01"
 category: modding
 featured: true
 projects: ["kaihen", "exlaunch-ounce", "civ-autoloader"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta"]
 cover: "images/covers/news/kaihen-plugin-cheat-exlaunch.svg"
 coverAlt: "kaiHEN — Plugin e avvio homebrew"
 ---
@@ -52,3 +52,11 @@ La release del 28 dicembre aggiorna i controlli sui file necessari prima dell’
 Il pacchetto non comprende kaiHEN. La versione è ancora beta e le modifiche non dimostrano il supporto a nuovi firmware della console.
 
 [Fonte 1](https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta)
+
+## Aggiornamento del 29 dicembre 2026 — Civ-Autoloader 1.7.6 beta
+
+La seconda beta in due giorni ritocca le temporizzazioni di CivSwitchFS e mantiene i controlli di avvio introdotti nella 1.7.5. Le note non quantificano il miglioramento della percentuale di successo.
+
+Il riferimento resta il firmware 23.0.1. Il requisito minimo dichiarato è kaiHEN 20261127.1. La beta non estende la compatibilità ad altri firmware.
+
+[Fonte 1](https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta)

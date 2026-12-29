@@ -19,7 +19,8 @@
         "https://github.com/3decker/3decker-NX/commit/bd8b6158002a86c4e15863430f246aab09fbbfb0",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.8.4",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3",
-        "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5"
+        "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5",
+        "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -67,6 +68,12 @@
           "type": "release",
           "identifier": "v1.9.5",
           "url": "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v2.0.3",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3"
         }
       ],
       "versions": [
@@ -75,7 +82,8 @@
         "v1.4.9",
         "v1.8.3",
         "v1.8.4",
-        "v1.9.5"
+        "v1.9.5",
+        "v2.0.3"
       ]
     },
     {
@@ -1213,7 +1221,8 @@
         "https://github.com/Mvii7/Dozer/commit/8312ffd11d8e33076ff954d69a10d00a9ad82e08",
         "https://github.com/Mvii7/Dozer/commit/e473594642d9c1e24bc6e1bfcc7269161046d9f8",
         "https://github.com/Mvii7/Dozer/releases/tag/v0.3.1",
-        "https://github.com/Mvii7/Dozer/releases/tag/v0.3.0"
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.3.0",
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.4.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -1261,12 +1270,19 @@
           "type": "release",
           "identifier": "v0.3.0",
           "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "release",
+          "identifier": "v0.4.2",
+          "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.4.2"
         }
       ],
       "versions": [
         "v0.2.10",
         "v0.3.0",
-        "v0.3.1"
+        "v0.3.1",
+        "v0.4.2"
       ]
     },
     {
@@ -1563,7 +1579,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261225",
         "https://github.com/Eglantine-Community/Eglantine/releases",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261227",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -1641,6 +1658,12 @@
           "type": "release",
           "identifier": "v1.2.0",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "v1.2.1",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.1"
         }
       ],
       "versions": [
@@ -1654,7 +1677,8 @@
         "v0.1.0",
         "v1.0.1",
         "v1.1.0",
-        "v1.2.0"
+        "v1.2.0",
+        "v1.2.1"
       ]
     },
     {
@@ -2061,6 +2085,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-29-ffxiii-2-switch2.md",
+      "slug": "ffxiii-2-switch2",
+      "title": "Final Fantasy XIII-2 su Switch 2, disponibile il kit per compilare la versione 1.0",
+      "description": "La prima versione di FF XIII-2 recomp combina il progetto FNXF XIII-2 di recomp-nx con il codice di Gungnir per Switch 2. La distribuzione contiene solo sorgenti e strumenti di compilazione.",
+      "date": "2026-12-29",
+      "category": "porting",
+      "projects": [
+        "ffxiii-2-switch2"
+      ],
+      "sources": [
+        "https://github.com/wesleyxdz/ffxiii-2-switch2",
+        "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/wesleyxdz/ffxiii-2-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/wesleyxdz/ffxiii-2-switch2",
+          "type": "release",
+          "identifier": "v1.0",
+          "url": "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0"
+        }
+      ],
+      "versions": [
+        "v1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-22-fh1-nx2.md",
       "slug": "fh1-nx2",
       "title": "Forza Horizon, il fork FH1-nx2 prepara una build per Switch 2",
@@ -2291,6 +2345,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-fo4ounce.md",
+      "slug": "fo4ounce",
+      "title": "Fallout 4 su Switch 2, fo4Ounce 1.1 include il programma per la console",
+      "description": "Bugel ha pubblicato fo4.nro insieme ai file di configurazione. Il port usa i dati della versione PC di Fallout 4 e traduce le chiamate grafiche con DXVK su Vulkan.",
+      "date": "2026-12-29",
+      "category": "porting",
+      "projects": [
+        "fo4ounce"
+      ],
+      "sources": [
+        "https://github.com/Bugel/fo4Ounce",
+        "https://github.com/Bugel/fo4Ounce/releases/tag/v1.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bugel/fo4ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/bugel/fo4ounce",
+          "type": "release",
+          "identifier": "v1.1",
+          "url": "https://github.com/Bugel/fo4Ounce/releases/tag/v1.1"
+        }
+      ],
+      "versions": [
+        "v1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-14-funkin-switch2.md",
       "slug": "funkin-switch2",
       "title": "Friday Night Funkin' 1.2.0 arriva su Switch 2",
@@ -2316,6 +2400,27 @@
       "versions": [
         "v1.2.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-fuzeounce.md",
+      "slug": "fuzeounce",
+      "title": "FuzeOunce, che cosa dimostrano i test con FUZE4 su Switch 2",
+      "description": "L’autore di FuzeOunce riferisce di aver mostrato una finestra di errore personalizzata dentro FUZE4 su Switch 2. La dimostrazione resta confinata all’applicazione.",
+      "date": "2026-12-29",
+      "category": "jailbreak",
+      "projects": [
+        "fuzeounce"
+      ],
+      "sources": [
+        "https://github.com/Fawaox/FuzeOunce",
+        "https://github.com/Fawaox/FuzeOunce#readme"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fawaox/fuzeounce"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-21-gamegear-paprium.md",
@@ -2347,7 +2452,8 @@
       "sources": [
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48",
-        "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly"
+        "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
+        "https://github.com/MEGASLAVMAN/GameNativePC-NX2#english"
       ],
       "eventIds": [],
       "repositories": [
@@ -2970,12 +3076,16 @@
         "https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1",
         "https://github.com/dadadush/switch2-homebrew-catalog",
         "https://github.com/MarioMasta64/switch2-homebrew-catalog",
-        "https://github.com/NaGaa95/sphaira/pull/517"
+        "https://github.com/NaGaa95/sphaira/pull/517",
+        "https://github.com/BluBallZ/switch2homebrew-hpak",
+        "https://github.com/fsmirne/ns2-homebrew-store"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/bluballz/switch2homebrew-hpak",
         "https://github.com/byizmysh/iz2s-cheese",
         "https://github.com/dadadush/switch2-homebrew-catalog",
+        "https://github.com/fsmirne/ns2-homebrew-store",
         "https://github.com/herxayah/brewstore",
         "https://github.com/imdella/switch2-hbmenu-home",
         "https://github.com/mariomasta64/switch2-homebrew-catalog",
@@ -3924,7 +4034,8 @@
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta",
-        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta"
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta",
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta"
       ],
       "eventIds": [],
       "repositories": [
@@ -3992,6 +4103,12 @@
           "type": "release",
           "identifier": "v1.7.5-beta",
           "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "release",
+          "identifier": "v1.7.6-beta",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta"
         }
       ],
       "versions": [
@@ -4001,7 +4118,8 @@
         "v1.6.0-beta",
         "v1.6.1-beta",
         "v1.7.0-beta",
-        "v1.7.5-beta"
+        "v1.7.5-beta",
+        "v1.7.6-beta"
       ]
     },
     {
@@ -4060,7 +4178,8 @@
         "https://github.com/ouncebrew/kaihen/pull/89",
         "https://github.com/ouncebrew/kaihen/issues/90",
         "https://github.com/ouncebrew/kaihen/pull/92",
-        "https://github.com/ouncebrew/kaihen/issues/91"
+        "https://github.com/ouncebrew/kaihen/issues/91",
+        "https://github.com/ouncebrew/kaihen/pull/93"
       ],
       "eventIds": [],
       "repositories": [
@@ -4336,6 +4455,12 @@
           "type": "issue",
           "identifier": "91",
           "url": "https://github.com/ouncebrew/kaihen/issues/91"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "93",
+          "url": "https://github.com/ouncebrew/kaihen/pull/93"
         }
       ],
       "versions": [
@@ -7528,7 +7653,8 @@
       ],
       "sources": [
         "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.2",
-        "https://github.com/byizmysh/nx2-brerun/tree/v1.2"
+        "https://github.com/byizmysh/nx2-brerun/tree/v1.2",
+        "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -7540,10 +7666,17 @@
           "type": "release",
           "identifier": "v1.2",
           "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.2"
+        },
+        {
+          "repository": "https://github.com/byizmysh/nx2-brerun",
+          "type": "release",
+          "identifier": "v1.3",
+          "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.3"
         }
       ],
       "versions": [
-        "v1.2"
+        "v1.2",
+        "v1.3"
       ]
     },
     {
@@ -9211,11 +9344,14 @@
       ],
       "sources": [
         "https://github.com/Paskale84/openscreamer-switch2-kit",
-        "https://github.com/Paskale84/openscreamer-switch2-kit/commit/8059a0b07342dd81f2b9244e9102c7e9078789b2"
+        "https://github.com/Paskale84/openscreamer-switch2-kit/commit/8059a0b07342dd81f2b9244e9102c7e9078789b2",
+        "https://github.com/Paskale84/openscreamer-switch2-kit-vulkan-65k",
+        "https://github.com/Paskale84/openscreamer-switch2-kit-vulkan-65k/commit/92ca4da57d07968a0546f1075d29f9c7baafc094"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/paskale84/openscreamer-switch2-kit"
+        "https://github.com/paskale84/openscreamer-switch2-kit",
+        "https://github.com/paskale84/openscreamer-switch2-kit-vulkan-65k"
       ],
       "events": [
         {
@@ -9223,6 +9359,12 @@
           "type": "commit",
           "identifier": "8059a0b07342dd81f2b9244e9102c7e9078789b2",
           "url": "https://github.com/Paskale84/openscreamer-switch2-kit/commit/8059a0b07342dd81f2b9244e9102c7e9078789b2"
+        },
+        {
+          "repository": "https://github.com/paskale84/openscreamer-switch2-kit-vulkan-65k",
+          "type": "commit",
+          "identifier": "92ca4da57d07968a0546f1075d29f9c7baafc094",
+          "url": "https://github.com/Paskale84/openscreamer-switch2-kit-vulkan-65k/commit/92ca4da57d07968a0546f1075d29f9c7baafc094"
         }
       ],
       "versions": []
@@ -9392,6 +9534,57 @@
       "eventIds": [],
       "repositories": [
         "https://github.com/ioneng/osrsnx"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-29-ouncarium.md",
+      "slug": "ouncarium",
+      "title": "Android 17 gira dentro un homebrew per Switch 2 con Ouncarium",
+      "description": "Ouncarium v54 avvia LineageOS 24 come applicazione di Horizon. Il touch funziona, ma per ora Android non riceve i comandi dei Joy-Con.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "ouncarium"
+      ],
+      "sources": [
+        "https://github.com/nyathea/ouncarium",
+        "https://github.com/nyathea/ouncarium/releases/tag/v54"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nyathea/ouncarium"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nyathea/ouncarium",
+          "type": "release",
+          "identifier": "v54",
+          "url": "https://github.com/nyathea/ouncarium/releases/tag/v54"
+        }
+      ],
+      "versions": [
+        "v54"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-ounce-locale.md",
+      "slug": "ounce-locale",
+      "title": "Ounce Locale Switcher cambia la lingua di un singolo gioco su Switch 2",
+      "description": "Chi vuole giocare in un’altra lingua può scegliere lingua e regione per un titolo lasciando invariate le impostazioni del resto della console.",
+      "date": "2026-12-29",
+      "category": "modding",
+      "projects": [
+        "ounce-locale"
+      ],
+      "sources": [
+        "https://github.com/porwao/OunceLocale",
+        "https://github.com/porwao/OunceLocale#readme"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/porwao/ouncelocale"
       ],
       "events": [],
       "versions": []
@@ -13591,6 +13784,27 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-29-switch2pad.md",
+      "slug": "switch2pad",
+      "title": "Switch2Pad fa riconoscere i Joy-Con 2 come un controller Xbox su Windows",
+      "description": "Switch2Pad collega via Bluetooth i Joy-Con 2 e il Pro Controller di Switch 2 a Windows. Il giocatore può usare un singolo Joy-Con oppure riunire i due lati in un pad virtuale.",
+      "date": "2026-12-29",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2pad"
+      ],
+      "sources": [
+        "https://github.com/cosmos1dev/Switch2Pad",
+        "https://github.com/cosmos1dev/Switch2Pad#readme"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cosmos1dev/switch2pad"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-18-switch2pc.md",
       "slug": "switch2pc",
       "title": "switch2pc: homebrew NRO e NSO su Linux ARM64",
@@ -14015,6 +14229,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-tw2de-nx2.md",
+      "slug": "tw2de-nx2",
+      "title": "The Witcher 2 su Switch 2, la prima versione usa Vulkan e arriva al primo atto nei test",
+      "description": "La release switch2-v0.1.0 contiene il programma per Switch 2 e due elenchi per gli shader. L’autore riferisce di aver provato tutorial, prologo e inizio del primo atto.",
+      "date": "2026-12-29",
+      "category": "porting",
+      "projects": [
+        "tw2de-nx2"
+      ],
+      "sources": [
+        "https://github.com/cyberpunkych/tw2de_nx2",
+        "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyberpunkych/tw2de_nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cyberpunkych/tw2de_nx2",
+          "type": "release",
+          "identifier": "switch2-v0.1.0",
+          "url": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.0"
+        }
+      ],
+      "versions": [
+        "switch2-v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-25-twinbridge.md",
       "slug": "twinbridge",
       "title": "TwinBridge porta su Windows il mouse ottico dei Joy-Con 2",
@@ -14362,6 +14606,36 @@
         "v2.1.0",
         "v2.4.0",
         "v2.7.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-warmswitch.md",
+      "slug": "warmswitch",
+      "title": "WarmSwitch aggiunge un filtro notturno regolabile ai giochi di Switch 2",
+      "description": "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda per lo schermo durante il gioco. Un’app regola il filtro applicato dal plugin.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "warmswitch"
+      ],
+      "sources": [
+        "https://github.com/hpr/warmswitch",
+        "https://github.com/hpr/warmswitch/releases/tag/v1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/hpr/warmswitch"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/hpr/warmswitch/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
       ]
     },
     {

@@ -101,6 +101,10 @@
       {
         "date": "2026-12-29",
         "text": "Il 28 dicembre il progetto ha integrato la modifica numero 92. Il limite di sessioni contemporanee per una delle porte usate per caricare i moduli passa da quattro a otto. Una mod che mantiene aperte più sessioni rischia così meno di esaurire i posti disponibili per altri plugin. L’integrazione riguarda il codice principale. La proposta 75 sui permessi delle mod resta aperta. Anche le prove sulla frequenza variabile in modalità TV riguardano configurazioni specifiche e non dimostrano che il VRR funzioni con ogni gioco."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il 28 dicembre il progetto ha integrato la modifica 86 per i plugin nei giochi e l’accesso multicore predefinito. Il modulo separato per gli FPS è stato rimosso. Il cambiamento riguarda il codice del progetto e non identifica una nuova release stabile. La proposta 93 prova a ridurre i blocchi all’avvio condividendo le sessioni di accesso ai file. L’autore riporta una prova con sette plugin. Restano aperte anche le proposte 77 e 89 sulla raccolta dei rapporti di crash."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -215,7 +219,7 @@
     "category": "homebrew",
     "author": "ouncebrew",
     "version": "1.0.0",
-    "checkedAt": "2026-11-30",
+    "checkedAt": "2026-12-29",
     "status": "Prima release",
     "description": "Gestore pacchetti per Horizon OS con repository e dipendenze.",
     "requirements": "Ambiente homebrew compatibile e connessione Internet.",
@@ -227,8 +231,14 @@
       {
         "date": "2026-11-30",
         "text": "Prima release pubblica 1.0.0."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il progetto di BluBallZ converte le schede nel formato libget accettato da hpak. Il conteggio pubblicato è di 72 pacchetti installabili e 65 icone. Il totale delle schede sul sito di partenza è quindi un indicatore diverso dal numero di programmi disponibili in hpak. Il progetto prevede un aggiornamento giornaliero. Altri cataloghi seguono regole proprie. Lo store di ns2-homebrew-manager consulta GitHub e GitLab ogni sei ore, mentre il catalogo IZSTORE4 per Cheese 0.9.0 e successivi accetta file fino a 512 MiB."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/hpak.svg",
+    "coverAlt": "hpak — Cataloghi per homebrew"
   },
   {
     "slug": "kaivesper",
@@ -466,15 +476,15 @@
     "name": "NX2 BreRun",
     "category": "loaders",
     "author": "byizmysh",
-    "version": "1.2",
-    "checkedAt": "2026-12-21",
+    "version": "1.3",
+    "checkedAt": "2026-12-29",
     "status": "Release pubblica (sperimentale)",
     "description": "La modalità Direct arriva in via sperimentale sui titoli Switch a 64 bit compatibili. I salvataggi restano separati da quelli di LayeredFS.",
     "requirements": "Il README della 1.2 indica kaiHEN 20261201.1 o successivo. IZ2S 0.6 usa lo stesso ambiente.",
     "details": "Se un gioco riparte dall’inizio dopo il passaggio a Direct, la vecchia partita potrebbe essere ancora al suo posto. Con NX2 BreRun 1.2, pubblicato il 20 dicembre, le due modalità di avvio usano spazi separati. Quando il profilo è compatibile, il programma può copiarlo in uno slot Direct libero conservando l’originale. Prima di creare una nuova partita conviene controllare modalità, giocatore e slot selezionato.",
     "limits": "La compatibilità in Direct varia da gioco a gioco. Conserva una copia dei salvataggi prima di trasferirli.",
     "repository": "https://github.com/byizmysh/nx2-brerun",
-    "releases": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.2",
+    "releases": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.3",
     "history": [
       {
         "date": "2026-12-13",
@@ -495,6 +505,10 @@
       {
         "date": "2026-12-21",
         "text": "La modalità Direct arriva in via sperimentale sui titoli Switch a 64 bit compatibili. I salvataggi restano separati da quelli di LayeredFS."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Ora si possono scegliere opzioni grafiche e limiti di fotogrammi diversi a seconda di come si usa la console. I backup dei salvataggi possono raggiungere anche un server WebDAV. La release del 28 dicembre include client per Windows, Linux e macOS. Il trasferimento MTP su USB-C e l’avvio Direct dei titoli della prima Switch restano sperimentali. Il progetto indica IZ2S dalla 0.6.0 o kaiHEN dalla 20261208."
       }
     ],
     "cover": "images/covers/projects/nx2-brerun.svg",
@@ -724,7 +738,7 @@
   },
   {
     "slug": "civ-autoloader",
-    "version": "1.7.5-beta",
+    "version": "1.7.6-beta",
     "checkedAt": "2026-12-29",
     "status": "Sperimentale",
     "description": "Strumento per riattivare kaiHEN attraverso Civilization VII dopo la preparazione iniziale.",
@@ -747,13 +761,17 @@
       {
         "date": "2026-12-29",
         "text": "La release del 28 dicembre aggiorna i controlli sui file necessari prima dell’avvio. Il progetto indica kaiHEN 20261127.1 come requisito minimo e conferma il supporto al ramo ufficiale. Il pacchetto non comprende kaiHEN. La versione è ancora beta e le modifiche non dimostrano il supporto a nuovi firmware della console."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La seconda beta in due giorni ritocca le temporizzazioni di CivSwitchFS e mantiene i controlli di avvio introdotti nella 1.7.5. Le note non quantificano il miglioramento della percentuale di successo. Il riferimento resta il firmware 23.0.1. Il requisito minimo dichiarato è kaiHEN 20261127.1. La beta non estende la compatibilità ad altri firmware."
       }
     ],
     "name": "Civ-Autoloader",
     "category": "jailbreak",
     "author": "SeanHeuc",
     "repository": "https://github.com/SeanHeuc/civ-autoloader",
-    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta",
+    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta",
     "cover": "images/covers/projects/civ-autoloader.svg",
     "coverAlt": "Civ-Autoloader — Gestore salvataggi"
   },
@@ -1896,15 +1914,15 @@
     "name": "Eglantine",
     "author": "Eglantine-Community",
     "category": "pc-accessori",
-    "version": "1.2.0",
-    "checkedAt": "2026-12-28",
+    "version": "1.2.1",
+    "checkedAt": "2026-12-29",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
     "details": "Percorso NVN selezionabile, frontend Ampere; daily-20261213 introduce ScarletNX opzionale accanto a Dynarmic.",
     "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
     "repository": "https://github.com/Eglantine-Community/Eglantine",
-    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0",
+    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.1",
     "history": [
       {
         "date": "2026-12-20",
@@ -1969,6 +1987,10 @@
       {
         "date": "2026-12-28",
         "text": "Con la release del 28 dicembre una procedura guidata accompagna chi apre l’emulatore per la prima volta. Permette di importare un profilo, indicare le cartelle dei giochi e configurare i controller. Anche le pagine delle impostazioni hanno una ricerca interna. Arriva anche il supporto nativo ai controller di Switch 2, incluso il mouse dei Joy-Con 2 e la vibrazione HD Rumble 2. Il percorso grafico VTX-HLE introduce opzioni per ridurre le scalettature, applicare effetti e generare fotogrammi intermedi."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La modalità a 120 Hz per i titoli Switch 2 riguarda il segnale inviato allo schermo. La frequenza effettiva dei fotogrammi dipende dal gioco e dal computer. Arrivano anche correzioni grafiche per Lies of P e Xenoblade Chronicles 2. Con meno di 16 GB di RAM o 8 GB di memoria video compare un avviso. Il programma permette comunque di proseguire. Le note segnalano interventi anche sull’audio sotto carico e sul mouse."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",
@@ -4750,15 +4772,15 @@
     "name": "Dozer 0.2.9",
     "author": "Mvii7",
     "category": "pc-accessori",
-    "version": "0.3.1",
-    "checkedAt": "2026-12-21",
+    "version": "0.4.2",
+    "checkedAt": "2026-12-29",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
     "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti. La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori. La PR 238 integrata il 14 dicembre ottimizza le scritture brevi, la cache della memoria GPU e la sincronizzazione dei buffer. Non è disponibile un benchmark finale che quantifichi il beneficio nei giochi.",
     "limits": "Solo GPU NVIDIA provate secondo la documentazione; risultati non indipendenti e non generalizzabili.",
     "repository": "https://github.com/Mvii7/Dozer",
-    "releases": "https://github.com/Mvii7/Dozer/releases/tag/v0.3.1",
+    "releases": "https://github.com/Mvii7/Dozer/releases/tag/v0.4.2",
     "history": [
       {
         "date": "2026-12-18",
@@ -4787,6 +4809,10 @@
       {
         "date": "2026-12-21",
         "text": "Il 21 dicembre Dozer ha ricevuto due aggiornamenti. Con la 0.3.0 il team stima una riduzione del consumo di RAM di circa il 25% e aggiunge il supporto per Joy-Con 2 e Pro Controller 2. È possibile cambiare gioco senza chiudere il programma."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Gli sviluppatori aggiungono Hyrule Warriors Age of Imprisonment e Ocarina of Time all’elenco dei giochi supportati. Per The Duskbloods compaiono opzioni sperimentali per aumentare la risoluzione. La release del 27 dicembre modifica anche la gestione dinamica degli FPS in Mario Kart World. Il supporto per Mac con chip Apple Silicon rimane sperimentale e l’autore non ha eseguito test su questi computer."
       }
     ],
     "cover": "images/covers/projects/dozer.svg",
@@ -4926,9 +4952,13 @@
       {
         "date": "2026-12-27",
         "text": "Nella prova della versione 1.1.0 di Metroid Prime 4: Beyond per Switch 2 la partita è proseguita per circa 70 minuti. Poi un filmato non è partito e il gioco è rimasto fermo. L’autore ha rettificato la lista di compatibilità. La modifica proposta nel fork di nx2-flow è stata provata soltanto in emulazione. Il rilascio del 27 dicembre di nx2-over-civ7 aggiorna la documentazione e lascia invariati i file di preparazione."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La documentazione del 27 dicembre precisa che la correzione del blocco in Metroid Prime 4 è stata provata in emulazione. Rimane da verificare il risultato su hardware per questa modifica. La prova generale del progetto riguarda una sola console con firmware 23.0.1. L’attività del 29 dicembre nel repository non corrisponde a una nuova release."
       }
     ],
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-29",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
@@ -6466,15 +6496,15 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "1.9.5",
+    "version": "2.0.3",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
     "details": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch. Solo la variante standard su Snapdragon include il supporto Switch 2.",
     "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5",
-    "checkedAt": "2026-12-28",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-18",
@@ -6495,6 +6525,10 @@
       {
         "date": "2026-12-28",
         "text": "3decker-NX 1.9.5 mostra le copertine dei titoli Switch 2 nella Home e nella raccolta di tutte le console. In precedenza si vedeva soltanto la lettera iniziale. Dalle impostazioni si possono nascondere le console inutilizzate senza cancellare i dati. Quando si aggiunge un gioco per una piattaforma nascosta, la sua sezione ricompare automaticamente."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il fork Android di Peanuts Native prova a risolvere la chiusura del gioco all’avvio. Le note descrivono anche modifiche alla memoria e agli shader. L’autore ha provato nove giochi su un Galaxy Z Fold 6. La verifica copre soltanto parte delle modifiche e lascia aperta la questione delle GPU Mali."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -9424,11 +9458,15 @@
     "limits": "Al 27 dicembre il repository contiene gli script e le modifiche al codice. Il pacchetto non comprende un eseguibile già pronto né i dati dei giochi.",
     "repository": "https://github.com/Paskale84/openscreamer-switch2-kit",
     "releases": "https://github.com/Paskale84/openscreamer-switch2-kit",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Paskale84 ha pubblicato le modifiche necessarie per compilare OpenScreamer su Switch 2. Il progetto riguarda i primi due capitoli della serie di corse arcade per PC."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Il kit separato di Paskale84 usa la GPU per disegnare la pista a 1280 × 800. L’autore indica circa 60 fps su console, con filtraggio delle texture e vibrazione direzionale. Il pannello degli strumenti resta a 256 colori. La variante richiede kaiHEN, i dati originali e una compilazione con Docker su Linux o WSL. Il repository contiene patch e strumenti. Il primo Screamer non è stato provato."
       }
     ],
     "cover": "images/covers/projects/openscreamer-switch2.svg",
@@ -9928,6 +9966,10 @@
       {
         "date": "2026-12-29",
         "text": "La build sperimentale 0.0.48 presenta una libreria con copertine e impostazioni separate per ogni gioco. Il progetto deriva da Steamgrator Wine e punta a eseguire titoli Windows a 64 bit direttamente sulla console."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La versione GOG di Venba raggiunge il menu a 60 fps secondo lo sviluppatore. La prova richiede file di Wine a 32 bit che mancano nella versione distribuita e l’audio è disattivato. Il dato riguarda la schermata iniziale. La giocabilità resta da verificare, mentre per Dale & Dawson rimane la dipendenza dai servizi di Steam."
       }
     ],
     "cover": "images/covers/projects/gamenativepc-nx2.svg",
@@ -10024,5 +10066,189 @@
     ],
     "cover": "images/covers/projects/project-cars-recomp.svg",
     "coverAlt": "Project CARS Recompiled — Quanto pesa il traffico in gara"
+  },
+  {
+    "slug": "ouncarium",
+    "name": "Ouncarium",
+    "category": "homebrew",
+    "author": "nyathea",
+    "version": "v54",
+    "status": "In sviluppo",
+    "description": "Ouncarium v54 avvia LineageOS 24 come applicazione di Horizon. Il touch funziona, ma per ora Android non riceve i comandi dei Joy-Con.",
+    "requirements": "Servono kaiHEN, 11 GB liberi sulla microSD e una connessione per il download iniziale di circa 1,2 GB. Le app devono supportare ARM a 64 bit.",
+    "details": "Il progetto di nyathea adatta Kernarium alla console. Il kernel Linux gira dentro il programma, mentre il motore CPU gestisce via software gli indirizzi di memoria. Per disegnare la schermata Android usa la GPU della console con Vulkan e OpenGL ES 3.2. L’autore indica circa 32 secondi per arrivare al sistema operativo.",
+    "limits": "Sono disponibili audio e rete IPv4. Mancano servizi Google, Bluetooth, tastiera USB e controlli fisici. L’autore segnala rallentamenti e difetti grafici. Il tempo di avvio non è stato verificato dalla redazione.",
+    "repository": "https://github.com/nyathea/ouncarium",
+    "releases": "https://github.com/nyathea/ouncarium/releases/tag/v54",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Ouncarium v54 avvia LineageOS 24 come applicazione di Horizon. Il touch funziona, ma per ora Android non riceve i comandi dei Joy-Con."
+      }
+    ],
+    "cover": "images/covers/projects/ouncarium.svg",
+    "coverAlt": "Ouncarium — LineageOS sul touch screen"
+  },
+  {
+    "slug": "fo4ounce",
+    "name": "fo4Ounce",
+    "category": "porting",
+    "author": "Bugel",
+    "version": "1.1",
+    "status": "In sviluppo",
+    "description": "Bugel ha pubblicato fo4.nro insieme ai file di configurazione. Il port usa i dati della versione PC di Fallout 4 e traduce le chiamate grafiche con DXVK su Vulkan.",
+    "requirements": "Il progetto indica kaiHEN, una copia PC di Fallout 4 versione 1.10.163 e circa 40 GB liberi. I dati del gioco restano a carico del giocatore.",
+    "details": "La versione 1.1 cambia il comportamento di chi gioca senza file di configurazione. La GPU lavora a 1007 MHz contro i precedenti 1389. L’aumento delle frequenze della memoria è sperimentale e disattivato di default. Lo sviluppatore avverte che può corrompere i salvataggi anche senza messaggi di errore.",
+    "limits": "Senza conversione dei filmati della propria copia il port salta i video. La disponibilità del programma è confermata, la stabilità durante la campagna resta da verificare.",
+    "repository": "https://github.com/Bugel/fo4Ounce",
+    "releases": "https://github.com/Bugel/fo4Ounce/releases/tag/v1.1",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Bugel ha pubblicato fo4.nro insieme ai file di configurazione. Il port usa i dati della versione PC di Fallout 4 e traduce le chiamate grafiche con DXVK su Vulkan."
+      }
+    ],
+    "cover": "images/covers/projects/fo4ounce.svg",
+    "coverAlt": "fo4Ounce — Il port dalla versione PC"
+  },
+  {
+    "slug": "tw2de-nx2",
+    "name": "The Witcher 2",
+    "category": "porting",
+    "author": "cyberpunkych",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "La release switch2-v0.1.0 contiene il programma per Switch 2 e due elenchi per gli shader. L’autore riferisce di aver provato tutorial, prologo e inizio del primo atto.",
+    "requirements": "Occorrono una copia Xbox 360 del gioco e il relativo aggiornamento. Il file per Switch 2 è tw2de-switch2.nro.",
+    "details": "Il progetto riprende la ricompilazione per la prima Switch. Su Switch 2 il motore grafico passa da deko3d a Vulkan tramite OunceVK. Le note indicano correzioni per le schermate nere tra filmati e gioco, il testo dei menu e gli elementi grafici mancanti.",
+    "limits": "La segnalazione di una partita completata riguarda la prima Switch. Per la nuova versione manca ancora una conferma equivalente.",
+    "repository": "https://github.com/cyberpunkych/tw2de_nx2",
+    "releases": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "La release switch2-v0.1.0 contiene il programma per Switch 2 e due elenchi per gli shader. L’autore riferisce di aver provato tutorial, prologo e inizio del primo atto."
+      }
+    ],
+    "cover": "images/covers/projects/tw2de-nx2.svg",
+    "coverAlt": "The Witcher 2 — Geralt torna a Flotsam"
+  },
+  {
+    "slug": "ffxiii-2-switch2",
+    "name": "Final Fantasy XIII-2",
+    "category": "porting",
+    "author": "wesleyxdz",
+    "version": "1.0",
+    "status": "In sviluppo",
+    "description": "La prima versione di FF XIII-2 recomp combina il progetto FNXF XIII-2 di recomp-nx con il codice di Gungnir per Switch 2. La distribuzione contiene solo sorgenti e strumenti di compilazione.",
+    "requirements": "Il progetto richiede kaiHEN e una copia Xbox 360 con Media ID 02E81F15 e Title Update 6. Manca un eseguibile NRO già pronto.",
+    "details": "Il progetto ricompila per ARM64 il codice della versione Xbox 360. La guida dedicata a Switch 2 è separata dal documento principale del repository, che conserva le istruzioni per la console precedente.",
+    "limits": "Un solo tester ha provato la parte iniziale su una console. L’autore avverte di possibili crash, scatti e disallineamenti dell’immagine durante i filmati.",
+    "repository": "https://github.com/wesleyxdz/ffxiii-2-switch2",
+    "releases": "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "La prima versione di FF XIII-2 recomp combina il progetto FNXF XIII-2 di recomp-nx con il codice di Gungnir per Switch 2. La distribuzione contiene solo sorgenti e strumenti di compilazione."
+      }
+    ],
+    "cover": "images/covers/projects/ffxiii-2-switch2.svg",
+    "coverAlt": "Final Fantasy XIII-2 — I primi test su una console"
+  },
+  {
+    "slug": "warmswitch",
+    "name": "WarmSwitch",
+    "category": "homebrew",
+    "author": "hpr",
+    "version": "1.0.0",
+    "status": "In sviluppo",
+    "description": "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda per lo schermo durante il gioco. Un’app regola il filtro applicato dal plugin.",
+    "requirements": "Il pacchetto contiene il modulo e il programma di configurazione per kaiHEN.",
+    "details": "Il cambiamento si nota anche passando dalla partita ai comandi di sistema. Per evitare problemi grafici il filtro si spegne nella schermata di blocco, nelle impostazioni rapide, durante la regolazione del volume e nel menu di spegnimento.",
+    "limits": "La tinta rossa simula la modalità notturna dei telefoni. L’autore precisa che la resa differisce da quella di Android.",
+    "repository": "https://github.com/hpr/warmswitch",
+    "releases": "https://github.com/hpr/warmswitch/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda per lo schermo durante il gioco. Un’app regola il filtro applicato dal plugin."
+      }
+    ],
+    "cover": "images/covers/projects/warmswitch.svg",
+    "coverAlt": "WarmSwitch — Colori più caldi in partita"
+  },
+  {
+    "slug": "ounce-locale",
+    "name": "Ounce Locale Switcher",
+    "category": "modding",
+    "author": "porwao",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Chi vuole giocare in un’altra lingua può scegliere lingua e regione per un titolo lasciando invariate le impostazioni del resto della console.",
+    "requirements": "Serve una versione di kaiHEN con LayeredFS. Al momento sono disponibili i sorgenti, senza una release pubblicata su GitHub.",
+    "details": "Il progetto di porwao adatta NX Locale Switcher di HamletDuFromage. L’autore ha provato la versione 2.0.0 su una sola Switch 2 con Kirby Air Riders. Il test mostra che il gioco recepisce la nuova impostazione.",
+    "limits": "Il gioco deve già contenere la traduzione desiderata. I titoli a 32 bit sono esclusi e il risultato su altri giochi resta da verificare.",
+    "repository": "https://github.com/porwao/OunceLocale",
+    "releases": "https://github.com/porwao/OunceLocale",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Chi vuole giocare in un’altra lingua può scegliere lingua e regione per un titolo lasciando invariate le impostazioni del resto della console."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-locale.svg",
+    "coverAlt": "Ounce Locale Switcher — Una lingua per ogni gioco"
+  },
+  {
+    "slug": "switch2pad",
+    "name": "Switch2Pad",
+    "category": "pc-accessori",
+    "author": "cosmos1dev",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Switch2Pad collega via Bluetooth i Joy-Con 2 e il Pro Controller di Switch 2 a Windows. Il giocatore può usare un singolo Joy-Con oppure riunire i due lati in un pad virtuale.",
+    "requirements": "Switch2Pad richiede Windows 10 o successivo, Python 3, Bluetooth e ViGEmBus.",
+    "details": "Per i giochi che accettano un controller Xbox, il progetto traduce i comandi con ViGEmBus e supporta la vibrazione. Chi vuole soltanto osservare i dati dei sensori trova un’opzione diversa nel [progetto Web Bluetooth di ulti](https://github.com/ulti/switch2-joycon), che visualizza stick, movimento e sensore ottico nel browser.",
+    "limits": "Il supporto per giroscopio, mouse e connessione USB è ancora in programma. La demo nel browser è indipendente da Switch2Pad.",
+    "repository": "https://github.com/cosmos1dev/Switch2Pad",
+    "releases": "https://github.com/cosmos1dev/Switch2Pad",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Switch2Pad collega via Bluetooth i Joy-Con 2 e il Pro Controller di Switch 2 a Windows. Il giocatore può usare un singolo Joy-Con oppure riunire i due lati in un pad virtuale."
+      }
+    ],
+    "cover": "images/covers/projects/switch2pad.svg",
+    "coverAlt": "Switch2Pad — Uno o due Joy-Con sul PC"
+  },
+  {
+    "slug": "fuzeounce",
+    "name": "FuzeOunce",
+    "category": "jailbreak",
+    "author": "Fawaox",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "L’autore di FuzeOunce riferisce di aver mostrato una finestra di errore personalizzata dentro FUZE4 su Switch 2. La dimostrazione resta confinata all’applicazione.",
+    "requirements": "Il progetto documenta esperimenti di ricerca. Non è disponibile un avvio di kaiHEN attraverso FUZE4.",
+    "details": "Il resoconto distingue le prove sulla prima Switch da quelle sulla nuova console. Una parte dei risultati riguarda soltanto la macchina precedente. Per Switch 2 il riferimento dichiarato è FUZE4 3.2.1 sul firmware 23.0.1.",
+    "limits": "Mancano una verifica indipendente su altre console e una dimostrazione di accesso al kernel. Il risultato non cambia la lista dei firmware supportati da kaiHEN.",
+    "repository": "https://github.com/Fawaox/FuzeOunce",
+    "releases": "https://github.com/Fawaox/FuzeOunce",
+    "checkedAt": "2026-12-29",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "L’autore di FuzeOunce riferisce di aver mostrato una finestra di errore personalizzata dentro FUZE4 su Switch 2. La dimostrazione resta confinata all’applicazione."
+      }
+    ],
+    "cover": "images/covers/projects/fuzeounce.svg",
+    "coverAlt": "FuzeOunce — I limiti della prova"
   }
 ]
