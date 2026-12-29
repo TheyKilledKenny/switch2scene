@@ -23,3 +23,7 @@ La versione del 28 dicembre richiede una build recente di kaiHEN e un’applicaz
 Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni.
 
 [Documentazione](https://github.com/ItsNerisma/sw2-home-tiles) · [Versione 0.1.0](https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0)
+
+## Aggiornamento del 29 dicembre 2026 — Precisazione sui requisiti e sul database HOME
+
+Le note originali della 0.1.0 indicano espressamente il firmware 23.0.1 e una build kaiHEN con protocollo 14 e arresto cooperativo dei plugin. La modifica agisce sul filesystem in memoria e scrive nel database dei titoli: l'autore raccomanda il backup della configurazione e sconsiglia l'uso simultaneo del vecchio mounter CivSwitchNativeLoader. Dopo uno spegnimento normale le tessere scompaiono, ma il contenuto installato resta sulla console. I test su PC simulano i servizi della console e non dimostrano il comportamento della HOME su hardware reale.

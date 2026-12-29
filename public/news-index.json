@@ -4489,11 +4489,15 @@
       ],
       "sources": [
         "https://github.com/ItsNerisma/kaihen-remote-devtools",
-        "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0"
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0",
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0",
+        "https://github.com/ItsNerisma/sw2-notify-lib",
+        "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/itsnerisma/kaihen-remote-devtools"
+        "https://github.com/itsnerisma/kaihen-remote-devtools",
+        "https://github.com/itsnerisma/sw2-notify-lib"
       ],
       "events": [
         {
@@ -4501,10 +4505,24 @@
           "type": "release",
           "identifier": "v0.1.0",
           "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/kaihen-remote-devtools",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-notify-lib",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0"
         }
       ],
       "versions": [
-        "v0.1.0"
+        "v0.1.0",
+        "v0.2.0",
+        "v0.3.0"
       ]
     },
     {
@@ -6615,7 +6633,8 @@
       ],
       "sources": [
         "https://github.com/porkchopkilla/Model3-NX2",
-        "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0"
+        "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0",
+        "https://github.com/porkchopkilla/Model3-NX2/commit/c1a8ad27f2d79dbba4d07c34e00dfec3ca0829b3"
       ],
       "eventIds": [],
       "repositories": [
@@ -6627,6 +6646,12 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/porkchopkilla/model3-nx2",
+          "type": "commit",
+          "identifier": "c1a8ad27f2d79dbba4d07c34e00dfec3ca0829b3",
+          "url": "https://github.com/porkchopkilla/Model3-NX2/commit/c1a8ad27f2d79dbba4d07c34e00dfec3ca0829b3"
         }
       ],
       "versions": [
@@ -9721,7 +9746,8 @@
       ],
       "sources": [
         "https://github.com/345688646789-ui/ounce-vault",
-        "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1"
+        "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1",
+        "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3"
       ],
       "eventIds": [],
       "repositories": [
@@ -9733,10 +9759,17 @@
           "type": "release",
           "identifier": "v2.0.0-b1",
           "url": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1"
+        },
+        {
+          "repository": "https://github.com/345688646789-ui/ounce-vault",
+          "type": "release",
+          "identifier": "v2.0.0-b3",
+          "url": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3"
         }
       ],
       "versions": [
-        "v2.0.0-b1"
+        "v2.0.0-b1",
+        "v2.0.0-b3"
       ]
     },
     {

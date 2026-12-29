@@ -1241,15 +1241,15 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.16.4",
-    "checkedAt": "2026-12-27",
+    "version": "0.16.6",
+    "checkedAt": "2026-12-29",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione con gare online, nuovi personaggi e musica personalizzata.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
     "details": "0.14.0–0.14.1: Shadow's Shoes e Super Shadow online, CPU nelle gare, menu rinnovato e fix loop musicale. 0.14.4: Correzione della desincronizzazione online con Sonic's Shoes e Shadow's Shoes; aggiornamenti incrementali.",
     "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.6",
     "history": [
       {
         "date": "2026-12-02",
@@ -1278,6 +1278,10 @@
       {
         "date": "2026-12-27",
         "text": "La versione 0.16.4 del 27 dicembre corregge un blocco durante la creazione di una stanza online o l’ingresso in quella di un altro giocatore. Se una richiesta va persa, il gioco riprova e segnala quando il server non risponde. Con i pacchetti di texture ad alta definizione torna visibile la barra del turbo di Running Gear. Fra i file della release sono presenti pacchetti distinti per la prima Switch e Switch 2."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "0.16.6: correzioni soprattutto per le gare online sulle altre piattaforme. Il pacchetto Switch 2 è elencato come sperimentale, offline-only; gli autori precisano di non avere compilato questa versione per Switch 2 durante le prove."
       }
     ],
     "cover": "images/covers/projects/sonic-riders-rebuilt.svg",
@@ -9301,15 +9305,19 @@
     "status": "In sviluppo",
     "description": "La prima versione di Model3NX2 emula i giochi arcade Sega Model 3. La modalità più curiosa ricrea due cabinati collegati fra loro usando due Switch 2, ciascuna con il proprio schermo.",
     "requirements": "Il progetto deriva da Supermodel e SuperModel NX. La versione 1.0.0 del 27 dicembre supporta anche due giocatori sulla stessa console e permette di mirare con il giroscopio o con il Joy-Con 2 come mouse negli sparatutto. I giochi vanno forniti separatamente.",
-    "details": "Nella prova descritta dall’autore, una Switch 2 con kaiHEN e firmware 23.0.1 ha ospitato la partita. Una seconda Switch 2 senza modifiche, aggiornata alla 23.6.0, ha partecipato tramite GameShare. Il numero 23.6.0 riguarda soltanto la console ospite.",
+    "details": "Nella prova descritta dall’autore, una Switch 2 con kaiHEN e firmware 23.0.1 ha ospitato la partita. Una seconda Switch 2 senza modifiche, aggiornata alla 23.6.0, ha partecipato tramite GameShare. Il numero 23.6.0 riguarda soltanto la console ospite. Dal 29 dicembre l'autore dichiara 38 titoli su 60 testati a piena velocità, di cui 20 Model 2; 17 compatibili con GameShare.",
     "limits": "L’autore segnala un rischio di ban con GameShare. Restano da verificare la modalità TV e il collegamento in alcuni titoli, fra cui Daytona USA 2: Battle on the Edge.",
     "repository": "https://github.com/porkchopkilla/Model3-NX2",
     "releases": "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-27",
         "text": "La prima versione di Model3NX2 emula i giochi arcade Sega Model 3. La modalità più curiosa ricrea due cabinati collegati fra loro usando due Switch 2, ciascuna con il proprio schermo."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "29 dicembre: test dichiarati a piena velocità di Sky Target, Virtua Cop 2 e Super GT 24h. 38/60 giochi provati, 17 con GameShare; nessuna nuova release."
       }
     ],
     "cover": "images/covers/projects/model3nx2.svg",
@@ -9393,19 +9401,23 @@
     "name": "kaiHEN Remote DevTools",
     "category": "homebrew",
     "author": "ItsNerisma",
-    "version": "0.1.0",
+    "version": "0.3.0",
     "status": "In sviluppo",
     "description": "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un plugin può riavviarlo dal computer e catturare una schermata del gioco o della HOME senza passare ogni volta dai menu della console.",
     "requirements": "La versione 0.1.0 del 27 dicembre richiede una build recente di kaiHEN. Lo sviluppatore specifica che la 20261201.1 è troppo vecchia. Sul computer serve Node.js 22 o successivo.",
     "details": "Il progetto di ItsNerisma abbina un plugin per Switch 2 a un programma da terminale. Dal PC si possono controllare i plugin in esecuzione e trasferire file sulla microSD. I comandi consentono anche di cancellare intere cartelle.",
     "limits": "Il servizio accetta comandi senza autenticazione. Chi riesce a raggiungerlo sulla rete può controllarlo. L’autore raccomanda di usarlo soltanto su reti fidate.",
     "repository": "https://github.com/ItsNerisma/kaihen-remote-devtools",
-    "releases": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un plugin può riavviarlo dal computer e catturare una schermata del gioco o della HOME senza passare ogni volta dai menu della console."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "0.3.0: registrazione senza audio 1080p30/720p60 via PC con FFmpeg; test dichiarato su kaiHEN main del 19 dicembre. sw2-notify-lib 0.2.0 aggiunge formattazione; test dichiarati su 23.0.1."
       }
     ],
     "cover": "images/covers/projects/kaihen-remote-devtools.svg",
@@ -9716,19 +9728,23 @@
     "name": "OunceVault",
     "category": "homebrew",
     "author": "CATLANTERN",
-    "version": "2.0.0-b1",
+    "version": "2.0.0-b3",
     "status": "Beta pubblica",
     "description": "La beta per kaiHEN usa MTP via USB-C e include un companion per Mac, senza richiedere Wi-Fi.",
     "requirements": "Switch 2 con kaiHEN; firmware specifico non dichiarato. Companion Mac con Python e libusb.",
     "details": "Gestisce mod ZIP64, backup e ripristino dei salvataggi, copertine e plugin. L'autore dichiara trasferimenti diretti di NUP superiori a 13 GB su hardware reale senza una copia temporanea completa. La release contiene NRO e companion Mac.",
     "limits": "Beta con operazioni di scrittura su console e salvataggi: mantenere backup indipendenti. Le protezioni dichiarate non equivalgono a una verifica di sicurezza.",
     "repository": "https://github.com/345688646789-ui/ounce-vault",
-    "releases": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1",
-    "checkedAt": "2026-12-28",
+    "releases": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3",
+    "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Gestisce mod ZIP64, backup e ripristino dei salvataggi, copertine e plugin. L'autore dichiara trasferimenti diretti di NUP superiori a 13 GB su hardware reale senza una copia temporanea completa. La release contiene NRO e companion Mac."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "2.0.0-b3: trasferimenti USB estesi a copie legittime Switch 1 e companion Mac aggiornato; firmware non specificato, nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/ounce-vault.svg",
@@ -9903,9 +9919,9 @@
     "version": "0.1.0",
     "status": "In sviluppo",
     "description": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew.",
-    "requirements": "La versione del 28 dicembre richiede una build recente di kaiHEN e un’applicazione installata compatibile. Lo sviluppatore specifica che kaiHEN 20261201.1 è troppo vecchio.",
+    "requirements": "Firmware 23.0.1, kaiHEN recente con protocollo 14 e arresto cooperativo dei plugin; 20261201.1 insufficiente.",
     "details": "Il plugin controlla la cartella switch sulla microSD e le sue sottocartelle immediate. Riconosce applicazioni NRO e NSO e permette di escludere quelle che non si vogliono vedere nella schermata principale.",
-    "limits": "Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni.",
+    "limits": "Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni. Scrive nel database titoli: backup della configurazione consigliato; il contenuto resta installato dopo lo spegnimento.",
     "repository": "https://github.com/ItsNerisma/sw2-home-tiles",
     "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0",
     "checkedAt": "2026-12-29",
@@ -9913,6 +9929,10 @@
       {
         "date": "2026-12-29",
         "text": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Precisati firmware 23.0.1, kaiHEN protocollo 14, scrittura sul database titoli e backup. Nessuna release 0.1.1 confermata."
       }
     ],
     "cover": "images/covers/projects/sw2-home-tiles.svg",
