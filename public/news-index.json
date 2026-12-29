@@ -4342,7 +4342,8 @@
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta",
-        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta"
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta",
+        "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta"
       ],
       "eventIds": [],
       "repositories": [
@@ -4416,6 +4417,12 @@
           "type": "release",
           "identifier": "v1.7.6-beta",
           "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "release",
+          "identifier": "v1.7.7-beta",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta"
         }
       ],
       "versions": [
@@ -4426,7 +4433,8 @@
         "v1.6.1-beta",
         "v1.7.0-beta",
         "v1.7.5-beta",
-        "v1.7.6-beta"
+        "v1.7.6-beta",
+        "v1.7.7-beta"
       ]
     },
     {
@@ -10138,7 +10146,11 @@
       ],
       "sources": [
         "https://github.com/nyathea/ouncarium",
-        "https://github.com/nyathea/ouncarium/releases/tag/v54"
+        "https://github.com/nyathea/ouncarium/releases/tag/v54",
+        "https://github.com/nyathea/ouncarium/releases/tag/v20261229-test8",
+        "https://github.com/nyathea/ouncarium/commit/3449b88e09dc661d26024e7717096740c486716a",
+        "https://github.com/nyathea/ouncarium/commit/94860428171213eced0b1167c90749089c820c66",
+        "https://github.com/nyathea/ouncarium/commit/dfd4cb2b3e7319b5a48b217a0d44e93ed90294bd"
       ],
       "eventIds": [],
       "repositories": [
@@ -10150,9 +10162,34 @@
           "type": "release",
           "identifier": "v54",
           "url": "https://github.com/nyathea/ouncarium/releases/tag/v54"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncarium",
+          "type": "release",
+          "identifier": "v20261229-test8",
+          "url": "https://github.com/nyathea/ouncarium/releases/tag/v20261229-test8"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncarium",
+          "type": "commit",
+          "identifier": "3449b88e09dc661d26024e7717096740c486716a",
+          "url": "https://github.com/nyathea/ouncarium/commit/3449b88e09dc661d26024e7717096740c486716a"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncarium",
+          "type": "commit",
+          "identifier": "94860428171213eced0b1167c90749089c820c66",
+          "url": "https://github.com/nyathea/ouncarium/commit/94860428171213eced0b1167c90749089c820c66"
+        },
+        {
+          "repository": "https://github.com/nyathea/ouncarium",
+          "type": "commit",
+          "identifier": "dfd4cb2b3e7319b5a48b217a0d44e93ed90294bd",
+          "url": "https://github.com/nyathea/ouncarium/commit/dfd4cb2b3e7319b5a48b217a0d44e93ed90294bd"
         }
       ],
       "versions": [
+        "v20261229-test8",
         "v54"
       ]
     },

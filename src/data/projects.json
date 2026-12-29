@@ -754,7 +754,7 @@
   },
   {
     "slug": "civ-autoloader",
-    "version": "1.7.6-beta",
+    "version": "1.7.7-beta",
     "checkedAt": "2026-12-29",
     "status": "Sperimentale",
     "description": "Strumento per riattivare kaiHEN attraverso Civilization VII dopo la preparazione iniziale.",
@@ -781,13 +781,17 @@
       {
         "date": "2026-12-29",
         "text": "La seconda beta in due giorni ritocca le temporizzazioni di CivSwitchFS e mantiene i controlli di avvio introdotti nella 1.7.5. Le note non quantificano il miglioramento della percentuale di successo. Il riferimento resta il firmware 23.0.1. Il requisito minimo dichiarato è kaiHEN 20261127.1. La beta non estende la compatibilità ad altri firmware."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La 1.7.7 beta del 29 dicembre (16:43 UTC) ottimizza la fase di avvio, riducendo le operazioni ripetute e usando una cache per alcuni dati necessari alla procedura. I log includono ora i millisecondi, utili per misurare i tempi dei tentativi. Non vengono indicati nuovi tempi complessivi né una percentuale di successo. Sono disponibili pacchetti ESP32 e NRO per entrambe le generazioni di console. Il requisito minimo dichiarato rimane kaiHEN 20261127.1, separato dal pacchetto, e il fork dell'autore è raccomandato. La compatibilità con kaiHEN 1.0.0, pubblicato successivamente, non è confermata da queste note. Il riferimento rimane 23.0.1: non è un nuovo bypass, né una garanzia contro danni alla memoria interna."
       }
     ],
     "name": "Civ-Autoloader",
     "category": "jailbreak",
     "author": "SeanHeuc",
     "repository": "https://github.com/SeanHeuc/civ-autoloader",
-    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta",
+    "releases": "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta",
     "cover": "images/covers/projects/civ-autoloader.svg",
     "coverAlt": "Civ-Autoloader — Gestore salvataggi"
   },
@@ -10204,19 +10208,23 @@
     "name": "Ouncarium",
     "category": "homebrew",
     "author": "nyathea",
-    "version": "v54",
+    "version": "v54 (test8 in anteprima)",
     "status": "In sviluppo",
     "description": "Ouncarium v54 avvia LineageOS 24 come applicazione di Horizon. Il touch funziona, ma per ora Android non riceve i comandi dei Joy-Con.",
     "requirements": "Servono kaiHEN, 11 GB liberi sulla microSD e una connessione per il download iniziale di circa 1,2 GB. Le app devono supportare ARM a 64 bit.",
     "details": "Il progetto di nyathea adatta Kernarium alla console. Il kernel Linux gira dentro il programma, mentre il motore CPU gestisce via software gli indirizzi di memoria. Per disegnare la schermata Android usa la GPU della console con Vulkan e OpenGL ES 3.2. L’autore indica circa 32 secondi per arrivare al sistema operativo.",
     "limits": "Sono disponibili audio e rete IPv4. Mancano servizi Google, Bluetooth, tastiera USB e controlli fisici. L’autore segnala rallentamenti e difetti grafici. Il tempo di avvio non è stato verificato dalla redazione.",
     "repository": "https://github.com/nyathea/ouncarium",
-    "releases": "https://github.com/nyathea/ouncarium/releases/tag/v54",
+    "releases": "https://github.com/nyathea/ouncarium/releases/tag/v20261229-test8",
     "checkedAt": "2026-12-29",
     "history": [
       {
         "date": "2026-12-29",
         "text": "Ouncarium v54 avvia LineageOS 24 come applicazione di Horizon. Il touch funziona, ma per ora Android non riceve i comandi dei Joy-Con."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "La prerelease v20261229-test8 è stata pubblicata il 29 dicembre alle 18:46 UTC con un NRO. I commit della serie di test aumentano da 64 a 128 MiB il limite temporaneo durante la conversione del codice di alcune librerie Android di grandi dimensioni; il limite del codice che rimane caricato non cambia. Altre modifiche riducono le attese legate alla liberazione della memoria grafica e prevedono un download distinto delle librerie Android aggiornate. Non sono disponibili misure di velocità o prove che i giochi precedentemente incompatibili funzionino. La v54 rimane l'ultima release non marcata come prerelease."
       }
     ],
     "cover": "images/covers/projects/ouncarium.svg",
