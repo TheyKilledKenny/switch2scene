@@ -7837,6 +7837,45 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-30-nora2-semi-untethered.md",
+      "slug": "nora2-semi-untethered",
+      "title": "Nora 2 Demo: pubblicato il port semi-untethered di kaiHEN",
+      "description": "Pubblicato su GitHub un port semi-untethered per Nora 2 Demo, basato sulla catena già usata da Seedsow. I test su console precedono la pubblicazione.",
+      "date": "2026-12-30",
+      "category": "jailbreak",
+      "projects": [
+        "nora2-semi-untethered"
+      ],
+      "sources": [
+        "https://github.com/gqqcsu/nora2-semi-untethered",
+        "https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.3.8",
+        "https://github.com/gqqcsu/nora2-semi-untethered/commit/a2ce0193a5918859338e34949184a7b9572f8a0c",
+        "https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/TESTING.md",
+        "https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/INSTALL.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/gqqcsu/nora2-semi-untethered"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/gqqcsu/nora2-semi-untethered",
+          "type": "release",
+          "identifier": "v1.3.8",
+          "url": "https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.3.8"
+        },
+        {
+          "repository": "https://github.com/gqqcsu/nora2-semi-untethered",
+          "type": "commit",
+          "identifier": "a2ce0193a5918859338e34949184a7b9572f8a0c",
+          "url": "https://github.com/gqqcsu/nora2-semi-untethered/commit/a2ce0193a5918859338e34949184a7b9572f8a0c"
+        }
+      ],
+      "versions": [
+        "v1.3.8"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-27-ns2-homebrew-manager.md",
       "slug": "ns2-homebrew-manager",
       "title": "NS2 Homebrew Manager confronta le app sul PC con quelle sulla microSD",

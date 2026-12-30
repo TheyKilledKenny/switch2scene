@@ -10983,5 +10983,28 @@
     ],
     "cover": "images/covers/projects/nx2maleoon.svg",
     "coverAlt": "NX2Maleoon — Backend grafico HarmonyOS"
+  },
+  {
+    "slug": "nora2-semi-untethered",
+    "name": "Nora 2 Semi-Untethered",
+    "author": "gqqcsu",
+    "category": "jailbreak",
+    "version": "1.3.8 (sperimentale)",
+    "status": "Release sperimentale",
+    "description": "Pubblicato su GitHub un port semi-untethered per Nora 2 Demo, basato sulla catena già usata da Seedsow. I test su console precedono la pubblicazione.",
+    "requirements": "Nora 2 Demo su Switch 2, fork kaiHEN SeanHeuc 20261219.1, ambiente compatibile e salvataggio del progetto. Firmware di riferimento della scena: 23.0.1; il numero esatto del firmware della prova non è dichiarato.",
+    "details": "Port della catena Seedsow Lullaby. Test autore del 24 dicembre: seconda prova raggiunge READY in 34,48 s complessivi, con test assistito. Ultima conferma del percorso interamente dalla console: v1.3.2, 21 dicembre.",
+    "limits": "Non è un exploit kernel né un CFW permanente. Nessun supporto dimostrato per 23.5.0/23.6.0; avvio completo della 1.3.8 da console non riconfermato. Rischio freeze, perdita dati e brick; nessun test indipendente.",
+    "repository": "https://github.com/gqqcsu/nora2-semi-untethered",
+    "releases": "https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.3.8",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Release pubblica 1.3.8 del 30 dicembre, con ZIP; documentazione descrive test parziali su hardware del 24 dicembre."
+      }
+    ],
+    "cover": "images/covers/projects/nora2-semi-untethered.svg",
+    "coverAlt": "Nora 2 Semi-Untethered — Entrypoint sperimentale"
   }
 ]
