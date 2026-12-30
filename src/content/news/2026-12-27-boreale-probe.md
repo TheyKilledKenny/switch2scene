@@ -5,7 +5,7 @@ description: "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua c
 date: "2026-12-27"
 category: homebrew
 projects: ["boreale-probe"]
-sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8","https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md"]
+sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8","https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md","https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc"]
 cover: "images/covers/news/boreale-probe.svg"
 coverAlt: "Boréale Probe — Due rapporti a confronto"
 ---
@@ -31,3 +31,9 @@ La documentazione distingue i controlli in sola lettura da undici prove che scri
 Alcune operazioni sul controllo parentale non possono essere annullate. Per consultare la diagnostica è prudente limitarsi alle prove in sola lettura. Il rapporto salvato sulla microSD non è una copia di sicurezza della configurazione.
 
 [Fonte 1](https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md)
+
+## Aggiornamento del 31 dicembre 2026 — I plugin si adeguano a kaiHEN 1.0.0
+
+La modifica del 30 dicembre adatta i due plugin Switch 2 a libkaihen 1.0.0, con uno stack dedicato per superare il limite iniziale di 8 KiB del thread principale. Il programma evita di avviare i nuovi plugin sotto versioni precedenti di kaiHEN e registra nel rapporto il numero del protocollo HEN. Sono modifiche ai sorgenti: non risulta una release pubblica né una nuova prova hardware. Restano valide le cautele sulle prove che scrivono dati.
+
+[Fonte 1](https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc)

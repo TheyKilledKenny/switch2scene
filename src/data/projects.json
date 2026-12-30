@@ -136,7 +136,7 @@
     "category": "loaders",
     "author": "Olmectron",
     "version": "0.9.2 (anteprima)",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
@@ -232,6 +232,10 @@
       {
         "date": "2026-12-30",
         "text": "PR #217 aperta: proposta di menu Rust/GLES2 1080p e USB MTP, non integrata né distribuita."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Fork kvell36: build modern.1 e modern.2 basate su 0.9.2, menu moderno e scaling dichiarato da 720p a 4K; ZIP disponibile, PR upstream #217 aperta."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -3990,9 +3994,13 @@
       {
         "date": "2026-12-30",
         "text": "0.9.6 pubblica; 0.9.7 nei sorgenti con kaiHEN 1.0.0."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "0.9.7 nei sorgenti: integrazione ShareBridge (relay Python 3), rimozione del percorso Seedsow tethered e selettore SD migliorato."
       }
     ],
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "cover": "images/covers/projects/mac2jb.svg",
     "coverAlt": "mac2jb — Tool per Mac"
   },
@@ -9551,7 +9559,7 @@
     "limits": "Il rapporto descrive i servizi accessibili durante la prova. Un controllo saltato lascia la domanda aperta. La novità è documentata nei sorgenti, senza conferma del pacchetto compilato o di un firmware minimo.",
     "repository": "https://github.com/boreale-labs/boreale-probe",
     "releases": "https://github.com/boreale-labs/boreale-probe",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-27",
@@ -9560,6 +9568,10 @@
       {
         "date": "2026-12-27",
         "text": "La documentazione distingue i controlli in sola lettura da undici prove che scrivono dati sulla console. Nessuna di queste ultime è selezionata in partenza e gli autori dichiarano di non averle ancora eseguite su Switch 2. Alcune operazioni sul controllo parentale non possono essere annullate. Per consultare la diagnostica è prudente limitarsi alle prove in sola lettura. Il rapporto salvato sulla microSD non è una copia di sicurezza della configurazione."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Plugin Switch 2 adattati a kaiHEN 1.0.0 con stack dedicato e registrazione del protocollo HEN; nessuna release verificata."
       }
     ],
     "cover": "images/covers/projects/boreale-probe.svg",
@@ -10588,19 +10600,23 @@
     "name": "WarmSwitch",
     "category": "homebrew",
     "author": "hpr",
-    "version": "1.0.0",
-    "status": "In sviluppo",
+    "version": "v43549073a7a4 (build del 30 dicembre)",
+    "status": "Release pubblica (sperimentale)",
     "description": "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda per lo schermo durante il gioco. Un’app regola il filtro applicato dal plugin.",
     "requirements": "Il pacchetto contiene il modulo e il programma di configurazione per kaiHEN.",
     "details": "Il cambiamento si nota anche passando dalla partita ai comandi di sistema. Per evitare problemi grafici il filtro si spegne nella schermata di blocco, nelle impostazioni rapide, durante la regolazione del volume e nel menu di spegnimento.",
     "limits": "La tinta rossa simula la modalità notturna dei telefoni. L’autore precisa che la resa differisce da quella di Android.",
     "repository": "https://github.com/hpr/warmswitch",
-    "releases": "https://github.com/hpr/warmswitch/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-29",
         "text": "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda per lo schermo durante il gioco. Un’app regola il filtro applicato dal plugin."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Overlay Ultrahand nei sorgenti, controllo condiviso della tonalità e passaggio del controllo grafico al menu. ZIP/NRO/NSO elencati, OVL nello ZIP non verificato."
       }
     ],
     "cover": "images/covers/projects/warmswitch.svg",

@@ -602,7 +602,8 @@
       "sources": [
         "https://github.com/boreale-labs/boreale-probe",
         "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8",
-        "https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md"
+        "https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md",
+        "https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc"
       ],
       "eventIds": [],
       "repositories": [
@@ -614,6 +615,12 @@
           "type": "commit",
           "identifier": "339d3fd2bded76a25fb3d6fd1068c82a8faf79a8",
           "url": "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8"
+        },
+        {
+          "repository": "https://github.com/boreale-labs/boreale-probe",
+          "type": "commit",
+          "identifier": "fdf0338a5223700dace3cff4fcafe68c8c2ad3bc",
+          "url": "https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc"
         }
       ],
       "versions": []
@@ -7365,7 +7372,9 @@
         "https://github.com/cpypwn/mac2jb/blob/v0.9.5/README.md",
         "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.6",
         "https://github.com/cpypwn/mac2jb/commit/ebe24d44961bdfca9bf1b575773a895a6a30e43a",
-        "https://github.com/cpypwn/mac2jb/commit/b37461a407a21345ca693c14909679306a25e964"
+        "https://github.com/cpypwn/mac2jb/commit/b37461a407a21345ca693c14909679306a25e964",
+        "https://github.com/cpypwn/mac2jb/commit/83eb72c534eba404eaa6b711d21485579f0b50c6",
+        "https://github.com/cpypwn/mac2jb/commit/1677408b8a481d74f7fdd3f3876e5a378e765681"
       ],
       "eventIds": [],
       "repositories": [
@@ -7395,6 +7404,18 @@
           "type": "commit",
           "identifier": "b37461a407a21345ca693c14909679306a25e964",
           "url": "https://github.com/cpypwn/mac2jb/commit/b37461a407a21345ca693c14909679306a25e964"
+        },
+        {
+          "repository": "https://github.com/cpypwn/mac2jb",
+          "type": "commit",
+          "identifier": "83eb72c534eba404eaa6b711d21485579f0b50c6",
+          "url": "https://github.com/cpypwn/mac2jb/commit/83eb72c534eba404eaa6b711d21485579f0b50c6"
+        },
+        {
+          "repository": "https://github.com/cpypwn/mac2jb",
+          "type": "commit",
+          "identifier": "1677408b8a481d74f7fdd3f3876e5a378e765681",
+          "url": "https://github.com/cpypwn/mac2jb/commit/1677408b8a481d74f7fdd3f3876e5a378e765681"
         }
       ],
       "versions": [
@@ -9632,10 +9653,13 @@
         "https://github.com/Olmectron/nx2-flow/pull/185",
         "https://github.com/Olmectron/nx2-flow/pull/189",
         "https://github.com/Olmectron/nx2-flow/pull/190",
-        "https://github.com/Olmectron/nx2-flow/pull/217"
+        "https://github.com/Olmectron/nx2-flow/pull/217",
+        "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.1",
+        "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.2"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/kvell36/nx2-flow",
         "https://github.com/olmectron/kaihen",
         "https://github.com/olmectron/nx2-flow",
         "https://github.com/olmectron/nx2-flow-companion",
@@ -9833,6 +9857,18 @@
           "type": "pull",
           "identifier": "217",
           "url": "https://github.com/Olmectron/nx2-flow/pull/217"
+        },
+        {
+          "repository": "https://github.com/kvell36/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.2-modern.1",
+          "url": "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.1"
+        },
+        {
+          "repository": "https://github.com/kvell36/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.2-modern.2",
+          "url": "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.2"
         }
       ],
       "versions": [
@@ -9848,7 +9884,9 @@
         "v0.8.1",
         "v0.8.2",
         "v0.9.0",
-        "v0.9.2"
+        "v0.9.2",
+        "v0.9.2-modern.1",
+        "v0.9.2-modern.2"
       ]
     },
     {
@@ -17469,7 +17507,9 @@
       ],
       "sources": [
         "https://github.com/hpr/warmswitch",
-        "https://github.com/hpr/warmswitch/releases/tag/v1.0.0"
+        "https://github.com/hpr/warmswitch/releases/tag/v1.0.0",
+        "https://github.com/hpr/warmswitch/commit/43549073a7a408430a0e88541658d515c8191bc3",
+        "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4"
       ],
       "eventIds": [],
       "repositories": [
@@ -17481,10 +17521,23 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/hpr/warmswitch/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "commit",
+          "identifier": "43549073a7a408430a0e88541658d515c8191bc3",
+          "url": "https://github.com/hpr/warmswitch/commit/43549073a7a408430a0e88541658d515c8191bc3"
+        },
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "release",
+          "identifier": "v43549073a7a4",
+          "url": "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4"
         }
       ],
       "versions": [
-        "v1.0.0"
+        "v1.0.0",
+        "v43549073a7a4"
       ]
     },
     {
