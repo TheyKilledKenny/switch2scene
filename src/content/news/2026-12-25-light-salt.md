@@ -5,7 +5,7 @@ description: "Lite Salt fornisce i dati agli overlay dopo la rimozione del conta
 date: "2026-12-25"
 category: homebrew
 projects: ["light-salt"]
-sources: ["https://github.com/ppkantorski/light-salt","https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30","https://github.com/ppkantorski/Lite-Salt","https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1"]
+sources: ["https://github.com/ppkantorski/light-salt","https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30","https://github.com/ppkantorski/Lite-Salt","https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1","https://github.com/ppkantorski/Lite-Salt/commit/3cd26acb0e7a1c09fcac5ffb492543b962c63eaa"]
 cover: "images/covers/news/light-salt.svg"
 coverAlt: "Light Salt — FPS e risoluzione nei giochi"
 ---
@@ -39,3 +39,9 @@ La modifica 86 è entrata nel codice di kaiHEN il 28 dicembre. Sulle nuove build
 Il repository indica kaiHEN 1.0.0 o successivo. Al 29 dicembre sono disponibili i sorgenti di Lite Salt, senza pacchetti nella sezione release. Con nx2-imgui 0.11.1 si recupera il contatore FPS, ma manca ancora il valore del carico CPU.
 
 [Fonte 1](https://github.com/ppkantorski/Lite-Salt) · [Fonte 2](https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1)
+
+## Aggiornamento del 30 dicembre 2026
+
+Il commit del 30 dicembre alle 12:44 UTC corregge il conteggio con VRR: un fotogramma ripresentato subito non viene contato due volte, anche grazie al conteggio delle liste di comandi GPU. L'autore cita Cyberpunk 2077 e The Witcher 3 come esempi. Lite Salt misura, non sblocca gli FPS; interessa i giochi a 64 bit di entrambe le generazioni eseguiti su Switch 2. Nessun pacchetto pubblicato verificato.
+
+[Modifica nei sorgenti](https://github.com/ppkantorski/Lite-Salt/commit/3cd26acb0e7a1c09fcac5ffb492543b962c63eaa)

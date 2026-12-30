@@ -904,7 +904,9 @@
         "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3",
         "https://re-doing.com/en/civsetupwizard-esp32-kaihen-exfat-us/",
         "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.0",
-        "https://github.com/kazumogux/civsetupwizard-esp32/commit/45f9fcfa236aa1a71ab669f62b10984b09a09502"
+        "https://github.com/kazumogux/civsetupwizard-esp32/commit/45f9fcfa236aa1a71ab669f62b10984b09a09502",
+        "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.1",
+        "https://github.com/kazumogux/civsetupwizard-esp32/commit/4b486ae45ea03ab89977d9651369b364d8a684df"
       ],
       "eventIds": [],
       "repositories": [
@@ -934,12 +936,25 @@
           "type": "commit",
           "identifier": "45f9fcfa236aa1a71ab669f62b10984b09a09502",
           "url": "https://github.com/kazumogux/civsetupwizard-esp32/commit/45f9fcfa236aa1a71ab669f62b10984b09a09502"
+        },
+        {
+          "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
+          "type": "release",
+          "identifier": "v1.1.1",
+          "url": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.1"
+        },
+        {
+          "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
+          "type": "commit",
+          "identifier": "4b486ae45ea03ab89977d9651369b364d8a684df",
+          "url": "https://github.com/kazumogux/civsetupwizard-esp32/commit/4b486ae45ea03ab89977d9651369b364d8a684df"
         }
       ],
       "versions": [
         "v0.2.2",
         "v0.2.3",
-        "v1.1.0"
+        "v1.1.0",
+        "v1.1.1"
       ]
     },
     {
@@ -1142,6 +1157,34 @@
         "https://github.com/trevlars/switch2-controllers-linux"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-30-demons-souls-nx2.md",
+      "slug": "demons-souls-nx2",
+      "title": "Demon’s Souls su Switch 2: una prima alpha a FPS variabili",
+      "description": "Un port non ufficiale del gioco PS3 sfrutta la ricompilazione e Vulkan. L'autore dichiara test su una console, ma il pacchetto pubblico resta da provare.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "demons-souls-nx2"
+      ],
+      "sources": [
+        "https://github.com/345688646789-ui/demons-souls-nx2",
+        "https://github.com/345688646789-ui/demons-souls-nx2/commit/4c0b618e1d200856ef84ed078cd5d7709e950859"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/345688646789-ui/demons-souls-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/345688646789-ui/demons-souls-nx2",
+          "type": "commit",
+          "identifier": "4c0b618e1d200856ef84ed078cd5d7709e950859",
+          "url": "https://github.com/345688646789-ui/demons-souls-nx2/commit/4c0b618e1d200856ef84ed078cd5d7709e950859"
+        }
+      ],
       "versions": []
     },
     {
@@ -6543,7 +6586,8 @@
         "https://github.com/ppkantorski/light-salt",
         "https://github.com/ppkantorski/light-salt/commit/99461a3d52d7080aa3f21e76f0c92bfd39203f30",
         "https://github.com/ppkantorski/Lite-Salt",
-        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1"
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1",
+        "https://github.com/ppkantorski/Lite-Salt/commit/3cd26acb0e7a1c09fcac5ffb492543b962c63eaa"
       ],
       "eventIds": [],
       "repositories": [
@@ -6563,6 +6607,12 @@
           "type": "release",
           "identifier": "v0.11.1",
           "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1"
+        },
+        {
+          "repository": "https://github.com/ppkantorski/lite-salt",
+          "type": "commit",
+          "identifier": "3cd26acb0e7a1c09fcac5ffb492543b962c63eaa",
+          "url": "https://github.com/ppkantorski/Lite-Salt/commit/3cd26acb0e7a1c09fcac5ffb492543b962c63eaa"
         }
       ],
       "versions": [
@@ -8834,7 +8884,8 @@
       ],
       "sources": [
         "https://github.com/cyberpunkych/nx2-autodev",
-        "https://github.com/cyberpunkych/nx2-autodev/releases/tag/v1.5.0"
+        "https://github.com/cyberpunkych/nx2-autodev/releases/tag/v1.5.0",
+        "https://github.com/cyberpunkych/nx2-autodev/commit/8e4892e16907138cc3df32a8703bae695662d424"
       ],
       "eventIds": [],
       "repositories": [
@@ -8846,6 +8897,12 @@
           "type": "release",
           "identifier": "v1.5.0",
           "url": "https://github.com/cyberpunkych/nx2-autodev/releases/tag/v1.5.0"
+        },
+        {
+          "repository": "https://github.com/cyberpunkych/nx2-autodev",
+          "type": "commit",
+          "identifier": "8e4892e16907138cc3df32a8703bae695662d424",
+          "url": "https://github.com/cyberpunkych/nx2-autodev/commit/8e4892e16907138cc3df32a8703bae695662d424"
         }
       ],
       "versions": [
@@ -9458,6 +9515,59 @@
         "v0.8.2",
         "v0.9.0",
         "v0.9.2"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-30-nx2-flow-wouhliss.md",
+      "slug": "nx2-flow-wouhliss",
+      "title": "nx2-flow: un fork sperimenta correzioni per moduli e raccolte di giochi",
+      "description": "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tentano di risolvere arresti del loader. Non sono release ufficiali di Olmectron.",
+      "date": "2026-12-30",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow-wouhliss"
+      ],
+      "sources": [
+        "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2",
+        "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.3",
+        "https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82",
+        "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/nx2-flow",
+        "https://github.com/wouhliss/nx2-flow"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/wouhliss/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.3-beta.2",
+          "url": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2"
+        },
+        {
+          "repository": "https://github.com/wouhliss/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.3-beta.3",
+          "url": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.3"
+        },
+        {
+          "repository": "https://github.com/wouhliss/nx2-flow",
+          "type": "commit",
+          "identifier": "89cc09fce49d4392699b882e22f6cf9f3eb64a82",
+          "url": "https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.2",
+          "url": "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2"
+        }
+      ],
+      "versions": [
+        "v0.9.2",
+        "v0.9.3-beta.2",
+        "v0.9.3-beta.3"
       ]
     },
     {
@@ -12770,6 +12880,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-puckbox.md",
+      "slug": "puckbox",
+      "title": "PuckBox porta lo Steam Controller su Switch 2 con vibrazione a due bande",
+      "description": "Un adattatore ESP32-S3 per il dock traduce anche frequenza e intensità della vibrazione verso impugnature e trackpad.",
+      "date": "2026-12-30",
+      "category": "pc-accessori",
+      "projects": [
+        "puckbox"
+      ],
+      "sources": [
+        "https://github.com/nyaadesu/PuckBox",
+        "https://github.com/nyaadesu/PuckBox/commit/e165c1941bdb5da78b32d4d8843dfd9ab06270c2",
+        "https://github.com/nyaadesu/PuckBox/releases/tag/build-5"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nyaadesu/puckbox"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nyaadesu/puckbox",
+          "type": "commit",
+          "identifier": "e165c1941bdb5da78b32d4d8843dfd9ab06270c2",
+          "url": "https://github.com/nyaadesu/PuckBox/commit/e165c1941bdb5da78b32d4d8843dfd9ab06270c2"
+        },
+        {
+          "repository": "https://github.com/nyaadesu/puckbox",
+          "type": "release",
+          "identifier": "build-5",
+          "url": "https://github.com/nyaadesu/PuckBox/releases/tag/build-5"
+        }
+      ],
+      "versions": [
+        "build-5"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-quattro-homebrew-kaiphotos-kaicanvas-kaijam-kaijisho.md",
       "slug": "quattro-homebrew-kaiphotos-kaicanvas-kaijam-kaijisho",
       "title": "Quattro nuovi homebrew: foto, disegno, musica e giapponese su Switch 2",
@@ -13176,7 +13323,9 @@
       "sources": [
         "https://github.com/Tiomehsh/rpynx-switch2",
         "https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33",
-        "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0"
+        "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0",
+        "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0",
+        "https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b"
       ],
       "eventIds": [],
       "repositories": [
@@ -13194,10 +13343,23 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/rpynx-switch2",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/rpynx-switch2",
+          "type": "commit",
+          "identifier": "20502e707b07787eb56578395bc1bf59e67d1f1b",
+          "url": "https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b"
         }
       ],
       "versions": [
-        "v1.0.0"
+        "v1.0.0",
+        "v1.1.0"
       ]
     },
     {

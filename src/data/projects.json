@@ -7677,14 +7677,14 @@
     "name": "CivSetupWizard",
     "category": "homebrew",
     "author": "kazumogux",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "status": "Release pubblica",
     "description": "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2.",
     "requirements": "Progetto Windows per ESP32-S3. L’autore documenta il firmware 23.0.1.",
     "details": "Il progetto di kazumogux organizza il lavoro di SeanHeuc in una procedura guidata per Windows. Le schermate distinguono le operazioni che riguardano la scheda esterna da quelle relative alla microSD e alla console. La guida dell’autore, aggiornata il 21 dicembre, descrive anche la gestione di exFAT.",
     "limits": "L’automazione lascia invariati i rischi per la console e i dati. Non ci sono prove di supporto per i firmware 23.5.0 o 23.6.0.",
     "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
-    "releases": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.0",
+    "releases": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.1",
     "checkedAt": "2026-12-30",
     "history": [
       {
@@ -7698,6 +7698,10 @@
       {
         "date": "2026-12-30",
         "text": "Release 1.1.0 Windows: scelta delle versioni, rilevamento SD in background; autore dichiara due avvii su tre con la combinazione predefinita. Profilo 1.7.8 beta aggiunto in un commit successivo, non nuovo binario."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release 1.1.1 del 30 dicembre alle 09:31 UTC propone automaticamente la combinazione più recente di Civ-Autoloader e kaiHEN a ogni apertura. La scelta manuale vale per la sessione e l'interfaccia mostra le versioni installate in precedenza. Due pacchetti Windows, uno con runtime incluso, sono elencati nella release. Il firmware documentato resta 23.0.1; nessun nuovo exploit o supporto per firmware successivi."
       }
     ],
     "cover": "images/covers/projects/civsetupwizard-esp32.svg",
@@ -8775,7 +8779,7 @@
     "limits": "Il repository indica kaiHEN 1.0.0 o successivo. Al 29 dicembre sono disponibili i sorgenti di Lite Salt, senza pacchetti nella sezione release. Con nx2-imgui 0.11.1 si recupera il contatore FPS, ma manca ancora il valore del carico CPU.",
     "repository": "https://github.com/ppkantorski/Lite-Salt",
     "releases": "https://github.com/ppkantorski/Lite-Salt",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-25",
@@ -8784,6 +8788,10 @@
       {
         "date": "2026-12-29",
         "text": "La modifica 86 è entrata nel codice di kaiHEN il 28 dicembre. Sulle nuove build il conteggio degli FPS passa a Lite Salt. Il modulo misura anche le risoluzioni utilizzate dal gioco, mentre un overlay come Status Monitor mostra i dati sullo schermo. Il repository indica kaiHEN 1.0.0 o successivo. Al 29 dicembre sono disponibili i sorgenti di Lite Salt, senza pacchetti nella sezione release. Con nx2-imgui 0.11.1 si recupera il contatore FPS, ma manca ancora il valore del carico CPU."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il commit del 30 dicembre alle 12:44 UTC corregge il conteggio con VRR: un fotogramma ripresentato subito non viene contato due volte, anche grazie al conteggio delle liste di comandi GPU. L'autore cita Cyberpunk 2077 e The Witcher 3 come esempi. Lite Salt misura, non sblocca gli FPS; interessa i giochi a 64 bit di entrambe le generazioni eseguiti su Switch 2. Nessun pacchetto pubblicato verificato."
       }
     ],
     "cover": "images/covers/projects/light-salt.svg",
@@ -9586,15 +9594,15 @@
     "name": "rpynx-switch2",
     "category": "porting",
     "author": "Tiomehsh",
-    "version": "1.0.0",
-    "status": "In sviluppo",
+    "version": "1.1.0",
+    "status": "Release pubblica",
     "description": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione.",
     "requirements": "Il progetto deriva da rpynx di nixentric ed è distinto da rpynx2. Servono un ambiente homebrew e una copia legittima senza DRM della visual novel. Il firmware minimo non è indicato.",
     "details": "La documentazione aggiornata il 27 dicembre indica Ren’Py 8.5.3 e Python 3.12.8. Il programma richiede una modalità a 120 Hz con frequenza variabile. Questo dato descrive il segnale richiesto al display e non garantisce 120 fotogrammi al secondo in ogni gioco.",
     "limits": "Non risultano prove indipendenti sulla compatibilità dei singoli titoli. La modalità applet non dispone di memoria sufficiente.",
     "repository": "https://github.com/Tiomehsh/rpynx-switch2",
-    "releases": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
@@ -9603,6 +9611,10 @@
       {
         "date": "2026-12-27",
         "text": "La release v1.0.0, pubblicata il 27 dicembre, offre un archivio ZIP per la microSD, il launcher e il runtime NRO separati e un file di checksum SHA-256. La documentazione richiede la modalità homebrew a memoria completa; la modalità applet non dispone di memoria sufficiente."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release 1.1.0 del 30 dicembre (12:42 UTC) aumenta la cache delle immagini a 1200 MB e la predizione a 48 istruzioni. Il menu rapido L3 permette di cambiare fra 120 Hz VRR e 60 Hz, accedere ai salvataggi e visualizzare FPS, memoria, temperatura e batteria. Arrivano il mouse Joy-Con 2 e USB/Bluetooth e le gesture multitouch. Sono pubblicati ZIP, due NRO e file SHA-256; nessun test indipendente sui singoli giochi. Rimane necessaria la modalità homebrew a memoria piena."
       }
     ],
     "cover": "images/covers/projects/rpynx-switch2.svg",
@@ -10287,19 +10299,23 @@
     "name": "nx2-autodev",
     "category": "homebrew",
     "author": "cyberpunkych",
-    "version": "1.5.0",
-    "status": "In sviluppo",
+    "version": "1.5.0 (release) + fix nei sorgenti",
+    "status": "Release pubblica",
     "description": "La versione 1.5.0 di nx2-autodev permette a chi sviluppa homebrew di ripetere una sequenza di comandi e osservare il risultato sul PC. Il plugin comunica con il computer via USB.",
     "requirements": "La release del 28 dicembre richiede kaiHEN e lo strumento Python del progetto sul computer. Supporta anche il trasferimento di file sulla microSD.",
     "details": "Il programma può simulare pressioni simultanee e prolungate, catturare immagini JPEG a 1280 × 720 e registrare video. In alternativa può recuperare le clip di 30 secondi già presenti nell’album.",
     "limits": "Le immagini documentano il risultato sullo schermo. Per giudicare la riuscita di un test serve ancora un confronto con il comportamento atteso.",
     "repository": "https://github.com/cyberpunkych/nx2-autodev",
     "releases": "https://github.com/cyberpunkych/nx2-autodev/releases/tag/v1.5.0",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-29",
         "text": "La versione 1.5.0 di nx2-autodev permette a chi sviluppa homebrew di ripetere una sequenza di comandi e osservare il risultato sul PC. Il plugin comunica con il computer via USB."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il 30 dicembre alle 13:01 UTC il client USB corregge gli stalli nei trasferimenti che terminano su un pacchetto pieno: evita attese fino a 30 secondi e reset USB. Il commit aggiunge test di regressione lato PC, non una nuova prova su console. La release 1.5.0 del 28 dicembre rimane il pacchetto pubblicato; la correzione è successiva."
       }
     ],
     "cover": "images/covers/projects/nx2-autodev.svg",
@@ -11402,5 +11418,74 @@
     ],
     "cover": "images/covers/projects/sw2-notify-lib.svg",
     "coverAlt": "sw2-notify-lib — Notifiche per NRO e plugin"
+  },
+  {
+    "slug": "demons-souls-nx2",
+    "name": "Demon's Souls NX2",
+    "category": "porting",
+    "author": "CATLANTERN",
+    "version": "0.1.0-nx2-v29b alpha",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un port non ufficiale del gioco PS3 sfrutta la ricompilazione e Vulkan. L'autore dichiara test su una console, ma il pacchetto pubblico resta da provare.",
+    "requirements": "kaiHEN, firmware 23.0.1 nella prova dichiarata, copia legittima europea PS3 BLES00932 versione 01.00. Non supporta remake PS5 o altre regioni.",
+    "details": "Il progetto usa ricompilazione PS3 e Vulkan via OunceVK. L'autore riporta 25–36 FPS in portatile senza overclock, 24–27 nelle aree pesanti di Boletaria; 480p predefiniti e opzioni 360p/720p.",
+    "limits": "Alpha instabile. Test dichiarato su una sola console offline; pacchetto pubblico senza eseguibile originale non provato separatamente su hardware. Nessuna prova indipendente o compatibilità con firmware più recenti. Il NRO contiene codice ricompilato: usare solo la propria copia legittima.",
+    "repository": "https://github.com/345688646789-ui/demons-souls-nx2",
+    "releases": "https://github.com/345688646789-ui/demons-souls-nx2/releases",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Il progetto usa ricompilazione PS3 e Vulkan via OunceVK. L'autore riporta 25–36 FPS in portatile senza overclock, 24–27 nelle aree pesanti di Boletaria; 480p predefiniti e opzioni 360p/720p."
+      }
+    ],
+    "cover": "images/covers/projects/demons-souls-nx2.svg",
+    "coverAlt": "Demon's Souls NX2 — Alpha sperimentale da PS3"
+  },
+  {
+    "slug": "puckbox",
+    "name": "PuckBox",
+    "category": "pc-accessori",
+    "author": "nyaadesu",
+    "version": "build-5",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un adattatore ESP32-S3 per il dock traduce anche frequenza e intensità della vibrazione verso impugnature e trackpad.",
+    "requirements": "Seeed XIAO ESP32-S3 collegato al dock e Steam Controller. Firmware minimo della console non indicato.",
+    "details": "Il merge #10 traduce le componenti di vibrazione a bassa e alta frequenza rispettivamente verso impugnatura e trackpad. Firmware build-5 pubblicato il 30 dicembre alle 13:44 UTC.",
+    "limits": "Non verificata in modo indipendente su hardware; compatibilità con firmware specifici e resa rispetto al controller ufficiale da accertare.",
+    "repository": "https://github.com/nyaadesu/PuckBox",
+    "releases": "https://github.com/nyaadesu/PuckBox/releases/tag/build-5",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Il merge #10 traduce le componenti di vibrazione a bassa e alta frequenza rispettivamente verso impugnatura e trackpad. Firmware build-5 pubblicato il 30 dicembre alle 13:44 UTC."
+      }
+    ],
+    "cover": "images/covers/projects/puckbox.svg",
+    "coverAlt": "PuckBox — Steam Controller e vibrazione"
+  },
+  {
+    "slug": "nx2-flow-wouhliss",
+    "name": "nx2-flow (fork wouhliss)",
+    "category": "loaders",
+    "author": "wouhliss",
+    "version": "0.9.3-beta.3 (sorgenti/tag), beta.2 con asset",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tentano di risolvere arresti del loader. Non sono release ufficiali di Olmectron.",
+    "requirements": "kaiHEN 20261201 o successivo secondo README. Solo copie legittime; backup dei salvataggi.",
+    "details": "Beta.2 con asset Switch 2 e Switch 1, correzioni lettura DLC e programmi multipli. Beta.3: inizializzazione delle letture prima del caricamento dinamico e selezione dell'aggiornamento corretto nelle raccolte.",
+    "limits": "Beta.3 senza asset al controllo; due correzioni non ancora provate su console secondo il commit. Super Mario Bros. Wonder in NUP ancora segnalato come non funzionante. Upstream separato.",
+    "repository": "https://github.com/wouhliss/nx2-flow",
+    "releases": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Beta.2 con asset Switch 2 e Switch 1, correzioni lettura DLC e programmi multipli. Beta.3: inizializzazione delle letture prima del caricamento dinamico e selezione dell'aggiornamento corretto nelle raccolte."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-flow-wouhliss.svg",
+    "coverAlt": "nx2-flow (fork wouhliss) — Fork beta 0.9.3"
   }
 ]
