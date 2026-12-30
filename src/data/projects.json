@@ -121,6 +121,10 @@
       {
         "date": "2026-12-30",
         "text": "Il 30 dicembre, alle 20:47 e alle 21:30 italiane, due commit del progetto ufficiale estendono il sistema dei plugin. Il primo consente di scegliere un diverso processo ospitante (donor); il secondo permette a plugin ospitati da processi differenti di comunicare attraverso HEN. Per chi sviluppa mod significa maggiore flessibilità nella separazione dei componenti. Sono modifiche ai sorgenti successive alla 1.0.0, non una nuova release stabile: nessun risultato indipendente su console o estensione oltre il firmware di riferimento 23.0.1 è stato verificato."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "PR #106 aperta: proposta di estendere LayeredFS RomFS alle applet di sistema, ricaricamento senza riavvio e recupero della memoria; test su nove applet con firmware 23.0.1 dichiarati dall’autore, non ancora integrata."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",

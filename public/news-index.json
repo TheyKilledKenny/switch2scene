@@ -5041,7 +5041,8 @@
         "https://github.com/ouncebrew/kaihen/pull/99",
         "https://github.com/ouncebrew/kaihen/pull/100",
         "https://github.com/ouncebrew/kaihen/pull/101",
-        "https://github.com/ouncebrew/kaihen/pull/105"
+        "https://github.com/ouncebrew/kaihen/pull/105",
+        "https://github.com/ouncebrew/kaihen/pull/106"
       ],
       "eventIds": [],
       "repositories": [
@@ -5401,6 +5402,12 @@
           "type": "pull",
           "identifier": "105",
           "url": "https://github.com/ouncebrew/kaihen/pull/105"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "106",
+          "url": "https://github.com/ouncebrew/kaihen/pull/106"
         }
       ],
       "versions": [
