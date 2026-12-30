@@ -3435,7 +3435,8 @@
         "https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943",
         "https://github.com/ouncebrew/hpak/releases/tag/1.0.1",
         "https://github.com/ouncebrew/hpak/pull/3",
-        "https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1"
+        "https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1",
+        "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7"
       ],
       "eventIds": [],
       "repositories": [
@@ -3524,12 +3525,19 @@
           "type": "commit",
           "identifier": "ba263f66410c540263de65b866b274dab192c2f1",
           "url": "https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1"
+        },
+        {
+          "repository": "https://github.com/nagaa95/sphaira",
+          "type": "release",
+          "identifier": "1.1.7",
+          "url": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7"
         }
       ],
       "versions": [
         "0.0.1",
         "1.0.1",
         "1.1.2",
+        "1.1.7",
         "1.4.0",
         "v0.9.0",
         "v1.0",
@@ -4252,6 +4260,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-kaidockperf-skyerday.md",
+      "slug": "kaidockperf-skyerday",
+      "title": "kaiDockPerf 0.4.0: il progetto originale si aggiorna a kaiHEN 1.0.0",
+      "description": "Il plugin di skyerday mantiene le prestazioni del profilo dock in portatile quando la console è alimentata. La nuova release è distinta dai fork.",
+      "date": "2026-12-30",
+      "category": "modding",
+      "projects": [
+        "kaidockperf-skyerday"
+      ],
+      "sources": [
+        "https://github.com/skyerday/kaiDockPerf",
+        "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0",
+        "https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/skyerday/kaidockperf"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/skyerday/kaidockperf",
+          "type": "release",
+          "identifier": "v0.4.0",
+          "url": "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0"
+        },
+        {
+          "repository": "https://github.com/skyerday/kaidockperf",
+          "type": "commit",
+          "identifier": "6b8b10bf9a066b708bf99bdc21d6ece446e99122",
+          "url": "https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122"
+        }
+      ],
+      "versions": [
+        "v0.4.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-21-kaidockperf-zaarourz.md",
       "slug": "kaidockperf-zaarourz",
       "title": "kaiDockPerf 3.3.1 di ZaarourZ porta i profili prestazioni nel menu di gioco",
@@ -4531,7 +4576,8 @@
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0",
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0",
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2",
-        "https://github.com/kusan-reveur/kaihen-catalog"
+        "https://github.com/kusan-reveur/kaihen-catalog",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961"
       ],
       "eventIds": [],
       "repositories": [
@@ -4593,6 +4639,12 @@
           "type": "release",
           "identifier": "3.0.2",
           "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "d09e35178c9a817ab91fb65a175b77472b2d7961",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961"
         }
       ],
       "versions": [
@@ -5301,7 +5353,9 @@
         "https://github.com/redraz/kaihen-updater",
         "https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f",
         "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1",
-        "https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd"
+        "https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd",
+        "https://github.com/redraz/kaihen-updater/releases/tag/1.1.1",
+        "https://github.com/redraz/kaihen-updater/commit/4121fa53760022a4218bc3aa53a16638706829f3"
       ],
       "eventIds": [],
       "repositories": [
@@ -5357,11 +5411,24 @@
           "type": "commit",
           "identifier": "2f86743669aa8212664fa51e6cfa7f05817850dd",
           "url": "https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd"
+        },
+        {
+          "repository": "https://github.com/redraz/kaihen-updater",
+          "type": "release",
+          "identifier": "1.1.1",
+          "url": "https://github.com/redraz/kaihen-updater/releases/tag/1.1.1"
+        },
+        {
+          "repository": "https://github.com/redraz/kaihen-updater",
+          "type": "commit",
+          "identifier": "4121fa53760022a4218bc3aa53a16638706829f3",
+          "url": "https://github.com/redraz/kaihen-updater/commit/4121fa53760022a4218bc3aa53a16638706829f3"
         }
       ],
       "versions": [
         "1.0.0",
-        "1.0.1"
+        "1.0.1",
+        "1.1.1"
       ]
     },
     {
@@ -9334,7 +9401,8 @@
         "https://github.com/Olmectron/nx2-flow/pull/184",
         "https://github.com/Olmectron/nx2-flow/pull/185",
         "https://github.com/Olmectron/nx2-flow/pull/189",
-        "https://github.com/Olmectron/nx2-flow/pull/190"
+        "https://github.com/Olmectron/nx2-flow/pull/190",
+        "https://github.com/Olmectron/nx2-flow/pull/217"
       ],
       "eventIds": [],
       "repositories": [
@@ -9529,6 +9597,12 @@
           "type": "pull",
           "identifier": "190",
           "url": "https://github.com/Olmectron/nx2-flow/pull/190"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "217",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/217"
         }
       ],
       "versions": [
@@ -14379,7 +14453,9 @@
       "sources": [
         "https://github.com/Pyro1992/sphaira-3DFlow-NX2",
         "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.1",
-        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.2"
+        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.2",
+        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.7-3dflow.1",
+        "https://github.com/Pyro1992/sphaira-3DFlow-NX2/commit/6bd00e6bf0fcbd3efaa24b5d2909d23bd4e6886b"
       ],
       "eventIds": [],
       "repositories": [
@@ -14397,11 +14473,24 @@
           "type": "release",
           "identifier": "v1.1.6-3dflow.2",
           "url": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.2"
+        },
+        {
+          "repository": "https://github.com/pyro1992/sphaira-3dflow-nx2",
+          "type": "release",
+          "identifier": "v1.1.7-3dflow.1",
+          "url": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.7-3dflow.1"
+        },
+        {
+          "repository": "https://github.com/pyro1992/sphaira-3dflow-nx2",
+          "type": "commit",
+          "identifier": "6bd00e6bf0fcbd3efaa24b5d2909d23bd4e6886b",
+          "url": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/commit/6bd00e6bf0fcbd3efaa24b5d2909d23bd4e6886b"
         }
       ],
       "versions": [
         "v1.1.6-3dflow.1",
-        "v1.1.6-3dflow.2"
+        "v1.1.6-3dflow.2",
+        "v1.1.7-3dflow.1"
       ]
     },
     {

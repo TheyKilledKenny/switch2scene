@@ -128,7 +128,7 @@
     "category": "loaders",
     "author": "Olmectron",
     "version": "0.9.2 (anteprima)",
-    "checkedAt": "2026-12-25",
+    "checkedAt": "2026-12-30",
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
@@ -220,6 +220,10 @@
       {
         "date": "2026-12-25",
         "text": "Parametri automatici e mod disattivate, sei proposte in esame. La proposta 188 leggerebbe dalla lista di sistema le impostazioni di compatibilità del gioco, lasciando la possibilità di cambiarle a mano. L’autore riporta una prova con Breath of the Wild 1.6.0 su firmware 23.0.1. La 187 affronta un caso in cui una mod disattivata poteva ancora applicare una modifica e causare un arresto."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "PR #217 aperta: proposta di menu Rust/GLES2 1080p e USB MTP, non integrata né distribuita."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
@@ -1676,15 +1680,15 @@
     "name": "Sphaira",
     "author": "NaGaa95",
     "category": "homebrew",
-    "version": "1.1.2",
-    "checkedAt": "2026-12-29",
-    "status": "Release pubblica (sperimentale)",
+    "version": "1.1.7",
+    "checkedAt": "2026-12-30",
+    "status": "Release pubblica",
     "description": "Homebrew menu con gestione titoli e file.",
-    "requirements": "kaiHEN; usare solo copie proprie.",
-    "details": "Mouse Joy-Con, USB export, FTP/MTP, integrazione catalogo Brewstore.",
+    "requirements": "Switch 2 con kaiHEN; video richiede kaiHEN 20261201 o successivo, reload una versione successiva a 20261201.1. Firmware numerico non dichiarato.",
+    "details": "Homebrew menu, gestione file e salvataggi; 1.1.7 aggiunge su Switch 2 USB FAT32/exFAT/NTFS, sezione Media con decodifica hardware H.264/VP8/VP9/AV1 e reload kaiHEN. Backup partizioni in sola lettura via MTP.",
     "limits": "Titoli con ticket personalizzato non esportabili; accesso partizioni delicato.",
     "repository": "https://github.com/NaGaa95/sphaira",
-    "releases": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.2",
+    "releases": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7",
     "history": [
       {
         "date": "2026-12-03",
@@ -1693,6 +1697,10 @@
       {
         "date": "2026-12-29",
         "text": "Una proposta del 28 dicembre aggiunge al menu avanzato di Sphaira la possibilità di ricaricare kaiHEN senza spegnere la console. L’autore riporta una prova con la variante Chlorine. La proposta 517 è ancora aperta. Il test su una singola configurazione non certifica la compatibilità con tutte le versioni di kaiHEN."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 1.1.7 del 29 dicembre con ZIP: USB, Media e reload kaiHEN su Switch 2, salvataggi e backup MTP."
       }
     ],
     "cover": "images/covers/projects/sphaira.svg",
@@ -2822,7 +2830,7 @@
     "status": "Release sperimentale",
     "description": "La 1.0.1 riconosce kaiHEN 1.0.0, aggiorna anche hbmenu e le app incluse e gestisce le nuove cartelle dei plugin.",
     "requirements": "Switch 2 con hbmenu e kaiHEN compatibile; hot reload disponibile in kaiHEN 1.0.0. Contesto firmware 23.0.1; nessuna estensione dimostrata.",
-    "details": "Aggiornamento online, ZIP locale, reinstallazione della release corrente, aggiornamento opzionale di hbmenu e app e gestione delle cartelle dei plugin.",
+    "details": "Aggiornamento online, ZIP locale, reinstallazione, app opzionali e gestione delle cartelle dei plugin. Il fork redraz 1.1.1 torna a ouncebrew e integra upstream 1.0.1; non è una release ufficiale.",
     "limits": "Per passare da una build priva di hot reload occorre un riavvio; l'installazione opzionale delle app sostituisce le copie esistenti. Nessun test indipendente.",
     "repository": "https://github.com/ouncebrew/kaihen-updater",
     "releases": "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1",
@@ -2850,6 +2858,10 @@
       {
         "date": "2026-12-30",
         "text": "Release 1.0.1 del 29 dicembre: compatibilità con kaiHEN 1.0.0, reinstallazione, app opzionali e gestione delle cartelle dei plugin."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Fork redraz 1.1.1 con NRO: ripristinato il riferimento a ouncebrew e integrata la base 1.0.1."
       }
     ],
     "cover": "images/covers/projects/kaihen-updater.svg",
@@ -9945,15 +9957,15 @@
     "name": "Sphaira 3DFlow NX2",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.1.6-3dflow.2",
+    "version": "1.2 (v1.1.7-3dflow.1)",
     "status": "Release pubblica",
     "description": "Un fork di Sphaira 1.1.6 separa giochi ed emulatori dagli altri homebrew e aggiunge quattro viste tridimensionali.",
     "requirements": "Switch 2 con kaiHEN; firmware specifico non dichiarato.",
-    "details": "Cover Flow, Ring, Shelf e Stack; preferiti, statistiche di gioco, immagini locali e informazioni da Wikipedia. La prima release include sphaira.nro.",
-    "limits": "La ricerca online è attiva di default e trasmette i nomi dei programmi ai servizi esterni; si può disattivare. Nessuna prova indipendente su console.",
+    "details": "Viste 3D, preferiti, statistiche e copertine. Dalla 1.2 (base 1.1.7): lettore video con decodifica hardware, USB FAT32/exFAT/NTFS, reload kaiHEN e cancellazione salvataggi; fix di avvio APM del fork.",
+    "limits": "Firmware minimo del fork non dichiarato. Reload richiede kaiHEN compatibile. La ricerca online trasmette i nomi dei programmi ai servizi esterni; si può disattivare. Nessuna prova indipendente su console.",
     "repository": "https://github.com/Pyro1992/sphaira-3DFlow-NX2",
-    "releases": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.6-3dflow.2",
-    "checkedAt": "2026-12-28",
+    "releases": "https://github.com/Pyro1992/sphaira-3DFlow-NX2/releases/tag/v1.1.7-3dflow.1",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
@@ -9962,6 +9974,10 @@
       {
         "date": "2026-12-28",
         "text": "La vista tridimensionale finora disponibile per giochi ed emulatori si estende alle applicazioni homebrew. Si può scegliere fra custodie alte e quadrate. La novità è disattivata in partenza. Chi preferisce la lista classica può mantenere la disposizione attuale anche dopo il passaggio alla 1.1.6-3dflow.2."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 1.2 (tag v1.1.7-3dflow.1) con NRO; base 1.1.7, video, USB, reload kaiHEN e fix APM."
       }
     ],
     "cover": "images/covers/projects/sphaira-3dflow-nx2.svg",
@@ -10731,7 +10747,7 @@
     "status": "Release sperimentale",
     "description": "Gestore indipendente di kaiHEN, fork, plugin e app essenziali con catalogo aggiornabile.",
     "requirements": "Switch 2 con kaiHEN e hbmenu già funzionanti. Firmware di riferimento della scena: 23.0.1; il README non indica un firmware numerico testato per questo programma. Nessun supporto dimostrato per 23.5.0 o 23.6.0.",
-    "details": "Catalogo remoto di fork e plugin dalla 3.0.0; Sphaira sostituibile a hbmenu dalla 3.1.0; SW2Transfer dalla 3.2.0; avvio delle due app e avvisi autoloader nella 3.3.0. Conserva tre backup dalla 3.0.2.",
+    "details": "Catalogo remoto di fork e plugin, Sphaira, SW2Transfer, tre backup e avvisi autoloader. Nei sorgenti 3.4.0 compare una categoria dedicata alle app di gestione degli autoloader; ultima release verificata 3.3.0.",
     "limits": "Beta; nuove funzioni della 3.0.0 provate su PC, non confermate su console nelle note. Il catalogo non certifica i plugin; rischio brick, perdita dati e ban. Proteggere SW2Transfer con password.",
     "repository": "https://github.com/kusan-reveur/kaihen-manager",
     "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0",
@@ -10743,6 +10759,10 @@
       {
         "date": "2026-12-30",
         "text": "3.0.0–3.3.0: catalogo aggiornabile, installazione plugin, gestione Sphaira e SW2Transfer, tre backup e avviso autoloader. NRO elencato nella 3.3.0; nuove funzioni non verificate indipendentemente."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Sorgenti 3.4.0: categoria autoloader nel catalogo; release 3.3.0 invariata."
       }
     ],
     "cover": "images/covers/projects/kaihen-manager.svg",
@@ -11530,5 +11550,28 @@
     ],
     "cover": "images/covers/projects/stepmania-nx2.svg",
     "coverAlt": "STEPMANIA-NX2 — Rhythm game e tappeti USB"
+  },
+  {
+    "slug": "kaidockperf-skyerday",
+    "name": "kaiDockPerf (skyerday)",
+    "author": "skyerday",
+    "category": "modding",
+    "version": "0.4.0",
+    "checkedAt": "2026-12-30",
+    "status": "Release sperimentale",
+    "description": "Il plugin di skyerday mantiene le prestazioni del profilo dock in portatile quando la console è alimentata. La nuova release è distinta dai fork.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo e hbmenu; alimentazione esterna. Firmware numerico non dichiarato.",
+    "details": "Plugin originale per mantenere profilo dock in portatile quando alimentata, con ripristino quando scollegata. 0.4.0 aggiorna la compatibilità con kaiHEN 1.0.0.",
+    "limits": "Test dichiarati su una sola console e un solo gioco, Stellar Blade; sessioni prolungate non testate. Rischi termici, crash, dati e account. Nessuna prova indipendente.",
+    "repository": "https://github.com/skyerday/kaiDockPerf",
+    "releases": "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Release 0.4.0 con ZIP, supporto kaiHEN 1.0.0."
+      }
+    ],
+    "cover": "images/covers/projects/kaidockperf-skyerday.svg",
+    "coverAlt": "kaiDockPerf — Profilo dock in portatile"
   }
 ]

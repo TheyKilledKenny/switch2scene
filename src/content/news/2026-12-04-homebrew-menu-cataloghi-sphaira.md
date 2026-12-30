@@ -6,7 +6,7 @@ date: "2026-12-04"
 category: homebrew
 featured: true
 projects: ["hbmenu-home","sphaira","brewstore","iz2s-cheese","hpak","screentester-ounce"]
-sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog","https://github.com/NaGaa95/sphaira/pull/517","https://github.com/BluBallZ/switch2homebrew-hpak","https://github.com/fsmirne/ns2-homebrew-store","https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0","https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943","https://github.com/ouncebrew/hpak/releases/tag/1.0.1","https://github.com/ouncebrew/hpak/pull/3","https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1"]
+sources: ["https://github.com/NoelleTGS/Switch2-HBmenu-Home","https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.0","https://github.com/NaGaa95/sphaira/releases/tag/1.1.2","https://github.com/HerXayah/brewstore/releases/tag/1.4.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.0","https://github.com/ouncebrew/hpak-repo/pull/3","https://github.com/syboxez/ScreenTester-Ounce/releases/tag/0.0.1","https://github.com/dadadush/switch2-homebrew-catalog","https://github.com/MarioMasta64/switch2-homebrew-catalog","https://github.com/NaGaa95/sphaira/pull/517","https://github.com/BluBallZ/switch2homebrew-hpak","https://github.com/fsmirne/ns2-homebrew-store","https://github.com/byizmysh/iz2s-cheese/releases/tag/v1.0","https://github.com/byizmysh/iz2s-cheese/commit/f681fe5833c4345ef0dc6ee0f31804d5f9e14943","https://github.com/ouncebrew/hpak/releases/tag/1.0.1","https://github.com/ouncebrew/hpak/pull/3","https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1","https://github.com/NaGaa95/sphaira/releases/tag/1.1.7"]
 cover: "images/covers/news/homebrew-menu-cataloghi-sphaira.svg"
 coverAlt: "Homebrew e cataloghi — Cheese e distribuzione"
 ---
@@ -50,3 +50,11 @@ Cheese 1.0, pubblicato il 28 dicembre, permette di scegliere una versione preced
 Il gestore pacchetti di ouncebrew ha pubblicato la [versione 1.0.1](https://github.com/ouncebrew/hpak/releases/tag/1.0.1) il 29 dicembre alle 18:21 UTC, con file NRO disponibili. La [PR #3](https://github.com/ouncebrew/hpak/pull/3) corregge un blocco durante lo scorrimento verso l'alto, la perdita di richieste di caricamento delle icone e il doppio prefisso v nelle etichette delle versioni.
 
 Un [commit successivo](https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1) prepara inoltre modifiche per l'autoaggiornamento. Non va confuso con le funzionalità confermate nelle note della 1.0.1: il suo funzionamento su console non è ancora verificato. Il firmware specifico delle prove non è dichiarato.
+
+## Aggiornamento del 30 dicembre 2026 — Sphaira 1.1.7: video hardware, dischi USB e hot reload
+
+Il progetto originale NaGaa95 ha pubblicato la versione 1.1.7 il 29 dicembre alle 16:50 CET, con un archivio ZIP. Su Switch 2 arrivano le unità USB FAT32, exFAT e NTFS e la sezione Media con decodifica hardware H.264, VP8, VP9 e AV1 (richiede kaiHEN 20261201 o successivo). La ricarica di kaiHEN descritta nella proposta 517 è ora inclusa nella release e richiede una versione successiva a 20261201.1.
+
+Su entrambe le generazioni della console è stata aggiunta la cancellazione dei salvataggi e l'esposizione delle partizioni interne in sola lettura tramite MTP per il backup. Prima di eliminare dati è consigliabile una copia separata. Il firmware numerico non è indicato nelle note di release; non abbiamo effettuato test indipendenti.
+
+[Fonte 1](https://github.com/NaGaa95/sphaira/releases/tag/1.1.7)

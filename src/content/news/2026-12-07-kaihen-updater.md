@@ -6,7 +6,7 @@ date: "2026-12-07"
 category: homebrew
 featured: false
 projects: ["kaihen-updater","kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70","https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1","https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32","https://github.com/redraz/kaihen-updater","https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1","https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd"]
+sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70","https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1","https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32","https://github.com/redraz/kaihen-updater","https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1","https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd","https://github.com/redraz/kaihen-updater/releases/tag/1.1.1","https://github.com/redraz/kaihen-updater/commit/4121fa53760022a4218bc3aa53a16638706829f3"]
 cover: "images/covers/news/kaihen-updater.svg"
 coverAlt: "kaiHEN Updater — Strumenti per kaiHEN"
 ---
@@ -48,3 +48,9 @@ La nuova versione è stata pubblicata il 29 dicembre alle 21:16 CET, con il file
 Il programma gestisce la nuova disposizione delle cartelle dei plugin, anche quando si ritorna a una versione precedente di kaiHEN. La ricarica a caldo richiede una versione compatibile; se si proviene da una build senza hot reload occorre riavviare la console una volta dopo l'aggiornamento. Non sono dimostrati nuovi firmware compatibili rispetto al contesto di kaiHEN 1.0.0 (23.0.1), né abbiamo effettuato test indipendenti.
 
 [Release 1.0.1](https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1) · [Modifiche ai sorgenti](https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd)
+
+## Aggiornamento del 30 dicembre 2026 — Il fork di redraz torna a ouncebrew
+
+Il 30 dicembre alle 07:10 CET redraz ha pubblicato la propria versione 1.1.1, con il file `kaihen-updater.nro`. La variante ripristina il riferimento al kaiHEN originale di ouncebrew e integra le modifiche della 1.0.1 upstream, compresa la gestione delle app incluse e delle cartelle dei plugin. La numerazione 1.1.1 riguarda il fork, non l'updater ufficiale, che resta alla 1.0.1. Il firmware minimo del fork non è dichiarato e non ci sono prove indipendenti.
+
+[Fonte 1](https://github.com/redraz/kaihen-updater/releases/tag/1.1.1) · [Fonte 2](https://github.com/redraz/kaihen-updater/commit/4121fa53760022a4218bc3aa53a16638706829f3)
