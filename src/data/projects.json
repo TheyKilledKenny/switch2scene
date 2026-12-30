@@ -9436,19 +9436,23 @@
     "name": "sshd per Switch 2",
     "category": "homebrew",
     "author": "shubshub",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "In sviluppo",
     "description": "Con sshd la console diventa un server per trasferire file sulla rete locale. La versione 1.0.1 del 27 dicembre corregge le pause che rallentavano la copia dalla microSD al computer.",
     "requirements": "Servono kaiHEN, il menu homebrew e un computer con OpenSSH. L’accesso usa chiavi SSH. Il progetto non indica un firmware minimo specifico.",
-    "details": "Nel test Wi-Fi dello sviluppatore un file da 2 MB è passato dalla console al PC in 0,4 secondi contro i 12,5 precedenti. Con 256 MB la velocità dichiarata è di 11,5 MB/s. Il trasferimento nella direzione opposta resta invariato.",
+    "details": "Nel test Wi-Fi dello sviluppatore un file da 2 MB è passato dalla console al PC in 0,4 secondi contro i 12,5 precedenti. Con 256 MB la velocità dichiarata è di 11,5 MB/s. Il trasferimento nella direzione opposta resta invariato. La release 1.1.0 del 29 dicembre (23:21 italiane) aggiunge un plugin in background da circa 5 MB, un controller virtuale via SSH, screenshot e video MJPEG senza audio nei giochi e negli homebrew. Lo sviluppatore indica 1080p e 14–24 fotogrammi al secondo; il menu HOME non è catturabile in video. SSHFS consente di montare la microSD come cartella remota: corrette creazione, modifica e sostituzione dei file. Date e permessi non vengono realmente salvati; i file aperti non possono essere sostituiti o eliminati. L'autore dichiara di avere provato le correzioni dei file sulla console usando l'app, ma non il nuovo plugin. Disponibili NRO, NSO e archivio completo; evitare di sovrascrivere authorized_keys in aggiornamento e non usare il controller virtuale nei giochi online. Nessun nuovo firmware compatibile dichiarato.",
     "limits": "Chi aggiorna dalla 1.0.0 deve conservare il proprio file authorized_keys. Quello vuoto incluso nell’archivio completo può sostituirlo e impedire l’accesso. I tempi dipendono anche dalla rete.",
     "repository": "https://github.com/shubshub/sshd-switch2",
-    "releases": "https://github.com/shubshub/sshd-switch2/releases/tag/v1.0.1",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/shubshub/sshd-switch2/releases/tag/v1.1.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Con sshd la console diventa un server per trasferire file sulla rete locale. La versione 1.0.1 del 27 dicembre corregge le pause che rallentavano la copia dalla microSD al computer."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release 1.1.0 del 29 dicembre (23:21 italiane) aggiunge un plugin in background da circa 5 MB, un controller virtuale via SSH, screenshot e video MJPEG senza audio nei giochi e negli homebrew. Lo sviluppatore indica 1080p e 14–24 fotogrammi al secondo; il menu HOME non è catturabile in video. SSHFS consente di montare la microSD come cartella remota: corrette creazione, modifica e sostituzione dei file. Date e permessi non vengono realmente salvati; i file aperti non possono essere sostituiti o eliminati. L'autore dichiara di avere provato le correzioni dei file sulla console usando l'app, ma non il nuovo plugin. Disponibili NRO, NSO e archivio completo; evitare di sovrascrivere authorized_keys in aggiornamento e non usare il controller virtuale nei giochi online. Nessun nuovo firmware compatibile dichiarato."
       }
     ],
     "cover": "images/covers/projects/sshd-switch2.svg",

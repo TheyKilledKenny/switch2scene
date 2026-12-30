@@ -13332,7 +13332,9 @@
       ],
       "sources": [
         "https://github.com/shubshub/sshd-switch2",
-        "https://github.com/shubshub/sshd-switch2/releases/tag/v1.0.1"
+        "https://github.com/shubshub/sshd-switch2/releases/tag/v1.0.1",
+        "https://github.com/shubshub/sshd-switch2/commit/1f5c461d3ba0db5931c458f074774de5da6d1246",
+        "https://github.com/shubshub/sshd-switch2/releases/tag/v1.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -13344,10 +13346,23 @@
           "type": "release",
           "identifier": "v1.0.1",
           "url": "https://github.com/shubshub/sshd-switch2/releases/tag/v1.0.1"
+        },
+        {
+          "repository": "https://github.com/shubshub/sshd-switch2",
+          "type": "commit",
+          "identifier": "1f5c461d3ba0db5931c458f074774de5da6d1246",
+          "url": "https://github.com/shubshub/sshd-switch2/commit/1f5c461d3ba0db5931c458f074774de5da6d1246"
+        },
+        {
+          "repository": "https://github.com/shubshub/sshd-switch2",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/shubshub/sshd-switch2/releases/tag/v1.1.0"
         }
       ],
       "versions": [
-        "v1.0.1"
+        "v1.0.1",
+        "v1.1.0"
       ]
     },
     {
