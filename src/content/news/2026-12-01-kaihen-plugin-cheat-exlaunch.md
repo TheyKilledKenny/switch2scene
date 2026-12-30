@@ -6,7 +6,7 @@ date: "2026-12-01"
 category: modding
 featured: true
 projects: ["kaihen", "exlaunch-ounce", "civ-autoloader"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.8-beta","https://github.com/ouncebrew/kaihen/pull/102"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.8-beta","https://github.com/ouncebrew/kaihen/pull/102","https://github.com/SeanHeuc/Civ-Autoloader/pull/38"]
 cover: "images/covers/news/kaihen-plugin-cheat-exlaunch.svg"
 coverAlt: "kaiHEN — Plugin e avvio homebrew"
 ---
@@ -74,3 +74,9 @@ La beta 1.7.8 del 30 dicembre (04:03 italiane) rende più chiara la diagnostica 
 L'autore segnala inoltre un problema nella struttura dell'archivio ufficiale kaiHEN 1.0.0. La PR #102 propone di uniformare la posizione del bootstrap nel pacchetto, ma è ancora aperta: non è una correzione già distribuita. Le verifiche dichiarate riguardano la sintassi e le modifiche, non la compilazione completa. L'autore anticipa anche S2-Autoloader per più giochi, senza una release verificata. Il firmware di riferimento rimane 23.0.1; non è dimostrato alcun nuovo bypass né un aumento della percentuale di successo.
 
 [Release 1.7.8 beta](https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.8-beta) · [PR #102](https://github.com/ouncebrew/kaihen/pull/102)
+
+## Aggiornamento del 30 dicembre 2026 — ESP32-C3 è una proposta
+
+La PR #38 del 28 dicembre, aggiornata il 30, propone di aggiungere ESP32-C3 con 4 MB di memoria flash come alternativa a ESP32-S3 per il loader LDN. Interessa la compilazione e il pacchettizzamento del firmware della scheda, non la compatibilità del firmware Nintendo. La proposta è ancora aperta: la 1.7.8 beta non conferma il supporto alla nuova scheda, né risultano prove hardware per questa modifica. Il riferimento per la console resta 23.0.1.
+
+[Fonte originale](https://github.com/SeanHeuc/Civ-Autoloader/pull/38)

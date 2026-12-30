@@ -4576,7 +4576,8 @@
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.8-beta",
-        "https://github.com/ouncebrew/kaihen/pull/102"
+        "https://github.com/ouncebrew/kaihen/pull/102",
+        "https://github.com/SeanHeuc/Civ-Autoloader/pull/38"
       ],
       "eventIds": [],
       "repositories": [
@@ -4668,6 +4669,12 @@
           "type": "pull",
           "identifier": "102",
           "url": "https://github.com/ouncebrew/kaihen/pull/102"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "pull",
+          "identifier": "38",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/pull/38"
         }
       ],
       "versions": [
@@ -15582,7 +15589,8 @@
       ],
       "sources": [
         "https://github.com/mlstr0m/switch2bridge-macos",
-        "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.4.0"
+        "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.4.0",
+        "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.5.0-beta.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -15594,10 +15602,17 @@
           "type": "release",
           "identifier": "v1.4.0",
           "url": "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.4.0"
+        },
+        {
+          "repository": "https://github.com/mlstr0m/switch2bridge-macos",
+          "type": "release",
+          "identifier": "v1.5.0-beta.1",
+          "url": "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.5.0-beta.1"
         }
       ],
       "versions": [
-        "v1.4.0"
+        "v1.4.0",
+        "v1.5.0-beta.1"
       ]
     },
     {

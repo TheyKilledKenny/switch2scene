@@ -797,6 +797,10 @@
       {
         "date": "2026-12-30",
         "text": "La beta 1.7.8 del 30 dicembre (04:03 italiane) rende più chiara la diagnostica quando l'avvio non riesce. Il timeout predefinito scende a 20 secondi e, se il bootstrap è ancora in esecuzione o non termina correttamente, vengono preservate cache e risorse anziché rimuoverle. La release contiene pacchetti ESP32 e NRO per Switch 1 e Switch 2. kaiHEN non è incluso: il requisito minimo dichiarato resta 20261127.1, ma ora lo sviluppatore raccomanda il ramo ufficiale. L'autore segnala inoltre un problema nella struttura dell'archivio ufficiale kaiHEN 1.0.0. La PR #102 propone di uniformare la posizione del bootstrap nel pacchetto, ma è ancora aperta: non è una correzione già distribuita. Le verifiche dichiarate riguardano la sintassi e le modifiche, non la compilazione completa. L'autore anticipa anche S2-Autoloader per più giochi, senza una release verificata. Il firmware di riferimento rimane 23.0.1; non è dimostrato alcun nuovo bypass né un aumento della percentuale di successo."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La PR #38 del 28 dicembre, aggiornata il 30, propone di aggiungere ESP32-C3 con 4 MB di memoria flash come alternativa a ESP32-S3 per il loader LDN. Interessa la compilazione e il pacchettizzamento del firmware della scheda, non la compatibilità del firmware Nintendo. La proposta è ancora aperta: la 1.7.8 beta non conferma il supporto alla nuova scheda, né risultano prove hardware per questa modifica. Il riferimento per la console resta 23.0.1."
       }
     ],
     "name": "Civ-Autoloader",
@@ -11285,19 +11289,23 @@
     "name": "Switch2Bridge",
     "author": "mlstr0m",
     "category": "pc-accessori",
-    "version": "1.4.0; 1.5.0 preview",
+    "version": "1.4.0 stabile; 1.5.0-beta.1",
     "checkedAt": "2026-12-30",
     "status": "Release pubblica (anteprima in sviluppo)",
     "description": "Strumento macOS per usare il Pro Controller 2 con tastiera virtuale e DSU.",
     "requirements": "macOS 13+ per la preview, controller compatibile.",
-    "details": "Preview 1.5.0 con diagnostica e USB sperimentale; stabile 1.4.0.",
-    "limits": "Validazione controller fisico pendente, niente movimento o vibrazione, output non equivalente a gamepad nativo; app non notarizzata.",
+    "details": "Pre-release del 22 dicembre: diagnostica e USB sperimentale, con DMG pubblicato. Stabile raccomandata 1.4.0.",
+    "limits": "224 controlli automatici dichiarati con controller simulati; collaudo fisico pendente. Nessun gyro, rumble o HID virtuale nativo; DMG non notarizzato.",
     "repository": "https://github.com/mlstr0m/switch2bridge-macos",
     "releases": "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.4.0",
     "history": [
       {
         "date": "2026-12-30",
         "text": "README: 1.5.0 preview, USB sperimentale e diagnostica."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La pre-release 1.5.0-beta.1 era già disponibile dal 22 dicembre alle 22:54 UTC: non è una release del 30 dicembre. GitHub elenca un DMG. La connessione USB è sperimentale e disattivata di default; la stabile raccomandata resta 1.4.0. L'autore dichiara 224 controlli automatici con hardware simulato, ma non il collaudo USB/Bluetooth con un controller fisico. Nessuna prova indipendente; niente giroscopio, vibrazione o gamepad HID virtuale nativo."
       }
     ],
     "cover": "images/covers/projects/switch2bridge-macos.svg",
