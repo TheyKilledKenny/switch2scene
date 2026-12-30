@@ -11694,5 +11694,28 @@
     ],
     "cover": "images/covers/projects/wild2recomp.svg",
     "coverAlt": "Wild2Recomp — Switch 2 Edition su PS5"
+  },
+  {
+    "slug": "switch-2-mac",
+    "name": "Switch 2 Mac",
+    "author": "vizzerx",
+    "category": "pc-accessori",
+    "version": "1.2.2",
+    "status": "Release pubblica",
+    "description": "L'app per macOS aggiunge disconnessione automatica e profili attivi in background; corretta la comparsa di un secondo controller virtuale.",
+    "requirements": "macOS 14 o successivo, Apple Silicon o Intel, Pro Controller Switch 2. Autorizzazioni Bluetooth e Accessibilità; app non notarizzata.",
+    "details": "Pro Controller su macOS via Bluetooth o USB-C, profili per gioco, controller virtuale Xbox/DualSense, vibrazione e mapping GL/GR. La 1.2.2 corregge la doppia connessione Bluetooth e introduce disconnessione automatica e modalità in background.",
+    "limits": "La lettura in background dipende dal gioco, in particolare dal supporto SDL. Il movimento per emulatori è sperimentale; nessun test indipendente del pacchetto. Non richiede jailbreak.",
+    "repository": "https://github.com/vizzerx/switch-2-mac",
+    "releases": "https://github.com/vizzerx/switch-2-mac/releases/tag/mac-v1.2.2",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "1.2.2: disconnessione automatica, input in background nei giochi compatibili e correzione del controller virtuale duplicato. ZIP macOS elencato nella release; nessun test indipendente."
+      }
+    ],
+    "cover": "images/covers/projects/switch-2-mac.svg",
+    "coverAlt": "Switch 2 Mac — Controller e profili su macOS"
   }
 ]

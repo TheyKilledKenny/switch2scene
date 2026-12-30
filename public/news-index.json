@@ -15405,6 +15405,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-switch-2-mac.md",
+      "slug": "switch-2-mac",
+      "title": "Switch 2 Mac 1.2.2: il Pro Controller non si sdoppia più via Bluetooth",
+      "description": "L'app per macOS aggiunge disconnessione automatica e profili attivi in background; corretta la comparsa di un secondo controller virtuale.",
+      "date": "2026-12-30",
+      "category": "pc-accessori",
+      "projects": [
+        "switch-2-mac"
+      ],
+      "sources": [
+        "https://github.com/vizzerx/switch-2-mac",
+        "https://github.com/vizzerx/switch-2-mac/releases/tag/mac-v1.2.2",
+        "https://github.com/vizzerx/switch-2-mac/commit/3725efcf9425fc641749a89347d2cb0c2f4c2bb6"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/vizzerx/switch-2-mac"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/vizzerx/switch-2-mac",
+          "type": "release",
+          "identifier": "mac-v1.2.2",
+          "url": "https://github.com/vizzerx/switch-2-mac/releases/tag/mac-v1.2.2"
+        },
+        {
+          "repository": "https://github.com/vizzerx/switch-2-mac",
+          "type": "commit",
+          "identifier": "3725efcf9425fc641749a89347d2cb0c2f4c2bb6",
+          "url": "https://github.com/vizzerx/switch-2-mac/commit/3725efcf9425fc641749a89347d2cb0c2f4c2bb6"
+        }
+      ],
+      "versions": [
+        "mac-v1.2.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-20-switch-discord-activity.md",
       "slug": "switch-discord-activity",
       "title": "Switch Discord Activity mostra su Discord a cosa stai giocando su Switch 2",
