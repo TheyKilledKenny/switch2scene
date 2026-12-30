@@ -10187,15 +10187,15 @@
     "name": "sw2-webfile-manager",
     "category": "homebrew",
     "author": "ItsNerisma",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "status": "In sviluppo",
-    "description": "Il plugin mostra sulla console l’indirizzo da aprire nel browser per gestire file e salvataggi dalla rete locale.",
-    "requirements": "Il gestore richiede una versione recente di kaiHEN. Lo sviluppatore offre anche una pagina opzionale accessibile dalla HOME.",
-    "details": "Dalla 0.2.0, quando il server è pronto, una notifica sullo schermo indica l’indirizzo e la porta da aprire nel browser. Se la porta abituale è occupata compare quella effettiva. L’avviso appare una sola volta all’avvio e non si aggiorna automaticamente quando si cambia rete. Nella 0.2.1 la notifica può apparire insieme agli avvisi degli altri homebrew aggiornati grazie a sw2-notify-lib 0.2.0. La modifica riguarda il plugin. L’autore indica una build recente di kaiHEN e segnala che la vecchia 20261201.1 non è adatta.",
+    "description": "La versione 0.3.0 scarica intere cartelle in ZIP direttamente dalla console, senza creare un archivio temporaneo.",
+    "requirements": "kaiHEN recente; l'autore indica test con main del 19 dicembre, non con 20261201.1. Firmware minimo non dichiarato.",
+    "details": "Dalla 0.2.0, quando il server è pronto, una notifica sullo schermo indica l’indirizzo e la porta da aprire nel browser. Se la porta abituale è occupata compare quella effettiva. L’avviso appare una sola volta all’avvio e non si aggiorna automaticamente quando si cambia rete. Nella 0.2.1 la notifica può apparire insieme agli avvisi degli altri homebrew aggiornati grazie a sw2-notify-lib 0.2.0. La modifica riguarda il plugin. L’autore indica una build recente di kaiHEN e segnala che la vecchia 20261201.1 non è adatta.\n\nDal 30 dicembre la 0.3.0 consente di scaricare intere cartelle, anche dalle aree in sola lettura, in un unico ZIP non compresso che conserva le sottocartelle. L'archivio viene prodotto durante il trasferimento, senza file temporaneo. Il limite è di 4096 elementi per ZIP e un solo download contemporaneo. Restano le restrizioni sui file sensibili; una copia dell'intera SD esclude la cartella Nintendo.",
     "limits": "Il servizio non usa password né cifratura. Chi lo raggiunge sulla rete può leggere, cambiare o eliminare file. L’autore raccomanda di usarlo soltanto su reti fidate.",
     "repository": "https://github.com/ItsNerisma/sw2-webfile-manager",
-    "releases": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.3.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-29",
@@ -10204,6 +10204,10 @@
       {
         "date": "2026-12-29",
         "text": "Dalla 0.2.0, quando il server è pronto, una notifica sullo schermo indica l’indirizzo e la porta da aprire nel browser. Se la porta abituale è occupata compare quella effettiva. L’avviso appare una sola volta all’avvio e non si aggiorna automaticamente quando si cambia rete. Nella 0.2.1 la notifica può apparire insieme agli avvisi degli altri homebrew aggiornati grazie a sw2-notify-lib 0.2.0. La modifica riguarda il plugin. L’autore indica una build recente di kaiHEN e segnala che la vecchia 20261201.1 non è adatta."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Dal 30 dicembre la 0.3.0 consente di scaricare intere cartelle, anche dalle aree in sola lettura, in un unico ZIP non compresso che conserva le sottocartelle. L'archivio viene prodotto durante il trasferimento, senza file temporaneo. Il limite è di 4096 elementi per ZIP e un solo download contemporaneo. Restano le restrizioni sui file sensibili; una copia dell'intera SD esclude la cartella Nintendo."
       }
     ],
     "cover": "images/covers/projects/sw2-webfile-manager.svg",
@@ -11487,5 +11491,28 @@
     ],
     "cover": "images/covers/projects/nx2-flow-wouhliss.svg",
     "coverAlt": "nx2-flow (fork wouhliss) — Fork beta 0.9.3"
+  },
+  {
+    "slug": "stepmania-nx2",
+    "name": "STEPMANIA-NX2",
+    "author": "fernandocrl",
+    "category": "porting",
+    "version": "0.1",
+    "status": "Prerelease",
+    "description": "Port nativo di StepMania 5.1 per Switch 2: l'autore dichiara di aver completato brani con Joy-Con e un tappeto da ballo USB.",
+    "requirements": "kaiHEN, firmware 23.0.1 (unico testato), homebrew con memoria completa, risorse di StepMania PC e brani propri.",
+    "details": "Prima prerelease 0.1 del 30 dicembre 2026, build interna 0.1.4. Deriva dal port stepmania-nx per la prima Switch e usa il supporto USB documentato dalla scena. Menu a 60 FPS secondo l'autore, non una misura del gameplay.",
+    "limits": "Non verificati due giocatori, altri tappeti, Pro Controller, dock/hub e sessioni lunghe. Niente online; nessun test indipendente.",
+    "repository": "https://github.com/fernandocrl/STEPMANIA-NX2",
+    "releases": "https://github.com/fernandocrl/STEPMANIA-NX2/releases/tag/v0.1",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Prima prerelease 0.1 del 30 dicembre 2026, build interna 0.1.4. Deriva dal port stepmania-nx per la prima Switch e usa il supporto USB documentato dalla scena. Menu a 60 FPS secondo l'autore, non una misura del gameplay."
+      }
+    ],
+    "cover": "images/covers/projects/stepmania-nx2.svg",
+    "coverAlt": "STEPMANIA-NX2 — Rhythm game e tappeti USB"
   }
 ]

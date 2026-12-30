@@ -1,11 +1,11 @@
 ---
 slug: "sw2-webfile-manager"
 title: "I file di Switch 2 si gestiscono dal browser con sw2-webfile-manager"
-description: "Il plugin mostra sulla console l’indirizzo da aprire nel browser per gestire file e salvataggi dalla rete locale."
+description: "La versione 0.3.0 scarica intere cartelle in ZIP direttamente dalla console, senza creare un archivio temporaneo."
 date: "2026-12-29"
 category: homebrew
 projects: ["sw2-webfile-manager"]
-sources: ["https://github.com/ItsNerisma/sw2-webfile-manager","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0"]
+sources: ["https://github.com/ItsNerisma/sw2-webfile-manager","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0","https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-webfile-manager/commit/4f2af2c25bf7e14e3c05c93eaf4311a6a0cd2883"]
 cover: "images/covers/news/sw2-webfile-manager.svg"
 coverAlt: "sw2-webfile-manager — File e salvataggi dal browser"
 ---
@@ -31,3 +31,11 @@ Dalla 0.2.0, quando il server è pronto, una notifica sullo schermo indica l’i
 Nella 0.2.1 la notifica può apparire insieme agli avvisi degli altri homebrew aggiornati grazie a sw2-notify-lib 0.2.0. La modifica riguarda il plugin. L’autore indica una build recente di kaiHEN e segnala che la vecchia 20261201.1 non è adatta.
 
 [Fonte 1](https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1) · [Fonte 2](https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0)
+
+## Aggiornamento del 30 dicembre 2026 — ZIP di intere cartelle
+
+Dal 30 dicembre la 0.3.0 consente di scaricare intere cartelle, anche dalle aree in sola lettura, in un unico ZIP non compresso che conserva le sottocartelle. L'archivio viene prodotto durante il trasferimento, senza file temporaneo. Il limite è di 4096 elementi per ZIP e un solo download contemporaneo. Restano le restrizioni sui file sensibili; una copia dell'intera SD esclude la cartella Nintendo.
+
+La release 0.3.0 delle 15:05 UTC elenca un NRO e un NSO. Nessun test indipendente; il servizio continua a non avere autenticazione o cifratura e va usato soltanto su reti fidate. Firmware minimo non indicato.
+
+[Release 0.3.0](https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.3.0) · [Modifiche ai sorgenti](https://github.com/ItsNerisma/sw2-webfile-manager/commit/4f2af2c25bf7e14e3c05c93eaf4311a6a0cd2883)

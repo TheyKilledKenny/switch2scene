@@ -14754,7 +14754,7 @@
       "file": "src/content/news/2026-12-29-sw2-webfile-manager.md",
       "slug": "sw2-webfile-manager",
       "title": "I file di Switch 2 si gestiscono dal browser con sw2-webfile-manager",
-      "description": "Il plugin mostra sulla console l’indirizzo da aprire nel browser per gestire file e salvataggi dalla rete locale.",
+      "description": "La versione 0.3.0 scarica intere cartelle in ZIP direttamente dalla console, senza creare un archivio temporaneo.",
       "date": "2026-12-29",
       "category": "homebrew",
       "projects": [
@@ -14764,7 +14764,9 @@
         "https://github.com/ItsNerisma/sw2-webfile-manager",
         "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.1.0",
         "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.1",
-        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0"
+        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0",
+        "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.3.0",
+        "https://github.com/ItsNerisma/sw2-webfile-manager/commit/4f2af2c25bf7e14e3c05c93eaf4311a6a0cd2883"
       ],
       "eventIds": [],
       "repositories": [
@@ -14788,12 +14790,25 @@
           "type": "release",
           "identifier": "v0.2.0",
           "url": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-webfile-manager",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/ItsNerisma/sw2-webfile-manager/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-webfile-manager",
+          "type": "commit",
+          "identifier": "4f2af2c25bf7e14e3c05c93eaf4311a6a0cd2883",
+          "url": "https://github.com/ItsNerisma/sw2-webfile-manager/commit/4f2af2c25bf7e14e3c05c93eaf4311a6a0cd2883"
         }
       ],
       "versions": [
         "v0.1.0",
         "v0.2.0",
-        "v0.2.1"
+        "v0.2.1",
+        "v0.3.0"
       ]
     },
     {
@@ -17304,7 +17319,8 @@
       "date": "2026-12-30",
       "category": "porting",
       "projects": [
-        "yarg-nx2"
+        "yarg-nx2",
+        "stepmania-nx2"
       ],
       "sources": [
         "https://github.com/fernandocrl/YARG-NX2",
@@ -17312,13 +17328,20 @@
         "https://github.com/fernandocrl/YARG-NX2/commit/4372805fe2323f2d09f02caa3f000ff04bfdbed4",
         "https://github.com/YARC-Official/YARG",
         "https://github.com/autorunhq/autorun",
-        "https://github.com/FEX-Emu/FEX"
+        "https://github.com/FEX-Emu/FEX",
+        "https://github.com/fernandocrl/STEPMANIA-NX2",
+        "https://github.com/fernandocrl/STEPMANIA-NX2/releases/tag/v0.1",
+        "https://github.com/fernandocrl/STEPMANIA-NX2/commit/2da74dbc88e9cb8cce8bd78400c71662195fe742",
+        "https://github.com/retronx-team/stepmania-nx",
+        "https://www.reddit.com/r/switch2hacks/comments/1yxc7lf/yargnx2_stepmanianx2_ports/"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/autorunhq/autorun",
+        "https://github.com/fernandocrl/stepmania-nx2",
         "https://github.com/fernandocrl/yarg-nx2",
         "https://github.com/fex-emu/fex",
+        "https://github.com/retronx-team/stepmania-nx",
         "https://github.com/yarc-official/yarg"
       ],
       "events": [
@@ -17333,6 +17356,18 @@
           "type": "commit",
           "identifier": "4372805fe2323f2d09f02caa3f000ff04bfdbed4",
           "url": "https://github.com/fernandocrl/YARG-NX2/commit/4372805fe2323f2d09f02caa3f000ff04bfdbed4"
+        },
+        {
+          "repository": "https://github.com/fernandocrl/stepmania-nx2",
+          "type": "release",
+          "identifier": "v0.1",
+          "url": "https://github.com/fernandocrl/STEPMANIA-NX2/releases/tag/v0.1"
+        },
+        {
+          "repository": "https://github.com/fernandocrl/stepmania-nx2",
+          "type": "commit",
+          "identifier": "2da74dbc88e9cb8cce8bd78400c71662195fe742",
+          "url": "https://github.com/fernandocrl/STEPMANIA-NX2/commit/2da74dbc88e9cb8cce8bd78400c71662195fe742"
         }
       ],
       "versions": [
