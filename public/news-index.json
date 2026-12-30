@@ -4973,7 +4973,7 @@
       "file": "src/content/news/2026-12-07-kaihen-updater.md",
       "slug": "kaihen-updater",
       "title": "kaiHEN Updater: aggiornare e ricaricare HEN senza riavviare",
-      "description": "Il nuovo strumento di ouncebrew propone aggiornamento online, installazione da ZIP e ricarica a caldo.",
+      "description": "La 1.0.1 riconosce kaiHEN 1.0.0, aggiorna anche hbmenu e le app incluse e gestisce le nuove cartelle dei plugin.",
       "date": "2026-12-07",
       "category": "homebrew",
       "projects": [
@@ -4988,7 +4988,9 @@
         "https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1",
         "https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32",
         "https://github.com/redraz/kaihen-updater",
-        "https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f"
+        "https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f",
+        "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1",
+        "https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd"
       ],
       "eventIds": [],
       "repositories": [
@@ -5032,10 +5034,23 @@
           "type": "commit",
           "identifier": "f63224cf3b6e05229902f614bcdab5d5e4f0543f",
           "url": "https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen-updater",
+          "type": "release",
+          "identifier": "1.0.1",
+          "url": "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen-updater",
+          "type": "commit",
+          "identifier": "2f86743669aa8212664fa51e6cfa7f05817850dd",
+          "url": "https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd"
         }
       ],
       "versions": [
-        "1.0.0"
+        "1.0.0",
+        "1.0.1"
       ]
     },
     {

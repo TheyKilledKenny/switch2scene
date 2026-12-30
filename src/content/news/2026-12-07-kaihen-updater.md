@@ -1,12 +1,12 @@
 ---
 slug: "kaihen-updater"
 title: "kaiHEN Updater: aggiornare e ricaricare HEN senza riavviare"
-description: "Il nuovo strumento di ouncebrew propone aggiornamento online, installazione da ZIP e ricarica a caldo."
+description: "La 1.0.1 riconosce kaiHEN 1.0.0, aggiorna anche hbmenu e le app incluse e gestisce le nuove cartelle dei plugin."
 date: "2026-12-07"
 category: homebrew
 featured: false
 projects: ["kaihen-updater","kaihen"]
-sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70","https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1","https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32","https://github.com/redraz/kaihen-updater","https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f"]
+sources: ["https://github.com/ouncebrew/kaihen-updater","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0","https://github.com/ouncebrew/kaihen/pull/65","https://github.com/ouncebrew/kaihen/pull/70","https://github.com/ouncebrew/kaihen-updater/commit/94fe4ea30eca533d8210a6766694a611e57d3ec1","https://github.com/ouncebrew/kaihen-updater/commit/b3f127176c0284bc1f423e022e8cecea4e179b32","https://github.com/redraz/kaihen-updater","https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f","https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1","https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd"]
 cover: "images/covers/news/kaihen-updater.svg"
 coverAlt: "kaiHEN Updater — Strumenti per kaiHEN"
 ---
@@ -40,3 +40,11 @@ Il commit del 10 dicembre introduce il confronto delle versioni kaiHEN a tre com
 Il 22 dicembre il fork di redraz ha cambiato il collegamento usato per gli aggiornamenti, passando dal progetto principale al ramo di SeanHeuc. È una differenza da controllare quando si confrontano le versioni. Il cambiamento non equivale a una nuova release ufficiale di kaiHEN.
 
 [Fonte originale](https://github.com/redraz/kaihen-updater) · [Fonte complementare](https://github.com/redraz/kaihen-updater/commit/f63224cf3b6e05229902f614bcdab5d5e4f0543f)
+
+## Aggiornamento del 30 dicembre 2026 — Updater 1.0.1 per kaiHEN 1.0.0
+
+La nuova versione è stata pubblicata il 29 dicembre alle 21:16 CET, con il file `kaihen-updater.nro` tra gli asset. Il precedente updater non riconosceva né installava la nuova release di kaiHEN. Ora può anche reinstallare la versione corrente e aggiornare separatamente hbmenu e le app incluse nel pacchetto, come HPAK e OunceShell: l'opzione è disattivata di default e, se selezionata, sostituisce le copie presenti.
+
+Il programma gestisce la nuova disposizione delle cartelle dei plugin, anche quando si ritorna a una versione precedente di kaiHEN. La ricarica a caldo richiede una versione compatibile; se si proviene da una build senza hot reload occorre riavviare la console una volta dopo l'aggiornamento. Non sono dimostrati nuovi firmware compatibili rispetto al contesto di kaiHEN 1.0.0 (23.0.1), né abbiamo effettuato test indipendenti.
+
+[Release 1.0.1](https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1) · [Modifiche ai sorgenti](https://github.com/ouncebrew/kaihen-updater/commit/2f86743669aa8212664fa51e6cfa7f05817850dd)

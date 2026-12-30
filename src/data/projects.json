@@ -2793,15 +2793,15 @@
     "name": "kaiHEN Updater",
     "author": "ouncebrew",
     "category": "homebrew",
-    "version": "1.0.0",
-    "checkedAt": "2026-12-22",
+    "version": "1.0.1",
+    "checkedAt": "2026-12-30",
     "status": "Release sperimentale",
-    "description": "Il nuovo strumento di ouncebrew propone aggiornamento online, installazione da ZIP e ricarica a caldo.",
-    "requirements": "Switch 2 con hbmenu e build kaiHEN dotata di hot reload (PR #65). Firmware numerico non dichiarato.",
-    "details": "Aggiornamento online, installazione da ZIP locale e ricarica dopo sostituzione manuale dei file.",
-    "limits": "Richiede hot reload; integrazione nella release ufficiale kaiHEN e test indipendenti non confermati.",
+    "description": "La 1.0.1 riconosce kaiHEN 1.0.0, aggiorna anche hbmenu e le app incluse e gestisce le nuove cartelle dei plugin.",
+    "requirements": "Switch 2 con hbmenu e kaiHEN compatibile; hot reload disponibile in kaiHEN 1.0.0. Contesto firmware 23.0.1; nessuna estensione dimostrata.",
+    "details": "Aggiornamento online, ZIP locale, reinstallazione della release corrente, aggiornamento opzionale di hbmenu e app e gestione delle cartelle dei plugin.",
+    "limits": "Per passare da una build priva di hot reload occorre un riavvio; l'installazione opzionale delle app sostituisce le copie esistenti. Nessun test indipendente.",
     "repository": "https://github.com/ouncebrew/kaihen-updater",
-    "releases": "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.0",
+    "releases": "https://github.com/ouncebrew/kaihen-updater/releases/tag/1.0.1",
     "history": [
       {
         "date": "2026-12-07",
@@ -2822,6 +2822,10 @@
       {
         "date": "2026-12-22",
         "text": "Il 22 dicembre il fork di redraz ha cambiato il collegamento usato per gli aggiornamenti, passando dal progetto principale al ramo di SeanHeuc. È una differenza da controllare quando si confrontano le versioni. Il cambiamento non equivale a una nuova release ufficiale di kaiHEN."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 1.0.1 del 29 dicembre: compatibilità con kaiHEN 1.0.0, reinstallazione, app opzionali e gestione delle cartelle dei plugin."
       }
     ],
     "cover": "images/covers/projects/kaihen-updater.svg",
