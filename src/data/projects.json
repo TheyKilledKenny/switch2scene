@@ -3936,9 +3936,13 @@
       {
         "date": "2026-12-21",
         "text": "MCSwitchFS di MacleodTW riprende il lavoro su Minecraft. Il 21 dicembre il progetto ha aggiornato il riferimento a kaiHEN 20261201.1. Questa modifica non dimostra il supporto per altri firmware. L’autore avverte che un errore può rendere la console inutilizzabile."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Fork MacleodTW: release 0.1.0_1.0.0 del 30 dicembre con ZIP e base SeanHeuc/kaiHEN 1.0.0. Nessuna nuova prova di avvio della catena; test precedenti con Minecraft 1.26.62 su 23.0.1."
       }
     ],
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-30",
     "cover": "images/covers/projects/bedrop.svg",
     "coverAlt": "BedROP — Entrypoint Minecraft Bedrock"
   },

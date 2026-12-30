@@ -415,7 +415,9 @@
         "https://www.reddit.com/r/switch2hacks/comments/1yn80vy/finally_got_semiuntethered_bedrop_working_my/",
         "https://www.reddit.com/r/switch2hacks/comments/1yp2cd0/help_with_bedropfs_kaihen_reaches_hen_is_running/",
         "https://github.com/MacleodTW/MCSwitchFS-kaiHEN",
-        "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/commit/22c6028e9b88887b52daa668bfc1ccb6bef3880a"
+        "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/commit/22c6028e9b88887b52daa668bfc1ccb6bef3880a",
+        "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/releases/tag/v0.1.0_1.0.0",
+        "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/commit/1c814b510446cc90b946d1ee8e3bc698fa323f47"
       ],
       "eventIds": [],
       "repositories": [
@@ -452,10 +454,23 @@
           "type": "commit",
           "identifier": "22c6028e9b88887b52daa668bfc1ccb6bef3880a",
           "url": "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/commit/22c6028e9b88887b52daa668bfc1ccb6bef3880a"
+        },
+        {
+          "repository": "https://github.com/macleodtw/mcswitchfs-kaihen",
+          "type": "release",
+          "identifier": "v0.1.0_1.0.0",
+          "url": "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/releases/tag/v0.1.0_1.0.0"
+        },
+        {
+          "repository": "https://github.com/macleodtw/mcswitchfs-kaihen",
+          "type": "commit",
+          "identifier": "1c814b510446cc90b946d1ee8e3bc698fa323f47",
+          "url": "https://github.com/MacleodTW/MCSwitchFS-kaiHEN/commit/1c814b510446cc90b946d1ee8e3bc698fa323f47"
         }
       ],
       "versions": [
         "v0.1.0",
+        "v0.1.0_1.0.0",
         "v0.2.1-pre",
         "v1.1.0"
       ]
