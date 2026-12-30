@@ -5,7 +5,7 @@ description: "Steamgrator è un client amatoriale che permette di consultare la 
 date: "2026-12-27"
 category: homebrew
 projects: ["steamgrator-switch"]
-sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/","https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510","https://github.com/marcussacana/Steamgrator-Switch/pull/7","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1","https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab","https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b"]
+sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/","https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510","https://github.com/marcussacana/Steamgrator-Switch/pull/7","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1","https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab","https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0"]
 cover: "images/covers/news/steamgrator-switch.svg"
 coverAlt: "Steamgrator Switch — La libreria Steam su console"
 ---
@@ -55,3 +55,9 @@ Steamgrator 1.1.1 è disponibile in anteprima. I nuovi profili consigliati perme
 Il progetto ha aggiunto un accesso Steam condiviso fra client e giochi tramite un plugin opzionale per kaiHEN. Il proxy per computer ha ora un download separato. Rimane importante valutare i rischi per l’account prima di usare software di terze parti.
 
 [Fonte 1](https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1) · [Fonte 2](https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab) · [Fonte 3](https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b)
+
+## Aggiornamento del 30 dicembre 2026 — DirectX 12 e Wine
+
+Le note della release 1.1.0 del 28 dicembre documentano anche il supporto sperimentale all'esecuzione di giochi DirectX 12 tramite vkd3d-proton. Sono previsti moduli Wine Mono facoltativi per alcuni giochi .NET, la riduzione degli stutter in determinati carichi Direct3D 11 e correzioni a blocchi, input e sincronizzazione dei salvataggi. Il supporto all'API non equivale alla compatibilità di tutti i giochi DirectX 12. Nessun benchmark indipendente verificato.
+
+[Release 1.1.0](https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0)

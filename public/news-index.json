@@ -2126,6 +2126,47 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-30-fc27-switch2-60fps.md",
+      "slug": "fc27-switch2-60fps",
+      "title": "FC 27 su Switch 2: due mod puntano ai 60 FPS",
+      "description": "Due progetti pubblicati il 30 dicembre alzano il limite durante le partite; uno dichiara 59,79 FPS medi in una prova breve.",
+      "date": "2026-12-30",
+      "category": "modding",
+      "projects": [
+        "fc27-60fps-dancarvajc",
+        "fc27-60fps-gabrieldzn"
+      ],
+      "sources": [
+        "https://github.com/dancarvajc/fc27-switch2-60fps",
+        "https://github.com/dancarvajc/fc27-switch2-60fps/releases/tag/v0.1",
+        "https://github.com/GabrielDZN/fc27-switch2-60fps",
+        "https://github.com/GabrielDZN/fc27-switch2-60fps/releases/tag/1.0-beta"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/dancarvajc/fc27-switch2-60fps",
+        "https://github.com/gabrieldzn/fc27-switch2-60fps"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/dancarvajc/fc27-switch2-60fps",
+          "type": "release",
+          "identifier": "v0.1",
+          "url": "https://github.com/dancarvajc/fc27-switch2-60fps/releases/tag/v0.1"
+        },
+        {
+          "repository": "https://github.com/gabrieldzn/fc27-switch2-60fps",
+          "type": "release",
+          "identifier": "1.0-beta",
+          "url": "https://github.com/GabrielDZN/fc27-switch2-60fps/releases/tag/1.0-beta"
+        }
+      ],
+      "versions": [
+        "1.0-beta",
+        "v0.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-25-fear-recomp.md",
       "slug": "fear-recomp",
       "title": "F.E.A.R. su Switch 2, l’autore riporta 58 fps medi a 720p",
@@ -9997,6 +10038,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-nx2maleoon.md",
+      "slug": "nx2maleoon",
+      "title": "NX2Maleoon: Breath of the Wild su HarmonyOS con un nuovo backend Vulkan",
+      "description": "Il ramo separato di NX2Harmony documenta quasi 30 FPS a 1080p nella build b442, ma resta una preview da compilare.",
+      "date": "2026-12-30",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2maleoon"
+      ],
+      "sources": [
+        "https://github.com/Eidosper/NX2Maleoon",
+        "https://github.com/Eidosper/NX2Maleoon/commit/fa4f01a51d4bdc3b86c688386c4e03354ea2c7c6",
+        "https://github.com/Eidosper/NX2Maleoon/commit/a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8",
+        "https://github.com/Eidosper/NX2Harmony"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/eidosper/nx2harmony",
+        "https://github.com/eidosper/nx2maleoon"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/eidosper/nx2maleoon",
+          "type": "commit",
+          "identifier": "fa4f01a51d4bdc3b86c688386c4e03354ea2c7c6",
+          "url": "https://github.com/Eidosper/NX2Maleoon/commit/fa4f01a51d4bdc3b86c688386c4e03354ea2c7c6"
+        },
+        {
+          "repository": "https://github.com/eidosper/nx2maleoon",
+          "type": "commit",
+          "identifier": "a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8",
+          "url": "https://github.com/Eidosper/NX2Maleoon/commit/a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-28-nx2netoffline.md",
       "slug": "nx2netoffline",
       "title": "nx2netoffline sperimenta un collegamento USB fra Switch 2 ed ESP32-S3",
@@ -13637,7 +13715,8 @@
         "https://github.com/marcussacana/Steamgrator-Switch/pull/7",
         "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1",
         "https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab",
-        "https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b"
+        "https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b",
+        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -13686,10 +13765,17 @@
           "type": "commit",
           "identifier": "b85c47374eb3be9ee28e283245503559ff095d7b",
           "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "release",
+          "identifier": "1.1.0",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0"
         }
       ],
       "versions": [
         "1.0.19",
+        "1.1.0",
         "1.1.1"
       ]
     },
@@ -15113,6 +15199,45 @@
         }
       ],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-30-switify-switch2.md",
+      "slug": "switify-switch2",
+      "title": "Switify Switch2 Alpha 2.4: Spotify anche mentre giochi",
+      "description": "Un overlay Ultrahand controlla il player e un plugin kaiHEN mantiene la musica in background. Serve Spotify Premium.",
+      "date": "2026-12-30",
+      "category": "homebrew",
+      "projects": [
+        "switify-switch2"
+      ],
+      "sources": [
+        "https://github.com/JJTapiaXX/Switify-Switch2",
+        "https://github.com/JJTapiaXX/Switify-Switch2/releases/tag/s2-alpha-2.4",
+        "https://github.com/JJTapiaXX/Switify-Switch2/commit/0655e9d5bbfa1f5f6be08286b8ae86c452246b11",
+        "https://github.com/DomazinUS/Switify"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/domazinus/switify",
+        "https://github.com/jjtapiaxx/switify-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/jjtapiaxx/switify-switch2",
+          "type": "release",
+          "identifier": "s2-alpha-2.4",
+          "url": "https://github.com/JJTapiaXX/Switify-Switch2/releases/tag/s2-alpha-2.4"
+        },
+        {
+          "repository": "https://github.com/jjtapiaxx/switify-switch2",
+          "type": "commit",
+          "identifier": "0655e9d5bbfa1f5f6be08286b8ae86c452246b11",
+          "url": "https://github.com/JJTapiaXX/Switify-Switch2/commit/0655e9d5bbfa1f5f6be08286b8ae86c452246b11"
+        }
+      ],
+      "versions": [
+        "s2-alpha-2.4"
+      ]
     },
     {
       "file": "src/content/news/2026-12-27-tdu2-nx2.md",

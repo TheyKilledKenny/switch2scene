@@ -9104,11 +9104,11 @@
     "status": "In sviluppo",
     "description": "Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine.",
     "requirements": "Servono una Switch 2 in grado di eseguire homebrew e giochi compatibili della propria libreria. Il progetto non specifica un firmware minimo.",
-    "details": "Il client documenta accesso tramite QR, obiettivi e salvataggi cloud. Un programma facoltativo sul PC può dare accesso ai file dei giochi già installati. In questo caso è la console a elaborare le immagini, mentre il computer mette a disposizione i dati. Il codice del 26 dicembre corregge un problema audio nei giochi con un buffer breve.",
+    "details": "Il client documenta accesso tramite QR, obiettivi e salvataggi cloud. Un programma facoltativo sul PC può dare accesso ai file dei giochi già installati. In questo caso è la console a elaborare le immagini, mentre il computer mette a disposizione i dati. Il codice del 26 dicembre corregge un problema audio nei giochi con un buffer breve. La release 1.1.0 documenta DirectX 12 via vkd3d-proton, Wine Mono opzionale e correzioni di stutter, crash e salvataggi.",
     "limits": "Il client include componenti precompilati di cui non è disponibile il sorgente. Il proxy per PC non richiede autenticazione. Tenete conto dei rischi per la rete e per l’account prima di affidare il login a software di terze parti. Non abbiamo verificato direttamente prestazioni o compatibilità dei giochi.",
     "repository": "https://github.com/marcussacana/Steamgrator-Switch",
     "releases": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
@@ -9129,6 +9129,10 @@
       {
         "date": "2026-12-28",
         "text": "Steamgrator 1.1.1 è disponibile in anteprima. I nuovi profili consigliati permettono di partire dalle impostazioni condivise dalla community per il singolo gioco. Dal menu di visualizzazione si può cambiare l’ordine dei titoli. Il progetto ha aggiunto un accesso Steam condiviso fra client e giochi tramite un plugin opzionale per kaiHEN. Il proxy per computer ha ora un download separato. Rimane importante valutare i rischi per l’account prima di usare software di terze parti."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Approfondimento della release 1.1.0 del 28 dicembre: supporto DirectX 12 tramite vkd3d-proton e correzioni a Wine; compatibilità dei singoli titoli da verificare."
       }
     ],
     "cover": "images/covers/projects/steamgrator-switch.svg",
@@ -10887,5 +10891,97 @@
     ],
     "cover": "images/covers/projects/nx2apple-stream.svg",
     "coverAlt": "NX2Apple-Stream — Streaming LAN per NX2Apple"
+  },
+  {
+    "slug": "switify-switch2",
+    "name": "Switify Switch2",
+    "category": "homebrew",
+    "author": "JJTapiaXX",
+    "version": "Alpha 2.4",
+    "status": "Release sperimentale",
+    "description": "Port non ufficiale di Switify per ascoltare Spotify in background sulla Switch 2 attraverso Ultrahand e un plugin kaiHEN.",
+    "requirements": "kaiHEN 1.0.0+, Ultrahand 2.7.0 per Switch 2, nx-ovlloader 2.1.0, Spotify Premium e rete locale fidata per il primo abbinamento. Firmware numerico non dichiarato.",
+    "details": "Il pacchetto contiene overlay, plugin e certificato. Il telefono permette il primo abbinamento; la musica può continuare a overlay chiuso. L’Alpha 2.4 aggiorna il plugin e separa le credenziali precedenti.",
+    "limits": "Test su hardware dichiarato dall’autore; non indipendente. Compatibilità con account, giochi e firmware variabile; credenziali riutilizzabili sulla microSD da proteggere. Non ufficiale.",
+    "repository": "https://github.com/JJTapiaXX/Switify-Switch2",
+    "releases": "https://github.com/JJTapiaXX/Switify-Switch2/releases/tag/s2-alpha-2.4",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Port non ufficiale di Switify per ascoltare Spotify in background sulla Switch 2 attraverso Ultrahand e un plugin kaiHEN."
+      }
+    ],
+    "cover": "images/covers/projects/switify-switch2.svg",
+    "coverAlt": "Switify Switch2 — Spotify in background"
+  },
+  {
+    "slug": "fc27-60fps-dancarvajc",
+    "name": "FC 27 60 FPS (dancarvajc)",
+    "category": "modding",
+    "author": "dancarvajc",
+    "version": "0.1",
+    "status": "Release sperimentale",
+    "description": "Modulo sperimentale che porta il limite delle partite di FC 27 per Switch 2 a 60 FPS.",
+    "requirements": "FC 27 per Switch 2 versione 1.8f e build ID specificato dal progetto, kaiHEN; SeedSwap consigliato dall’autore.",
+    "details": "Modulo separato dal codice principale del gioco; target dinamico della risoluzione di 16 ms. L’autore riporta 59,79 FPS medi su 50 secondi.",
+    "limits": "Non modifica menu, replay e filmati. Prova portatile solo visiva. Possibile riduzione della risoluzione; nessun test indipendente.",
+    "repository": "https://github.com/dancarvajc/fc27-switch2-60fps",
+    "releases": "https://github.com/dancarvajc/fc27-switch2-60fps/releases/tag/v0.1",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Modulo sperimentale che porta il limite delle partite di FC 27 per Switch 2 a 60 FPS."
+      }
+    ],
+    "cover": "images/covers/projects/fc27-60fps-dancarvajc.svg",
+    "coverAlt": "FC 27 60 FPS (dancarvajc) — Mod del frame rate"
+  },
+  {
+    "slug": "fc27-60fps-gabrieldzn",
+    "name": "FC 27 60 FPS (GabrielDZN)",
+    "category": "modding",
+    "author": "GabrielDZN",
+    "version": "1.0 beta",
+    "status": "Release sperimentale",
+    "description": "Patch per FC 27 su Switch 2 con tre profili di risoluzione e limite a 60 FPS durante il gioco.",
+    "requirements": "FC 27 per Switch 2 v1.8f.d0b6 con Build ID esatto, dati della propria copia, PC con Python, kaiHEN compatibile o SeedSwap.",
+    "details": "Tre profili: risoluzione originale, dinamica e 720p. Controllo della build del gioco prima di applicare la modifica.",
+    "limits": "L’autore dichiara caricamento su hardware reale, non un benchmark dettagliato. Filmati a 30 FPS; possibili cali. Non compatibile con altre versioni.",
+    "repository": "https://github.com/GabrielDZN/fc27-switch2-60fps",
+    "releases": "https://github.com/GabrielDZN/fc27-switch2-60fps/releases/tag/1.0-beta",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Patch per FC 27 su Switch 2 con tre profili di risoluzione e limite a 60 FPS durante il gioco."
+      }
+    ],
+    "cover": "images/covers/projects/fc27-60fps-gabrieldzn.svg",
+    "coverAlt": "FC 27 60 FPS (GabrielDZN) — Tre profili grafici"
+  },
+  {
+    "slug": "nx2maleoon",
+    "name": "NX2Maleoon",
+    "category": "pc-accessori",
+    "author": "Eidosper",
+    "version": "b442 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Ricompilazione nativa di Breath of the Wild per HarmonyOS con backend grafico sperimentale MLN su Vulkan/Maleoon.",
+    "requirements": "Dispositivo Huawei HarmonyOS compatibile, ambiente di sviluppo e dati della propria copia; compilazione locale del pacchetto HAP.",
+    "details": "Derivato da NX2Harmony e BOTWRecompAndroid. Backend NVN mantenuto per confronti; MLN usa buffer di comandi precompilati e il driver Vulkan. b442: 29,58 FPS a 1080p dichiarati.",
+    "limits": "Nessun pacchetto pronto verificato; test limitati a scene specifiche. Obiettivo 45 FPS non raggiunto. Non è un port per la console Switch 2.",
+    "repository": "https://github.com/Eidosper/NX2Maleoon",
+    "releases": "https://github.com/Eidosper/NX2Maleoon",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Ricompilazione nativa di Breath of the Wild per HarmonyOS con backend grafico sperimentale MLN su Vulkan/Maleoon."
+      }
+    ],
+    "cover": "images/covers/projects/nx2maleoon.svg",
+    "coverAlt": "NX2Maleoon — Backend grafico HarmonyOS"
   }
 ]
