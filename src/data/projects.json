@@ -3612,11 +3612,11 @@
     "name": "Ultrahand Overlay",
     "author": "ppkantorski",
     "category": "modding",
-    "version": "2.7.0 (anteprima)",
-    "status": "In sviluppo",
-    "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ora disponibile; Ultrahand resta in anteprima.",
+    "version": "2.7.0",
+    "status": "Release pubblica",
+    "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080 e richiede kaiHEN 1.0.0. Le release 2.7.0 e nx-ovlloader 2.1.0 non sono più contrassegnate come prerelease.",
     "requirements": "kaiHEN 1.0.0 o successivo (la release 1.0.0 è disponibile dal 29 dicembre). Overlay compilati per Switch 2.",
-    "details": "Ultrahand 2.7.0 è distribuito come prerelease con sdout-ounce.zip. nx-ovlloader 2.1.0, anch'esso in anteprima, supporta il recupero dopo il crash di un overlay. Sfondo sfocato dinamico, notifiche aggiornabili e protezioni dei percorsi.",
+    "details": "Ultrahand 2.7.0 e nx-ovlloader 2.1.0 non sono più contrassegnati come prerelease. Archivi dedicati a Switch 2, recupero dopo il crash di un overlay, notifiche aggiornabili e protezioni dei percorsi.",
     "limits": "Memoria overlay 32–64 MB, default 48 MB. Non disponibili screenshot comprensivi dell'overlay, riavvio a payload e volume oltre il 100%. Compatibilità effettiva non verificata con test indipendenti.",
     "repository": "https://github.com/ppkantorski/Ultrahand-Overlay",
     "releases": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0",
@@ -3632,6 +3632,10 @@
       {
         "date": "2026-12-30",
         "text": "kaiHEN 1.0.0 disponibile; confermati gli archivi Switch 2 di Ultrahand 2.7.0 e nx-ovlloader 2.1.0, entrambi prerelease."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "I metadati delle due release non riportano più il flag prerelease; pacchetti dedicati confermati, nessun nuovo test indipendente."
       }
     ],
     "checkedAt": "2026-12-30",
@@ -6189,15 +6193,15 @@
     "name": "NX2 Monitor",
     "author": "Pyro1992",
     "category": "homebrew",
-    "version": "0.9.2",
+    "version": "0.9.9",
     "status": "Sperimentale",
-    "description": "Overlay di monitoraggio per Switch 2",
-    "requirements": "kaiHEN con modulo attach compatibile e Ultrahand nx2-develop.",
-    "details": "Carico per core, frequenze, temperature e batteria nel pannello completo o compatto.",
-    "limits": "FPS e carico dipendono dal modulo attach. Nessun test indipendente sulla configurazione.",
+    "description": "NX2 Monitor 0.9.9 legge FPS e risoluzione di rendering tramite Lite Salt su kaiHEN 1.0.0 e corregge un possibile blocco all’avvio dei giochi.",
+    "requirements": "kaiHEN 1.0.0, Ultrahand per Switch 2; Lite Salt per FPS e risoluzione in gioco, Sky OC opzionale per alcuni indicatori.",
+    "details": "Risoluzione di rendering, FPS degli homebrew compatibili, sessione HEN persistente e pannello nascosto quando si apre Album.",
+    "limits": "RAM non leggibile; carico e consumi dipendono da Sky OC. Compatibilità con Ultrahand 2.7.0 ufficiale non documentata nei test della release; firmware minimo non precisato.",
     "repository": "https://github.com/Pyro1992/nx2-monitor",
-    "releases": "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.2",
-    "checkedAt": "2026-12-24",
+    "releases": "https://github.com/Pyro1992/nx2-monitor/releases/tag/v0.9.9",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-19",
@@ -6210,6 +6214,10 @@
       {
         "date": "2026-12-24",
         "text": "Due rami con numerazioni diverse. La 0.8.0 descritta da bokalmaga riguarda un ramo diverso dalla 0.9.2 di Pyro1992. Nel ramo di bokalmaga corregge un blocco della console segnalato con le versioni 0.7.0 e 0.7.1 quando si nasconde il pannello e si passa a un’altra applicazione."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Risoluzione di rendering, FPS degli homebrew compatibili, sessione HEN persistente e pannello nascosto quando si apre Album."
       }
     ],
     "cover": "images/covers/projects/nx2-monitor.svg",
@@ -7580,15 +7588,15 @@
     "name": "NX2 Amiibo",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.2.0 (tag)",
-    "status": "Release 1.1.0",
-    "description": "L’app di Pyro1992 gestisce una raccolta di amiibo su Switch 2. Il metodo usato per avviare il gioco determina se il modulo funziona.",
-    "requirements": "Switch 2 con kaiHEN e giochi compatibili avviati dalla HOME.",
-    "details": "La parte più utile prima di provare NX2 Amiibo è la distinzione tra i diversi tipi di avvio. Pyro1992 riferisce di aver provato giochi di prima e seconda generazione avviati dalla HOME. Con i titoli lanciati attraverso il menu homebrew, compreso il percorso usato da nx2-flow, il modulo non funziona secondo il README.",
-    "limits": "Progetto sperimentale. I test sono dell’autore e l’overlay richiede una versione compatibile di Ultrahand. Il firmware esatto non è specificato.",
+    "version": "1.3.0",
+    "status": "Release pubblica",
+    "description": "NX2 Amiibo 1.3.0 introduce un modulo globale compatibile con kaiHEN 1.0.0 standard, con esclusioni per singolo gioco.",
+    "requirements": "Switch 2 con kaiHEN; modulo globale richiede 1.0.0, giochi compatibili avviati dalla HOME; overlay Ultrahand compatibile.",
+    "details": "Modulo globale senza fork dedicato, esclusioni per gioco e disattivazione del contatore FPS interno in presenza di Lite Salt. NRO e OVL pubblici.",
+    "limits": "Test personali dichiarati dall’autore, non prova indipendente della nuova release. Title override non supportato; firmware preciso non dichiarato.",
     "repository": "https://github.com/Pyro1992/nx2-amiibo",
-    "releases": "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.1.0",
-    "checkedAt": "2026-12-24",
+    "releases": "https://github.com/Pyro1992/nx2-amiibo/releases/tag/v1.3.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-21",
@@ -7601,6 +7609,10 @@
       {
         "date": "2026-12-24",
         "text": "Quali amiibo riconosce il gioco aperto?. Il pannello della versione 1.2.0 confronta le figure presenti sulla microSD con il database di compatibilità del gioco in esecuzione. Si può così scegliere una figura senza uscire dalla partita. Un indicatore mostra anche lo stato del modulo."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Modulo globale senza fork dedicato, esclusioni per gioco e disattivazione del contatore FPS interno in presenza di Lite Salt. NRO e OVL pubblici."
       }
     ],
     "cover": "images/covers/projects/nx2-amiibo.svg",
@@ -9494,19 +9506,23 @@
     "name": "AutoLang",
     "category": "modding",
     "author": "Jecced",
-    "version": "0.2.0",
-    "status": "In sviluppo",
-    "description": "Su una Switch 2 giapponese monolingua, un gioco può partire in giapponese anche quando contiene i testi italiani. AutoLang 0.2.0 permette di scegliere quale lingua segnalare ai giochi che seguono le impostazioni della console.",
-    "requirements": "Occorrono kaiHEN e un gioco che includa la lingua desiderata. Se il titolo ha un selettore interno, il risultato può dipendere dalle sue impostazioni.",
-    "details": "Il plugin di Jecced, prima chiamato AutoZH, offre dieci opzioni. L’italiano è fra queste, ma per ora ha superato soltanto prove simulate. Sulla console giapponese con firmware 23.0.1 lo sviluppatore ha verificato il cinese semplificato e l’inglese americano.",
-    "limits": "Il menu HOME resta in giapponese. La modifica è temporanea e non aggiunge traduzioni ai giochi. La versione 0.2.0 è uscita il 27 dicembre.",
+    "version": "0.2.1",
+    "status": "Release pubblica",
+    "description": "AutoLang 0.2.1 adegua il plugin per le Switch 2 giapponesi a kaiHEN 1.0.0. Italiano selezionabile, ma non ancora provato su console.",
+    "requirements": "Switch 2 giapponese monolingua, firmware 23.0.1 nei test dichiarati, kaiHEN 1.0.0 e gioco con la lingua desiderata.",
+    "details": "Dieci lingue, nuovo layout plugin e toolbox.json; 65 test simulati dichiarati. Cambio manuale a cinese semplificato verificato dall’autore; caricamento automatico dopo riavvio confermato, non una seconda scrittura.",
+    "limits": "HOME rimane giapponese, modifica temporanea, italiano non testato su hardware. Nessuna verifica indipendente.",
     "repository": "https://github.com/Jecced/kaihen-auto-lang",
-    "releases": "https://github.com/Jecced/kaihen-auto-lang/releases/tag/v0.2.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/Jecced/kaihen-auto-lang/releases/tag/v0.2.1",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
         "text": "Su una Switch 2 giapponese monolingua, un gioco può partire in giapponese anche quando contiene i testi italiani. AutoLang 0.2.0 permette di scegliere quale lingua segnalare ai giochi che seguono le impostazioni della console."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Dieci lingue, nuovo layout plugin e toolbox.json; 65 test simulati dichiarati. Cambio manuale a cinese semplificato verificato dall’autore; caricamento automatico dopo riavvio confermato, non una seconda scrittura."
       }
     ],
     "cover": "images/covers/projects/autolang.svg",

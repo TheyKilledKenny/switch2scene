@@ -1,7 +1,7 @@
 ---
 slug: "ultrahand-overlay-switch2"
-title: "Ultrahand Overlay 2.7.0 arriva su Switch 2 in anteprima"
-description: "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ora disponibile; Ultrahand resta in anteprima."
+title: "Ultrahand Overlay 2.7.0: disponibile il pacchetto ufficiale per Switch 2"
+description: "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080 e richiede kaiHEN 1.0.0. Le release 2.7.0 e nx-ovlloader 2.1.0 non sono più contrassegnate come prerelease."
 date: "2026-12-09"
 category: modding
 featured: true
@@ -11,7 +11,7 @@ cover: "images/covers/news/ultrahand-overlay-switch2.svg"
 coverAlt: "Ultrahand su Switch 2 — Anteprima kaiHEN"
 ---
 
-Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ora disponibile; Ultrahand resta in anteprima.
+Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080 e richiede kaiHEN 1.0.0. Le release 2.7.0 e nx-ovlloader 2.1.0 non sono più contrassegnate come prerelease.
 
 ## Anteprima del 9 dicembre 2026
 
@@ -37,6 +37,10 @@ Tenendo premuto C per mezzo secondo si apre il pannello. La modalità ad alta de
 
 ## Aggiornamento del 30 dicembre 2026 — kaiHEN 1.0.0 è disponibile
 
-Con kaiHEN 1.0.0 pubblicato il 29 dicembre, il requisito di Ultrahand è ora soddisfatto in linea di principio. Ultrahand 2.7.0 e nx-ovlloader 2.1.0 sono tuttavia prerelease: i rispettivi archivi dedicati a Switch 2 sono presenti nelle release ufficiali. Il loader accetta solo overlay compilati per Switch 2 e introduce il recupero dopo il crash di un overlay; non è una garanzia contro ogni blocco. Il pannello offre sfondo sfocato dinamico, notifiche aggiornabili e protezioni dei percorsi di sistema. Su Switch 2 non sono disponibili screenshot comprensivi dell'overlay, riavvio a payload e volume oltre il 100%. Nessun test indipendente del pacchetto con kaiHEN 1.0.0 è qui documentato.
+Con kaiHEN 1.0.0 pubblicato il 29 dicembre, il requisito di Ultrahand è ora soddisfatto in linea di principio. Ultrahand 2.7.0 e nx-ovlloader 2.1.0 erano inizialmente indicati come prerelease: i rispettivi archivi dedicati a Switch 2 sono presenti nelle release ufficiali. Il loader accetta solo overlay compilati per Switch 2 e introduce il recupero dopo il crash di un overlay; non è una garanzia contro ogni blocco. Il pannello offre sfondo sfocato dinamico, notifiche aggiornabili e protezioni dei percorsi di sistema. Su Switch 2 non sono disponibili screenshot comprensivi dell'overlay, riavvio a payload e volume oltre il 100%. Nessun test indipendente del pacchetto con kaiHEN 1.0.0 è qui documentato.
 
 [Release kaiHEN 1.0.0](https://github.com/ouncebrew/kaihen/releases/tag/1.0.0) · [nx-ovlloader 2.1.0](https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0).
+
+## Precisazione del 30 dicembre 2026 — Stato delle release
+
+I metadati GitHub di entrambe le versioni ora indicano release pubbliche, non prerelease. Gli archivi dedicati `sdout-ounce.zip` e `nx-ovlloader-ounce.zip` sono elencati nelle rispettive release del 29 dicembre. Questo non equivale a una verifica indipendente della stabilità su console.
