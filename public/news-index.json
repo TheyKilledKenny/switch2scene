@@ -16412,10 +16412,13 @@
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/blob/main/docs/COMPATIBILITY.md",
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/7fac0b97571aa35a7ed76e72290a4c076c163a1e",
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/eb95f2b144e4a46b230b333947deec2fdc3d7d11",
-        "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4"
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4",
+        "https://github.com/Franmarr/xc3-ns2-recomp",
+        "https://github.com/Franmarr/xc3-ns2-recomp/commit/a4dea318b2de1b66939f495f63690c5c2bcf88ee"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/franmarr/xc3-ns2-recomp",
         "https://github.com/morpheuscode117/xc3-ns2-recomp"
       ],
       "events": [
@@ -16442,6 +16445,12 @@
           "type": "release",
           "identifier": "0.0.4",
           "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4"
+        },
+        {
+          "repository": "https://github.com/franmarr/xc3-ns2-recomp",
+          "type": "commit",
+          "identifier": "a4dea318b2de1b66939f495f63690c5c2bcf88ee",
+          "url": "https://github.com/Franmarr/xc3-ns2-recomp/commit/a4dea318b2de1b66939f495f63690c5c2bcf88ee"
         }
       ],
       "versions": [
