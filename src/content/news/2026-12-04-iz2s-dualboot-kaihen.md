@@ -6,7 +6,7 @@ date: "2026-12-04"
 category: homebrew
 featured: false
 projects: ["iz2s","kaihen","nx2-brerun"]
-sources: ["https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6","https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"]
+sources: ["https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.5.0","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0","https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6","https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1"]
 cover: "images/covers/news/iz2s-dualboot-kaihen.svg"
 coverAlt: "IZ2S e kaiHEN — Due ambienti homebrew"
 ---
@@ -42,3 +42,9 @@ La condivisione via browser è temporanea e pensata per reti fidate; SMB e WebDA
 Resta il percorso di attivazione esistente, con firmware di riferimento 23.0.1; la 0.7.0 non dimostra un bypass dei firmware successivi. Non sovrapporre indiscriminatamente versioni diverse e conservare un backup. Le funzionalità sono descritte dallo sviluppatore, non testate indipendentemente.
 
 [Release IZ2S Platform 0.7.0](https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0)
+
+## Aggiornamento del 30 dicembre 2026 — IZ2S 0.7.1 e kaiHEN ufficiale
+
+La documentazione del tag 0.7.1 conferma l'adattamento del loader a kaiHEN 1.0.0 ufficiale. Il pannello e il launcher mantengono il numero 0.7.0; la nuova numerazione riguarda il pacchetto e il loader. DualBoot resta la scelta predefinita per una scheda nuova. I requisiti documentati sono Switch 2 con firmware 23.0.1 e cartuccia Switch 1 di Civilization VII 1.0.0. Non è un nuovo exploit; gli asset della release e i test indipendenti non sono stati verificati.
+
+[Fonte originale](https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1)

@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: modding
 featured: false
 projects: ["savetinker"]
-sources: ["https://github.com/mrissaoussama/SaveTinker","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"]
+sources: ["https://github.com/mrissaoussama/SaveTinker","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1","https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0","https://github.com/mrissaoussama/SaveTinker/commit/7618a4cb5f0290d2cd33accd40aff5d7399687ec"]
 cover: "images/covers/news/savetinker.svg"
 coverAlt: "SaveTinker — Editor Lua e backup"
 ---
@@ -24,3 +24,9 @@ La presenza del binario Switch 2 non dimostra compatibilità con ogni firmware o
 ## Aggiornamento del 19 dicembre 2026
 
 **SaveTinker 0.6.0**, pubblicato il 18 dicembre anche come NRO dedicato a Switch 2, corregge la perdita di pressioni sui tasti Indietro e Installa durante la revisione degli editor più pesanti. Le liste caricano le icone mentre scorri e il confronto tra dati originali e modificati evita calcoli ripetuti a ogni fotogramma. Gli editor Lua possono leggere porzioni di file di grandi dimensioni. Prima di scrivere modifiche conviene conservare un backup separato.
+
+## Aggiornamento del 30 dicembre 2026 — SaveTinker 0.7.0 nei sorgenti
+
+Il commit del 30 dicembre porta il numero di versione a 0.7.0. Il catalogo degli editor mostra anche quelli disponibili ma non installati, permette di ordinare per stato, nome o console e introduce un aggiornamento collettivo con riepilogo degli esiti. Gli aggiornamenti passano direttamente alla versione più recente; il programma elimina le copie obsolete dello stesso editor. Il changelog e il numero di versione sono verificati nei sorgenti, non la disponibilità di una nuova release binaria o il funzionamento su console.
+
+[Fonte originale](https://github.com/mrissaoussama/SaveTinker/commit/7618a4cb5f0290d2cd33accd40aff5d7399687ec)

@@ -5,7 +5,7 @@ description: "Le nuove release aggiungono un catalogo aggiornabile di plugin e f
 date: "2026-12-29"
 category: homebrew
 projects: ["kaihen-manager","kaihen-updater"]
-sources: ["https://github.com/kusan-reveur/kaihen-manager","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2","https://github.com/kusan-reveur/kaihen-catalog","https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961"]
+sources: ["https://github.com/kusan-reveur/kaihen-manager","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2","https://github.com/kusan-reveur/kaihen-catalog","https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961","https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f"]
 cover: "images/covers/news/kaihen-manager.svg"
 coverAlt: "KaiHEN Manager 2.3.0 — Versioni, backup e plugin"
 ---
@@ -39,3 +39,9 @@ L’autore avverte che si tratta di software beta e che le nuove funzioni della 
 Il commit del 30 dicembre aggiunge al catalogo del gestore una categoria dedicata alle applicazioni che preparano gli autoloader di kaiHEN. Il codice installa l'applicazione di gestione, non aggiorna automaticamente l'entrypoint: l'operazione effettiva dipende dall'app selezionata. Il Makefile indica 3.4.0, ma la release pubblica più recente verificata è ancora 3.3.0. Non è un nuovo metodo di jailbreak e non dimostra supporto a firmware successivi.
 
 [Fonte 1](https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961)
+
+## Aggiornamento del 30 dicembre 2026 — Più informazioni nel catalogo
+
+Un secondo commit del 30 dicembre introduce una schermata Info per app e plugin, con descrizioni, posizione, suggerimenti del catalogo e note di release. Corregge anche il riconoscimento di Sphaira quando è presente soltanto come menu. Si tratta di codice in sviluppo, non di una nuova release verificata.
+
+[Fonte originale](https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f)

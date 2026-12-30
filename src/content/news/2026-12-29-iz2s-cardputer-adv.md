@@ -5,7 +5,7 @@ description: "Firmware per M5Stack Cardputer ADV che integra il loader IZ2S e ka
 date: "2026-12-29"
 category: pc-accessori
 projects: ["iz2s-cardputer-adv"]
-sources: ["https://github.com/byizmysh/IZ2S-Cardputer-ADV","https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"]
+sources: ["https://github.com/byizmysh/IZ2S-Cardputer-ADV","https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0","https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0","https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.1"]
 cover: "images/covers/news/iz2s-cardputer-adv.svg"
 coverAlt: "IZ2S ADV — Loader su Cardputer ADV"
 ---
@@ -19,3 +19,9 @@ La release GitHub comprende installer per Windows x64, macOS, Linux x64 e ARM64,
 Il progetto indica Civilization VII 1.0.0 come requisito; il firmware di riferimento del percorso esistente è 23.0.1. Non ci sono prove di compatibilità con 23.5.0 o 23.6.0. La prima installazione può cancellare i dati del Cardputer, quindi l’autore raccomanda il backup. Non abbiamo effettuato test indipendenti.
 
 [Release ufficiale](https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0) · [IZ2S Platform 0.7.0](https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0)
+
+## Aggiornamento del 30 dicembre 2026 — IZ2S ADV 0.7.1
+
+Il README del tag 0.7.1 elenca i nuovi installer per Windows, macOS e Linux. La documentazione rimanda però ancora al pacchetto console 0.7.0 con il fork kaiHEN del 19 dicembre: non è quindi possibile dare per confermata la compatibilità dell'ADV con il nuovo kaiHEN ufficiale soltanto dalla numerazione. Gli asset non sono stati verificati direttamente. Conservare un backup prima di aggiornare.
+
+[Fonte originale](https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.1)

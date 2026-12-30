@@ -3961,7 +3961,8 @@
       "sources": [
         "https://github.com/byizmysh/IZ2S-Cardputer-ADV",
         "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0",
-        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0",
+        "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -3980,10 +3981,17 @@
           "type": "release",
           "identifier": "v0.7.0",
           "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-cardputer-adv",
+          "type": "release",
+          "identifier": "v0.7.1",
+          "url": "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.1"
         }
       ],
       "versions": [
-        "v0.7.0"
+        "v0.7.0",
+        "v0.7.1"
       ]
     },
     {
@@ -4003,7 +4011,8 @@
         "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.6.0",
         "https://github.com/byizmysh/iz2s-cheese/releases/tag/v0.9.6",
         "https://github.com/byizmysh/iz2s-cheese/commit/5573d82802c6582b6c87c4a83a7c36b83db3b9c2",
-        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0",
+        "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -4042,12 +4051,19 @@
           "type": "release",
           "identifier": "v0.7.0",
           "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0"
+        },
+        {
+          "repository": "https://github.com/byizmysh/iz2s-platform",
+          "type": "release",
+          "identifier": "v0.7.1",
+          "url": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1"
         }
       ],
       "versions": [
         "v0.5.0",
         "v0.6.0",
         "v0.7.0",
+        "v0.7.1",
         "v0.9.6"
       ]
     },
@@ -4577,7 +4593,8 @@
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0",
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2",
         "https://github.com/kusan-reveur/kaihen-catalog",
-        "https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961"
+        "https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f"
       ],
       "eventIds": [],
       "repositories": [
@@ -4645,6 +4662,12 @@
           "type": "commit",
           "identifier": "d09e35178c9a817ab91fb65a175b77472b2d7961",
           "url": "https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "a886a404da2200809b1d8df911459ae6f0c3488f",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f"
         }
       ],
       "versions": [
@@ -8364,7 +8387,8 @@
       ],
       "sources": [
         "https://github.com/Tiomehsh/NS2Dock",
-        "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1"
+        "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1",
+        "https://github.com/Tiomehsh/NS2Dock/commit/7d7f6a1052667d0173a62fd59c3f347ae75d7b52"
       ],
       "eventIds": [],
       "repositories": [
@@ -8376,6 +8400,12 @@
           "type": "release",
           "identifier": "v1.1.1",
           "url": "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/ns2dock",
+          "type": "commit",
+          "identifier": "7d7f6a1052667d0173a62fd59c3f347ae75d7b52",
+          "url": "https://github.com/Tiomehsh/NS2Dock/commit/7d7f6a1052667d0173a62fd59c3f347ae75d7b52"
         }
       ],
       "versions": [
@@ -13637,7 +13667,8 @@
         "https://github.com/mrissaoussama/SaveTinker",
         "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.0",
         "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.2.1",
-        "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
+        "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0",
+        "https://github.com/mrissaoussama/SaveTinker/commit/7618a4cb5f0290d2cd33accd40aff5d7399687ec"
       ],
       "eventIds": [],
       "repositories": [
@@ -13661,6 +13692,12 @@
           "type": "release",
           "identifier": "v0.6.0",
           "url": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0"
+        },
+        {
+          "repository": "https://github.com/mrissaoussama/savetinker",
+          "type": "commit",
+          "identifier": "7618a4cb5f0290d2cd33accd40aff5d7399687ec",
+          "url": "https://github.com/mrissaoussama/SaveTinker/commit/7618a4cb5f0290d2cd33accd40aff5d7399687ec"
         }
       ],
       "versions": [
@@ -14177,14 +14214,22 @@
       ],
       "sources": [
         "https://github.com/Malev0/smash-ldn-exploit",
-        "https://github.com/DemoxDev/smash-ldn-kaihen/releases"
+        "https://github.com/DemoxDev/smash-ldn-kaihen/releases",
+        "https://github.com/DemoxDev/smash-ldn-kaihen/commit/1f1dba2daa86fbdce75069070b3b367a282c60f2"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/demoxdev/smash-ldn-kaihen",
         "https://github.com/malev0/smash-ldn-exploit"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/demoxdev/smash-ldn-kaihen",
+          "type": "commit",
+          "identifier": "1f1dba2daa86fbdce75069070b3b367a282c60f2",
+          "url": "https://github.com/DemoxDev/smash-ldn-kaihen/commit/1f1dba2daa86fbdce75069070b3b367a282c60f2"
+        }
+      ],
       "versions": []
     },
     {

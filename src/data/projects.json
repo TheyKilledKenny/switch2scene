@@ -863,12 +863,12 @@
   },
   {
     "slug": "iz2s",
-    "version": "0.7.0",
-    "checkedAt": "2026-12-29",
+    "version": "0.7.1",
+    "checkedAt": "2026-12-30",
     "status": "Sperimentale",
     "description": "Ambiente homebrew con launcher, strumenti per file e salvataggi, gestione USB MTP e pannello di gestione PC.",
-    "requirements": "Firmware di riferimento 23.0.1 e ambiente compatibile; il pacchetto 0.7.0 include il fork kaiHEN 20261219.1 di SeanHeuc. Per il percorso Civ VII è richiesta la versione 1.0.0 del gioco. Nessuna compatibilità dimostrata con 23.5.0 o 23.6.0.",
-    "details": "LayeredFS, app library, FTP, PC Link; include BreRun 0.9.0. Modalità IZ2S, kaiHEN o DualBoot; titoli Switch 1 e Switch 2 compatibili sulla Switch 2, avvio e rendering ottimizzati. Launcher sopra il fork kaiHEN 20261208.1 di SeanHeuc; firmware 23.0.1, libreria rinnovata, Split/Float e companion Linux x64/ARM64. Migrazione pulita con backup. La versione 0.7.0 aggiunge MTP USB, gestione file, backup salvataggi per profilo, analisi memoria, condivisione locale e download SMB/WebDAV. Il pacchetto include kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0.",
+    "requirements": "Firmware 23.0.1 e cartuccia Switch 1 di Civilization VII 1.0.0; il tag 0.7.1 documenta kaiHEN 1.0.0 ufficiale. Nessuna compatibilità dimostrata con 23.5.0 o 23.6.0.",
+    "details": "LayeredFS, app library, FTP, PC Link; include BreRun 0.9.0. Modalità IZ2S, kaiHEN o DualBoot; titoli Switch 1 e Switch 2 compatibili sulla Switch 2, avvio e rendering ottimizzati. Launcher sopra il fork kaiHEN 20261208.1 di SeanHeuc; firmware 23.0.1, libreria rinnovata, Split/Float e companion Linux x64/ARM64. Migrazione pulita con backup. La versione 0.7.0 aggiunge MTP USB, gestione file, backup salvataggi per profilo, analisi memoria, condivisione locale e download SMB/WebDAV. Il pacchetto include kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0. La documentazione 0.7.1 indica il loader aggiornato a kaiHEN 1.0.0 ufficiale; pannello e launcher restano 0.7.0.",
     "limits": "Il runtime integrato ha proprie versioni: non confondere con gli aggiornamenti autonomi di BreRun e kaiHEN.",
     "history": [
       {
@@ -886,13 +886,17 @@
       {
         "date": "2026-12-28",
         "text": "0.7.0: MTP USB integrato, Tools per file e salvataggi, gestione memoria e rete."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "IZ2S 0.7.1 e kaiHEN ufficiale. La documentazione del tag 0.7.1 conferma l'adattamento del loader a kaiHEN 1.0.0 ufficiale. Il pannello e il launcher mantengono il numero 0.7.0; la nuova numerazione riguarda il pacchetto e il loader. DualBoot resta la scelta predefinita per una scheda nuova. I requisiti documentati sono Switch 2 con firmware 23.0.1 e cartuccia Switch 1 di Civilization VII 1.0.0. Non è un nuovo exploit; gli asset della release e i test indipendenti non sono stati verificati."
       }
     ],
     "name": "IZ2S Platform",
     "category": "homebrew",
     "author": "byizmysh",
     "repository": "https://github.com/byizmysh/IZ2S-Platform",
-    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.0",
+    "releases": "https://github.com/byizmysh/IZ2S-Platform/releases/tag/v0.7.1",
     "cover": "images/covers/projects/iz2s.svg",
     "coverAlt": "IZ2S Platform — Launcher e strumenti"
   },
@@ -4745,11 +4749,11 @@
     "name": "SaveTinker",
     "author": "mrissaoussama",
     "category": "modding",
-    "version": "0.6.0",
+    "version": "0.7.0 (sorgenti)",
     "status": "Release pubblica",
     "description": "Editor modulare di salvataggi con script Lua e backup.",
     "requirements": "Ambiente homebrew compatibile; NRO dedicato Switch 2. Firmware numerico non confermato.",
-    "details": "Editor specifici per gioco, undo/redo, ricerca, editor esadecimale e revisione modifiche prima della scrittura.",
+    "details": "Editor specifici per gioco, undo/redo, ricerca, editor esadecimale e revisione modifiche prima della scrittura. SaveTinker 0.7.0 nei sorgenti; Il commit del 30 dicembre porta il numero di versione a 0.7.0. Il catalogo degli editor mostra anche quelli disponibili ma non installati, permette di ordinare per stato, nome o console e introduce un aggiornamento collettivo con riepilogo degli esiti. Gli aggiornamenti passano direttamente alla versione più recente; il programma elimina le copie obsolete dello stesso editor. Il changelog e il numero di versione sono verificati nei sorgenti, non la disponibilità di una nuova release binaria o il funzionamento su console.",
     "limits": "Compatibilità dipendente dagli editor; nessun test hardware indipendente verificato.",
     "repository": "https://github.com/mrissaoussama/SaveTinker",
     "releases": "https://github.com/mrissaoussama/SaveTinker/releases/tag/v0.6.0",
@@ -4761,9 +4765,13 @@
       {
         "date": "2026-12-05",
         "text": "0.2.0–0.2.1: controller, ordinamento, nomi compressi firmware 21 e pacchetto Windows."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "SaveTinker 0.7.0 nei sorgenti. Il commit del 30 dicembre porta il numero di versione a 0.7.0. Il catalogo degli editor mostra anche quelli disponibili ma non installati, permette di ordinare per stato, nome o console e introduce un aggiornamento collettivo con riepilogo degli esiti. Gli aggiornamenti passano direttamente alla versione più recente; il programma elimina le copie obsolete dello stesso editor. Il changelog e il numero di versione sono verificati nei sorgenti, non la disponibilità di una nuova release binaria o il funzionamento su console."
       }
     ],
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-30",
     "cover": "images/covers/projects/savetinker.svg",
     "coverAlt": "SaveTinker — Editor Lua e backup"
   },
@@ -7940,7 +7948,7 @@
     "limits": "Non risultano dimostrati privilegi di sistema, accesso generale ai file o un jailbreak per i firmware 23.5.0 e 23.6.0. Mancano riscontri indipendenti.",
     "repository": "https://github.com/Malev0/smash-ldn-exploit",
     "releases": "https://github.com/Malev0/smash-ldn-exploit",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-22",
@@ -7949,6 +7957,10 @@
       {
         "date": "2026-12-27",
         "text": "A che punto è il progetto di DemoxDev. DemoxDev ha avviato un progetto separato per studiare se la prova con Super Smash Bros. Ultimate possa portare all’avvio di kaiHEN. Nell’aggiornamento del 24 dicembre l’autore riferisce di aver effettuato test su console reale. Il risultato che interessa a chi vuole usare gli homebrew resta da dimostrare. Il progetto non documenta un avvio riuscito di kaiHEN e al 27 dicembre non ha pubblicato una release su GitHub. Nessuna nuova compatibilità firmware è confermata."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La ricerca di DemoxDev continua. Il 30 dicembre DemoxDev ha integrato ulteriori modifiche sperimentali alla ricerca sul comportamento del servizio file system. Il merge nei sorgenti non dimostra l'avvio completo di kaiHEN, un exploit kernel o compatibilità con firmware successivi. La versione di Smash citata nella ricerca resta 13.0.5; il firmware della console non è confermato. Nessuna nuova release binaria verificata."
       }
     ],
     "cover": "images/covers/projects/smash-ldn.svg",
@@ -9707,19 +9719,23 @@
     "name": "NS2Dock",
     "category": "pc-accessori",
     "author": "Tiomehsh",
-    "version": "1.1.1",
+    "version": "1.1.2 (sorgenti)",
     "status": "In sviluppo",
     "description": "NS2Dock riunisce in un’app per Mac il controllo degli archivi e il trasferimento verso Switch 2. La versione 1.1.1 avvisa se un pacchetto contiene solo un aggiornamento e manca il gioco base.",
     "requirements": "La release del 27 dicembre richiede un Mac con chip Apple e macOS 14 o successivo. Il progetto prevede sia il collegamento USB sia il trasferimento tramite FTP con un servizio compatibile sulla console.",
-    "details": "L’app distingue il titolo principale, gli aggiornamenti e i contenuti aggiuntivi. Può ordinare i file prima del trasferimento e mostrare nome e versione quando trova i dati nell’archivio.",
+    "details": "L’app distingue il titolo principale, gli aggiornamenti e i contenuti aggiuntivi. Può ordinare i file prima del trasferimento e mostrare nome e versione quando trova i dati nell’archivio. NS2Dock 1.1.2; Il commit del 30 dicembre adatta la gestione dei plugin alle sottocartelle introdotte da kaiHEN 1.0.0 e corregge il confronto delle versioni semantiche. Il README indica il pacchetto per Apple Silicon 1.1.2; non è stato possibile verificare direttamente la disponibilità dell'archivio della release. Resta necessario macOS 14 o successivo.",
     "limits": "La lettura dei metadati aiuta a individuare un pacchetto incompleto. La compatibilità del contenuto con la configurazione della console va verificata separatamente.",
     "repository": "https://github.com/Tiomehsh/NS2Dock",
     "releases": "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
         "text": "NS2Dock riunisce in un’app per Mac il controllo degli archivi e il trasferimento verso Switch 2. La versione 1.1.1 avvisa se un pacchetto contiene solo un aggiornamento e manca il gioco base."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "NS2Dock 1.1.2. Il commit del 30 dicembre adatta la gestione dei plugin alle sottocartelle introdotte da kaiHEN 1.0.0 e corregge il confronto delle versioni semantiche. Il README indica il pacchetto per Apple Silicon 1.1.2; non è stato possibile verificare direttamente la disponibilità dell'archivio della release. Resta necessario macOS 14 o successivo."
       }
     ],
     "cover": "images/covers/projects/ns2dock.svg",
@@ -10650,19 +10666,23 @@
     "name": "IZ2S ADV",
     "category": "pc-accessori",
     "author": "byizmysh",
-    "version": "0.7.0",
+    "version": "0.7.1 (tag verificato)",
     "status": "Sperimentale",
     "description": "Firmware per M5Stack Cardputer ADV che integra il loader IZ2S e kaiHEN con il percorso di attivazione già esistente. Installer per Windows, Linux e macOS.",
     "requirements": "Cardputer ADV ESP32-S3FN8, PC, microSD, Civilization VII 1.0.0; firmware Switch 2 di riferimento 23.0.1. Nessuna estensione dimostrata ai firmware successivi.",
-    "details": "La release del 28 dicembre comprende quattro installer e checksum. Il pacchetto console separato IZ2S Platform 0.7.0 comprende kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0.",
+    "details": "La release del 28 dicembre comprende quattro installer e checksum. Il pacchetto console separato IZ2S Platform 0.7.0 comprende kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0. Tag 0.7.1: installer multipiattaforma indicati, README ancora riferito al pacchetto console 0.7.0.",
     "limits": "Non è un exploit nuovo. La prima installazione può cancellare i dati del Cardputer; backup indispensabile. Nessun test indipendente.",
     "repository": "https://github.com/byizmysh/IZ2S-Cardputer-ADV",
     "releases": "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-28",
         "text": "Prima release 0.7.0 per Cardputer ADV con installer multipiattaforma."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "IZ2S ADV 0.7.1. Il README del tag 0.7.1 elenca i nuovi installer per Windows, macOS e Linux. La documentazione rimanda però ancora al pacchetto console 0.7.0 con il fork kaiHEN del 19 dicembre: non è quindi possibile dare per confermata la compatibilità dell'ADV con il nuovo kaiHEN ufficiale soltanto dalla numerazione. Gli asset non sono stati verificati direttamente. Conservare un backup prima di aggiornare."
       }
     ],
     "cover": "images/covers/projects/iz2s-cardputer-adv.svg",
@@ -10763,6 +10783,10 @@
       {
         "date": "2026-12-30",
         "text": "Sorgenti 3.4.0: categoria autoloader nel catalogo; release 3.3.0 invariata."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Più informazioni nel catalogo. Un secondo commit del 30 dicembre introduce una schermata Info per app e plugin, con descrizioni, posizione, suggerimenti del catalogo e note di release. Corregge anche il riconoscimento di Sphaira quando è presente soltanto come menu. Si tratta di codice in sviluppo, non di una nuova release verificata."
       }
     ],
     "cover": "images/covers/projects/kaihen-manager.svg",
