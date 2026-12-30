@@ -6,7 +6,7 @@ date: "2026-12-01"
 category: modding
 featured: true
 projects: ["kaihen", "exlaunch-ounce", "civ-autoloader"]
-sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta"]
+sources: ["https://github.com/ouncebrew/kaihen/releases/tag/20261201","https://github.com/ouncebrew/kaihen/releases/tag/20261201.1","https://github.com/ouncebrew/kaihen/pull/36","https://github.com/ouncebrew/kaihen/pull/44","https://github.com/ouncebrew/exlaunch-ounce","https://github.com/SeanHeuc/civ-autoloader/releases/tag/v1.5","https://github.com/ouncebrew/kaihen/pull/47","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.1-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.6.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.0-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.5-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.6-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta","https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.8-beta","https://github.com/ouncebrew/kaihen/pull/102"]
 cover: "images/covers/news/kaihen-plugin-cheat-exlaunch.svg"
 coverAlt: "kaiHEN — Plugin e avvio homebrew"
 ---
@@ -66,3 +66,11 @@ Il riferimento resta il firmware 23.0.1. Il requisito minimo dichiarato è kaiHE
 La 1.7.7 beta del 29 dicembre (16:43 UTC) ottimizza la fase di avvio, riducendo le operazioni ripetute e usando una cache per alcuni dati necessari alla procedura. I log includono ora i millisecondi, utili per misurare i tempi dei tentativi. Non vengono indicati nuovi tempi complessivi né una percentuale di successo. Sono disponibili pacchetti ESP32 e NRO per entrambe le generazioni di console. Il requisito minimo dichiarato rimane kaiHEN 20261127.1, separato dal pacchetto, e il fork dell'autore è raccomandato. La compatibilità con kaiHEN 1.0.0, pubblicato successivamente, non è confermata da queste note. Il riferimento rimane 23.0.1: non è un nuovo bypass, né una garanzia contro danni alla memoria interna.
 
 [Fonte 1](https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta)
+
+## Aggiornamento del 30 dicembre 2026 — Civ-Autoloader 1.7.8 beta: più chiarezza se l'avvio fallisce
+
+La beta 1.7.8 del 30 dicembre (04:03 italiane) rende più chiara la diagnostica quando l'avvio non riesce. Il timeout predefinito scende a 20 secondi e, se il bootstrap è ancora in esecuzione o non termina correttamente, vengono preservate cache e risorse anziché rimuoverle. La release contiene pacchetti ESP32 e NRO per Switch 1 e Switch 2. kaiHEN non è incluso: il requisito minimo dichiarato resta 20261127.1, ma ora lo sviluppatore raccomanda il ramo ufficiale.
+
+L'autore segnala inoltre un problema nella struttura dell'archivio ufficiale kaiHEN 1.0.0. La PR #102 propone di uniformare la posizione del bootstrap nel pacchetto, ma è ancora aperta: non è una correzione già distribuita. Le verifiche dichiarate riguardano la sintassi e le modifiche, non la compilazione completa. L'autore anticipa anche S2-Autoloader per più giochi, senza una release verificata. Il firmware di riferimento rimane 23.0.1; non è dimostrato alcun nuovo bypass né un aumento della percentuale di successo.
+
+[Release 1.7.8 beta](https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.8-beta) · [PR #102](https://github.com/ouncebrew/kaihen/pull/102)
