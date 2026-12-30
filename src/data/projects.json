@@ -10390,19 +10390,23 @@
     "name": "The Witcher 2",
     "category": "porting",
     "author": "cyberpunkych",
-    "version": "0.1.0",
+    "version": "0.1.2",
     "status": "In sviluppo",
     "description": "La release switch2-v0.1.0 contiene il programma per Switch 2 e due elenchi per gli shader. L’autore riferisce di aver provato tutorial, prologo e inizio del primo atto.",
     "requirements": "Occorrono una copia Xbox 360 del gioco e il relativo aggiornamento. Il file per Switch 2 è tw2de-switch2.nro.",
-    "details": "Il progetto riprende la ricompilazione per la prima Switch. Su Switch 2 il motore grafico passa da deko3d a Vulkan tramite OunceVK. Le note indicano correzioni per le schermate nere tra filmati e gioco, il testo dei menu e gli elementi grafici mancanti.",
-    "limits": "La segnalazione di una partita completata riguarda la prima Switch. Per la nuova versione manca ancora una conferma equivalente.",
+    "details": "Il progetto riprende la ricompilazione per la prima Switch. Su Switch 2 il motore grafico passa da deko3d a Vulkan tramite OunceVK. Le note indicano correzioni per le schermate nere tra filmati e gioco, il testo dei menu e gli elementi grafici mancanti. Le versioni 0.1.1 e 0.1.2 introducono correzioni Vulkan e gestione della risoluzione. La 0.1.2 è stata pubblicata il 30 dicembre; test su una build precedente in modalità portatile, non sul binario distribuito.",
+    "limits": "La segnalazione di una partita completata riguarda la prima Switch. Per la nuova versione manca ancora una conferma equivalente. La 0.1.2 richiede un riavvio del gioco per applicare la risoluzione dell'altra modalità dopo docking/undocking. La release non è stata avviata su console dall'autore; i test riguardano build precedenti.",
     "repository": "https://github.com/cyberpunkych/tw2de_nx2",
-    "releases": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.0",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.2",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-29",
         "text": "La release switch2-v0.1.0 contiene il programma per Switch 2 e due elenchi per gli shader. L’autore riferisce di aver provato tutorial, prologo e inizio del primo atto."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Le versioni 0.1.1 e 0.1.2 introducono correzioni Vulkan e gestione della risoluzione. La 0.1.2 è stata pubblicata il 30 dicembre; test su una build precedente in modalità portatile, non sul binario distribuito."
       }
     ],
     "cover": "images/covers/projects/tw2de-nx2.svg",
@@ -11305,5 +11309,51 @@
     ],
     "cover": "images/covers/projects/switch2-controller-research.svg",
     "coverAlt": "Controller Research — Protocolli e dati di design"
+  },
+  {
+    "slug": "ounze-quake2",
+    "name": "oUnZe Quake II",
+    "category": "porting",
+    "author": "nealcobu-1989",
+    "version": "1.0.0",
+    "status": "In sviluppo",
+    "description": "Port amatoriale di Quake II per Switch 2, basato su Yamagi Quake II Remaster, con supporto alle edizioni 1997 e 2023.",
+    "requirements": "Switch 2 con ambiente homebrew e copia personale dei dati del gioco; i dati commerciali non sono inclusi.",
+    "details": "Include espansioni, Quake II 64, Call of the Machine, ruote di armi e oggetti, filmati sottotitolati, bot e codice di gioco 2023 opzionale. Backend Vulkan o OpenGL ES 3.",
+    "limits": "L'autore dichiara test sulla propria Switch 2; rete, OpenGL ES 3 e codice di gioco 2023 hanno ricevuto meno prove. Nessun benchmark indipendente.",
+    "repository": "https://github.com/nealcobu-1989/oUnZe-Quake2",
+    "releases": "https://github.com/nealcobu-1989/oUnZe-Quake2/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "Prima release 1.0.0, pacchetto ZIP e checksum disponibili."
+      }
+    ],
+    "cover": "images/covers/projects/ounze-quake2.svg",
+    "coverAlt": "oUnZe Quake II — Yamagi su Switch 2"
+  },
+  {
+    "slug": "ounze-hexen2",
+    "name": "oUnZe Hexen II",
+    "category": "porting",
+    "author": "nealcobu-1989",
+    "version": "1.0.0",
+    "status": "In sviluppo",
+    "description": "Port amatoriale di Hexen II e Portal of Praevus per Switch 2 con Hammer of Thyrion.",
+    "requirements": "Switch 2 con ambiente homebrew e copia personale dei dati del gioco; i dati commerciali non sono inclusi.",
+    "details": "Renderer software, quattro risoluzioni, mira giroscopica, menu in undici lingue, musica OGG, mod e rete UDP.",
+    "limits": "L'autore dichiara test sulla propria Switch 2; la rete UDP e l'aggiornamento della vecchia edizione CD sono poco testati. Nessun benchmark indipendente.",
+    "repository": "https://github.com/nealcobu-1989/oUnZe-Hexen2",
+    "releases": "https://github.com/nealcobu-1989/oUnZe-Hexen2/releases/tag/v1.0.0",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-25",
+        "text": "Prima release 1.0.0, pacchetto ZIP e checksum disponibili."
+      }
+    ],
+    "cover": "images/covers/projects/ounze-hexen2.svg",
+    "coverAlt": "oUnZe Hexen II — Hammer of Thyrion"
   }
 ]

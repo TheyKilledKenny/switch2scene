@@ -11906,6 +11906,47 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-ounze-quake2-hexen2.md",
+      "slug": "ounze-quake2-hexen2",
+      "title": "Quake II e Hexen II su Switch 2: due port nativi della serie oUnZe",
+      "description": "Le release 1.0.0 del 25 dicembre portano due classici su Switch 2 con motori open source e dati di gioco separati.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "ounze-quake2",
+        "ounze-hexen2"
+      ],
+      "sources": [
+        "https://github.com/nealcobu-1989/oUnZe-Quake2",
+        "https://github.com/nealcobu-1989/oUnZe-Quake2/releases/tag/v1.0.0",
+        "https://github.com/nealcobu-1989/oUnZe-Hexen2",
+        "https://github.com/nealcobu-1989/oUnZe-Hexen2/releases/tag/v1.0.0",
+        "https://www.reddit.com/r/switch2hacks/comments/1ytjegd/quake_quake_ii_blood_duke3d_hexen_ii_and_rtcw/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nealcobu-1989/ounze-hexen2",
+        "https://github.com/nealcobu-1989/ounze-quake2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nealcobu-1989/ounze-quake2",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/nealcobu-1989/oUnZe-Quake2/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/nealcobu-1989/ounze-hexen2",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/nealcobu-1989/oUnZe-Hexen2/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-27-ounze-raze.md",
       "slug": "ounze-raze",
       "title": "Duke Nukem 3D e Blood su Switch 2 con oUnZe Raze",
@@ -16123,7 +16164,10 @@
       ],
       "sources": [
         "https://github.com/cyberpunkych/tw2de_nx2",
-        "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.0"
+        "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.0",
+        "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.1",
+        "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.2",
+        "https://github.com/cyberpunkych/tw2de_nx2/commit/92db934de1f57f92beee2b03f3702a5a5ff864f4"
       ],
       "eventIds": [],
       "repositories": [
@@ -16135,10 +16179,30 @@
           "type": "release",
           "identifier": "switch2-v0.1.0",
           "url": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.0"
+        },
+        {
+          "repository": "https://github.com/cyberpunkych/tw2de_nx2",
+          "type": "release",
+          "identifier": "switch2-v0.1.1",
+          "url": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.1"
+        },
+        {
+          "repository": "https://github.com/cyberpunkych/tw2de_nx2",
+          "type": "release",
+          "identifier": "switch2-v0.1.2",
+          "url": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.2"
+        },
+        {
+          "repository": "https://github.com/cyberpunkych/tw2de_nx2",
+          "type": "commit",
+          "identifier": "92db934de1f57f92beee2b03f3702a5a5ff864f4",
+          "url": "https://github.com/cyberpunkych/tw2de_nx2/commit/92db934de1f57f92beee2b03f3702a5a5ff864f4"
         }
       ],
       "versions": [
-        "switch2-v0.1.0"
+        "switch2-v0.1.0",
+        "switch2-v0.1.1",
+        "switch2-v0.1.2"
       ]
     },
     {
