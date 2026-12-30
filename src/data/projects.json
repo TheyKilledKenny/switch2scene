@@ -247,6 +247,10 @@
       {
         "date": "2026-12-29",
         "text": "Il progetto di BluBallZ converte le schede nel formato libget accettato da hpak. Il conteggio pubblicato è di 72 pacchetti installabili e 65 icone. Il totale delle schede sul sito di partenza è quindi un indicatore diverso dal numero di programmi disponibili in hpak. Il progetto prevede un aggiornamento giornaliero. Altri cataloghi seguono regole proprie. Lo store di ns2-homebrew-manager consulta GitHub e GitLab ogni sei ore, mentre il catalogo IZSTORE4 per Cheese 0.9.0 e successivi accetta file fino a 512 MiB."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Release HPAK 1.0.1: correzioni a scorrimento, icone e prefissi delle versioni; autoaggiornamento ancora in sviluppo."
       }
     ],
     "cover": "images/covers/projects/hpak.svg",
@@ -3582,10 +3586,10 @@
     "category": "modding",
     "version": "2.7.0 (anteprima)",
     "status": "In sviluppo",
-    "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ancora in attesa di release.",
-    "requirements": "kaiHEN 1.0.0 o successivo secondo il progetto.",
-    "details": "Il progetto distribuisce per la prima volta un pacchetto ufficiale per Switch 2. Le note richiedono kaiHEN 1.0.0 o successivo e segnalano che la release richiesta è ancora in attesa di pubblicazione. Gli overlay della prima Switch vanno ricompilati.",
-    "limits": "Tenendo premuto C per mezzo secondo si apre il pannello. La modalità ad alta definizione porta il testo a 672 × 1080 e si disattiva se la memoria scarseggia. Si possono riservare da 32 a 64 MB, con 48 MB come valore iniziale.",
+    "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ora disponibile; Ultrahand resta in anteprima.",
+    "requirements": "kaiHEN 1.0.0 o successivo (la release 1.0.0 è disponibile dal 29 dicembre). Overlay compilati per Switch 2.",
+    "details": "Ultrahand 2.7.0 è distribuito come prerelease con sdout-ounce.zip. nx-ovlloader 2.1.0, anch'esso in anteprima, supporta il recupero dopo il crash di un overlay. Sfondo sfocato dinamico, notifiche aggiornabili e protezioni dei percorsi.",
+    "limits": "Memoria overlay 32–64 MB, default 48 MB. Non disponibili screenshot comprensivi dell'overlay, riavvio a payload e volume oltre il 100%. Compatibilità effettiva non verificata con test indipendenti.",
     "repository": "https://github.com/ppkantorski/Ultrahand-Overlay",
     "releases": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0",
     "history": [
@@ -3596,9 +3600,13 @@
       {
         "date": "2026-12-29",
         "text": "Il progetto distribuisce per la prima volta un pacchetto ufficiale per Switch 2. Le note richiedono kaiHEN 1.0.0 o successivo e segnalano che la release richiesta è ancora in attesa di pubblicazione. Gli overlay della prima Switch vanno ricompilati. Tenendo premuto C per mezzo secondo si apre il pannello. La modalità ad alta definizione porta il testo a 672 × 1080 e si disattiva se la memoria scarseggia. Si possono riservare da 32 a 64 MB, con 48 MB come valore iniziale."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "kaiHEN 1.0.0 disponibile; confermati gli archivi Switch 2 di Ultrahand 2.7.0 e nx-ovlloader 2.1.0, entrambi prerelease."
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "cover": "images/covers/projects/ultrahand-overlay-switch2.svg",
     "coverAlt": "Ultrahand Overlay — Ambiente overlay"
   },

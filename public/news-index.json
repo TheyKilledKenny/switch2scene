@@ -15138,7 +15138,7 @@
       "file": "src/content/news/2026-12-09-ultrahand-overlay-switch2.md",
       "slug": "ultrahand-overlay-switch2",
       "title": "Ultrahand Overlay 2.7.0 arriva su Switch 2 in anteprima",
-      "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ancora in attesa di release.",
+      "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080. Richiede kaiHEN 1.0.0, ora disponibile; Ultrahand resta in anteprima.",
       "date": "2026-12-09",
       "category": "modding",
       "projects": [
@@ -15149,11 +15149,14 @@
         "https://github.com/ppkantorski/Ultrahand-Overlay",
         "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5",
         "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0",
-        "https://github.com/ouncebrew/kaihen/releases"
+        "https://github.com/ouncebrew/kaihen/releases",
+        "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
+        "https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/ouncebrew/kaihen",
+        "https://github.com/ppkantorski/nx-ovlloader",
         "https://github.com/ppkantorski/ultrahand-overlay"
       ],
       "events": [
@@ -15168,9 +15171,23 @@
           "type": "release",
           "identifier": "v2.7.0",
           "url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/ppkantorski/nx-ovlloader",
+          "type": "release",
+          "identifier": "v2.1.0",
+          "url": "https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0"
         }
       ],
       "versions": [
+        "1.0.0",
+        "v2.1.0",
         "v2.6.5",
         "v2.7.0"
       ]
