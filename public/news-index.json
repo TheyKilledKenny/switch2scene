@@ -4880,7 +4880,10 @@
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.7-beta",
         "https://github.com/SeanHeuc/Civ-Autoloader/releases/tag/v1.7.8-beta",
         "https://github.com/ouncebrew/kaihen/pull/102",
-        "https://github.com/SeanHeuc/Civ-Autoloader/pull/38"
+        "https://github.com/SeanHeuc/Civ-Autoloader/pull/38",
+        "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8210486319",
+        "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8237035323",
+        "https://github.com/SeanHeuc/Civ-Autoloader/tree/1.7.9"
       ],
       "eventIds": [],
       "repositories": [
@@ -4978,6 +4981,18 @@
           "type": "pull",
           "identifier": "38",
           "url": "https://github.com/SeanHeuc/Civ-Autoloader/pull/38"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "pull",
+          "identifier": "38",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8210486319"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "pull",
+          "identifier": "38",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8237035323"
         }
       ],
       "versions": [
@@ -15713,10 +15728,14 @@
         "https://github.com/Pyro1992/switch-discord-activity-switch-2/tree/v1.1.10-s2",
         "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.1",
         "https://github.com/Pyro1992/switch2-discord-activity/commit/d44808ea176c46c1a528e3c4f92d0ec7e870160c",
-        "https://github.com/Pyro1992/switch2-discord-activity/commit/1c6c0de449b87e07a071a6f43fd5011df79f8097"
+        "https://github.com/Pyro1992/switch2-discord-activity/commit/1c6c0de449b87e07a071a6f43fd5011df79f8097",
+        "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.2",
+        "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.3",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/edae8967e284309e856b1b0b4a9e6199799b76d5"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/kusan-reveur/kaihen-manager",
         "https://github.com/ppkantorski/libultrahand",
         "https://github.com/pyro1992/switch-discord-activity-switch-2",
         "https://github.com/pyro1992/switch2-discord-activity"
@@ -15745,10 +15764,30 @@
           "type": "commit",
           "identifier": "1c6c0de449b87e07a071a6f43fd5011df79f8097",
           "url": "https://github.com/Pyro1992/switch2-discord-activity/commit/1c6c0de449b87e07a071a6f43fd5011df79f8097"
+        },
+        {
+          "repository": "https://github.com/pyro1992/switch2-discord-activity",
+          "type": "release",
+          "identifier": "v1.1.10-s2.2",
+          "url": "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.2"
+        },
+        {
+          "repository": "https://github.com/pyro1992/switch2-discord-activity",
+          "type": "release",
+          "identifier": "v1.1.10-s2.3",
+          "url": "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.3"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "edae8967e284309e856b1b0b4a9e6199799b76d5",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/edae8967e284309e856b1b0b4a9e6199799b76d5"
         }
       ],
       "versions": [
-        "v1.1.10-s2.1"
+        "v1.1.10-s2.1",
+        "v1.1.10-s2.2",
+        "v1.1.10-s2.3"
       ]
     },
     {

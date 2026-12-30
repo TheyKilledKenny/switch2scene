@@ -779,7 +779,7 @@
   {
     "slug": "civ-autoloader",
     "version": "1.7.8-beta",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "status": "Sperimentale",
     "description": "Strumento per riattivare kaiHEN attraverso Civilization VII dopo la preparazione iniziale.",
     "requirements": "Switch 2 su firmware 23.0.1 e Civilization VII su cartuccia 1.0.0. kaiHEN almeno 20261127.1, distribuito separatamente; raccomandato il ramo ufficiale.",
@@ -817,6 +817,10 @@
       {
         "date": "2026-12-30",
         "text": "La PR #38 del 28 dicembre, aggiornata il 30, propone di aggiungere ESP32-C3 con 4 MB di memoria flash come alternativa a ESP32-S3 per il loader LDN. Interessa la compilazione e il pacchettizzamento del firmware della scheda, non la compatibilità del firmware Nintendo. La proposta è ancora aperta: la 1.7.8 beta non conferma il supporto alla nuova scheda, né risultano prove hardware per questa modifica. Il riferimento per la console resta 23.0.1."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "ESP32-C3: integrazione dichiarata nel ramo 1.7.9, compilazione C3/S3 dichiarata e avvio Super Mini con adattamenti. Prova end-to-end con Switch 2 ancora assente; 1.7.8-beta ultima release."
       }
     ],
     "name": "Civ-Autoloader",
@@ -7263,15 +7267,15 @@
     "name": "Switch Discord Activity",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.1.10-s2.1; correzioni successive nei sorgenti",
+    "version": "1.1.10-s2.3",
     "status": "Release pubblica",
     "description": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay.",
     "requirements": "Switch 2 con kaiHEN e connessione Internet. Firmware preciso non dichiarato.",
     "details": "Se vuoi far sapere agli amici che hai iniziato una partita, puoi lasciare che sia la console ad aggiornare il tuo profilo. A differenza di OunceCord, che porta le conversazioni sulla console, Switch Discord Activity si occupa dello stato che gli altri vedono su Discord.",
     "limits": "Il menu in sovrimpressione è sperimentale e richiede il ramo Switch 2 di Ultrahand. Il test è dell’autore. Prima di attivare la condivisione, considera che il titolo sarà visibile ai contatti secondo le impostazioni di Discord.",
     "repository": "https://github.com/Pyro1992/switch2-discord-activity",
-    "releases": "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.1",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.3",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-20",
@@ -7284,6 +7288,10 @@
       {
         "date": "2026-12-30",
         "text": "La release v1.1.10-s2.1 del 23 dicembre corregge un arresto delle impostazioni di sistema liberando la sessione del servizio del registro di gioco dopo ogni richiesta. Due commit del 29 e 30 dicembre migliorano il recupero dei nomi e impediscono la scrittura dei token di sessione nel log; inoltre il servizio APM viene aperto solo per leggere lo stato dock, per evitare di esaurire le sessioni necessarie ad altri homebrew. Queste ultime correzioni sono nei sorgenti, non in una nuova release verificata. L'overlay richiede Ultrahand 2.7.0 e kaiHEN 1.0.0 o successivi; plugin e app possono funzionare senza overlay. La connessione Internet su console modificata comporta rischi per l'account, senza garanzia anti-ban."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "s2.2 e s2.3 pubblicate; la s2.3 libera sessioni APM ma un test di terzi segnala chiusura del plugin e rollback a s2.2 funzionante. Diagnosi stack senza crash report."
       }
     ],
     "cover": "images/covers/projects/switch-discord-activity.svg",
