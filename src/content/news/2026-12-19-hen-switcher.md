@@ -5,7 +5,7 @@ description: "Il prototipo conserva una copia della configurazione precedente e 
 date: "2026-12-19"
 category: modding
 projects: ["hen-switcher"]
-sources: ["https://github.com/Garnet0115/hen-switcher", "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2", "https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7"]
+sources: ["https://github.com/Garnet0115/hen-switcher","https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2","https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7","https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5","https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612"]
 cover: "images/covers/news/hen-switcher.svg"
 coverAlt: "HEN Switcher — Profili e plugin su Switch 2"
 ---
@@ -23,3 +23,9 @@ L’autore indica come riferimento il firmware 23.0.1 con autoloader Civ VII e d
 Il codice della 0.1.3 mostra una schermata di attesa mentre l’app aggiorna l’elenco. Si distingue così una scansione in corso da un’interfaccia bloccata. Non abbiamo verificato la disponibilità del pacchetto compilato.
 
 [Fonte 1](https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7)
+
+## Aggiornamento del 30 dicembre 2026 — Un profilo separato per kaiHEN 1.0.0
+
+La 0.1.5 riconosce il nuovo nome del pacchetto ufficiale di kaiHEN 1.0.0 e lo salva in un profilo separato da quello della 20261201.1, senza sostituire la configurazione in uso. Il cambio richiede un riavvio; l'autore avverte che l'avvio tramite Civ VII con 1.0.0 non è garantito. Riferimento: firmware 23.0.1. La release del 30 dicembre include un NRO, ma il prototipo non è completamente verificato su hardware.
+
+[Release originale](https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5) · [Modifiche ai sorgenti](https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612)

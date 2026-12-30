@@ -3026,7 +3026,10 @@
         "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.2.0",
         "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v2.1.1",
         "https://github.com/ImDella/Switch2-HBmenu-Home",
-        "https://github.com/ImDella/Switch2-HBmenu-Home/pull/4"
+        "https://github.com/ImDella/Switch2-HBmenu-Home/pull/4",
+        "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v3.0.0",
+        "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v3.0.1",
+        "https://github.com/ImDella/Switch2-HBmenu-Home/commit/a0f3e1452fc0780e6673e5eae987b57db8343b2b"
       ],
       "eventIds": [],
       "repositories": [
@@ -3056,12 +3059,32 @@
           "type": "pull",
           "identifier": "4",
           "url": "https://github.com/ImDella/Switch2-HBmenu-Home/pull/4"
+        },
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "release",
+          "identifier": "v3.0.0",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v3.0.0"
+        },
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "release",
+          "identifier": "v3.0.1",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/releases/tag/v3.0.1"
+        },
+        {
+          "repository": "https://github.com/imdella/switch2-hbmenu-home",
+          "type": "commit",
+          "identifier": "a0f3e1452fc0780e6673e5eae987b57db8343b2b",
+          "url": "https://github.com/ImDella/Switch2-HBmenu-Home/commit/a0f3e1452fc0780e6673e5eae987b57db8343b2b"
         }
       ],
       "versions": [
         "v2.1.1",
         "v2.2.0",
-        "v2.2.1"
+        "v2.2.1",
+        "v3.0.0",
+        "v3.0.1"
       ]
     },
     {
@@ -3192,7 +3215,9 @@
       "sources": [
         "https://github.com/Garnet0115/hen-switcher",
         "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2",
-        "https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7"
+        "https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7",
+        "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5",
+        "https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612"
       ],
       "eventIds": [],
       "repositories": [
@@ -3210,10 +3235,23 @@
           "type": "commit",
           "identifier": "043e85fed3e2734740c2e8581de49a8c274d3af7",
           "url": "https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7"
+        },
+        {
+          "repository": "https://github.com/garnet0115/hen-switcher",
+          "type": "release",
+          "identifier": "v0.1.5",
+          "url": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5"
+        },
+        {
+          "repository": "https://github.com/garnet0115/hen-switcher",
+          "type": "commit",
+          "identifier": "964bdd0c3f958494eb18ae39292fd7369a1e6612",
+          "url": "https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612"
         }
       ],
       "versions": [
-        "v0.1.2"
+        "v0.1.2",
+        "v0.1.5"
       ]
     },
     {
@@ -10090,7 +10128,8 @@
         "https://github.com/Eidosper/NX2Maleoon",
         "https://github.com/Eidosper/NX2Maleoon/commit/fa4f01a51d4bdc3b86c688386c4e03354ea2c7c6",
         "https://github.com/Eidosper/NX2Maleoon/commit/a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8",
-        "https://github.com/Eidosper/NX2Harmony"
+        "https://github.com/Eidosper/NX2Harmony",
+        "https://github.com/Eidosper/NX2Maleoon/commit/54e9d9377517e54b3bb92cefe41ef1781f2573d3"
       ],
       "eventIds": [],
       "repositories": [
@@ -10109,6 +10148,12 @@
           "type": "commit",
           "identifier": "a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8",
           "url": "https://github.com/Eidosper/NX2Maleoon/commit/a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8"
+        },
+        {
+          "repository": "https://github.com/eidosper/nx2maleoon",
+          "type": "commit",
+          "identifier": "54e9d9377517e54b3bb92cefe41ef1781f2573d3",
+          "url": "https://github.com/Eidosper/NX2Maleoon/commit/54e9d9377517e54b3bb92cefe41ef1781f2573d3"
         }
       ],
       "versions": []
@@ -12595,6 +12640,44 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-30-retro-online.md",
+      "slug": "retro-online",
+      "title": "Retro Online 1.0.1: una libreria retro con multiplayer e MTP",
+      "description": "Frontend multiconsole per Switch 2 e Switch 1, con collegamento a Dolphin NX e trasferimenti USB.",
+      "date": "2026-12-30",
+      "category": "emulatori",
+      "projects": [
+        "retro-online"
+      ],
+      "sources": [
+        "https://github.com/Badger-projects/Retro-Online",
+        "https://github.com/Badger-projects/Retro-Online/releases/tag/v1.0",
+        "https://github.com/Badger-projects/Retro-Online/releases/tag/v1.0.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/badger-projects/retro-online"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/badger-projects/retro-online",
+          "type": "release",
+          "identifier": "v1.0",
+          "url": "https://github.com/Badger-projects/Retro-Online/releases/tag/v1.0"
+        },
+        {
+          "repository": "https://github.com/badger-projects/retro-online",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/Badger-projects/Retro-Online/releases/tag/v1.0.1"
+        }
+      ],
+      "versions": [
+        "v1.0",
+        "v1.0.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-retroarch-sw2ps2-dolphin-ppsspp.md",
       "slug": "retroarch-sw2ps2-dolphin-ppsspp",
       "title": "Emulazione su Switch 2: RetroArch 0.5.4 e SW2PS2 1.8.0",
@@ -13549,6 +13632,43 @@
       "versions": [
         "v0.11.0",
         "v0.12.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-30-sons-of-sparta-nx2.md",
+      "slug": "sons-of-sparta-nx2",
+      "title": "God of War: Sons of Sparta su Switch 2, nuove prove di frame generation",
+      "description": "Il runner PS4 integra LSFG-VK nei sorgenti; la release 0.1.1 è già giocabile secondo l'autore.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "sons-of-sparta-nx2"
+      ],
+      "sources": [
+        "https://github.com/davidkalil10/Sons_of_Sparta_NX2",
+        "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1",
+        "https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/davidkalil10/sons_of_sparta_nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/davidkalil10/sons_of_sparta_nx2",
+          "type": "release",
+          "identifier": "v0.1.1",
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/sons_of_sparta_nx2",
+          "type": "commit",
+          "identifier": "a805298a75f8886989d457c6e72fff28ae65094f",
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f"
+        }
+      ],
+      "versions": [
+        "v0.1.1"
       ]
     },
     {
