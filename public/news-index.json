@@ -1491,7 +1491,8 @@
       ],
       "sources": [
         "https://github.com/NaGaa95/DrasticDS_nx",
-        "https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3"
+        "https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3",
+        "https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"
       ],
       "eventIds": [],
       "repositories": [
@@ -1503,6 +1504,12 @@
           "type": "release",
           "identifier": "1.3.3",
           "url": "https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3"
+        },
+        {
+          "repository": "https://github.com/nagaa95/drasticds_nx",
+          "type": "commit",
+          "identifier": "784f3c4ab7ca408275c8dc93122ad52dcd3ec872",
+          "url": "https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"
         }
       ],
       "versions": [
@@ -7016,7 +7023,10 @@
       ],
       "sources": [
         "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.5",
-        "https://github.com/cpypwn/mac2jb/blob/v0.9.5/README.md"
+        "https://github.com/cpypwn/mac2jb/blob/v0.9.5/README.md",
+        "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.6",
+        "https://github.com/cpypwn/mac2jb/commit/ebe24d44961bdfca9bf1b575773a895a6a30e43a",
+        "https://github.com/cpypwn/mac2jb/commit/b37461a407a21345ca693c14909679306a25e964"
       ],
       "eventIds": [],
       "repositories": [
@@ -7028,10 +7038,29 @@
           "type": "release",
           "identifier": "v0.9.5",
           "url": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.5"
+        },
+        {
+          "repository": "https://github.com/cpypwn/mac2jb",
+          "type": "release",
+          "identifier": "v0.9.6",
+          "url": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.6"
+        },
+        {
+          "repository": "https://github.com/cpypwn/mac2jb",
+          "type": "commit",
+          "identifier": "ebe24d44961bdfca9bf1b575773a895a6a30e43a",
+          "url": "https://github.com/cpypwn/mac2jb/commit/ebe24d44961bdfca9bf1b575773a895a6a30e43a"
+        },
+        {
+          "repository": "https://github.com/cpypwn/mac2jb",
+          "type": "commit",
+          "identifier": "b37461a407a21345ca693c14909679306a25e964",
+          "url": "https://github.com/cpypwn/mac2jb/commit/b37461a407a21345ca693c14909679306a25e964"
         }
       ],
       "versions": [
-        "v0.9.5"
+        "v0.9.5",
+        "v0.9.6"
       ]
     },
     {
@@ -7837,6 +7866,64 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-nagaa95-emulatori-usb-lsfg4.md",
+      "slug": "nagaa95-emulatori-usb-lsfg4",
+      "title": "Dolphin, Cemu e Vita3K: USB e LSFG 4 per gli emulatori su Switch 2",
+      "description": "Tre release di NaGaa95 aggiornano Mesa e introducono dischi USB e generazione di fotogrammi LSFG 4; DraStic segue nei sorgenti.",
+      "date": "2026-12-30",
+      "category": "emulatori",
+      "projects": [
+        "dolphin-nagaa-nx",
+        "cemu-nagaa-nx",
+        "vita3k-nagaa-nx",
+        "drasticds-nx"
+      ],
+      "sources": [
+        "https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6",
+        "https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7",
+        "https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3",
+        "https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nagaa95/cemu-nx",
+        "https://github.com/nagaa95/dolphin-nx",
+        "https://github.com/nagaa95/drasticds_nx",
+        "https://github.com/nagaa95/vita3k-nx"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nagaa95/dolphin-nx",
+          "type": "release",
+          "identifier": "1.2.6",
+          "url": "https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6"
+        },
+        {
+          "repository": "https://github.com/nagaa95/cemu-nx",
+          "type": "release",
+          "identifier": "1.3.7",
+          "url": "https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7"
+        },
+        {
+          "repository": "https://github.com/nagaa95/vita3k-nx",
+          "type": "release",
+          "identifier": "1.5.3",
+          "url": "https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3"
+        },
+        {
+          "repository": "https://github.com/nagaa95/drasticds_nx",
+          "type": "commit",
+          "identifier": "784f3c4ab7ca408275c8dc93122ad52dcd3ec872",
+          "url": "https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"
+        }
+      ],
+      "versions": [
+        "1.2.6",
+        "1.3.7",
+        "1.5.3"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-19-nas-game-shelf.md",
       "slug": "nas-game-shelf",
       "title": "NAS Game Shelf sposta la libreria di nx2-relink tra NAS e microSD",
@@ -8061,6 +8148,26 @@
         "v0.3.0",
         "v0.6.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-30-ns2-lang-tool.md",
+      "slug": "ns2-lang-tool",
+      "title": "NS2 Language Tool: lingua e regione separate su Switch 2",
+      "description": "La beta 1.2.0 documenta un plugin di riapplicazione automatica con kaiHEN 1.0.0; non traduce tutta la HOME.",
+      "date": "2026-12-30",
+      "category": "homebrew",
+      "projects": [
+        "ns2-lang-tool"
+      ],
+      "sources": [
+        "https://github.com/SeanHeuc/ns2-lang-tool"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/seanheuc/ns2-lang-tool"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-18-ns2-savekit.md",
@@ -10428,13 +10535,21 @@
         "nxnative-apple"
       ],
       "sources": [
-        "https://github.com/seedds/nxnative"
+        "https://github.com/seedds/nxnative",
+        "https://github.com/seedds/nxnative/commit/b0f82c2d90cb11139523ea7d0bae70ebb119dadc"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/seedds/nxnative"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/seedds/nxnative",
+          "type": "commit",
+          "identifier": "b0f82c2d90cb11139523ea7d0bae70ebb119dadc",
+          "url": "https://github.com/seedds/nxnative/commit/b0f82c2d90cb11139523ea7d0bae70ebb119dadc"
+        }
+      ],
       "versions": []
     },
     {
@@ -13080,6 +13195,36 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-safehouse-sly.md",
+      "slug": "safehouse-sly",
+      "title": "SafeHouse 0.5.517: oltre 40 correzioni per Sly 3",
+      "description": "Il progetto multipiattaforma aggiorna Sly 3, le texture HD e l'installazione su schede FAT32; previsto un NRO per Switch 2.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "safehouse-sly"
+      ],
+      "sources": [
+        "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.5.517",
+        "https://github.com/FridiNaTor1/SafeHouse"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fridinator1/safehouse"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/fridinator1/safehouse",
+          "type": "release",
+          "identifier": "v0.5.517",
+          "url": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.5.517"
+        }
+      ],
+      "versions": [
+        "v0.5.517"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-18-savehub.md",
       "slug": "savehub",
       "title": "SaveHub: salvataggi condivisi su Switch 1 e 2",
@@ -15256,6 +15401,36 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-30-switch2bridge-macos.md",
+      "slug": "switch2bridge-macos",
+      "title": "Switch2Bridge: USB sperimentale e diagnostica per il Pro Controller 2 su Mac",
+      "description": "La preview 1.5.0 distingue connessione, input e permessi; la stabile resta 1.4.0 e il collaudo hardware è pendente.",
+      "date": "2026-12-30",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2bridge-macos"
+      ],
+      "sources": [
+        "https://github.com/mlstr0m/switch2bridge-macos",
+        "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.4.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mlstr0m/switch2bridge-macos"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mlstr0m/switch2bridge-macos",
+          "type": "release",
+          "identifier": "v1.4.0",
+          "url": "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.4.0"
+        }
+      ],
+      "versions": [
+        "v1.4.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-27-switch2connect-plus.md",

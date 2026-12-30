@@ -1,0 +1,27 @@
+---
+slug: "nagaa95-emulatori-usb-lsfg4"
+title: "Dolphin, Cemu e Vita3K: USB e LSFG 4 per gli emulatori su Switch 2"
+description: "Tre release di NaGaa95 aggiornano Mesa e introducono dischi USB e generazione di fotogrammi LSFG 4; DraStic segue nei sorgenti."
+date: "2026-12-30"
+category: emulatori
+projects: ["dolphin-nagaa-nx","cemu-nagaa-nx","vita3k-nagaa-nx","drasticds-nx"]
+sources: ["https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7","https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"]
+cover: "images/covers/news/nagaa95-emulatori-usb-lsfg4.svg"
+coverAlt: "Dolphin, Cemu e Vita3K — USB e LSFG 4"
+---
+
+Il 30 dicembre NaGaa95 ha pubblicato tre aggiornamenti dei suoi fork per Switch e Switch 2. Sono progetti distinti dai port Dolphin-NX2 e Cemu-NX2 NAS di altri sviluppatori. Le note originali indicano Mesa 26.3.3 per Horizon SDK, il modello di generazione di fotogrammi LSFG 4 (richiede Lossless Scaling 3.3 o successivo) e dischi USB su Switch 2, nei formati FAT32, exFAT e NTFS.
+
+## Le tre release
+
+- **[Dolphin-nx 1.2.6](https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6):** correzioni alla compilazione degli shader, alla memoria delle texture e all'audio. CPU Boost per gioco ora disattivato di default.
+- **[Cemu-nx 1.3.7](https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7):** risolti errori di memoria host su Switch 2, blocchi casuali e crash legati alle texture. Le cache shader vengono ricostruite e i vecchi pacchetti shader vanno riscaricati.
+- **[Vita3K-nx 1.5.3](https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3):** nuovo installer, decodifica video hardware disattivata di default, minore carico CPU e correzioni ai salvataggi e alla grafica.
+
+## DraStic segue nei sorgenti
+
+La [modifica LSFG del 30 dicembre](https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872) introduce il modello 4 anche in DraSticDS_nx; la release pubblica consultata rimane la 1.3.3. Non confondiamo il commit con un nuovo pacchetto disponibile.
+
+## Requisiti e limiti
+
+Cemu e Vita3K documentano esplicitamente kaiHEN per Switch 2. Le note non indicano un firmware minimo preciso. I file dei giochi e gli eventuali componenti richiesti devono provenire dalle proprie copie. La generazione di fotogrammi non equivale a maggiore velocità di emulazione. Le release sono confermate, ma l'elenco degli asset non è stato caricato e non abbiamo provato i binari su console.

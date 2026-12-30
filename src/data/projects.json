@@ -3926,21 +3926,25 @@
     "name": "mac2jb",
     "author": "cpypwn",
     "category": "jailbreak",
-    "version": "0.9.5",
+    "version": "0.9.6; 0.9.7 nei sorgenti",
     "status": "Release pubblica (sperimentale)",
     "description": "Il tool per Apple Silicon aggiorna i componenti CivSwitch, SmileBASIC e Seedsow e migliora la gestione dei salvataggi.",
     "requirements": "Apple Silicon, macOS 14+; Switch 2 firmware 23.0.1 per CivSwitch e SmileBASIC; Seedsow con salvataggio Artemis compatibile.",
-    "details": "Host alternativi e correzioni backup e pulizia sessioni.",
+    "details": "Percorsi semi-untethered riorganizzati nella 0.9.6; aggiornamento kaiHEN 1.0.0 e SaveKit nei sorgenti 0.9.7.",
     "limits": "Semi-untethered sperimentale; driver USB opzionale non firmato; nessuna compatibilità 23.6.0 dimostrata.",
     "repository": "https://github.com/cpypwn/mac2jb",
-    "releases": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.5",
+    "releases": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.6",
     "history": [
       {
         "date": "2026-12-07",
         "text": "0.9.5: host alternativi, backup CivSwitch e pulizia sessioni."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "0.9.6 pubblica; 0.9.7 nei sorgenti con kaiHEN 1.0.0."
       }
     ],
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-30",
     "cover": "images/covers/projects/mac2jb.svg",
     "coverAlt": "mac2jb — Tool per Mac"
   },
@@ -8130,15 +8134,19 @@
     "status": "In sviluppo",
     "description": "Il progetto distingue fra giochi avviati e sequenze effettivamente provate. Le prove su Mac non certificano la stessa resa su iPhone o iPad.",
     "requirements": "Mac con Apple Silicon e copia personale del titolo. Il progetto documenta anche iPhone e iPad.",
-    "details": "La tabella di nxnative permette di capire quanto è avanzato un test. Per Assassin’s Creed Shadows gli sviluppatori citano l’Animus Hub e la sequenza iniziale a Kyoto. Per Back to the Dawn riportano il titolo, la creazione del personaggio e l’introduzione.",
+    "details": "La tabella di nxnative permette di capire quanto è avanzato un test. Per Assassin’s Creed Shadows gli sviluppatori citano l’Animus Hub e la sequenza iniziale a Kyoto. Per Back to the Dawn riportano il titolo, la creazione del personaggio e l’introduzione. Nei sorgenti del 30/12 mappatura opzionale di paddle e touchpad via GameController.",
     "limits": "Le prestazioni dipendono dal gioco e dal dispositivo. I risultati riportati sono degli sviluppatori.",
     "repository": "https://github.com/seedds/nxnative",
     "releases": "https://github.com/seedds/nxnative",
-    "checkedAt": "2026-12-22",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-22",
         "text": "Il progetto distingue fra giochi avviati e sequenze effettivamente provate. Le prove su Mac non certificano la stessa resa su iPhone o iPad."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Mapping opzionale di paddle e touchpad su Mac/iOS nei sorgenti."
       }
     ],
     "cover": "images/covers/projects/nxnative-apple.svg",
@@ -10736,11 +10744,11 @@
     "category": "emulatori",
     "author": "NaGaa95",
     "version": "1.3.3",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "status": "Release pubblica",
     "description": "Port nativo del core Android ARM64 di DraStic per Switch e Switch 2.",
     "requirements": "Ambiente homebrew con memoria piena e JIT; giochi e file BIOS/firmware DS propri. Firmware Switch 2 esatto non dichiarato.",
-    "details": "NRO dedicato Switch 2, sfondo ambientale, Mesa 26.3.3, correzioni Deko3D ed EEPROM, launcher TV 1080p, scansione più rapida, copie in background e SMB.",
+    "details": "NRO dedicato Switch 2, sfondo ambientale, Mesa 26.3.3, correzioni Deko3D ed EEPROM, launcher TV 1080p, scansione più rapida, copie in background e SMB. Il 30/12 aggiunto LSFG 4 nei sorgenti, non ancora in una release verificata.",
     "limits": "Compatibilità e prestazioni non verificate indipendentemente. Nessun nuovo exploit o supporto firmware 23.5/23.6 dimostrato.",
     "repository": "https://github.com/NaGaa95/DrasticDS_nx",
     "releases": "https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3",
@@ -10748,6 +10756,10 @@
       {
         "date": "2026-12-29",
         "text": "1.3.3 introduce supporto Switch 2. Asset DrasticDS-NX2.nro e DrasticDS.nro elencati nella release ufficiale."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "LSFG 4 nei sorgenti; release verificata ancora 1.3.3."
       }
     ],
     "cover": "images/covers/projects/drasticds-nx.svg",
@@ -11132,5 +11144,143 @@
     "cover": "images/covers/projects/sons-of-sparta-nx2.svg",
     "coverAlt": "Sons of Sparta NX2 — Runner PS4 per Switch 2",
     "checkedAt": "2026-12-30"
+  },
+  {
+    "slug": "dolphin-nagaa-nx",
+    "name": "dolphin-nx",
+    "author": "NaGaa95",
+    "category": "emulatori",
+    "version": "1.2.6",
+    "checkedAt": "2026-12-30",
+    "status": "Release pubblica",
+    "description": "Fork per emulare GameCube e Wii su Nintendo Switch e Switch 2.",
+    "requirements": "Ambiente homebrew compatibile su Switch 2; copie personali dei giochi e file richiesti dall'emulatore. Firmware minimo non dichiarato nelle note.",
+    "details": "Correzioni shader, memoria texture, audio e JIT; CPU Boost per gioco disabilitato di default. Mesa 26.3.3, LSFG 4 con Lossless Scaling 3.3 o successivo e supporto USB su Switch 2.",
+    "limits": "Compatibilità e prestazioni non testate indipendentemente; elenco degli asset non ispezionato.",
+    "repository": "https://github.com/NaGaa95/dolphin-nx",
+    "releases": "https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "1.2.6: Correzioni shader, memoria texture, audio e JIT; CPU Boost per gioco disabilitato di default."
+      }
+    ],
+    "cover": "images/covers/projects/dolphin-nagaa-nx.svg",
+    "coverAlt": "dolphin-nx — GameCube e Wii su Switch 2"
+  },
+  {
+    "slug": "cemu-nagaa-nx",
+    "name": "Cemu-nx",
+    "author": "NaGaa95",
+    "category": "emulatori",
+    "version": "1.3.7",
+    "checkedAt": "2026-12-30",
+    "status": "Release pubblica",
+    "description": "Fork per emulare Wii U su Nintendo Switch e Switch 2.",
+    "requirements": "Ambiente homebrew compatibile su Switch 2; copie personali dei giochi e file richiesti dall'emulatore. Firmware minimo non dichiarato nelle note.",
+    "details": "Correzioni di memoria su Switch 2, blocchi e texture; ricostruzione delle cache shader. Mesa 26.3.3, LSFG 4 con Lossless Scaling 3.3 o successivo e supporto USB su Switch 2.",
+    "limits": "Compatibilità e prestazioni non testate indipendentemente; elenco degli asset non ispezionato.",
+    "repository": "https://github.com/NaGaa95/Cemu-nx",
+    "releases": "https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "1.3.7: Correzioni di memoria su Switch 2, blocchi e texture; ricostruzione delle cache shader."
+      }
+    ],
+    "cover": "images/covers/projects/cemu-nagaa-nx.svg",
+    "coverAlt": "Cemu-nx — Wii U su Switch 2"
+  },
+  {
+    "slug": "vita3k-nagaa-nx",
+    "name": "Vita3K-nx",
+    "author": "NaGaa95",
+    "category": "emulatori",
+    "version": "1.5.3",
+    "checkedAt": "2026-12-30",
+    "status": "Release pubblica",
+    "description": "Fork per emulare PlayStation Vita su Nintendo Switch e Switch 2.",
+    "requirements": "Ambiente homebrew compatibile su Switch 2; copie personali dei giochi e file richiesti dall'emulatore. Firmware minimo non dichiarato nelle note.",
+    "details": "Decodifica video hardware opzionale, correzioni grafiche, salvataggi e installer. Mesa 26.3.3, LSFG 4 con Lossless Scaling 3.3 o successivo e supporto USB su Switch 2.",
+    "limits": "Compatibilità e prestazioni non testate indipendentemente; elenco degli asset non ispezionato.",
+    "repository": "https://github.com/NaGaa95/Vita3K-nx",
+    "releases": "https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "1.5.3: Decodifica video hardware opzionale, correzioni grafiche, salvataggi e installer."
+      }
+    ],
+    "cover": "images/covers/projects/vita3k-nagaa-nx.svg",
+    "coverAlt": "Vita3K-nx — PlayStation Vita su Switch 2"
+  },
+  {
+    "slug": "safehouse-sly",
+    "name": "SafeHouse",
+    "author": "FridiNaTor1 e collaboratori",
+    "category": "porting",
+    "version": "0.5.517",
+    "checkedAt": "2026-12-30",
+    "status": "Release pubblica",
+    "description": "Progetto multipiattaforma di porting della serie Sly, con target Switch 2.",
+    "requirements": "kaiHEN, copie personali dei giochi; firmware minimo non indicato.",
+    "details": "Oltre 40 correzioni Sly 3, importazione texture HD da copia propria, mod multipiattaforma e installazione FAT32 migliorata.",
+    "limits": "Non verificati binari e compatibilità di tutta la campagna su Switch 2.",
+    "repository": "https://github.com/FridiNaTor1/SafeHouse",
+    "releases": "https://github.com/FridiNaTor1/SafeHouse/releases/tag/v0.5.517",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "0.5.517: correzioni Sly 3, texture HD e installazione FAT32."
+      }
+    ],
+    "cover": "images/covers/projects/safehouse-sly.svg",
+    "coverAlt": "SafeHouse — Porting della serie Sly"
+  },
+  {
+    "slug": "ns2-lang-tool",
+    "name": "NS2 Language Tool",
+    "author": "SeanHeuc",
+    "category": "homebrew",
+    "version": "1.2.0 beta (sorgenti)",
+    "checkedAt": "2026-12-30",
+    "status": "In sviluppo",
+    "description": "Gestione separata della lingua e della regione con plugin opzionale per kaiHEN.",
+    "requirements": "kaiHEN 1.0.0+ per avvio automatico; firmware 23.0.1 citato per console JP-only.",
+    "details": "Impostazioni separate e riapplicazione automatica della coppia lingua/regione tramite plugin.",
+    "limits": "La HOME non viene tradotta integralmente; su console JP-only la lingua torna giapponese al riavvio. Release non verificata.",
+    "repository": "https://github.com/SeanHeuc/ns2-lang-tool",
+    "releases": "https://github.com/SeanHeuc/ns2-lang-tool",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "README 1.2.0 beta: impostazione automatica al boot di kaiHEN."
+      }
+    ],
+    "cover": "images/covers/projects/ns2-lang-tool.svg",
+    "coverAlt": "NS2 Language Tool — Lingua e regione"
+  },
+  {
+    "slug": "switch2bridge-macos",
+    "name": "Switch2Bridge",
+    "author": "mlstr0m",
+    "category": "pc-accessori",
+    "version": "1.4.0; 1.5.0 preview",
+    "checkedAt": "2026-12-30",
+    "status": "Release pubblica (anteprima in sviluppo)",
+    "description": "Strumento macOS per usare il Pro Controller 2 con tastiera virtuale e DSU.",
+    "requirements": "macOS 13+ per la preview, controller compatibile.",
+    "details": "Preview 1.5.0 con diagnostica e USB sperimentale; stabile 1.4.0.",
+    "limits": "Validazione controller fisico pendente, niente movimento o vibrazione, output non equivalente a gamepad nativo; app non notarizzata.",
+    "repository": "https://github.com/mlstr0m/switch2bridge-macos",
+    "releases": "https://github.com/mlstr0m/switch2bridge-macos/releases/tag/v1.4.0",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "README: 1.5.0 preview, USB sperimentale e diagnostica."
+      }
+    ],
+    "cover": "images/covers/projects/switch2bridge-macos.svg",
+    "coverAlt": "Switch2Bridge — Pro Controller 2 su Mac"
   }
 ]

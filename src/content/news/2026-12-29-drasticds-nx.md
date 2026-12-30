@@ -5,7 +5,7 @@ description: "Il port di DraStic introduce un NRO dedicato alla nuova console, m
 date: "2026-12-29"
 category: emulatori
 projects: ["drasticds-nx"]
-sources: ["https://github.com/NaGaa95/DrasticDS_nx","https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3"]
+sources: ["https://github.com/NaGaa95/DrasticDS_nx","https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"]
 cover: "images/covers/news/drasticds-nx.svg"
 coverAlt: "DraStic DS su Switch 2 — Release 1.3.3"
 ---
@@ -23,3 +23,7 @@ Il launcher funziona a 1080p sul televisore, esegue più rapidamente la scansion
 Il README indica un ambiente homebrew con memoria piena e supporto JIT, oltre ai propri giochi e file BIOS/firmware DS. La release non specifica il firmware esatto utilizzato su Switch 2 e non dimostra compatibilità con 23.5.0 o 23.6.0. Non abbiamo eseguito test su hardware né verificato il contenuto dei binari.
 
 [Release 1.3.3](https://github.com/NaGaa95/DrasticDS_nx/releases/tag/1.3.3) · [Documentazione](https://github.com/NaGaa95/DrasticDS_nx)
+
+## Aggiornamento del 30 dicembre 2026
+
+Nei sorgenti è arrivata la generazione di fotogrammi LSFG 4, che richiede Lossless Scaling 3.3 o successivo. Il commit aggiunge la selezione del modello e aggiorna la gestione degli shader; con una DLL precedente resta disponibile LSFG 3.1. La pagina delle release continua a mostrare 1.3.3: non è verificato un nuovo binario 1.3.4. [Commit](https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872).
