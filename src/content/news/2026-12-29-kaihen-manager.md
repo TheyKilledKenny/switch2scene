@@ -5,7 +5,7 @@ description: "Le nuove release aggiungono un catalogo aggiornabile di plugin e f
 date: "2026-12-29"
 category: homebrew
 projects: ["kaihen-manager","kaihen-updater"]
-sources: ["https://github.com/kusan-reveur/kaihen-manager","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2","https://github.com/kusan-reveur/kaihen-catalog","https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961","https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f"]
+sources: ["https://github.com/kusan-reveur/kaihen-manager","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2","https://github.com/kusan-reveur/kaihen-catalog","https://github.com/kusan-reveur/kaihen-manager/commit/d09e35178c9a817ab91fb65a175b77472b2d7961","https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.5.0","https://github.com/kusan-reveur/kaihen-manager/commit/ebb2278fbda46e7caafb9802bdc1b4a439d4f58a","https://github.com/kusan-reveur/kaihen-manager/commit/65e14729f16ec662ebf15de028b6604750788017"]
 cover: "images/covers/news/kaihen-manager.svg"
 coverAlt: "KaiHEN Manager 2.3.0 — Versioni, backup e plugin"
 ---
@@ -45,3 +45,11 @@ Il commit del 30 dicembre aggiunge al catalogo del gestore una categoria dedicat
 Un secondo commit del 30 dicembre introduce una schermata Info per app e plugin, con descrizioni, posizione, suggerimenti del catalogo e note di release. Corregge anche il riconoscimento di Sphaira quando è presente soltanto come menu. Si tratta di codice in sviluppo, non di una nuova release verificata.
 
 [Fonte originale](https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f)
+
+## Aggiornamento del 30 dicembre 2026 — La 3.5.0 permette di tornare a versioni precedenti di app e plugin
+
+Alle 23:01 italiane del 30 dicembre è stata pubblicata la 3.5.0, con il file NRO elencato nella release. Dalla schermata Info si possono scegliere anche versioni precedenti delle app e dei plugin. La lista rileva ora i plugin che si arrestano spontaneamente e mostra gli avvisi in giallo. L’autore riferisce che su una console il ritorno di Discord Activity da s2.3 a s2.2 ha ripristinato il funzionamento: un riscontro circoscritto, non una garanzia per tutti i plugin. Sono dichiarati anche test di aggiornamento da versioni precedenti su computer.
+
+La gestione dei plugin richiede una build compatibile, tra cui kaiHEN ufficiale 1.0.0. Il programma resta sperimentale; non sono stati verificati indipendentemente il binario o il firmware minimo.
+
+[Release originale](https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.5.0) · [Fonte 1](https://github.com/kusan-reveur/kaihen-manager/commit/ebb2278fbda46e7caafb9802bdc1b4a439d4f58a) · [Fonte 2](https://github.com/kusan-reveur/kaihen-manager/commit/65e14729f16ec662ebf15de028b6604750788017)

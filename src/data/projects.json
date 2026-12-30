@@ -9070,14 +9070,14 @@
     "name": "NS2Upload",
     "category": "homebrew",
     "author": "phantomptr",
-    "version": "0.0.5",
+    "version": "0.0.6",
     "status": "In sviluppo",
     "description": "NS2Upload permette di gestire da browser i backup dei salvataggi di tutti i profili, delle mod e delle configurazioni. Dopo la prima copia, i backup incrementali evitano di duplicare i dati rimasti uguali. I giochi sono esclusi.",
     "requirements": "La prova documentata riguarda il firmware 23.0.1 con kaiHEN 20261208.1. Il PC deve essere raggiungibile dalla console.",
-    "details": "Il 23 dicembre lo sviluppatore ha copiato 2,7 GiB in 172 secondi su una sola console e ha ripristinato una cartella e un salvataggio di prova. Per il ripristino occorre confermare sulla console. I dati viaggiano cifrati, ma le copie conservate sul PC restano in chiaro.",
+    "details": "Il 23 dicembre lo sviluppatore ha copiato 2,7 GiB in 172 secondi su una sola console e ha ripristinato una cartella e un salvataggio di prova. Per il ripristino occorre confermare sulla console. I dati viaggiano cifrati, ma le copie conservate sul PC restano in chiaro. Release 0.0.6: AVA1 1.0.35 su entrambi i lati, ripresa di backup e download anche con connessione interrotta ogni quattro secondi nei test dichiarati su console.",
     "limits": "Mancano prove di ripristino dopo una vera interruzione di corrente e verifiche equivalenti su Windows e macOS. Prima di affidare al programma una partita importante, conservate una copia separata.",
     "repository": "https://github.com/phantomptr/ns2upload",
-    "releases": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.5",
+    "releases": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.6",
     "checkedAt": "2026-12-30",
     "history": [
       {
@@ -9103,6 +9103,10 @@
       {
         "date": "2026-12-30",
         "text": "Release 0.0.5: aggiornamenti su conferma con manifesto firmato Ed25519 e SHA-256 dei pacchetti, aggiornamento componente console e correzione di un caso di trasferimento interrotto. Asset PC e NRO elencati; nessun test indipendente."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 0.0.6: AVA1 1.0.35 su entrambi i lati, ripresa di backup e download anche con connessione interrotta ogni quattro secondi nei test dichiarati su console."
       }
     ],
     "cover": "images/covers/projects/ns2upload.svg",
@@ -10302,14 +10306,14 @@
     "name": "nx2upload",
     "category": "pc-accessori",
     "author": "nx2upload",
-    "version": "0.1.3",
+    "version": "0.1.4",
     "status": "In sviluppo",
     "description": "Con nx2upload si possono organizzare sul computer le schermate, le mod e i salvataggi della console. Il programma funziona su Windows, macOS e Linux e comunica via USB o sulla rete di casa.",
     "requirements": "Serve una console con kaiHEN già funzionante e un computer Windows, macOS o Linux.",
-    "details": "La versione 0.1.3, pubblicata il 29 dicembre alle 23:35 italiane, integra SW2Transfer 2.2.2: il trasferimento Wi-Fi più veloce dichiarato dagli autori usa circa 80 MB di RAM in più e si può disattivare. Si possono gestire file anche da browser, CLI e FTP, con password ma senza cifratura: meglio limitarsi a una rete fidata. Arrivano la gestione dei salvataggi dei giochi avviati da SD, sei lingue, navigazione a colonne e un passaggio più affidabile tra USB e Wi-Fi. Disponibili i pacchetti desktop e il Companion NRO. Non ci sono benchmark indipendenti né nuove compatibilità firmware dichiarate.",
+    "details": "La versione 0.1.3, pubblicata il 29 dicembre alle 23:35 italiane, integra SW2Transfer 2.2.2: il trasferimento Wi-Fi più veloce dichiarato dagli autori usa circa 80 MB di RAM in più e si può disattivare. Si possono gestire file anche da browser, CLI e FTP, con password ma senza cifratura: meglio limitarsi a una rete fidata. Arrivano la gestione dei salvataggi dei giochi avviati da SD, sei lingue, navigazione a colonne e un passaggio più affidabile tra USB e Wi-Fi. Disponibili i pacchetti desktop e il Companion NRO. Non ci sono benchmark indipendenti né nuove compatibilità firmware dichiarate. Release 0.1.4: catalogo e aggiornamenti nel Companion, tema e icone dei giochi; libkaihen dal fork SeanHeuc 1.0.0 e wolfSSH 1.7.0.",
     "limits": "Connessioni SW2Transfer protette da password ma non cifrate: rete fidata. Backup preventivo dei salvataggi; rischio ban con homebrew online. Nessun benchmark indipendente.",
     "repository": "https://github.com/nx2upload/nx2upload",
-    "releases": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.3",
+    "releases": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.4",
     "checkedAt": "2026-12-30",
     "history": [
       {
@@ -10323,6 +10327,10 @@
       {
         "date": "2026-12-29",
         "text": "La versione 0.1.3, pubblicata il 29 dicembre alle 23:35 italiane, integra SW2Transfer 2.2.2: il trasferimento Wi-Fi più veloce dichiarato dagli autori usa circa 80 MB di RAM in più e si può disattivare. Si possono gestire file anche da browser, CLI e FTP, con password ma senza cifratura: meglio limitarsi a una rete fidata. Arrivano la gestione dei salvataggi dei giochi avviati da SD, sei lingue, navigazione a colonne e un passaggio più affidabile tra USB e Wi-Fi. Disponibili i pacchetti desktop e il Companion NRO. Non ci sono benchmark indipendenti né nuove compatibilità firmware dichiarate."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 0.1.4: catalogo e aggiornamenti nel Companion, tema e icone dei giochi; libkaihen dal fork SeanHeuc 1.0.0 e wolfSSH 1.7.0."
       }
     ],
     "cover": "images/covers/projects/nx2upload.svg",
@@ -10810,15 +10818,15 @@
     "name": "KaiHEN Manager",
     "author": "kusan-reveur",
     "category": "homebrew",
-    "version": "3.3.0 (beta)",
+    "version": "3.5.0 (beta)",
     "checkedAt": "2026-12-30",
     "status": "Release sperimentale",
     "description": "Gestore indipendente di kaiHEN, fork, plugin e app essenziali con catalogo aggiornabile.",
     "requirements": "Switch 2 con kaiHEN e hbmenu già funzionanti. Firmware di riferimento della scena: 23.0.1; il README non indica un firmware numerico testato per questo programma. Nessun supporto dimostrato per 23.5.0 o 23.6.0.",
-    "details": "Catalogo remoto di fork e plugin, Sphaira, SW2Transfer, tre backup e avvisi autoloader. Nei sorgenti 3.4.0 compare una categoria dedicata alle app di gestione degli autoloader; ultima release verificata 3.3.0.",
-    "limits": "Beta; nuove funzioni della 3.0.0 provate su PC, non confermate su console nelle note. Il catalogo non certifica i plugin; rischio brick, perdita dati e ban. Proteggere SW2Transfer con password.",
+    "details": "Catalogo remoto di fork e plugin, Sphaira, SW2Transfer, tre backup e avvisi autoloader. Nei sorgenti 3.4.0 compare una categoria dedicata alle app di gestione degli autoloader; la release 3.3.0 è stata superata. 3.5.0: scelta di versioni precedenti di app e plugin, rilevazione di arresti spontanei e avvisi gialli. NRO elencato; autore riferisce ripristino di Discord Activity s2.2 su una console.",
+    "limits": "Beta; test su una singola console dichiarati per il rollback di Discord Activity. Il catalogo non certifica i plugin; rischio brick, perdita dati e ban. Proteggere SW2Transfer con password.",
     "repository": "https://github.com/kusan-reveur/kaihen-manager",
-    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0",
+    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.5.0",
     "history": [
       {
         "date": "2026-12-29",
@@ -10835,6 +10843,10 @@
       {
         "date": "2026-12-30",
         "text": "Più informazioni nel catalogo. Un secondo commit del 30 dicembre introduce una schermata Info per app e plugin, con descrizioni, posizione, suggerimenti del catalogo e note di release. Corregge anche il riconoscimento di Sphaira quando è presente soltanto come menu. Si tratta di codice in sviluppo, non di una nuova release verificata."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "3.5.0: scelta di versioni precedenti di app e plugin, rilevazione di arresti spontanei e avvisi gialli. NRO elencato; autore riferisce ripristino di Discord Activity s2.2 su una console."
       }
     ],
     "cover": "images/covers/projects/kaihen-manager.svg",
@@ -11768,5 +11780,28 @@
     ],
     "cover": "images/covers/projects/open-pod-switch2.svg",
     "coverAlt": "open-pod — POD su Switch 2"
+  },
+  {
+    "slug": "bravestore",
+    "name": "BraveStore",
+    "author": "ygecesefa",
+    "category": "homebrew",
+    "version": "0.3.0",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un’app nativa propone tre viste, un catalogo GitHub sincronizzabile e funzioni di backup e ripristino. La prima release verificata include un NRO, ma mancano test indipendenti.",
+    "requirements": "Switch 2 con ambiente homebrew funzionante; firmware minimo non dichiarato.",
+    "details": "Tre viste del catalogo, sincronizzazione in blocco dei repository GitHub, backup e rollback dichiarati. NRO elencato nella release 0.3.0.",
+    "limits": "Nessun test hardware indipendente o verifica del binario; il catalogo non certifica le app di terzi.",
+    "repository": "https://github.com/ygecesefa/BraveStore",
+    "releases": "https://github.com/ygecesefa/BraveStore/releases/tag/v0.3.0",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Release 0.3.0 con NRO, tre viste e sincronizzazione del catalogo GitHub."
+      }
+    ],
+    "cover": "images/covers/projects/bravestore.svg",
+    "coverAlt": "BraveStore — Catalogo homebrew"
   }
 ]
