@@ -4425,7 +4425,7 @@
     "status": "Release sperimentale",
     "description": "Un percorso sperimentale semi-untethered su firmware 23.0.1.",
     "requirements": "Firmware 23.0.1, Seedsow Lullaby e configurazione iniziale compatibile.",
-    "details": "Avvio senza PC o rete dopo la preparazione iniziale.",
+    "details": "Avvio senza PC o rete dopo la preparazione iniziale. Il commit di Malev0 del 29 dicembre alle 23:54 UTC riorganizza l'installer attorno alla configurazione iniziale e semplifica l'interfaccia, rimuovendo vari strumenti di ricerca e diagnostica. Il README successivo indica l'adattamento a kaiHEN 1.0.0. Si tratta dell'installer di Malev0, non di una nuova versione del progetto Lua di rushinz né di un nuovo exploit. Non abbiamo verificato una nuova release binaria o test indipendenti; resta il riferimento al firmware 23.0.1.",
     "limits": "Sviluppo sperimentale, rischio blocchi e perdita salvataggi; l'autore avverte di non uscire dal gioco dopo un arresto non sicuro e consiglia spegnimento forzato (15 s). Non è coldboot né CFW persistente; nessuna prova firmware 23.6.0.",
     "repository": "https://gitlab.com/rushinz/seedsow-semi-untethered",
     "releases": "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2",
@@ -4449,9 +4449,13 @@
       {
         "date": "2026-12-20",
         "text": "Sul forum GBAtemp un utente segnala che l’installer Seedsow FS-Kaihen può indicare come incompleto il pacchetto 20261219.1 del fork di SeanHeuc. La discussione collega il messaggio alla nuova disposizione dei file. Il caso riguarda quella specifica combinazione di installer e pacchetto. Non abbiamo una verifica indipendente della correzione."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il commit di Malev0 del 29 dicembre alle 23:54 UTC riorganizza l'installer attorno alla configurazione iniziale e semplifica l'interfaccia, rimuovendo vari strumenti di ricerca e diagnostica. Il README successivo indica l'adattamento a kaiHEN 1.0.0. Si tratta dell'installer di Malev0, non di una nuova versione del progetto Lua di rushinz né di un nuovo exploit. Non abbiamo verificato una nuova release binaria o test indipendenti; resta il riferimento al firmware 23.0.1."
       }
     ],
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-30",
     "cover": "images/covers/projects/seedsow-semi-untethered.svg",
     "coverAlt": "Seedsow semi-untethered — Avvio semi-untethered"
   },
@@ -10690,14 +10694,14 @@
     "name": "IZ2S ADV",
     "category": "pc-accessori",
     "author": "byizmysh",
-    "version": "0.7.1 (tag verificato)",
+    "version": "0.7.1",
     "status": "Sperimentale",
     "description": "Firmware per M5Stack Cardputer ADV che integra il loader IZ2S e kaiHEN con il percorso di attivazione già esistente. Installer per Windows, Linux e macOS.",
     "requirements": "Cardputer ADV ESP32-S3FN8, PC, microSD, Civilization VII 1.0.0; firmware Switch 2 di riferimento 23.0.1. Nessuna estensione dimostrata ai firmware successivi.",
-    "details": "La release del 28 dicembre comprende quattro installer e checksum. Il pacchetto console separato IZ2S Platform 0.7.0 comprende kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0. Tag 0.7.1: installer multipiattaforma indicati, README ancora riferito al pacchetto console 0.7.0.",
+    "details": "La release del 28 dicembre comprende quattro installer e checksum. Il pacchetto console separato IZ2S Platform 0.7.0 comprende kaiHEN 20261219.1, BreRun 1.3 e Cheese 1.0. Tag 0.7.1: installer multipiattaforma indicati, README ancora riferito al pacchetto console 0.7.0. Le note di rilascio del 29 dicembre (22:16 UTC) dichiarano compatibilità con il kaiHEN ufficiale 1.0.0 mediante verifiche strutturali anziché il confronto con un'unica dimensione e hash. La release elenca quattro archivi desktop e SHA256SUMS.txt. Il README continua a riferirsi al pacchetto console 0.7.0, distribuito separatamente: la compatibilità è quindi dichiarata dall'autore, non verificata su hardware da noi. Nessun supporto dimostrato a firmware ulteriori.",
     "limits": "Non è un exploit nuovo. La prima installazione può cancellare i dati del Cardputer; backup indispensabile. Nessun test indipendente.",
     "repository": "https://github.com/byizmysh/IZ2S-Cardputer-ADV",
-    "releases": "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.0",
+    "releases": "https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.1",
     "checkedAt": "2026-12-30",
     "history": [
       {
@@ -10707,6 +10711,10 @@
       {
         "date": "2026-12-30",
         "text": "IZ2S ADV 0.7.1. Il README del tag 0.7.1 elenca i nuovi installer per Windows, macOS e Linux. La documentazione rimanda però ancora al pacchetto console 0.7.0 con il fork kaiHEN del 19 dicembre: non è quindi possibile dare per confermata la compatibilità dell'ADV con il nuovo kaiHEN ufficiale soltanto dalla numerazione. Gli asset non sono stati verificati direttamente. Conservare un backup prima di aggiornare."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Le note di rilascio del 29 dicembre (22:16 UTC) dichiarano compatibilità con il kaiHEN ufficiale 1.0.0 mediante verifiche strutturali anziché il confronto con un'unica dimensione e hash. La release elenca quattro archivi desktop e SHA256SUMS.txt. Il README continua a riferirsi al pacchetto console 0.7.0, distribuito separatamente: la compatibilità è quindi dichiarata dall'autore, non verificata su hardware da noi. Nessun supporto dimostrato a firmware ulteriori."
       }
     ],
     "cover": "images/covers/projects/iz2s-cardputer-adv.svg",

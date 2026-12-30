@@ -25,3 +25,9 @@ Il progetto indica Civilization VII 1.0.0 come requisito; il firmware di riferim
 Il README del tag 0.7.1 elenca i nuovi installer per Windows, macOS e Linux. La documentazione rimanda però ancora al pacchetto console 0.7.0 con il fork kaiHEN del 19 dicembre: non è quindi possibile dare per confermata la compatibilità dell'ADV con il nuovo kaiHEN ufficiale soltanto dalla numerazione. Gli asset non sono stati verificati direttamente. Conservare un backup prima di aggiornare.
 
 [Fonte originale](https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.1)
+
+## Precisazione del 30 dicembre 2026 — note e asset della release
+
+Le note di rilascio del 29 dicembre (22:16 UTC) dichiarano compatibilità con il kaiHEN ufficiale 1.0.0 mediante verifiche strutturali anziché il confronto con un'unica dimensione e hash. La release elenca quattro archivi desktop e SHA256SUMS.txt. Il README continua a riferirsi al pacchetto console 0.7.0, distribuito separatamente: la compatibilità è quindi dichiarata dall'autore, non verificata su hardware da noi. Nessun supporto dimostrato a firmware ulteriori.
+
+[Release ufficiale 0.7.1](https://github.com/byizmysh/IZ2S-Cardputer-ADV/releases/tag/v0.7.1)

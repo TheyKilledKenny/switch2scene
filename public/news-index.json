@@ -13967,7 +13967,8 @@
         "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/",
         "https://gitlab.com/rushinz/seedsow-semi-untethered/-/releases/v1.0.2",
         "https://gbatemp.net/threads/seedsow-fs-kaihen-installer-nro-for-nintendo-switch-2.686936/page-3",
-        "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1"
+        "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1",
+        "https://github.com/Malev0/seedsow-fs-kaihen/commit/7308b9dd069ed55238b5a9214db9f145f33e9ab1"
       ],
       "eventIds": [],
       "repositories": [
@@ -13987,6 +13988,12 @@
           "type": "release",
           "identifier": "20261219.1",
           "url": "https://github.com/SeanHeuc/kaihen/releases/tag/20261219.1"
+        },
+        {
+          "repository": "https://github.com/malev0/seedsow-fs-kaihen",
+          "type": "commit",
+          "identifier": "7308b9dd069ed55238b5a9214db9f145f33e9ab1",
+          "url": "https://github.com/Malev0/seedsow-fs-kaihen/commit/7308b9dd069ed55238b5a9214db9f145f33e9ab1"
         }
       ],
       "versions": [
