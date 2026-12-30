@@ -10318,6 +10318,10 @@
       {
         "date": "2026-12-30",
         "text": "0.0.68: fix audio float, ritorno alla libreria e primi test 32 bit; FATE 63–71 FPS dichiarati con modifiche manuali. NRO e ZIP SD elencati, installazione pulita non testata."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Ounce86, progetto separato: repository pubblico con risultati di test dichiarati, non release del runtime."
       }
     ],
     "cover": "images/covers/projects/gamenativepc-nx2.svg",
@@ -11597,5 +11601,74 @@
     ],
     "cover": "images/covers/projects/kaidockperf-skyerday.svg",
     "coverAlt": "kaiDockPerf — Profilo dock in portatile"
+  },
+  {
+    "slug": "audioswitch",
+    "name": "AudioSwitch",
+    "author": "mrissaoussama",
+    "category": "modding",
+    "version": "0.1.0",
+    "status": "Release pubblica",
+    "description": "Un overlay Ultrahand gestisce uscite audio, priorità e commutazione automatica.",
+    "requirements": "kaiHEN e Ultrahand; versione Switch 2 sviluppata su firmware 23.0.1.",
+    "details": "Selezione di altoparlanti interni, HDMI, cuffie, USB e Bluetooth, volume, mute e priorità. Commutazione automatica al dock, allo sgancio e al risveglio.",
+    "limits": "Volume HDMI non regolabile dalla console; scollegare le cuffie cablate per usare altoparlanti o HDMI. Versione Switch 1 non provata dall'autore; nessun test indipendente.",
+    "repository": "https://github.com/mrissaoussama/AudioSwitch",
+    "releases": "https://github.com/mrissaoussama/AudioSwitch/releases/tag/v0.1.0",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Il 30 dicembre è comparsa la release 0.1.0 di AudioSwitch, overlay Ultrahand per scegliere l'uscita audio. La pagina della release e il README del tag sono consultabili; i singoli asset non sono stati verificati."
+      }
+    ],
+    "cover": "images/covers/projects/audioswitch.svg",
+    "coverAlt": "AudioSwitch — Controllo delle uscite audio"
+  },
+  {
+    "slug": "retro-switch",
+    "name": "Retro Switch",
+    "author": "TamaPoms",
+    "category": "homebrew",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Un frontend homebrew e un companion PC organizzano la libreria; il nuovo codice ottimizza le copie USB.",
+    "requirements": "Switch 2 con kaiHEN; Switch 1 con Atmosphère. Firmware numerico non dichiarato. Dati dei giochi ottenuti dalla propria copia.",
+    "details": "Libreria con copertine, raccolte e cinque visualizzazioni, companion PC e trasferimenti via USB, FTP o microSD. Il frontend delega l'avvio ai programmi compatibili; non è un nuovo emulatore universale. Il commit del 30 dicembre adotta blocchi USB da 128 KiB, sovrappone lettura e scrittura e offre copia rapida senza rilettura.",
+    "limits": "Non sono verificati benchmark, compatibilità per tutti i titoli o una release binaria aggiornata. La modalità rapida rinuncia al controllo mediante rilettura; backup consigliato. Nessun test indipendente.",
+    "repository": "https://github.com/TamaPoms/retro-switch",
+    "releases": "https://github.com/TamaPoms/retro-switch",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Retro Switch riunisce in un menu le diverse raccolte di giochi personali. Il 30 dicembre alle 18:24 CET il progetto ha introdotto ottimizzazioni delle copie USB nei sorgenti."
+      }
+    ],
+    "cover": "images/covers/projects/retro-switch.svg",
+    "coverAlt": "Retro Switch — Libreria e trasferimenti USB"
+  },
+  {
+    "slug": "wild2recomp",
+    "name": "Wild2Recomp",
+    "author": "MochiKernel",
+    "category": "porting",
+    "version": "0.2.1 beta (sorgenti)",
+    "status": "Sperimentale",
+    "description": "Il progetto sperimentale ricompila Breath of the Wild Switch 2 Edition per PS5, non per la console Nintendo.",
+    "requirements": "PS5 con jailbreak, test dichiarati su 13.60; copia personale del gioco 1.9.0. L'autore indica test con DLC v3.",
+    "details": "Ricompilazione statica, uscita 1440p, menu integrato, funzioni DualSense e impostazioni di gioco. Il commit del 30 dicembre identifica la 0.2.1 beta. Le note descrivono supporto ai dati del gioco e Switch 2 Edition nello stesso archivio.",
+    "limits": "L'autore dichiara test dell'area iniziale e di sezioni successive con un salvataggio completato, non una partita completa. Framerate variabile con combattimenti spesso vicini a 30 FPS. Nessun asset 0.2.1 o test indipendente confermato. Nessun gioco distribuito.",
+    "repository": "https://github.com/MochiKernel/Wild2Recomp",
+    "releases": "https://github.com/MochiKernel/Wild2Recomp",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Il commit del 30 dicembre alle 08:50 CET porta Wild2Recomp alla versione 0.2.1 beta nei sorgenti. È un progetto multipiattaforma legato alla Switch 2 Edition di Zelda, ma il gioco ricompilato gira su PS5."
+      }
+    ],
+    "cover": "images/covers/projects/wild2recomp.svg",
+    "coverAlt": "Wild2Recomp — Switch 2 Edition su PS5"
   }
 ]

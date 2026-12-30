@@ -276,6 +276,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-audioswitch.md",
+      "slug": "audioswitch",
+      "title": "AudioSwitch 0.1.0: scegli gli altoparlanti anche con Switch 2 nel dock",
+      "description": "Un overlay Ultrahand gestisce uscite audio, priorità e commutazione automatica.",
+      "date": "2026-12-30",
+      "category": "modding",
+      "projects": [
+        "audioswitch"
+      ],
+      "sources": [
+        "https://github.com/mrissaoussama/AudioSwitch",
+        "https://github.com/mrissaoussama/AudioSwitch/commit/0856f733c8a75dd3db835b28cdd63f03fbf736e7",
+        "https://github.com/mrissaoussama/AudioSwitch/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mrissaoussama/audioswitch"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mrissaoussama/audioswitch",
+          "type": "commit",
+          "identifier": "0856f733c8a75dd3db835b28cdd63f03fbf736e7",
+          "url": "https://github.com/mrissaoussama/AudioSwitch/commit/0856f733c8a75dd3db835b28cdd63f03fbf736e7"
+        },
+        {
+          "repository": "https://github.com/mrissaoussama/audioswitch",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/mrissaoussama/AudioSwitch/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-27-autolang.md",
       "slug": "autolang",
       "title": "AutoLang propone anche l’italiano per i giochi sulle Switch 2 giapponesi",
@@ -2760,11 +2797,13 @@
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68",
         "https://x.com/_itsPLK/status/2137536011072688392",
         "https://teapawt.net/_itsPLK/status/2137536011072688392",
-        "https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator"
+        "https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator",
+        "https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/megaslavman/gamenativepc-nx2"
+        "https://github.com/megaslavman/gamenativepc-nx2",
+        "https://github.com/ounce86/ounce86.github.io"
       ],
       "events": [
         {
@@ -2778,6 +2817,12 @@
           "type": "release",
           "identifier": "v0.0.68",
           "url": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68"
+        },
+        {
+          "repository": "https://github.com/ounce86/ounce86.github.io",
+          "type": "commit",
+          "identifier": "a743510144ee2c94d6e52d29cb846d59f74e3e99",
+          "url": "https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99"
         }
       ],
       "versions": [
@@ -13346,6 +13391,34 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-retro-switch.md",
+      "slug": "retro-switch",
+      "title": "Retro Switch: un menu unico per la libreria e trasferimenti USB più rapidi",
+      "description": "Un frontend homebrew e un companion PC organizzano la libreria; il nuovo codice ottimizza le copie USB.",
+      "date": "2026-12-30",
+      "category": "homebrew",
+      "projects": [
+        "retro-switch"
+      ],
+      "sources": [
+        "https://github.com/TamaPoms/retro-switch",
+        "https://github.com/TamaPoms/retro-switch/commit/12caf91b928a046de525ae204181b5c5ff9eb0d2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/tamapoms/retro-switch"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/tamapoms/retro-switch",
+          "type": "commit",
+          "identifier": "12caf91b928a046de525ae204181b5c5ff9eb0d2",
+          "url": "https://github.com/TamaPoms/retro-switch/commit/12caf91b928a046de525ae204181b5c5ff9eb0d2"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-04-retroarch-sw2ps2-dolphin-ppsspp.md",
       "slug": "retroarch-sw2ps2-dolphin-ppsspp",
       "title": "Emulazione su Switch 2: RetroArch 0.5.4 e SW2PS2 1.8.0",
@@ -17172,6 +17245,34 @@
           "type": "commit",
           "identifier": "75d3e9ef0c61af35cd3333788196265f60f692ed",
           "url": "https://github.com/brendongl/we-were-here-local-play/commit/75d3e9ef0c61af35cd3333788196265f60f692ed"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-30-wild2recomp.md",
+      "slug": "wild2recomp",
+      "title": "Wild2Recomp 0.2.1 beta: Zelda Switch 2 Edition ricompilato per PS5",
+      "description": "Il progetto sperimentale ricompila Breath of the Wild Switch 2 Edition per PS5, non per la console Nintendo.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "wild2recomp"
+      ],
+      "sources": [
+        "https://github.com/MochiKernel/Wild2Recomp",
+        "https://github.com/MochiKernel/Wild2Recomp/commit/7215ab4a67b422de94eb1a39b584e0697ecc6574"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mochikernel/wild2recomp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mochikernel/wild2recomp",
+          "type": "commit",
+          "identifier": "7215ab4a67b422de94eb1a39b584e0697ecc6574",
+          "url": "https://github.com/MochiKernel/Wild2Recomp/commit/7215ab4a67b422de94eb1a39b584e0697ecc6574"
         }
       ],
       "versions": []
