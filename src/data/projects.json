@@ -11745,5 +11745,28 @@
     ],
     "cover": "images/covers/projects/switch-2-mac.svg",
     "coverAlt": "Switch 2 Mac — Controller e profili su macOS"
+  },
+  {
+    "slug": "open-pod-switch2",
+    "name": "open-pod (Switch 2)",
+    "author": "Paskale84; upstream Wolfgang Berger",
+    "category": "porting",
+    "version": "1.3.4 (sorgenti)",
+    "checkedAt": "2026-12-30",
+    "status": "In sviluppo",
+    "description": "Il port di Paskale84 aggiunge nei sorgenti 1.3.4 le gare locali per due giocatori, anche con un Joy-Con a testa.",
+    "requirements": "Switch 2 con kaiHEN e libounce; copia originale di POD (POD Gold GOG citata come testata). Firmware minimo non dichiarato.",
+    "details": "Port della reimplementazione open-source di POD. Split screen per due giocatori, vibrazione direzionale, piste e auto aggiuntive; 1080p portatile e 4K dock dichiarati.",
+    "limits": "Nessun multiplayer in rete; niente antialiasing a 4K. NRO 1.3.4 e prove indipendenti non verificati.",
+    "repository": "https://github.com/Paskale84/port-openpod-switch2",
+    "releases": "https://github.com/Paskale84/port-openpod-switch2",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Sorgenti 1.3.4: split screen locale per due giocatori, con supporto ai controller separati."
+      }
+    ],
+    "cover": "images/covers/projects/open-pod-switch2.svg",
+    "coverAlt": "open-pod — POD su Switch 2"
   }
 ]

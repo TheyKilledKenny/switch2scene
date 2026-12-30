@@ -11082,6 +11082,36 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-30-open-pod-switch2.md",
+      "slug": "open-pod-switch2",
+      "title": "open-pod porta le corse di POD su Switch 2: arriva lo split screen",
+      "description": "Il port di Paskale84 aggiunge nei sorgenti 1.3.4 le gare locali per due giocatori, anche con un Joy-Con a testa.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "open-pod-switch2"
+      ],
+      "sources": [
+        "https://github.com/Paskale84/port-openpod-switch2",
+        "https://github.com/Paskale84/port-openpod-switch2/commit/5775937bd0e86ad794978cc5f1afd6923ce66d54",
+        "https://github.com/wberger/open-pod"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/paskale84/port-openpod-switch2",
+        "https://github.com/wberger/open-pod"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/paskale84/port-openpod-switch2",
+          "type": "commit",
+          "identifier": "5775937bd0e86ad794978cc5f1afd6923ce66d54",
+          "url": "https://github.com/Paskale84/port-openpod-switch2/commit/5775937bd0e86ad794978cc5f1afd6923ce66d54"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-29-openscreamer-rally-switch2.md",
       "slug": "openscreamer-rally-switch2",
       "title": "Screamer Rally su Switch 2: il port Vulkan punta ai 60 FPS",
