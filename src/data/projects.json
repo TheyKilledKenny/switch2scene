@@ -7637,15 +7637,15 @@
     "name": "CivSetupWizard",
     "category": "homebrew",
     "author": "kazumogux",
-    "version": "0.2.3",
-    "status": "In sviluppo",
+    "version": "1.1.0",
+    "status": "Release pubblica",
     "description": "La versione 0.2.2 presenta in un’unica interfaccia le fasi di configurazione di un ambiente già esistente per Switch 2.",
     "requirements": "Progetto Windows per ESP32-S3. L’autore documenta il firmware 23.0.1.",
     "details": "Il progetto di kazumogux organizza il lavoro di SeanHeuc in una procedura guidata per Windows. Le schermate distinguono le operazioni che riguardano la scheda esterna da quelle relative alla microSD e alla console. La guida dell’autore, aggiornata il 21 dicembre, descrive anche la gestione di exFAT.",
     "limits": "L’automazione lascia invariati i rischi per la console e i dati. Non ci sono prove di supporto per i firmware 23.5.0 o 23.6.0.",
     "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
-    "releases": "https://github.com/kazumogux/civsetupwizard-esp32",
-    "checkedAt": "2026-12-24",
+    "releases": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-21",
@@ -7654,6 +7654,10 @@
       {
         "date": "2026-12-24",
         "text": "La 0.2.3 rende più visibile la conferma relativa a exFAT. La versione del 22 dicembre aggiorna i componenti inclusi e mette in evidenza la richiesta di conferma sul supporto exFAT. La guida aggiornata il 23 dicembre distingue il pacchetto leggero per chi ha già il runtime desktop .NET 8 da quello che lo include. Il firmware documentato resta il 23.0.1."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 1.1.0 Windows: scelta delle versioni, rilevamento SD in background; autore dichiara due avvii su tre con la combinazione predefinita. Profilo 1.7.8 beta aggiunto in un commit successivo, non nuovo binario."
       }
     ],
     "cover": "images/covers/projects/civsetupwizard-esp32.svg",
@@ -8938,15 +8942,15 @@
     "name": "NS2Upload",
     "category": "homebrew",
     "author": "phantomptr",
-    "version": "0.0.2",
+    "version": "0.0.5",
     "status": "In sviluppo",
     "description": "NS2Upload permette di gestire da browser i backup dei salvataggi di tutti i profili, delle mod e delle configurazioni. Dopo la prima copia, i backup incrementali evitano di duplicare i dati rimasti uguali. I giochi sono esclusi.",
     "requirements": "La prova documentata riguarda il firmware 23.0.1 con kaiHEN 20261208.1. Il PC deve essere raggiungibile dalla console.",
     "details": "Il 23 dicembre lo sviluppatore ha copiato 2,7 GiB in 172 secondi su una sola console e ha ripristinato una cartella e un salvataggio di prova. Per il ripristino occorre confermare sulla console. I dati viaggiano cifrati, ma le copie conservate sul PC restano in chiaro.",
     "limits": "Mancano prove di ripristino dopo una vera interruzione di corrente e verifiche equivalenti su Windows e macOS. Prima di affidare al programma una partita importante, conservate una copia separata.",
     "repository": "https://github.com/phantomptr/ns2upload",
-    "releases": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.2",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.5",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-26",
@@ -8967,6 +8971,10 @@
       {
         "date": "2026-12-27",
         "text": "Con NS2Upload 0.0.2, se un programma tiene aperto un file, il backup salta soltanto quel file e ne segnala il nome. Prima poteva mancare l’intera cartella, compresa quella delle configurazioni quando il menu homebrew era aperto. La versione del 27 dicembre riprende i trasferimenti anche dopo più interruzioni di rete. L’autore chiede di aggiornare sia il programma sul computer sia quello sulla console. Le impostazioni e i backup già creati restano disponibili."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 0.0.5: aggiornamenti su conferma con manifesto firmato Ed25519 e SHA-256 dei pacchetti, aggiornamento componente console e correzione di un caso di trasferimento interrotto. Asset PC e NRO elencati; nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/ns2upload.svg",
@@ -9058,15 +9066,15 @@
     "name": "UltraNX2 Updater",
     "category": "homebrew",
     "author": "Ultra-NX",
-    "version": "1.2.0",
+    "version": "1.3.0",
     "status": "In sviluppo",
     "description": "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. Permette di scegliere tra un file ZIP già presente sulla scheda e una versione pubblicata online.",
     "requirements": "Serve una versione di kaiHEN con supporto alla ricarica a caldo. Il firmware di riferimento è 23.0.1, ma il solo numero del firmware non basta per stabilire se la funzione sia presente.",
     "details": "L’utilità deriva dall’aggiornatore di kaiHEN. Dopo aver copiato i file può chiedere a kaiHEN di ricaricarsi senza un riavvio completo della console.",
     "limits": "L’aggiornamento riguarda i file della raccolta. Il progetto non estende la compatibilità a nuovi firmware. Non abbiamo provato il programma su console.",
     "repository": "https://github.com/Ultra-NX/UltraNX2-Updater",
-    "releases": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.3.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-26",
@@ -9075,6 +9083,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.2.0. Il progetto distribuisce l’aggiornatore in formato NRO. La sua numerazione è indipendente da quella della raccolta UltraNX2."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Release 1.3.0 con NRO, aggiornamento della base a kaiHEN Updater 1.0.1; commit successivo ripristina la possibilità di scegliere una versione precedente della raccolta."
       }
     ],
     "cover": "images/covers/projects/ultranx2-updater.svg",

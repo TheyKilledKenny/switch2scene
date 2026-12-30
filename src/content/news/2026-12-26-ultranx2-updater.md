@@ -5,7 +5,7 @@ description: "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. 
 date: "2026-12-26"
 category: homebrew
 projects: ["ultranx2-updater"]
-sources: ["https://github.com/Ultra-NX/UltraNX2-Updater","https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7","https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0"]
+sources: ["https://github.com/Ultra-NX/UltraNX2-Updater","https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7","https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0","https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.3.0","https://github.com/Ultra-NX/UltraNX2-Updater/commit/cf4109064678e960f4d7180b18042e842407142c"]
 cover: "images/covers/news/ultranx2-updater.svg"
 coverAlt: "UltraNX2 Updater — Aggiornare la raccolta"
 ---
@@ -31,3 +31,9 @@ L’aggiornamento riguarda i file della raccolta. Il progetto non estende la com
 Il progetto distribuisce l’aggiornatore in formato NRO. La sua numerazione è indipendente da quella della raccolta UltraNX2.
 
 [Versione 1.2.0 su GitHub, 26 dicembre 2026](https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0)
+
+## Aggiornamento del 30 dicembre 2026 — La 1.3.0 segue il nuovo updater di kaiHEN
+
+La release del 30 dicembre aggiorna la base del progetto a kaiHEN Updater 1.0.1 e include un NRO. Un commit successivo alla pubblicazione rende esplicita la richiesta di conferma quando la versione disponibile della raccolta è più vecchia di quella installata, consentendo di scegliere se tornare indietro. Questa modifica è nei sorgenti: non è confermata nel pacchetto 1.3.0. Non sono stati verificati nuovi firmware né eseguiti test sulla console.
+
+[Release originale](https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.3.0) · [Modifica nei sorgenti](https://github.com/Ultra-NX/UltraNX2-Updater/commit/cf4109064678e960f4d7180b18042e842407142c)

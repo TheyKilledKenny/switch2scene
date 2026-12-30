@@ -902,7 +902,9 @@
         "https://re-doing.com/civsetupwizard-esp32-kaihen-exfat/",
         "https://github.com/kazumogux/civsetupwizard-esp32",
         "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3",
-        "https://re-doing.com/en/civsetupwizard-esp32-kaihen-exfat-us/"
+        "https://re-doing.com/en/civsetupwizard-esp32-kaihen-exfat-us/",
+        "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.0",
+        "https://github.com/kazumogux/civsetupwizard-esp32/commit/45f9fcfa236aa1a71ab669f62b10984b09a09502"
       ],
       "eventIds": [],
       "repositories": [
@@ -920,11 +922,24 @@
           "type": "release",
           "identifier": "v0.2.3",
           "url": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3"
+        },
+        {
+          "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/kazumogux/civsetupwizard-esp32",
+          "type": "commit",
+          "identifier": "45f9fcfa236aa1a71ab669f62b10984b09a09502",
+          "url": "https://github.com/kazumogux/civsetupwizard-esp32/commit/45f9fcfa236aa1a71ab669f62b10984b09a09502"
         }
       ],
       "versions": [
         "v0.2.2",
-        "v0.2.3"
+        "v0.2.3",
+        "v1.1.0"
       ]
     },
     {
@@ -8074,7 +8089,9 @@
         "https://github.com/phantomptr/ava1",
         "https://github.com/phantomptr/ava1/commit/2a259581f33ea4cae5f389adc2e2b06452f3b029",
         "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.1",
-        "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.2"
+        "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.2",
+        "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.5",
+        "https://github.com/phantomptr/ns2upload/commit/35e9c4aa31d87894f6c942ed4ec335d402ceeb6c"
       ],
       "eventIds": [],
       "repositories": [
@@ -8123,11 +8140,24 @@
           "type": "release",
           "identifier": "v0.0.2",
           "url": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.2"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "release",
+          "identifier": "v0.0.5",
+          "url": "https://github.com/phantomptr/ns2upload/releases/tag/v0.0.5"
+        },
+        {
+          "repository": "https://github.com/phantomptr/ns2upload",
+          "type": "commit",
+          "identifier": "35e9c4aa31d87894f6c942ed4ec335d402ceeb6c",
+          "url": "https://github.com/phantomptr/ns2upload/commit/35e9c4aa31d87894f6c942ed4ec335d402ceeb6c"
         }
       ],
       "versions": [
         "v0.0.1",
-        "v0.0.2"
+        "v0.0.2",
+        "v0.0.5"
       ]
     },
     {
@@ -15887,7 +15917,9 @@
       "sources": [
         "https://github.com/Ultra-NX/UltraNX2-Updater",
         "https://github.com/Ultra-NX/UltraNX2-Updater/commit/ce0e27b6f4db59007a5f544598bd1a93589758e7",
-        "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0"
+        "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0",
+        "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.3.0",
+        "https://github.com/Ultra-NX/UltraNX2-Updater/commit/cf4109064678e960f4d7180b18042e842407142c"
       ],
       "eventIds": [],
       "repositories": [
@@ -15905,10 +15937,23 @@
           "type": "release",
           "identifier": "1.2.0",
           "url": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.2.0"
+        },
+        {
+          "repository": "https://github.com/ultra-nx/ultranx2-updater",
+          "type": "release",
+          "identifier": "1.3.0",
+          "url": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.3.0"
+        },
+        {
+          "repository": "https://github.com/ultra-nx/ultranx2-updater",
+          "type": "commit",
+          "identifier": "cf4109064678e960f4d7180b18042e842407142c",
+          "url": "https://github.com/Ultra-NX/UltraNX2-Updater/commit/cf4109064678e960f4d7180b18042e842407142c"
         }
       ],
       "versions": [
-        "1.2.0"
+        "1.2.0",
+        "1.3.0"
       ]
     },
     {

@@ -5,7 +5,7 @@ description: "La versione 0.2.2 presenta in un’unica interfaccia le fasi di co
 date: "2026-12-21"
 category: homebrew
 projects: ["civsetupwizard-esp32"]
-sources: ["https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2", "https://re-doing.com/civsetupwizard-esp32-kaihen-exfat/", "https://github.com/kazumogux/civsetupwizard-esp32", "https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3", "https://re-doing.com/en/civsetupwizard-esp32-kaihen-exfat-us/"]
+sources: ["https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.2","https://re-doing.com/civsetupwizard-esp32-kaihen-exfat/","https://github.com/kazumogux/civsetupwizard-esp32","https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3","https://re-doing.com/en/civsetupwizard-esp32-kaihen-exfat-us/","https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.0","https://github.com/kazumogux/civsetupwizard-esp32/commit/45f9fcfa236aa1a71ab669f62b10984b09a09502"]
 cover: "images/covers/news/civsetupwizard-esp32.svg"
 coverAlt: "CivSetupWizard — Interfaccia per Windows"
 ---
@@ -27,3 +27,9 @@ Progetto Windows per ESP32-S3. L’autore documenta il firmware 23.0.1. L’auto
 La versione del 22 dicembre aggiorna i componenti inclusi e mette in evidenza la richiesta di conferma sul supporto exFAT. La guida aggiornata il 23 dicembre distingue il pacchetto leggero per chi ha già il runtime desktop .NET 8 da quello che lo include. Il firmware documentato resta il 23.0.1.
 
 [Fonte 1](https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v0.2.3) · [Fonte 2](https://re-doing.com/en/civsetupwizard-esp32-kaihen-exfat-us/)
+
+## Aggiornamento del 30 dicembre 2026 — La 1.1.0 permette di scegliere le versioni
+
+La release Windows del 30 dicembre permette di selezionare le versioni di Civ-Autoloader e kaiHEN disponibili su GitHub e sposta il rilevamento della scheda SD in background per evitare blocchi dell’interfaccia. L’autore riporta due avvii riusciti su tre con Civ-Autoloader 1.7.7 beta e kaiHEN 1.0.0: un test circoscritto, non una garanzia di affidabilità. Un commit successivo aggiunge nei sorgenti il profilo per 1.7.8 beta; non è una nuova release. Sono elencati due ZIP Windows x64, uno con runtime incluso e uno che richiede .NET 8 Desktop Runtime. Il firmware di riferimento documentato resta 23.0.1: nessuna prova di supporto ai firmware successivi alla correzione della vulnerabilità.
+
+[Release originale](https://github.com/kazumogux/civsetupwizard-esp32/releases/tag/v1.1.0) · [Modifica nei sorgenti](https://github.com/kazumogux/civsetupwizard-esp32/commit/45f9fcfa236aa1a71ab669f62b10984b09a09502)
