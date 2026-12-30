@@ -433,15 +433,15 @@
     "name": "N Launcher",
     "category": "loaders",
     "author": "davidkalil10",
-    "version": "0.0.52",
-    "checkedAt": "2026-12-28",
+    "version": "0.0.53",
+    "checkedAt": "2026-12-30",
     "status": "Release pubblica (sperimentale)",
     "description": "Game manager sperimentale con gestione salvataggi SD, mod e profili memoria.",
     "requirements": "kaiHEN compatibile; 20261201.1+ raccomandato per LayeredFS Switch 1 (20261128.1 minimo). Firmware numerico non dichiarato.",
-    "details": "FAT32 split RomFS, isolamento DLC, correzioni memoria grafica e salvataggi Kirby Air Riders. Release 0.0.44–0.0.45: decompressione RomFS, DLC Switch 1 e fix grafico Elden Ring.",
+    "details": "La 0.0.53 estende la scelta della lingua ai due percorsi Switch 1 e riconosce i NUP Switch 2 con tabella dei contenuti finale. 36 titoli Switch 2 dichiarati funzionanti, incluso Indiana Jones.",
     "limits": "Compatibilità dipendente da titolo e donor; risultati dell'autore, non indipendenti. Backup dei salvataggi consigliato.",
     "repository": "https://github.com/davidkalil10/n-launcher",
-    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.52",
+    "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.53",
     "history": [
       {
         "date": "2026-12-19",
@@ -486,6 +486,10 @@
       {
         "date": "2026-12-28",
         "text": "Il progetto riporta una prova riuscita su console di Fallout 4: Anniversary Edition con N Launcher 0.0.52. La tabella aggiornata il 28 dicembre elenca 35 titoli Switch 2 verificati dagli sviluppatori. La raccolta Kingdom Hearts HD 1.5+2.5 ReMIX della prima Switch avvia il menu e crea i dati di salvataggio, ma il passaggio al programma del singolo gioco non funziona ancora."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "0.0.53: lingua di gioco in avvio diretto e LayeredFS Switch 1, supporto NUP con TOC finale, 36 titoli Switch 2 dichiarati funzionanti. Release e asset elencati."
       }
     ],
     "cover": "images/covers/projects/n-launcher.svg",
@@ -8132,19 +8136,23 @@
     "name": "DevilutionX-NX2",
     "category": "porting",
     "author": "cyberpunkych",
-    "version": "Sorgenti",
-    "status": "In sviluppo",
+    "version": "1.5.5-switch2",
+    "status": "Release pubblica (sperimentale)",
     "description": "Il port di cyberpunkych adatta a Switch 2 il motore libero DevilutionX 1.5.5. Per giocare si possono usare i Joy-Con oppure il touchscreen.",
     "requirements": "Occorrono una copia originale di Diablo per PC e una Switch 2 con ambiente homebrew. Hellfire è facoltativo.",
-    "details": "La distinzione fra motore e gioco conta già al primo avvio. Il port contiene il programma che gestisce il mondo di Diablo, mentre grafica, suoni e livelli provengono dalla propria edizione PC. Chi possiede anche Hellfire può usare i dati dell’espansione.",
-    "limits": "La versione 1.5.5 identifica il motore di partenza. Mancano misure indipendenti delle prestazioni sulla console e una verifica del pacchetto di distribuzione.",
+    "details": "Port SDL2/EGL/OunceVK; release del 22 dicembre con NRO e checksum elencati. Multigiocatore disattivato.",
+    "limits": "Funzionamento generico dichiarato su una precedente build; nessun test dettagliato del NRO pubblicato, nessun benchmark indipendente.",
     "repository": "https://github.com/cyberpunkych/DevilutionX-NX2",
-    "releases": "https://github.com/cyberpunkych/DevilutionX-NX2",
-    "checkedAt": "2026-12-24",
+    "releases": "https://github.com/cyberpunkych/DevilutionX-NX2/releases/tag/v1.5.5-switch2",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-24",
         "text": "Il port di cyberpunkych adatta a Switch 2 il motore libero DevilutionX 1.5.5. Per giocare si possono usare i Joy-Con oppure il touchscreen."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Note del 30 dicembre: confermata la release del 22 dicembre con NRO e checksum elencati, multiplayer disattivato, prove hardware dettagliate assenti."
       }
     ],
     "cover": "images/covers/projects/devilutionx-nx2.svg",
@@ -8591,19 +8599,23 @@
     "name": "Moonlight NX2",
     "category": "homebrew",
     "author": "MentallyOverwhelmed",
-    "version": "Sorgenti",
-    "status": "In sviluppo",
+    "version": "1.2.3-netbird",
+    "status": "Release pubblica",
     "description": "Il fork di MentallyOverwhelmed integra il collegamento alla rete privata NetBird nel client di streaming per Switch 2. Il PC continua a eseguire il gioco e la console riceve il video e rimanda i comandi.",
     "requirements": "Servono un computer con Sunshine e una console in grado di eseguire homebrew. Per la modalità remota il progetto usa NetBird.",
-    "details": "In casa il programma conserva la ricerca dei PC sulla rete locale. Per il collegamento remoto propone l’accesso tramite codice QR e la scelta delle rotte. Se i due dispositivi non riescono a comunicare direttamente, la connessione può passare da un server intermedio con un possibile aumento della latenza.",
+    "details": "Prima release con NetBird integrato, stato peer e rotte, ottimizzazioni UDP e chiusura pulita della VPN. NRO e checksum elencati.",
     "limits": "Il fork è separato dal Moonlight NX2 originale. Le prestazioni su una rete domestica non permettono di prevedere il ritardo durante una sessione da fuori casa. Mancano misure indipendenti su console.",
     "repository": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird",
-    "releases": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird",
-    "checkedAt": "2026-12-24",
+    "releases": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/releases/tag/v1.2.3-netbird",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-24",
         "text": "Il fork di MentallyOverwhelmed integra il collegamento alla rete privata NetBird nel client di streaming per Switch 2. Il PC continua a eseguire il gioco e la console riceve il video e rimanda i comandi."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "29 dicembre 22:25 UTC: pubblicata 1.2.3-netbird con NRO, gestione connessioni e chiusura Sunshine/VPN; nessun benchmark indipendente."
       }
     ],
     "cover": "images/covers/projects/moonlight-nx2-netbird.svg",
@@ -10121,15 +10133,15 @@
     "name": "GameNativePC NX2",
     "category": "homebrew",
     "author": "MEGASLAVMAN",
-    "version": "0.0.48 (anteprima)",
+    "version": "0.0.68 (anteprima)",
     "status": "In sviluppo",
-    "description": "La build sperimentale 0.0.48 presenta una libreria con copertine e impostazioni separate per ogni gioco. Il progetto deriva da Steamgrator Wine e punta a eseguire titoli Windows a 64 bit direttamente sulla console.",
-    "requirements": "Per la build del 28 dicembre servono un ambiente homebrew funzionante, i componenti Wine e i file dei propri giochi. Il solo eseguibile NRO non basta.",
-    "details": "Il test documentato riguarda Dale & Dawson. Lo sviluppatore mostra il menu principale, ma la lobby online dipende da Steam e non è disponibile nella prova. Non c’è ancora una lista estesa di giochi verificati.",
-    "limits": "Il progetto è distinto da Ounce86, mostrato da PLK in una dimostrazione separata. I giochi apparsi in quella dimostrazione non provano la compatibilità di GameNativePC.",
+    "description": "Runtime sperimentale per giochi Windows su Switch 2, con libreria locale e primi test a 32 bit.",
+    "requirements": "Switch 2 con kaiHEN funzionante, pacchetto SD Wine/FEX/DXVK e propria copia dei giochi. Firmware numerico non dichiarato.",
+    "details": "FATE: The Traitor Soul a 63–71 FPS dichiarati con modifiche manuali; Venba con audio e prima scena, ma blocchi occasionali; Dale & Dawson solo menu.",
+    "limits": "Prerelease; pacchetto SD non provato su microSD pulita, nessun benchmark indipendente. Non confondere con Ounce86. Compatibilità per titolo.",
     "repository": "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
-    "releases": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-29",
@@ -10138,6 +10150,10 @@
       {
         "date": "2026-12-29",
         "text": "La versione GOG di Venba raggiunge il menu a 60 fps secondo lo sviluppatore. La prova richiede file di Wine a 32 bit che mancano nella versione distribuita e l’audio è disattivato. Il dato riguarda la schermata iniziale. La giocabilità resta da verificare, mentre per Dale & Dawson rimane la dipendenza dai servizi di Steam."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "0.0.68: fix audio float, ritorno alla libreria e primi test 32 bit; FATE 63–71 FPS dichiarati con modifiche manuali. NRO e ZIP SD elencati, installazione pulita non testata."
       }
     ],
     "cover": "images/covers/projects/gamenativepc-nx2.svg",
@@ -10570,19 +10586,23 @@
     "name": "KaiHEN Manager",
     "author": "kusan-reveur",
     "category": "homebrew",
-    "version": "2.3.0",
-    "checkedAt": "2026-12-29",
+    "version": "3.3.0 (beta)",
+    "checkedAt": "2026-12-30",
     "status": "Release sperimentale",
-    "description": "Il fork indipendente di kaiHEN Updater introduce un'interfaccia per scegliere le versioni di kaiHEN e gestire i plugin. La nuova schermata non è ancora stata provata sulla console.",
+    "description": "Gestore indipendente di kaiHEN, fork, plugin e app essenziali con catalogo aggiornabile.",
     "requirements": "Switch 2 con kaiHEN e hbmenu già funzionanti. Firmware di riferimento della scena: 23.0.1; il README non indica un firmware numerico testato per questo programma. Nessun supporto dimostrato per 23.5.0 o 23.6.0.",
-    "details": "Fork indipendente di kaiHEN Updater: selezione delle versioni e dei fork, backup verificato dei file di kaiHEN, ricarica a caldo quando supportata, gestione dei plugin e lettura della blacklist locale. La 2.3.0 mostra le versioni dei plugin quando disponibili.",
-    "limits": "Software beta: l'autore riferisce che la 2.0.0 funziona sulla propria console; la schermata plugin delle versioni successive non è stata verificata su hardware. Rischi di brick, ban e perdita di dati; i backup interni non comprendono i plugin.",
+    "details": "Catalogo remoto di fork e plugin dalla 3.0.0; Sphaira sostituibile a hbmenu dalla 3.1.0; SW2Transfer dalla 3.2.0; avvio delle due app e avvisi autoloader nella 3.3.0. Conserva tre backup dalla 3.0.2.",
+    "limits": "Beta; nuove funzioni della 3.0.0 provate su PC, non confermate su console nelle note. Il catalogo non certifica i plugin; rischio brick, perdita dati e ban. Proteggere SW2Transfer con password.",
     "repository": "https://github.com/kusan-reveur/kaihen-manager",
-    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0",
+    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0",
     "history": [
       {
         "date": "2026-12-29",
         "text": "Pubblicate le versioni 2.0.0–2.3.0 con interfaccia ridisegnata e gestione dei plugin; la release 2.3.0 include il file NRO."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "3.0.0–3.3.0: catalogo aggiornabile, installazione plugin, gestione Sphaira e SW2Transfer, tre backup e avviso autoloader. NRO elencato nella 3.3.0; nuove funzioni non verificate indipendentemente."
       }
     ],
     "cover": "images/covers/projects/kaihen-manager.svg",

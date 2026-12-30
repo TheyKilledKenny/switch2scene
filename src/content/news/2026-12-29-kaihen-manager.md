@@ -1,11 +1,11 @@
 ---
 slug: "kaihen-manager"
-title: "KaiHEN Manager 2.3.0 gestisce versioni, backup e plugin direttamente su Switch 2"
-description: "Il fork indipendente di kaiHEN Updater introduce un'interfaccia per scegliere le versioni di kaiHEN e gestire i plugin. La nuova schermata non è ancora stata provata sulla console."
+title: "KaiHEN Manager 3.3.0: catalogo, Sphaira e SW2Transfer direttamente dalla console"
+description: "Le nuove release aggiungono un catalogo aggiornabile di plugin e fork, la gestione del menu homebrew e delle app essenziali. Il programma resta una beta."
 date: "2026-12-29"
 category: homebrew
 projects: ["kaihen-manager","kaihen-updater"]
-sources: ["https://github.com/kusan-reveur/kaihen-manager","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0"]
+sources: ["https://github.com/kusan-reveur/kaihen-manager","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0","https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2","https://github.com/kusan-reveur/kaihen-catalog"]
 cover: "images/covers/news/kaihen-manager.svg"
 coverAlt: "KaiHEN Manager 2.3.0 — Versioni, backup e plugin"
 ---
@@ -23,3 +23,13 @@ Con la 2.1.0 e la 2.2.0 è arrivata la gestione dei plugin, con avvio, arresto, 
 Switch 2 con kaiHEN e hbmenu già funzionanti. Firmware di riferimento della scena: 23.0.1; il README non indica un firmware numerico testato per questo programma. Nessun supporto dimostrato per 23.5.0 o 23.6.0. Software beta: l'autore riferisce che la 2.0.0 funziona sulla propria console; la schermata plugin delle versioni successive non è stata verificata su hardware. Rischi di brick, ban e perdita di dati; i backup interni non comprendono i plugin. Il README segnala inoltre che Ultrahand richiede kaiHEN 1.0.0, non ancora pubblicato: la presenza di una voce nel menu non dimostra che l'overlay sia utilizzabile. Non abbiamo effettuato test indipendenti su console. Conservare una copia separata della microSD prima di modificare i file.
 
 [Release 2.3.0](https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0) · [Documentazione](https://github.com/kusan-reveur/kaihen-manager)
+
+## Aggiornamento del 30 dicembre 2026 — Dal gestore di aggiornamenti al catalogo delle app
+
+Tra la notte del 29 e la mattina del 30 dicembre il progetto ha pubblicato diverse release, fino alla **3.3.0** (04:44 UTC), con un NRO disponibile. Dalla 3.0.0 il catalogo dei plugin e dei fork viene letto da un repository separato: nuovi elementi possono comparire senza aggiornare Manager. Il primo plugin proposto è Discord Activity. Il catalogo non certifica la sicurezza del codice di terzi.
+
+La 3.1.0 aggiunge Sphaira, anche come menu homebrew sostitutivo, e conserva la scelta durante gli aggiornamenti di kaiHEN. La 3.2.0 aggiunge SW2Transfer; la 3.3.0 permette di aprire entrambe le app dalla lista e ricorda di controllare la compatibilità dell’autoloader prima di riavviare. Dalla 3.0.2 vengono conservati tre backup invece di cinque: quelli più vecchi possono essere eliminati automaticamente.
+
+L’autore avverte che si tratta di software beta e che le nuove funzioni della 3.0.0 erano state provate su PC, non ancora confermate su console. Non è un nuovo exploit e richiede kaiHEN già funzionante. SW2Transfer va protetto con password; l’installazione di componenti di terzi e il collegamento online comportano rischi per dati, console e account.
+
+[Fonte 1](https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0) · [Fonte 2](https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0) · [Fonte 3](https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0) · [Fonte 4](https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0) · [Fonte 5](https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2) · [Fonte 6](https://github.com/kusan-reveur/kaihen-catalog)

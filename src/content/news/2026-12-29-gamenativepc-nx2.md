@@ -1,11 +1,11 @@
 ---
 slug: "gamenativepc-nx2"
-title: "GameNativePC NX2 prova a eseguire giochi Windows senza il client Steam"
-description: "La build sperimentale 0.0.48 presenta una libreria con copertine e impostazioni separate per ogni gioco. Il progetto deriva da Steamgrator Wine e punta a eseguire titoli Windows a 64 bit direttamente sulla console."
+title: "GameNativePC NX2 0.0.68: primi giochi Windows a 32 bit e audio corretto"
+description: "FATE è dichiarato giocabile a 63–71 FPS con modifiche manuali; Venba raggiunge la prima scena con audio. La build rimane sperimentale."
 date: "2026-12-29"
 category: homebrew
 projects: ["gamenativepc-nx2"]
-sources: ["https://github.com/MEGASLAVMAN/GameNativePC-NX2","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48","https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly","https://github.com/MEGASLAVMAN/GameNativePC-NX2#english"]
+sources: ["https://github.com/MEGASLAVMAN/GameNativePC-NX2","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48","https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly","https://github.com/MEGASLAVMAN/GameNativePC-NX2#english","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68"]
 cover: "images/covers/news/gamenativepc-nx2.svg"
 coverAlt: "GameNativePC NX2 — Una libreria locale su Switch 2"
 ---
@@ -33,3 +33,11 @@ La versione GOG di Venba raggiunge il menu a 60 fps secondo lo sviluppatore. La 
 Il dato riguarda la schermata iniziale. La giocabilità resta da verificare, mentre per Dale & Dawson rimane la dipendenza dai servizi di Steam.
 
 [Fonte 1](https://github.com/MEGASLAVMAN/GameNativePC-NX2#english)
+
+## Aggiornamento del 30 dicembre 2026 — FATE e Venba, primi risultati a 32 bit
+
+La prerelease **0.0.68** del 30 dicembre (02:20 UTC) corregge il formato audio usato da Venba e permette di tornare dal gioco alla libreria. L’autore riferisce che FATE: The Traitor Soul, nella versione GOG a 32 bit, è giocabile a 63–71 FPS con audio e modifiche manuali specifiche; queste modifiche non sono ancora automatizzate. Venba raggiunge la prima scena con audio ma può ancora bloccarsi. Dale & Dawson rimane fermo al menu per la dipendenza da Steam.
+
+La release elenca un NRO e un archivio SD con Wine e FEX a 32 e 64 bit e DXVK. L’autore precisa che il pacchetto completo non è stato ancora provato su una microSD pulita. I risultati non sono benchmark indipendenti né prova di compatibilità generale con i giochi Windows. Serve kaiHEN già funzionante; non è indicata una nuova compatibilità firmware. I giochi non sono inclusi.
+
+[Fonte 1](https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68)

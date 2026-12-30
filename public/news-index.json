@@ -1168,14 +1168,31 @@
         "devilutionx-nx2"
       ],
       "sources": [
-        "https://github.com/cyberpunkych/DevilutionX-NX2"
+        "https://github.com/cyberpunkych/DevilutionX-NX2",
+        "https://github.com/cyberpunkych/DevilutionX-NX2/releases/tag/v1.5.5-switch2",
+        "https://github.com/cyberpunkych/DevilutionX-NX2/commit/dcf016603fcb9dc8e47be4f8e611aff4287ef464"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/cyberpunkych/devilutionx-nx2"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/cyberpunkych/devilutionx-nx2",
+          "type": "release",
+          "identifier": "v1.5.5-switch2",
+          "url": "https://github.com/cyberpunkych/DevilutionX-NX2/releases/tag/v1.5.5-switch2"
+        },
+        {
+          "repository": "https://github.com/cyberpunkych/devilutionx-nx2",
+          "type": "commit",
+          "identifier": "dcf016603fcb9dc8e47be4f8e611aff4287ef464",
+          "url": "https://github.com/cyberpunkych/DevilutionX-NX2/commit/dcf016603fcb9dc8e47be4f8e611aff4287ef464"
+        }
+      ],
+      "versions": [
+        "v1.5.5-switch2"
+      ]
     },
     {
       "file": "src/content/news/2026-12-25-devopsnx2.md",
@@ -2585,8 +2602,8 @@
     {
       "file": "src/content/news/2026-12-29-gamenativepc-nx2.md",
       "slug": "gamenativepc-nx2",
-      "title": "GameNativePC NX2 prova a eseguire giochi Windows senza il client Steam",
-      "description": "La build sperimentale 0.0.48 presenta una libreria con copertine e impostazioni separate per ogni gioco. Il progetto deriva da Steamgrator Wine e punta a eseguire titoli Windows a 64 bit direttamente sulla console.",
+      "title": "GameNativePC NX2 0.0.68: primi giochi Windows a 32 bit e audio corretto",
+      "description": "FATE è dichiarato giocabile a 63–71 FPS con modifiche manuali; Venba raggiunge la prima scena con audio. La build rimane sperimentale.",
       "date": "2026-12-29",
       "category": "homebrew",
       "projects": [
@@ -2596,7 +2613,8 @@
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48",
         "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
-        "https://github.com/MEGASLAVMAN/GameNativePC-NX2#english"
+        "https://github.com/MEGASLAVMAN/GameNativePC-NX2#english",
+        "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68"
       ],
       "eventIds": [],
       "repositories": [
@@ -2608,10 +2626,17 @@
           "type": "release",
           "identifier": "v0.0.48",
           "url": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48"
+        },
+        {
+          "repository": "https://github.com/megaslavman/gamenativepc-nx2",
+          "type": "release",
+          "identifier": "v0.0.68",
+          "url": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68"
         }
       ],
       "versions": [
-        "v0.0.48"
+        "v0.0.48",
+        "v0.0.68"
       ]
     },
     {
@@ -4287,8 +4312,8 @@
     {
       "file": "src/content/news/2026-12-29-kaihen-manager.md",
       "slug": "kaihen-manager",
-      "title": "KaiHEN Manager 2.3.0 gestisce versioni, backup e plugin direttamente su Switch 2",
-      "description": "Il fork indipendente di kaiHEN Updater introduce un'interfaccia per scegliere le versioni di kaiHEN e gestire i plugin. La nuova schermata non è ancora stata provata sulla console.",
+      "title": "KaiHEN Manager 3.3.0: catalogo, Sphaira e SW2Transfer direttamente dalla console",
+      "description": "Le nuove release aggiungono un catalogo aggiornabile di plugin e fork, la gestione del menu homebrew e delle app essenziali. Il programma resta una beta.",
       "date": "2026-12-29",
       "category": "homebrew",
       "projects": [
@@ -4300,10 +4325,17 @@
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.3.0",
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.2.0",
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.1.0",
-        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0"
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2",
+        "https://github.com/kusan-reveur/kaihen-catalog"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/kusan-reveur/kaihen-catalog",
         "https://github.com/kusan-reveur/kaihen-manager",
         "https://github.com/ouncebrew/kaihen-updater"
       ],
@@ -4331,13 +4363,48 @@
           "type": "release",
           "identifier": "2.0.0",
           "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/2.0.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "3.3.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.3.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "3.2.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.2.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "3.1.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.1.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "3.0.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "3.0.2",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.0.2"
         }
       ],
       "versions": [
         "2.0.0",
         "2.1.0",
         "2.2.0",
-        "2.3.0"
+        "2.3.0",
+        "3.0.0",
+        "3.0.2",
+        "3.1.0",
+        "3.2.0",
+        "3.3.0"
       ]
     },
     {
@@ -7273,8 +7340,8 @@
     {
       "file": "src/content/news/2026-12-24-moonlight-nx2-netbird.md",
       "slug": "moonlight-nx2-netbird",
-      "title": "Moonlight NX2 integra NetBird per giocare lontano dal PC",
-      "description": "Il fork di MentallyOverwhelmed integra il collegamento alla rete privata NetBird nel client di streaming per Switch 2. Il PC continua a eseguire il gioco e la console riceve il video e rimanda i comandi.",
+      "title": "Moonlight NX2 con NetBird: disponibile la prima release del fork",
+      "description": "La versione 1.2.3-netbird integra la VPN nel client di streaming, con miglioramenti della connessione e NRO pubblicato.",
       "date": "2026-12-24",
       "category": "homebrew",
       "projects": [
@@ -7282,7 +7349,9 @@
       ],
       "sources": [
         "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird",
-        "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/commit/3e6e7e2d7774a1fb8363ac2bcb9105c80a33adaa"
+        "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/commit/3e6e7e2d7774a1fb8363ac2bcb9105c80a33adaa",
+        "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/releases/tag/v1.2.3-netbird",
+        "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/commit/f576d24162873c1435adcebaac4f10b2174fb355"
       ],
       "eventIds": [],
       "repositories": [
@@ -7294,9 +7363,23 @@
           "type": "commit",
           "identifier": "3e6e7e2d7774a1fb8363ac2bcb9105c80a33adaa",
           "url": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/commit/3e6e7e2d7774a1fb8363ac2bcb9105c80a33adaa"
+        },
+        {
+          "repository": "https://github.com/mentallyoverwhelmed/moonlight-nx2-netbird",
+          "type": "release",
+          "identifier": "v1.2.3-netbird",
+          "url": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/releases/tag/v1.2.3-netbird"
+        },
+        {
+          "repository": "https://github.com/mentallyoverwhelmed/moonlight-nx2-netbird",
+          "type": "commit",
+          "identifier": "f576d24162873c1435adcebaac4f10b2174fb355",
+          "url": "https://github.com/MentallyOverwhelmed/moonlight-nx2-netbird/commit/f576d24162873c1435adcebaac4f10b2174fb355"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.2.3-netbird"
+      ]
     },
     {
       "file": "src/content/news/2026-12-19-mtf-recomp.md",
@@ -7478,8 +7561,8 @@
     {
       "file": "src/content/news/2026-12-10-n-launcher-045.md",
       "slug": "n-launcher-045",
-      "title": "N Launcher 0.0.52 permette di scegliere l’overlay per ogni gioco Switch in avvio diretto",
-      "description": "La versione natalizia corregge la scelta del programma nelle edizioni Switch 2 che includono più eseguibili.",
+      "title": "N Launcher 0.0.53: lingua di gioco anche su Switch 1 e supporto NUP con indice finale",
+      "description": "La release del 30 dicembre estende la scelta della lingua ai due percorsi di avvio Switch 1 e corregge il riconoscimento dei contenitori con indice alla fine.",
       "date": "2026-12-10",
       "category": "loaders",
       "projects": [
@@ -7497,7 +7580,9 @@
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.49",
         "https://github.com/davidkalil10/n-launcher/pull/28",
         "https://github.com/davidkalil10/n-launcher/commit/2b1094a84cbfac6ff73e3095034779dd72f14d89",
-        "https://github.com/davidkalil10/n-launcher/commit/a4eef2e91e292c137c55ef361ded73a62a07413a"
+        "https://github.com/davidkalil10/n-launcher/commit/a4eef2e91e292c137c55ef361ded73a62a07413a",
+        "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.53",
+        "https://github.com/davidkalil10/n-launcher/commit/675e2d155ed51bb65a3430c12ca799d0e36e9cfd"
       ],
       "eventIds": [],
       "repositories": [
@@ -7576,6 +7661,18 @@
           "type": "commit",
           "identifier": "a4eef2e91e292c137c55ef361ded73a62a07413a",
           "url": "https://github.com/davidkalil10/n-launcher/commit/a4eef2e91e292c137c55ef361ded73a62a07413a"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "release",
+          "identifier": "v0.0.53",
+          "url": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.53"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/n-launcher",
+          "type": "commit",
+          "identifier": "675e2d155ed51bb65a3430c12ca799d0e36e9cfd",
+          "url": "https://github.com/davidkalil10/n-launcher/commit/675e2d155ed51bb65a3430c12ca799d0e36e9cfd"
         }
       ],
       "versions": [
@@ -7583,7 +7680,8 @@
         "v0.0.45",
         "v0.0.48",
         "v0.0.49",
-        "v0.0.52"
+        "v0.0.52",
+        "v0.0.53"
       ]
     },
     {
