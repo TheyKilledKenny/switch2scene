@@ -5,7 +5,7 @@ description: "Il programma che prepara Super Mario Bros. Wonder per PC ora si co
 date: "2026-12-20"
 category: porting
 projects: ["wondershot"]
-sources: ["https://github.com/Kendoismebutmaybenot/wondershot","https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5","https://recomplauncher.com/game/wondershot","https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99"]
+sources: ["https://github.com/Kendoismebutmaybenot/wondershot","https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5","https://recomplauncher.com/game/wondershot","https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99","https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.7.1","https://github.com/Kendoismebutmaybenot/wondershot/commit/37d871e5e5da7e717ae12bf367baf5138f54b063"]
 cover: "images/covers/news/wondershot.svg"
 coverAlt: "Wondershot — Super Mario Bros. Wonder su PC"
 ---
@@ -27,3 +27,9 @@ La versione Windows è in alpha. Il supporto Linux e le partite online sono sper
 Dalla versione 0.1.4-alpha.5 alcune cartelle di aggiornamento potevano restare sul disco anche a operazione completata. Il 22 dicembre è stata inserita nei sorgenti una correzione per eliminare i file temporanei residui. La modifica riguarda lo spazio occupato sul PC e lascia invariata la grafica del gioco.
 
 [Fonte originale](https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99)
+
+## Aggiornamento del 30 dicembre 2026 — 48 obiettivi e modalità assistita
+
+La release 0.7.1 del 30 dicembre, alle 13:06 UTC, corregge la navigazione verso la modalità assistita dalla mappa. Integra anche le novità della 0.7.0: 48 obiettivi dedicati, consultabili nei menu del gioco, con progressi distinti per utente e segnalazione degli obiettivi ottenuti con mod che cambiano il gameplay. Le modifiche puramente grafiche non li rendono Casual. L'autore dichiara test su Windows con cooperativa simulata; restano da provare una stanza online reale e l'integrazione con RecompLauncher. Pacchetti per Windows e Linux e checksum sono elencati nella release. Occorre ricostruire il gioco con il Builder aggiornato; secondo le note salvataggi e impostazioni vengono conservati.
+
+[Release 0.7.1](https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.7.1)

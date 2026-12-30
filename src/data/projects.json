@@ -2689,7 +2689,7 @@
     "author": "traumzip",
     "category": "porting",
     "version": "0.1.7.1",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-30",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
@@ -2749,6 +2749,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre bl3ff0 ha documentato un fork indipendente di Ounce2NX per Mario Kart World 1.0.0. Nella gara con 24 kart l’autore riporta 28,5–29,8 fps con uscita a 720p. Nelle sessioni lunghe il dato scende a 20–28 fps e peggiora anche la qualità dell’immagine. La prova riguarda una sola Switch OLED da 4 GB con frequenze aumentate. Mancano risultati alle frequenze standard, in modalità TV e su un intero trofeo. Non si può quindi estendere il risultato a tutte le Switch o alle versioni aggiornate del gioco."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il fork di P4rfa1t (distinto dall'upstream di traumzip) ha pubblicato v0.1.8-r3 il 30 dicembre alle 12:10 UTC. Il changelog descrive correzioni delle schermate nere dovute alla gestione dei pool NVN, memoria GPU compressa, swap su SD e ottimizzazioni dei profili di Persona 3 Reload, Fire Emblem: Fortune's Weave, The Adventures of Elliot e PRAGMATA. La release elenca toolkit Windows/Linux, AppImage e NRO con checksum; i test automatici dichiarati nel documento di sviluppo non sostituiscono il collaudo hardware, ancora pendente per la build r3. Non attribuiamo alla nuova versione i benchmark delle build precedenti. Il progetto resta destinato alla prima Switch modificata, non a Switch 2."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
@@ -6212,15 +6216,15 @@
     "name": "Swap2-Native",
     "author": "mamcjr",
     "category": "porting",
-    "version": "0.2.8-beta",
+    "version": "0.2.8.1-beta",
     "status": "Sperimentale",
     "description": "Giochi Switch 2 nativi su Android",
     "requirements": "Android 13+, ARM64, dump personale compatibile; requisiti GPU e RAM variabili.",
-    "details": "Beta 0.2.8: correzioni grafiche, memoria e shader; nuovi profili sperimentali.",
-    "limits": "Test dichiarato su POCO F7 Ultra con Ocarina e Bananza; RE Requiem e FFVII Rebirth non giocabili. Ricostruzione shader al primo avvio.",
+    "details": "Frame generation S2NFG sperimentale per Ocarina of Time; correzione della preparazione di Mario Tennis Fever. Cache grafica ottimizzata nei sorgenti successivi.",
+    "limits": "Test dichiarato su POCO F7 Ultra con Swap2-Turnip: 29 FPS del gioco e 57–60 immagini visualizzate, non aumento della simulazione. Nessuna prova indipendente o APK successivo al merge.",
     "repository": "https://github.com/mamcjr/Swap2-Native",
-    "releases": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8.1-beta",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-18",
@@ -6233,6 +6237,10 @@
       {
         "date": "2026-12-29",
         "text": "La beta del 29 dicembre interviene sui blocchi iniziali di Donkey Kong Bananza, sullo sfarfallio della vegetazione in Ocarina of Time e su una scena nera di Yoshi. Cambia il formato degli shader: al primo avvio ogni gioco deve ricostruire la propria cache. Il sistema gestisce meglio la pressione sulla memoria e alcuni limiti delle GPU Mali."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La pre-release 0.2.8.1-beta, pubblicata il 29 dicembre alle 18:21 UTC, introduce il generatore di fotogrammi S2NFG per Zelda: Ocarina of Time. Su POCO F7 Ultra con Swap2-Turnip l'autore riferisce circa 29 FPS del gioco e 57–60 immagini diverse mostrate al secondo: non aumenta la velocità della simulazione. Ripristinata anche la preparazione grafica di Mario Tennis Fever. APK e checksum sono elencati nella release; non abbiamo provato il pacchetto. Il 30 dicembre, una modifica successiva nei sorgenti verifica un campione della cache prima di rifare il lavoro grafico: sullo stesso telefono l'autore misura 0,6 secondi anziché 15 per Ocarina dopo un aggiornamento dell'app. Il miglioramento non è confermato nell'APK già distribuito e una libreria shader nuova richiede ancora la preparazione completa."
       }
     ],
     "cover": "images/covers/projects/swap2-native.svg",
@@ -7468,15 +7476,15 @@
     "name": "Wondershot",
     "category": "porting",
     "author": "Kendoismebutmaybenot",
-    "version": "0.1.4-alpha.5",
-    "status": "Alpha",
+    "version": "0.7.1",
+    "status": "Release pubblica",
     "description": "Il programma che prepara Super Mario Bros. Wonder per PC ora si controlla anche con il pad. La nuova alpha riguarda Windows e Linux.",
     "requirements": "PC con Vulkan e dati della propria copia di Super Mario Bros. Wonder per Switch 2.",
-    "details": "Con la 0.1.4-alpha.5 del 20 dicembre puoi scorrere i menu del Builder con la croce direzionale o la levetta sinistra. Quando chiudi una finestra, la selezione torna sul pulsante da cui eri partito. Su Windows e Linux sono supportati sia DualSense sia i controller Xbox.",
-    "limits": "La versione Windows è in alpha. Il supporto Linux e le partite online sono sperimentali.",
+    "details": "48 obiettivi integrati e correzione navigazione modalità assistita. Builder Windows e Linux.",
+    "limits": "Test degli obiettivi dichiarati su Windows con cooperativa simulata; stanza online reale e integrazione RecompLauncher ancora non verificate.",
     "repository": "https://github.com/Kendoismebutmaybenot/wondershot",
-    "releases": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5",
-    "checkedAt": "2026-12-22",
+    "releases": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.7.1",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-20",
@@ -7485,6 +7493,10 @@
       {
         "date": "2026-12-22",
         "text": "Dalla versione 0.1.4-alpha.5 alcune cartelle di aggiornamento potevano restare sul disco anche a operazione completata. Il 22 dicembre è stata inserita nei sorgenti una correzione per eliminare i file temporanei residui. La modifica riguarda lo spazio occupato sul PC e lascia invariata la grafica del gioco."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release 0.7.1 del 30 dicembre, alle 13:06 UTC, corregge la navigazione verso la modalità assistita dalla mappa. Integra anche le novità della 0.7.0: 48 obiettivi dedicati, consultabili nei menu del gioco, con progressi distinti per utente e segnalazione degli obiettivi ottenuti con mod che cambiano il gameplay. Le modifiche puramente grafiche non li rendono Casual. L'autore dichiara test su Windows con cooperativa simulata; restano da provare una stanza online reale e l'integrazione con RecompLauncher. Pacchetti per Windows e Linux e checksum sono elencati nella release. Occorre ricostruire il gioco con il Builder aggiornato; secondo le note salvataggi e impostazioni vengono conservati."
       }
     ],
     "cover": "images/covers/projects/wondershot.svg",
@@ -10847,18 +10859,22 @@
     "name": "MuseNX2",
     "author": "amariscalc",
     "category": "homebrew",
-    "version": "0.2.0 (sorgenti)",
+    "version": "0.6.0 (sorgenti; README preview 0.5.0)",
     "status": "In sviluppo",
     "description": "Un homebrew sperimentale prova a collegare ambienti animati e avatar al servizio Muse. Il codice è compilato per Switch 2, ma non ancora collaudato sulla console.",
     "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato. Per collegarsi al servizio Muse occorre un token SDK e un dispositivo Bluetooth per il bridge.",
-    "details": "Video H.264, audio degli ambienti, interfaccia touch/controller, collegamento sperimentale al Muse Gadget SDK.",
-    "limits": "Test su PC con server simulati; nessuna sessione reale Muse o prova su console. Conversazioni vocali non implementate. Nessuna release pubblicata verificata.",
+    "details": "Ambientazioni animate, avatar, conversazioni vocali simulate e bridge di pairing ESP32-S3, Android e macOS in sviluppo.",
+    "limits": "Test su PC con server e microfono simulati; nessuna sessione reale Muse o prova su console. Bluetooth nativo e bridge aggiuntivi non collaudati; nessuna release pubblica verificata.",
     "repository": "https://github.com/amariscalc/MuseNX2",
     "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-30",
         "text": "Un homebrew sperimentale prova a collegare ambienti animati e avatar al servizio Muse. Il codice è compilato per Switch 2, ma non ancora collaudato sulla console. Test su PC con server simulati; nessuna sessione reale Muse o prova su console. Conversazioni vocali non implementate. Nessuna release pubblicata verificata."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il README della preview 0.5.0 descrive conversazioni vocali provate su PC con server e microfono simulati, stanze e avatar personalizzabili. Il commit del 30 dicembre porta il file VERSION a 0.6.0 e aggiunge bridge Android/macOS e tentativi con la radio della console. Non è una release collaudata: audio, microfono, decoder e Bluetooth su Switch 2, oltre a una sessione reale Muse, restano da verificare. Serve un token SDK per il servizio reale; il firmware minimo non è dichiarato."
       }
     ],
     "cover": "images/covers/projects/musenx2.svg",
@@ -11355,5 +11371,28 @@
     ],
     "cover": "images/covers/projects/ounze-hexen2.svg",
     "coverAlt": "oUnZe Hexen II — Hammer of Thyrion"
+  },
+  {
+    "slug": "sw2-notify-lib",
+    "name": "sw2-notify-lib",
+    "author": "ItsNerisma",
+    "category": "homebrew",
+    "version": "0.2.0",
+    "status": "Release pubblica",
+    "description": "La libreria C per NRO e plugin kaiHEN mostra avvisi sulla HOME o sopra un gioco; la versione 0.2.0 aggiunge testo in grassetto e corsivo.",
+    "requirements": "devkitPro (devkitA64, libounce, elf2nso) e libkaihen dal ramo main per compilare; firmware 23.0.1 unico test dichiarato.",
+    "details": "Notifiche configurabili con icona, durata, posizione e barra di avanzamento; supporto grassetto e corsivo; demo NRO.",
+    "limits": "Massimo sei avvisi per homebrew; animazioni sopra giochi non ancora provate; con Ultrahand attivo stile ridotto e file temporanei su SD. Nessun test indipendente.",
+    "repository": "https://github.com/ItsNerisma/sw2-notify-lib",
+    "releases": "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "La 0.2.0 del 29 dicembre alle 10:27 UTC aggiunge grassetto e corsivo; demo NRO pubblica, test dichiarati solo su firmware 23.0.1. Con Ultrahand attivo la grafica è semplificata e vengono usati piccoli file su SD."
+      }
+    ],
+    "cover": "images/covers/projects/sw2-notify-lib.svg",
+    "coverAlt": "sw2-notify-lib — Notifiche per NRO e plugin"
   }
 ]

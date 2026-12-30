@@ -6,7 +6,7 @@ date: "2026-12-18"
 category: porting
 featured: false
 projects: ["swap2-native"]
-sources: ["https://github.com/mamcjr/Swap2-Native","https://github.com/mamcjr/Swap2-Turnip","https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta","https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta"]
+sources: ["https://github.com/mamcjr/Swap2-Native","https://github.com/mamcjr/Swap2-Turnip","https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta","https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta","https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8.1-beta","https://github.com/mamcjr/Swap2-Native/commit/46882ffdcf7f0766471d147311bf1f361bc15ace","https://github.com/mamcjr/Swap2-Native/commit/224df786ce7b4a613863a76743782f2b59c421f7"]
 cover: "images/covers/news/swap2-native.svg"
 coverAlt: "Swap2-Native — Giochi Switch 2 nativi su Android"
 ---
@@ -34,3 +34,9 @@ La beta del 29 dicembre interviene sui blocchi iniziali di Donkey Kong Bananza, 
 Resident Evil Requiem e Final Fantasy VII Rebirth raggiungono le prime scene 3D, rispettivamente a circa 4–13 e 1–4 FPS secondo l'autore: non sono ancora giocabili. Il maintainer dichiara di aver provato questa build su POCO F7 Ultra soltanto con Ocarina of Time e Bananza; le nuove mesh shader di Yoshi non sono state testate su telefono. La release elenca l'APK nelle note con checksum, ma non abbiamo scaricato il pacchetto. Occorrono Android e i dati della propria copia compatibile, non un firmware della console.
 
 [Note della release](https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta)
+
+## Aggiornamento del 30 dicembre 2026 — Frame generation e cache grafica su Android
+
+La pre-release 0.2.8.1-beta, pubblicata il 29 dicembre alle 18:21 UTC, introduce il generatore di fotogrammi S2NFG per Zelda: Ocarina of Time. Su POCO F7 Ultra con Swap2-Turnip l'autore riferisce circa 29 FPS del gioco e 57–60 immagini diverse mostrate al secondo: non aumenta la velocità della simulazione. Ripristinata anche la preparazione grafica di Mario Tennis Fever. APK e checksum sono elencati nella release; non abbiamo provato il pacchetto. Il 30 dicembre, una modifica successiva nei sorgenti verifica un campione della cache prima di rifare il lavoro grafico: sullo stesso telefono l'autore misura 0,6 secondi anziché 15 per Ocarina dopo un aggiornamento dell'app. Il miglioramento non è confermato nell'APK già distribuito e una libreria shader nuova richiede ancora la preparazione completa.
+
+[Pre-release 0.2.8.1-beta](https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8.1-beta) · [Test nei sorgenti del 30 dicembre](https://github.com/mamcjr/Swap2-Native/commit/224df786ce7b4a613863a76743782f2b59c421f7) · [Modifiche al runtime](https://github.com/mamcjr/Swap2-Native/commit/46882ffdcf7f0766471d147311bf1f361bc15ace)

@@ -7700,7 +7700,8 @@
       "sources": [
         "https://github.com/amariscalc/MuseNX2",
         "https://github.com/amariscalc/MuseNX2/commit/6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905",
-        "https://github.com/meta/muse-gadget-sdk"
+        "https://github.com/meta/muse-gadget-sdk",
+        "https://github.com/amariscalc/MuseNX2/commit/2c926729e1b3d9714ca6ca7cebab6bb474cfdb37"
       ],
       "eventIds": [],
       "repositories": [
@@ -7713,6 +7714,12 @@
           "type": "commit",
           "identifier": "6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905",
           "url": "https://github.com/amariscalc/MuseNX2/commit/6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905"
+        },
+        {
+          "repository": "https://github.com/amariscalc/musenx2",
+          "type": "commit",
+          "identifier": "2c926729e1b3d9714ca6ca7cebab6bb474cfdb37",
+          "url": "https://github.com/amariscalc/MuseNX2/commit/2c926729e1b3d9714ca6ca7cebab6bb474cfdb37"
         }
       ],
       "versions": []
@@ -11195,12 +11202,15 @@
         "https://github.com/jerbanpls/pkp2nx-rw/commit/05e4e76bf9e1df3a88989327e6572bc1edcf663c",
         "https://github.com/traumzip/Ounce2NX/commit/26325aa4f36d02e3d9458894a9d510ef5d4d7cec",
         "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld",
-        "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld/commit/de5e2f3f125084fbd83f3ea711f7f30761319f7c"
+        "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld/commit/de5e2f3f125084fbd83f3ea711f7f30761319f7c",
+        "https://github.com/P4rfa1t/Ounce2NX/releases/tag/v0.1.8-r3",
+        "https://github.com/P4rfa1t/Ounce2NX/commit/14a9b632d5aff8955fb721c7bebfec6a330c343c"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/bl3ff0/ounce2nx-mariokartworld",
         "https://github.com/jerbanpls/pkp2nx-rw",
+        "https://github.com/p4rfa1t/ounce2nx",
         "https://github.com/ralphelmurr/ounce2nx-lsfg",
         "https://github.com/traumzip/ounce2nx"
       ],
@@ -11360,6 +11370,18 @@
           "type": "commit",
           "identifier": "de5e2f3f125084fbd83f3ea711f7f30761319f7c",
           "url": "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld/commit/de5e2f3f125084fbd83f3ea711f7f30761319f7c"
+        },
+        {
+          "repository": "https://github.com/p4rfa1t/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.8-r3",
+          "url": "https://github.com/P4rfa1t/Ounce2NX/releases/tag/v0.1.8-r3"
+        },
+        {
+          "repository": "https://github.com/p4rfa1t/ounce2nx",
+          "type": "commit",
+          "identifier": "14a9b632d5aff8955fb721c7bebfec6a330c343c",
+          "url": "https://github.com/P4rfa1t/Ounce2NX/commit/14a9b632d5aff8955fb721c7bebfec6a330c343c"
         }
       ],
       "versions": [
@@ -11371,6 +11393,7 @@
         "v0.1.5",
         "v0.1.6",
         "v0.1.6.3",
+        "v0.1.8-r3",
         "vPKP1.1",
         "vPKP1.3.2"
       ]
@@ -14490,6 +14513,43 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-30-sw2-notify-lib.md",
+      "slug": "sw2-notify-lib",
+      "title": "sw2-notify-lib: notifiche personalizzate per gli homebrew Switch 2",
+      "description": "La libreria C per NRO e plugin kaiHEN mostra avvisi sulla HOME o sopra un gioco; la versione 0.2.0 aggiunge testo in grassetto e corsivo.",
+      "date": "2026-12-30",
+      "category": "homebrew",
+      "projects": [
+        "sw2-notify-lib"
+      ],
+      "sources": [
+        "https://github.com/ItsNerisma/sw2-notify-lib",
+        "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0",
+        "https://github.com/ItsNerisma/sw2-notify-lib/commit/4fe5476f520fb504411766c1199d631935687b1d"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsnerisma/sw2-notify-lib"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/itsnerisma/sw2-notify-lib",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-notify-lib",
+          "type": "commit",
+          "identifier": "4fe5476f520fb504411766c1199d631935687b1d",
+          "url": "https://github.com/ItsNerisma/sw2-notify-lib/commit/4fe5476f520fb504411766c1199d631935687b1d"
+        }
+      ],
+      "versions": [
+        "v0.2.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-06-sw2-nro-forwarder-111-menu-home.md",
       "slug": "sw2-nro-forwarder-111-menu-home",
       "title": "SW2 NRO Forwarder 1.1.1: homebrew direttamente dal menu HOME",
@@ -14815,7 +14875,10 @@
         "https://github.com/mamcjr/Swap2-Native",
         "https://github.com/mamcjr/Swap2-Turnip",
         "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.7-beta",
-        "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta"
+        "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta",
+        "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8.1-beta",
+        "https://github.com/mamcjr/Swap2-Native/commit/46882ffdcf7f0766471d147311bf1f361bc15ace",
+        "https://github.com/mamcjr/Swap2-Native/commit/224df786ce7b4a613863a76743782f2b59c421f7"
       ],
       "eventIds": [],
       "repositories": [
@@ -14834,11 +14897,30 @@
           "type": "release",
           "identifier": "v0.2.8-beta",
           "url": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta"
+        },
+        {
+          "repository": "https://github.com/mamcjr/swap2-native",
+          "type": "release",
+          "identifier": "v0.2.8.1-beta",
+          "url": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8.1-beta"
+        },
+        {
+          "repository": "https://github.com/mamcjr/swap2-native",
+          "type": "commit",
+          "identifier": "46882ffdcf7f0766471d147311bf1f361bc15ace",
+          "url": "https://github.com/mamcjr/Swap2-Native/commit/46882ffdcf7f0766471d147311bf1f361bc15ace"
+        },
+        {
+          "repository": "https://github.com/mamcjr/swap2-native",
+          "type": "commit",
+          "identifier": "224df786ce7b4a613863a76743782f2b59c421f7",
+          "url": "https://github.com/mamcjr/Swap2-Native/commit/224df786ce7b4a613863a76743782f2b59c421f7"
         }
       ],
       "versions": [
         "v0.2.7-beta",
-        "v0.2.8-beta"
+        "v0.2.8-beta",
+        "v0.2.8.1-beta"
       ]
     },
     {
@@ -16785,7 +16867,9 @@
         "https://github.com/Kendoismebutmaybenot/wondershot",
         "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.1.4-alpha.5",
         "https://recomplauncher.com/game/wondershot",
-        "https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99"
+        "https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99",
+        "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.7.1",
+        "https://github.com/Kendoismebutmaybenot/wondershot/commit/37d871e5e5da7e717ae12bf367baf5138f54b063"
       ],
       "eventIds": [],
       "repositories": [
@@ -16803,10 +16887,23 @@
           "type": "commit",
           "identifier": "f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99",
           "url": "https://github.com/Kendoismebutmaybenot/wondershot/commit/f6e8a052199c3b1d226ff6d1cc0011ce69ff6f99"
+        },
+        {
+          "repository": "https://github.com/kendoismebutmaybenot/wondershot",
+          "type": "release",
+          "identifier": "v0.7.1",
+          "url": "https://github.com/Kendoismebutmaybenot/wondershot/releases/tag/v0.7.1"
+        },
+        {
+          "repository": "https://github.com/kendoismebutmaybenot/wondershot",
+          "type": "commit",
+          "identifier": "37d871e5e5da7e717ae12bf367baf5138f54b063",
+          "url": "https://github.com/Kendoismebutmaybenot/wondershot/commit/37d871e5e5da7e717ae12bf367baf5138f54b063"
         }
       ],
       "versions": [
-        "v0.1.4-alpha.5"
+        "v0.1.4-alpha.5",
+        "v0.7.1"
       ]
     },
     {
