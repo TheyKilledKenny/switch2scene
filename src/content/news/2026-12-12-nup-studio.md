@@ -6,7 +6,7 @@ date: "2026-12-12"
 category: pc-accessori
 featured: false
 projects: ["nup-studio"]
-sources: ["https://github.com/darkuser89/NUP-NX2","https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14"]
+sources: ["https://github.com/darkuser89/NUP-NX2","https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14","https://github.com/darkuser89/NUP-NX2/releases/tag/v1.7.4","https://github.com/darkuser89/NUP-NX2/commit/6d6fa79dffd42ec93474569a6e3d44b69d7e15da"]
 cover: "images/covers/news/nup-studio.svg"
 coverAlt: "NUP Studio — Gestione NUP su macOS"
 ---
@@ -46,3 +46,9 @@ La versione 1.5.14 del 27 dicembre permette di rinominare archivi NUP e cartelle
 Se il server assegna un nuovo identificativo al file, NUP Studio controlla se può ancora annullare la modifica. Salta i nomi già occupati e i file cambiati dopo la visualizzazione dell’anteprima.
 
 [Fonte 1](https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14)
+
+## Aggiornamento del 30 dicembre 2026 — La 1.7.4 protegge gli originali e migliora la gestione dei NAS
+
+La release del 30 dicembre alle 05:49 UTC (build 67) migliora l'annullamento delle rinomine su SMB e verifica con SHA-256 le copie modificate se i timestamp non coincidono. Le riparazioni rifiutano associazioni ambigue tra gioco base e DLC; se cambia la cartella di destinazione durante la conversione in serie, l'originale viene conservato. Migliorano inoltre la gestione della coda e l'aggiornamento dei metadati offline. La modalità di riparazione automatica può modificare anche identificativi inseriti manualmente: è disponibile la modalità sola lettura. Il pacchetto ZIP con checksum è pubblicato per Apple Silicon, macOS 14 o successivo. Non abbiamo eseguito i test di regressione o verificato la firma del binario.
+
+[Release 1.7.4](https://github.com/darkuser89/NUP-NX2/releases/tag/v1.7.4) · [Fonte 2](https://github.com/darkuser89/NUP-NX2/commit/6d6fa79dffd42ec93474569a6e3d44b69d7e15da)

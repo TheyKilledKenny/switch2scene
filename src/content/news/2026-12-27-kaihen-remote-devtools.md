@@ -5,7 +5,7 @@ description: "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un pl
 date: "2026-12-27"
 category: homebrew
 projects: ["kaihen-remote-devtools"]
-sources: ["https://github.com/ItsNerisma/kaihen-remote-devtools","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-notify-lib","https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0"]
+sources: ["https://github.com/ItsNerisma/kaihen-remote-devtools","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-notify-lib","https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a"]
 cover: "images/covers/news/kaihen-remote-devtools.svg"
 coverAlt: "kaiHEN Remote DevTools — Plugin e schermate dal PC"
 ---
@@ -31,3 +31,9 @@ La release del 29 dicembre aggiunge la registrazione dello schermo da terminale,
 Le notifiche arrivano da sw2-notify-lib, libreria C dello stesso autore utilizzabile anche in altri plugin e NRO. La sua release 0.2.0 del 29 dicembre aggiunge grassetto e corsivo; con Ultrahand attivo le notifiche vengono delegate all'overlay senza formattazione. Le build della libreria 0.1.0 e 0.2.0 non possono visualizzare contemporaneamente le proprie schede. L'autore dichiara test solo su firmware 23.0.1; le animazioni sovrapposte ai giochi non sono ancora verificate. Il servizio remoto resta privo di autenticazione: utilizzarlo esclusivamente su una rete fidata.
 
 [Fonte 1](https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0) · [Fonte 2](https://github.com/ItsNerisma/sw2-notify-lib) · [Fonte 3](https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0)
+
+## Aggiornamento del 30 dicembre 2026 — La 0.4.0 porta diagnostica CPU, memoria e controller virtuale
+
+La release pubblicata il 30 dicembre alle 09:22 UTC aggiunge sequenze di input con pulsanti, stick e attese, utili per riprodurre problemi in modo ripetibile. Il client può esaminare codice e dati dell'applicazione in esecuzione e campionare intervalli di memoria; la memoria heap non è leggibile e il comando per l'heap FS è disabilitato. Il monitor mostra il carico dei core accessibili al plugin: serve kaiHEN 1.0.0 o successivo e il runtime multicore per avere una visione completa. Per le altre funzioni il README indica almeno il commit 4ca9fe7 di kaiHEN e Node.js 22 sul PC. Sono pubblicati il plugin NSO e il pacchetto del client; non abbiamo provato i binari. Mancano ancora i crash report. Il servizio non ha autenticazione, quindi va confinato a una rete fidata.
+
+[Release 0.4.0](https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0) · [Fonte 2](https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a)

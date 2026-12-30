@@ -4848,15 +4848,15 @@
     "name": "Dozer 0.2.9",
     "author": "Mvii7",
     "category": "pc-accessori",
-    "version": "0.4.2",
-    "checkedAt": "2026-12-29",
+    "version": "0.4.3",
+    "checkedAt": "2026-12-30",
     "status": "Progetto pubblico",
     "description": "Emulazione Switch 2 su PC",
     "requirements": "Windows 10/11 x64, GPU Vulkan, dump propri.",
     "details": "Dozer è una preview di emulatore per Windows orientata a Donkey Kong Bananza. Include interfaccia Qt e opzioni di tuning. L'autore riporta 60 FPS con preset prestazioni su Ryzen 7 5700X3D e RTX 5070 Ti, con cali fino a 30 FPS nelle scene pesanti. La 0.2.9 introduce NVIDIA Reflex tramite Vulkan, con limitatore FPS associato e sincronizzazione degli eventi verticali emulati tra 20 e 60 FPS. La 0.2.8 aveva già reso predefinita la decodifica video GPU e modificato il frame pacing. Sono interventi sul ritmo dei fotogrammi, non una garanzia di prestazioni superiori. La PR 238 integrata il 14 dicembre ottimizza le scritture brevi, la cache della memoria GPU e la sincronizzazione dei buffer. Non è disponibile un benchmark finale che quantifichi il beneficio nei giochi.",
     "limits": "Solo GPU NVIDIA provate secondo la documentazione; risultati non indipendenti e non generalizzabili.",
     "repository": "https://github.com/Mvii7/Dozer",
-    "releases": "https://github.com/Mvii7/Dozer/releases/tag/v0.4.2",
+    "releases": "https://github.com/Mvii7/Dozer/releases/tag/v0.4.3",
     "history": [
       {
         "date": "2026-12-18",
@@ -4889,6 +4889,10 @@
       {
         "date": "2026-12-29",
         "text": "Gli sviluppatori aggiungono Hyrule Warriors Age of Imprisonment e Ocarina of Time all’elenco dei giochi supportati. Per The Duskbloods compaiono opzioni sperimentali per aumentare la risoluzione. La release del 27 dicembre modifica anche la gestione dinamica degli FPS in Mario Kart World. Il supporto per Mac con chip Apple Silicon rimane sperimentale e l’autore non ha eseguito test su questi computer."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release del 29 dicembre alle 19:00 UTC aggiunge Fast Fusion, Mario Tennis Fever e Star Fox all'elenco di titoli supportati secondo gli sviluppatori. Migliorano la lettura dei dati, il traduttore dynarmic e la presentazione HDR10. Nei sorgenti del 30 dicembre arrivano anche ottimizzazioni per evitare chiamate grafiche indirette senza oggetti da disegnare: il progetto riporta circa il 19% di draw call in meno e 0,8 ms per fotogramma risparmiati in gare pesanti di Mario Kart World. Un altro intervento riduce attese nella sincronizzazione delle query grafiche. Questi risultati appartengono ai test del progetto, non sono un aumento FPS garantito e non attestano una nuova release successiva alla 0.4.3."
       }
     ],
     "cover": "images/covers/projects/dozer.svg",
@@ -4899,15 +4903,15 @@
     "name": "NUP Studio",
     "author": "darkuser89",
     "category": "pc-accessori",
-    "version": "1.5.14",
-    "checkedAt": "2026-12-27",
+    "version": "1.7.4",
+    "checkedAt": "2026-12-30",
     "status": "Progetto pubblico",
     "description": "Gestione NUP su macOS",
     "requirements": "Mac Apple Silicon, macOS 14 o successivo.",
     "details": "Applicazione SwiftUI per contenitori NUP del progetto a55uka/nup. Permette di esplorare pacchetti, modificare metadati, verificare SHA-256 e diagnosticare errori. Le riparazioni non ricostruiscono contenuti danneggiati inventando dati.",
     "limits": "App firmata ad hoc, non notarizzata; nessuna garanzia di recupero dei dati corrotti.",
     "repository": "https://github.com/darkuser89/NUP-NX2",
-    "releases": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14",
+    "releases": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.7.4",
     "history": [
       {
         "date": "2026-12-12",
@@ -4924,6 +4928,10 @@
       {
         "date": "2026-12-27",
         "text": "La versione 1.5.14 del 27 dicembre permette di rinominare archivi NUP e cartelle dei giochi anche su condivisioni SMB che non supportano la rinomina esclusiva. I dati dei giochi restano al loro posto sul NAS. Se il server assegna un nuovo identificativo al file, NUP Studio controlla se può ancora annullare la modifica. Salta i nomi già occupati e i file cambiati dopo la visualizzazione dell’anteprima."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release del 30 dicembre alle 05:49 UTC (build 67) migliora l'annullamento delle rinomine su SMB e verifica con SHA-256 le copie modificate se i timestamp non coincidono. Le riparazioni rifiutano associazioni ambigue tra gioco base e DLC; se cambia la cartella di destinazione durante la conversione in serie, l'originale viene conservato. Migliorano inoltre la gestione della coda e l'aggiornamento dei metadati offline. La modalità di riparazione automatica può modificare anche identificativi inseriti manualmente: è disponibile la modalità sola lettura. Il pacchetto ZIP con checksum è pubblicato per Apple Silicon, macOS 14 o successivo. Non abbiamo eseguito i test di regressione o verificato la firma del binario."
       }
     ],
     "cover": "images/covers/projects/nup-studio.svg",
@@ -8608,19 +8616,23 @@
     "name": "Flipendo HP2",
     "category": "porting",
     "author": "cyberpunkych",
-    "version": "Sorgenti",
-    "status": "In sviluppo",
+    "version": "1.0.3",
+    "status": "Release pubblica (sperimentale)",
     "description": "Dopo La Pietra Filosofale, il progetto Flipendo arriva al secondo capitolo di Harry Potter. Il 24 dicembre cyberpunkych ha pubblicato i sorgenti del port dedicato alla Camera dei Segreti.",
     "requirements": "Occorrono una Switch 2 con ambiente homebrew e una copia personale della versione PC del 2002. Il repository non include mappe, filmati o altri dati del gioco.",
     "details": "Il motore si basa su SurrealEngine e legge le mappe e i contenuti del gioco per PC. La documentazione descrive il menu e la gestione dei salvataggi. Questo progetto ha un eseguibile dedicato, distinto da quello per il primo episodio.",
-    "limits": "Il codice è pubblico. Non abbiamo verificato il pacchetto compilato né la possibilità di completare l’intera avventura sulla console.",
+    "limits": "Test dichiarati di persistenza dei progressi; nessun test completo, dock o FPS misurato.",
     "repository": "https://github.com/cyberpunkych/hp2-nx2",
-    "releases": "https://github.com/cyberpunkych/hp2-nx2",
-    "checkedAt": "2026-12-24",
+    "releases": "https://github.com/cyberpunkych/hp2-nx2/releases/tag/v1.0.3",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-24",
         "text": "Dopo La Pietra Filosofale, il progetto Flipendo arriva al secondo capitolo di Harry Potter. Il 24 dicembre cyberpunkych ha pubblicato i sorgenti del port dedicato alla Camera dei Segreti."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release del 30 dicembre alle 00:00 UTC corregge un problema nella scrittura sulla microSD: i file con lo stato del castello e dei dintorni potevano risultare vuoti, causando la perdita di progressi quando si tornava in una zona. La nuova versione controlla la scrittura prima di sostituire i file precedenti e protegge anche l'immagine del salvataggio. Lo sviluppatore dichiara prove su Switch 2 con un forziere già aperto e una scena già completata, conservati dopo uscita e caricamento, oltre a 54 test desktop superati. Non risultano test di un'intera partita, della modalità dock o misure FPS. Lo stato già perso con una vecchia versione non è recuperabile. Il pacchetto NRO e i checksum sono disponibili; occorrono i propri dati originali PC con il file System/Game.exe."
       }
     ],
     "cover": "images/covers/projects/hp2-nx2.svg",
@@ -9573,15 +9585,15 @@
     "name": "kaiHEN Remote DevTools",
     "category": "homebrew",
     "author": "ItsNerisma",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "status": "In sviluppo",
     "description": "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un plugin può riavviarlo dal computer e catturare una schermata del gioco o della HOME senza passare ogni volta dai menu della console.",
-    "requirements": "La versione 0.1.0 del 27 dicembre richiede una build recente di kaiHEN. Lo sviluppatore specifica che la 20261201.1 è troppo vecchia. Sul computer serve Node.js 22 o successivo.",
+    "requirements": "kaiHEN almeno commit 4ca9fe7; monitor CPU richiede 1.0.0 o successivo. Node.js 22+ sul PC.",
     "details": "Il progetto di ItsNerisma abbina un plugin per Switch 2 a un programma da terminale. Dal PC si possono controllare i plugin in esecuzione e trasferire file sulla microSD. I comandi consentono anche di cancellare intere cartelle.",
     "limits": "Il servizio accetta comandi senza autenticazione. Chi riesce a raggiungerlo sulla rete può controllarlo. L’autore raccomanda di usarlo soltanto su reti fidate.",
     "repository": "https://github.com/ItsNerisma/kaihen-remote-devtools",
-    "releases": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
@@ -9590,6 +9602,10 @@
       {
         "date": "2026-12-29",
         "text": "0.3.0: registrazione senza audio 1080p30/720p60 via PC con FFmpeg; test dichiarato su kaiHEN main del 19 dicembre. sw2-notify-lib 0.2.0 aggiunge formattazione; test dichiarati su 23.0.1."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release pubblicata il 30 dicembre alle 09:22 UTC aggiunge sequenze di input con pulsanti, stick e attese, utili per riprodurre problemi in modo ripetibile. Il client può esaminare codice e dati dell'applicazione in esecuzione e campionare intervalli di memoria; la memoria heap non è leggibile e il comando per l'heap FS è disabilitato. Il monitor mostra il carico dei core accessibili al plugin: serve kaiHEN 1.0.0 o successivo e il runtime multicore per avere una visione completa. Per le altre funzioni il README indica almeno il commit 4ca9fe7 di kaiHEN e Node.js 22 sul PC. Sono pubblicati il plugin NSO e il pacchetto del client; non abbiamo provato i binari. Mancano ancora i crash report. Il servizio non ha autenticazione, quindi va confinato a una rete fidata."
       }
     ],
     "cover": "images/covers/projects/kaihen-remote-devtools.svg",
@@ -10054,11 +10070,15 @@
     "limits": "Se manca l’orologio o la scrittura fallisce, il programma prosegue senza salvare quella riga. I vecchi registri non vengono eliminati automaticamente.",
     "repository": "https://github.com/ItsNerisma/sw2-log-lib",
     "releases": "https://github.com/ItsNerisma/sw2-log-lib",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-28",
         "text": "Con sw2-log-lib gli sviluppatori di applicazioni basate su libounce possono conservare sulla microSD una cronologia dei messaggi prodotti dal proprio programma."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Un secondo commit del 28 dicembre permette di riutilizzare la sessione dell'orologio già posseduta da un NRO, evitando di imporre il collegamento al modulo temporale di libounce quando non serve. È una modifica destinata agli sviluppatori che integrano la libreria, non un nuovo programma da installare. Nessuna nuova release binaria verificata."
       }
     ],
     "cover": "images/covers/projects/sw2-log-lib.svg",
@@ -10092,15 +10112,15 @@
     "name": "sw2-home-tiles",
     "category": "homebrew",
     "author": "ItsNerisma",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "status": "In sviluppo",
     "description": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew.",
     "requirements": "Firmware 23.0.1 e build recente kaiHEN main; compatibilità con 1.0.0 non esplicitamente testata nelle note.",
     "details": "La 0.3.0 migliora la compatibilità NRO e corregge l'avvio di alcuni titoli installati e cartucce aggiornate; non lascia più salvataggi vuoti propri.",
     "limits": "Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni. Scrive nel database titoli: backup della configurazione consigliato; il contenuto resta installato dopo lo spegnimento.",
     "repository": "https://github.com/ItsNerisma/sw2-home-tiles",
-    "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-29",
@@ -10113,6 +10133,10 @@
       {
         "date": "2026-12-29",
         "text": "La release 0.3.0 del 29 dicembre (19:45 UTC) corregge un problema che impediva l'avvio di alcune cartucce con aggiornamenti e di alcuni titoli installati mentre Home Tiles era attivo. Gli NRO ricevono ora un ambiente, una gestione della memoria e un'interfaccia simili a quelli di hbloader. Il plugin elimina soltanto il salvataggio vuoto che ha creato, preservando quelli utilizzati da giochi e homebrew. Sono disponibili il plugin NSO e il gestore NRO opzionale. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main; non dichiara esplicitamente un test con la nuova 1.0.0. Le correzioni non sono state verificate indipendentemente. Restano valide le precauzioni relative al database dei titoli."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release del 30 dicembre alle 09:46 UTC introduce un ordine personalizzato opzionale tramite l'app complementare. Si può mantenere in testa l'ultima app o gioco utilizzato oppure scegliere una disposizione fissa; disattivando la funzione si torna all'ordine nativo senza perdere la configurazione. Il plugin applica la disposizione mentre un'app è in esecuzione e riutilizza le informazioni della HOME se nulla è cambiato. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main. Restano le precauzioni per il database titoli e l'assenza di prove indipendenti."
       }
     ],
     "cover": "images/covers/projects/sw2-home-tiles.svg",

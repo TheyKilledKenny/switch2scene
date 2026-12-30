@@ -5,7 +5,7 @@ description: "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere 
 date: "2026-12-29"
 category: homebrew
 projects: ["sw2-home-tiles"]
-sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0"]
+sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0","https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1"]
 cover: "images/covers/news/sw2-home-tiles.svg"
 coverAlt: "sw2-home-tiles — Una tessera per ogni app"
 ---
@@ -33,3 +33,9 @@ Le note originali della 0.1.0 indicano espressamente il firmware 23.0.1 e una bu
 La release 0.3.0 del 29 dicembre (19:45 UTC) corregge un problema che impediva l'avvio di alcune cartucce con aggiornamenti e di alcuni titoli installati mentre Home Tiles era attivo. Gli NRO ricevono ora un ambiente, una gestione della memoria e un'interfaccia simili a quelli di hbloader. Il plugin elimina soltanto il salvataggio vuoto che ha creato, preservando quelli utilizzati da giochi e homebrew. Sono disponibili il plugin NSO e il gestore NRO opzionale. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main; non dichiara esplicitamente un test con la nuova 1.0.0. Le correzioni non sono state verificate indipendentemente. Restano valide le precauzioni relative al database dei titoli.
 
 [Release 0.3.0]( https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0)
+
+## Aggiornamento del 30 dicembre 2026 — La 0.4.0 permette di ordinare le tessere della HOME
+
+La release del 30 dicembre alle 09:46 UTC introduce un ordine personalizzato opzionale tramite l'app complementare. Si può mantenere in testa l'ultima app o gioco utilizzato oppure scegliere una disposizione fissa; disattivando la funzione si torna all'ordine nativo senza perdere la configurazione. Il plugin applica la disposizione mentre un'app è in esecuzione e riutilizza le informazioni della HOME se nulla è cambiato. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main. Restano le precauzioni per il database titoli e l'assenza di prove indipendenti.
+
+[Release 0.4.0](https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0) · [Fonte 2](https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1)

@@ -1330,7 +1330,10 @@
         "https://github.com/Mvii7/Dozer/commit/e473594642d9c1e24bc6e1bfcc7269161046d9f8",
         "https://github.com/Mvii7/Dozer/releases/tag/v0.3.1",
         "https://github.com/Mvii7/Dozer/releases/tag/v0.3.0",
-        "https://github.com/Mvii7/Dozer/releases/tag/v0.4.2"
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.4.2",
+        "https://github.com/Mvii7/Dozer/releases/tag/v0.4.3",
+        "https://github.com/Mvii7/Dozer/commit/62790a0ce649ae48441c3a5ba6d79a1866f47e02",
+        "https://github.com/Mvii7/Dozer/commit/985f25bb62a7a4bee76ce929690a975d8b7a3ec5"
       ],
       "eventIds": [],
       "repositories": [
@@ -1384,13 +1387,32 @@
           "type": "release",
           "identifier": "v0.4.2",
           "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.4.2"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "release",
+          "identifier": "v0.4.3",
+          "url": "https://github.com/Mvii7/Dozer/releases/tag/v0.4.3"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "commit",
+          "identifier": "62790a0ce649ae48441c3a5ba6d79a1866f47e02",
+          "url": "https://github.com/Mvii7/Dozer/commit/62790a0ce649ae48441c3a5ba6d79a1866f47e02"
+        },
+        {
+          "repository": "https://github.com/mvii7/dozer",
+          "type": "commit",
+          "identifier": "985f25bb62a7a4bee76ce929690a975d8b7a3ec5",
+          "url": "https://github.com/Mvii7/Dozer/commit/985f25bb62a7a4bee76ce929690a975d8b7a3ec5"
         }
       ],
       "versions": [
         "v0.2.10",
         "v0.3.0",
         "v0.3.1",
-        "v0.4.2"
+        "v0.4.2",
+        "v0.4.3"
       ]
     },
     {
@@ -3648,7 +3670,9 @@
       ],
       "sources": [
         "https://github.com/cyberpunkych/hp2-nx2",
-        "https://github.com/cyberpunkych/hp2-nx2/commit/86e58140649cb4c35d673908c257d81e783ddce9"
+        "https://github.com/cyberpunkych/hp2-nx2/commit/86e58140649cb4c35d673908c257d81e783ddce9",
+        "https://github.com/cyberpunkych/hp2-nx2/releases/tag/v1.0.3",
+        "https://github.com/cyberpunkych/hp2-nx2/commit/b577a2af036b7e57700fa710008cc118d075d8c7"
       ],
       "eventIds": [],
       "repositories": [
@@ -3660,9 +3684,23 @@
           "type": "commit",
           "identifier": "86e58140649cb4c35d673908c257d81e783ddce9",
           "url": "https://github.com/cyberpunkych/hp2-nx2/commit/86e58140649cb4c35d673908c257d81e783ddce9"
+        },
+        {
+          "repository": "https://github.com/cyberpunkych/hp2-nx2",
+          "type": "release",
+          "identifier": "v1.0.3",
+          "url": "https://github.com/cyberpunkych/hp2-nx2/releases/tag/v1.0.3"
+        },
+        {
+          "repository": "https://github.com/cyberpunkych/hp2-nx2",
+          "type": "commit",
+          "identifier": "b577a2af036b7e57700fa710008cc118d075d8c7",
+          "url": "https://github.com/cyberpunkych/hp2-nx2/commit/b577a2af036b7e57700fa710008cc118d075d8c7"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.3"
+      ]
     },
     {
       "file": "src/content/news/2026-11-30-hpak.md",
@@ -5085,7 +5123,9 @@
         "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0",
         "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0",
         "https://github.com/ItsNerisma/sw2-notify-lib",
-        "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0"
+        "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0",
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0",
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a"
       ],
       "eventIds": [],
       "repositories": [
@@ -5110,12 +5150,25 @@
           "type": "release",
           "identifier": "v0.2.0",
           "url": "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/kaihen-remote-devtools",
+          "type": "release",
+          "identifier": "v0.4.0",
+          "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/kaihen-remote-devtools",
+          "type": "commit",
+          "identifier": "47adf122a313dcbdf87021e06cfaaede0cc1579a",
+          "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a"
         }
       ],
       "versions": [
         "v0.1.0",
         "v0.2.0",
-        "v0.3.0"
+        "v0.3.0",
+        "v0.4.0"
       ]
     },
     {
@@ -8489,7 +8542,9 @@
         "https://github.com/darkuser89/NUP-NX2",
         "https://github.com/darkuser89/NUP-NX2/commit/6f5a4d842cbccfa8f21dd0979f044cc188b3e1c1",
         "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.13",
-        "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14"
+        "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14",
+        "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.7.4",
+        "https://github.com/darkuser89/NUP-NX2/commit/6d6fa79dffd42ec93474569a6e3d44b69d7e15da"
       ],
       "eventIds": [],
       "repositories": [
@@ -8513,11 +8568,24 @@
           "type": "release",
           "identifier": "v1.5.14",
           "url": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.5.14"
+        },
+        {
+          "repository": "https://github.com/darkuser89/nup-nx2",
+          "type": "release",
+          "identifier": "v1.7.4",
+          "url": "https://github.com/darkuser89/NUP-NX2/releases/tag/v1.7.4"
+        },
+        {
+          "repository": "https://github.com/darkuser89/nup-nx2",
+          "type": "commit",
+          "identifier": "6d6fa79dffd42ec93474569a6e3d44b69d7e15da",
+          "url": "https://github.com/darkuser89/NUP-NX2/commit/6d6fa79dffd42ec93474569a6e3d44b69d7e15da"
         }
       ],
       "versions": [
         "v1.5.13",
-        "v1.5.14"
+        "v1.5.14",
+        "v1.7.4"
       ]
     },
     {
@@ -14135,7 +14203,9 @@
       "sources": [
         "https://github.com/ItsNerisma/sw2-home-tiles",
         "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0",
-        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0"
+        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0",
+        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0",
+        "https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1"
       ],
       "eventIds": [],
       "repositories": [
@@ -14153,11 +14223,24 @@
           "type": "release",
           "identifier": "v0.3.0",
           "url": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "release",
+          "identifier": "v0.4.0",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "commit",
+          "identifier": "63e4035e42af9b906bd4f052e047b1ec9223d1b1",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1"
         }
       ],
       "versions": [
         "v0.1.0",
-        "v0.3.0"
+        "v0.3.0",
+        "v0.4.0"
       ]
     },
     {
@@ -14172,7 +14255,8 @@
       ],
       "sources": [
         "https://github.com/ItsNerisma/sw2-log-lib",
-        "https://github.com/ItsNerisma/sw2-log-lib/commit/ffc3214221cc37077f4ec95a1190eb8226bd18bc"
+        "https://github.com/ItsNerisma/sw2-log-lib/commit/ffc3214221cc37077f4ec95a1190eb8226bd18bc",
+        "https://github.com/ItsNerisma/sw2-log-lib/commit/5474b53f2883d40edf60bf4d542b828fd1521b07"
       ],
       "eventIds": [],
       "repositories": [
@@ -14184,6 +14268,12 @@
           "type": "commit",
           "identifier": "ffc3214221cc37077f4ec95a1190eb8226bd18bc",
           "url": "https://github.com/ItsNerisma/sw2-log-lib/commit/ffc3214221cc37077f4ec95a1190eb8226bd18bc"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-log-lib",
+          "type": "commit",
+          "identifier": "5474b53f2883d40edf60bf4d542b828fd1521b07",
+          "url": "https://github.com/ItsNerisma/sw2-log-lib/commit/5474b53f2883d40edf60bf4d542b828fd1521b07"
         }
       ],
       "versions": []
