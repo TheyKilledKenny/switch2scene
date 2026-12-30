@@ -24,4 +24,4 @@ La [modifica LSFG del 30 dicembre](https://github.com/NaGaa95/DrasticDS_nx/commi
 
 ## Requisiti e limiti
 
-Cemu e Vita3K documentano esplicitamente kaiHEN per Switch 2. Le note non indicano un firmware minimo preciso. I file dei giochi e gli eventuali componenti richiesti devono provenire dalle proprie copie. La generazione di fotogrammi non equivale a maggiore velocità di emulazione. Le release sono confermate, ma l'elenco degli asset non è stato caricato e non abbiamo provato i binari su console.
+Cemu e Vita3K documentano esplicitamente kaiHEN per Switch 2. Le note non indicano un firmware minimo preciso. I file dei giochi e gli eventuali componenti richiesti devono provenire dalle proprie copie. La generazione di fotogrammi non equivale a maggiore velocità di emulazione. Le tre release sono confermate anche nei metadati ufficiali: ciascuna elenca un NRO per Switch 2 e uno per la prima Switch. Non abbiamo scaricato o provato i binari su console.

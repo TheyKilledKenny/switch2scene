@@ -4752,7 +4752,8 @@
         "https://github.com/ouncebrew/kaihen/pull/98",
         "https://github.com/ouncebrew/kaihen/pull/99",
         "https://github.com/ouncebrew/kaihen/pull/100",
-        "https://github.com/ouncebrew/kaihen/pull/101"
+        "https://github.com/ouncebrew/kaihen/pull/101",
+        "https://github.com/ouncebrew/kaihen/pull/105"
       ],
       "eventIds": [],
       "repositories": [
@@ -5106,6 +5107,12 @@
           "type": "pull",
           "identifier": "101",
           "url": "https://github.com/ouncebrew/kaihen/pull/101"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "105",
+          "url": "https://github.com/ouncebrew/kaihen/pull/105"
         }
       ],
       "versions": [
@@ -8160,14 +8167,24 @@
         "ns2-lang-tool"
       ],
       "sources": [
-        "https://github.com/SeanHeuc/ns2-lang-tool"
+        "https://github.com/SeanHeuc/ns2-lang-tool",
+        "https://github.com/SeanHeuc/ns2-lang-tool/releases/tag/v1.2.0-beta"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/seanheuc/ns2-lang-tool"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/seanheuc/ns2-lang-tool",
+          "type": "release",
+          "identifier": "v1.2.0-beta",
+          "url": "https://github.com/SeanHeuc/ns2-lang-tool/releases/tag/v1.2.0-beta"
+        }
+      ],
+      "versions": [
+        "v1.2.0-beta"
+      ]
     },
     {
       "file": "src/content/news/2026-12-18-ns2-savekit.md",
@@ -14928,6 +14945,34 @@
         "https://github.com/y52en/esp32c3-switch2-controller"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-30-switch2-controller-research.md",
+      "slug": "switch2-controller-research",
+      "title": "Controller Switch 2: ndeadly documenta i dati di design e aggiorna la ricerca",
+      "description": "Nuova documentazione sui colori, i formati di design e la memoria dei controller, non un exploit o un'applicazione.",
+      "date": "2026-12-30",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-controller-research"
+      ],
+      "sources": [
+        "https://github.com/ndeadly/switch2_controller_research/commit/ff9fce238a8a1e6f78fc738c36da75e448dc210d",
+        "https://github.com/ndeadly/switch2_controller_research"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ndeadly/switch2_controller_research"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ndeadly/switch2_controller_research",
+          "type": "commit",
+          "identifier": "ff9fce238a8a1e6f78fc738c36da75e448dc210d",
+          "url": "https://github.com/ndeadly/switch2_controller_research/commit/ff9fce238a8a1e6f78fc738c36da75e448dc210d"
+        }
+      ],
       "versions": []
     },
     {

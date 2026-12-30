@@ -14,4 +14,4 @@ SafeHouse ha pubblicato la [release 0.5.517](https://github.com/FridiNaTor1/Safe
 
 La release permette di importare le texture HD di Sly 3 da una propria copia di The Sly Collection e amplia le possibilità delle mod con codice su più piattaforme. Sul fronte Nintendo, migliora l'installazione dei dischi superiori a 4 GB su FAT32 e riporta Bentley's Hackpack nel launcher.
 
-Il [README](https://github.com/FridiNaTor1/SafeHouse) indica un NRO specifico per Switch 2 in ambiente kaiHEN. Il firmware minimo non è dichiarato, e non abbiamo verificato direttamente il pacchetto o completato una campagna su console. Il port richiede i dati delle proprie copie; non è una distribuzione dei giochi.
+Il [README](https://github.com/FridiNaTor1/SafeHouse) indica un NRO specifico per Switch 2 in ambiente kaiHEN. La release elenca SafeHouse-NX2.nro e SHA256SUMS. Il firmware minimo non è dichiarato; non abbiamo scaricato il pacchetto o completato una campagna su console. Il port richiede i dati delle proprie copie; non è una distribuzione dei giochi.
