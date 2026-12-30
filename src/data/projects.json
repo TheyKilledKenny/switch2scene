@@ -1279,15 +1279,15 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.16.6",
-    "checkedAt": "2026-12-29",
+    "version": "0.16.7",
+    "checkedAt": "2026-12-30",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione con gare online, nuovi personaggi e musica personalizzata.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
     "details": "0.14.0–0.14.1: Shadow's Shoes e Super Shadow online, CPU nelle gare, menu rinnovato e fix loop musicale. 0.14.4: Correzione della desincronizzazione online con Sonic's Shoes e Shadow's Shoes; aggiornamenti incrementali.",
     "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.6",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7",
     "history": [
       {
         "date": "2026-12-02",
@@ -1320,6 +1320,10 @@
       {
         "date": "2026-12-29",
         "text": "0.16.6: correzioni soprattutto per le gare online sulle altre piattaforme. Il pacchetto Switch 2 è elencato come sperimentale, offline-only; gli autori precisano di non avere compilato questa versione per Switch 2 durante le prove."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La 0.16.7 del 29 dicembre introduce storia online fino a quattro giocatori sulle piattaforme compatibili. Il pacchetto Switch 2 è elencato ma resta sperimentale e offline-only. Asset Explorer 1.0 è un'app Windows separata per i dati del proprio disco, pubblicata il 30 dicembre; non modifica la versione del gioco."
       }
     ],
     "cover": "images/covers/projects/sonic-riders-rebuilt.svg",

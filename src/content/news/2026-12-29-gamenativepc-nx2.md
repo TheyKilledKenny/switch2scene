@@ -5,7 +5,7 @@ description: "FATE è dichiarato giocabile a 63–71 FPS con modifiche manuali; 
 date: "2026-12-29"
 category: homebrew
 projects: ["gamenativepc-nx2"]
-sources: ["https://github.com/MEGASLAVMAN/GameNativePC-NX2","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48","https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly","https://github.com/MEGASLAVMAN/GameNativePC-NX2#english","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68"]
+sources: ["https://github.com/MEGASLAVMAN/GameNativePC-NX2","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48","https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly","https://github.com/MEGASLAVMAN/GameNativePC-NX2#english","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68","https://x.com/_itsPLK/status/2137536011072688392","https://teapawt.net/_itsPLK/status/2137536011072688392","https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator"]
 cover: "images/covers/news/gamenativepc-nx2.svg"
 coverAlt: "GameNativePC NX2 — Una libreria locale su Switch 2"
 ---
@@ -41,3 +41,11 @@ La prerelease **0.0.68** del 30 dicembre (02:20 UTC) corregge il formato audio u
 La release elenca un NRO e un archivio SD con Wine e FEX a 32 e 64 bit e DXVK. L’autore precisa che il pacchetto completo non è stato ancora provato su una microSD pulita. I risultati non sono benchmark indipendenti né prova di compatibilità generale con i giochi Windows. Serve kaiHEN già funzionante; non è indicata una nuova compatibilità firmware. I giochi non sono inclusi.
 
 [Fonte 1](https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68)
+
+## Aggiornamento del 30 dicembre 2026 — Ounce86, un progetto separato: nuovi tentativi con Red Dead Redemption 2
+
+Nel thread del 28 dicembre attribuito a PLK, consultabile attraverso una copia pubblica dei messaggi (la pagina originale su X non è accessibile direttamente), lo sviluppatore riferisce che Red Dead Redemption 2 inizialmente raggiungeva il menu ma andava in crash dopo il caricamento. In un aggiornamento successivo dichiara di essere entrato in gioco, con memoria disponibile molto limitata. La stampa del 30 dicembre riprende lo stesso sviluppo.
+
+Si tratta di una dichiarazione dell'autore relativa a Ounce86, non di un risultato di GameNativePC o Steamgrator. Non dimostra che il titolo sia giocabile stabilmente, né fornisce un benchmark o un pacchetto pubblico. Ounce86 rimane una dimostrazione in sviluppo.
+
+[Fonte 1](https://x.com/_itsPLK/status/2137536011072688392) · [Fonte 2](https://teapawt.net/_itsPLK/status/2137536011072688392) · [Fonte 3](https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator)

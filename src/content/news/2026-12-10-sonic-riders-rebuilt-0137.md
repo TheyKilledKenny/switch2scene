@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: porting
 featured: false
 projects: ["sonic-riders-rebuilt"]
-sources: ["https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4"]
+sources: ["https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7","https://github.com/teclilla18/sonic-riders-recomp/releases/tag/asset-explorer-v1.0"]
 cover: "images/covers/news/sonic-riders-rebuilt-0137.svg"
 coverAlt: "Riders Rebuilt — 0.13.7"
 ---
@@ -22,3 +22,11 @@ La versione 0.16.4 del 27 dicembre corregge un blocco durante la creazione di un
 Con i pacchetti di texture ad alta definizione torna visibile la barra del turbo di Running Gear. Fra i file della release sono presenti pacchetti distinti per la prima Switch e Switch 2.
 
 [Fonte 1](https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4)
+
+## Aggiornamento del 30 dicembre 2026 — 0.16.7 e Asset Explorer: due novità distinte
+
+La release 0.16.7 del 29 dicembre (21:32 UTC) permette fino a quattro giocatori attivi nella storia online sulle piattaforme compatibili. Con cinque-otto partecipanti continua a gareggiare soltanto l'host. Il pacchetto Switch 2 compare fra gli asset, ma è espressamente sperimentale e limitato al gioco offline: la novità multiplayer non è quindi una funzione confermata su Switch 2.
+
+Il 30 dicembre (01:23 UTC) è stato pubblicato separatamente Asset Explorer 1.0 per Windows, un programma per estrarre modelli, animazioni, immagini e audio dalla propria copia del disco originale. Non è una nuova versione del gioco, non funziona direttamente su Switch 2 e non contiene i dati del gioco. Non abbiamo provato i pacchetti.
+
+[Fonte 1](https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7) · [Fonte 2](https://github.com/teclilla18/sonic-riders-recomp/releases/tag/asset-explorer-v1.0)

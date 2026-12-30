@@ -2670,7 +2670,10 @@
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48",
         "https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly",
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2#english",
-        "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68"
+        "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68",
+        "https://x.com/_itsPLK/status/2137536011072688392",
+        "https://teapawt.net/_itsPLK/status/2137536011072688392",
+        "https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator"
       ],
       "eventIds": [],
       "repositories": [
@@ -13606,7 +13609,9 @@
       ],
       "sources": [
         "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.13.7",
-        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4"
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/asset-explorer-v1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -13624,11 +13629,25 @@
           "type": "release",
           "identifier": "v0.16.4",
           "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.4"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.16.7",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "asset-explorer-v1.0",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/asset-explorer-v1.0"
         }
       ],
       "versions": [
+        "asset-explorer-v1.0",
         "v0.13.7",
-        "v0.16.4"
+        "v0.16.4",
+        "v0.16.7"
       ]
     },
     {
