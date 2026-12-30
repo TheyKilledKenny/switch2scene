@@ -8230,14 +8230,14 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "0.12.0 (sorgenti)",
+    "version": "0.12.0",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
-    "requirements": "Le note della 0.11.1 indicano kaiHEN 1.0.0 o successivo; Lite Salt per il contatore FPS sulle nuove build. Incompatibile con Ultrahand in modalità overlay.",
+    "requirements": "kaiHEN 1.0.0 o successivo; overlay incompatibile con Ultrahand.",
     "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller. I sorgenti della 0.12.0 introducono rendering su due core e modifiche FTP; le nuove note descrivono Game Speed e telemetria senza Lite Salt.",
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
-    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1",
+    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.12.0",
     "checkedAt": "2026-12-30",
     "history": [
       {
@@ -8287,6 +8287,10 @@
       {
         "date": "2026-12-30",
         "text": "Il 30 dicembre il codice della 0.12.0 distribuisce il rendering su due core, con fallback a un solo thread, e cambia la priorità del server FTP. Le note preparatorie descrivono Game Speed e il ritorno di FPS e carico CPU senza Lite Salt. Release 0.12.0 non confermata, nessun benchmark indipendente."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release ufficiale 0.12.0 è stata pubblicata il 30 dicembre alle 09:23 UTC con un pacchetto ZIP. Game Speed consente di variare la velocità dal 10% al 400%, mettere in pausa e avanzare un fotogramma alla volta. L'autore raccomanda di disattivarlo prima di giocare online. Gli FPS per i giochi a 64 bit, inclusi quelli della prima Switch, non richiedono più Lite Salt nella maggior parte dei casi; il carico CPU torna visibile per core. Game Speed non è compatibile con Lite Salt. I giochi a 32 bit non supportano né il contatore né il cambio di velocità, e non tutti i titoli a 64 bit sono compatibili. La release richiede kaiHEN 1.0.0 o successivo; l'overlay resta incompatibile con Ultrahand. Corrette anche interferenze con volume e notifiche e alcuni crash legati al cheat helper e alla mod demo. Nessun test indipendente del pacchetto."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
