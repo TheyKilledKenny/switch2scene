@@ -7947,7 +7947,9 @@
         "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.1.1",
         "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.3.0",
         "https://github.com/fsmirne/ns2-homebrew-manager/commit/4f4f7f6dcaaa45c742e0b22c3b2fa2b83a480dbe",
-        "https://github.com/fsmirne/ns2-homebrew-store/commit/523198237e37154dc59ab83ddbf3f391324fa829"
+        "https://github.com/fsmirne/ns2-homebrew-store/commit/523198237e37154dc59ab83ddbf3f391324fa829",
+        "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.6.0",
+        "https://github.com/fsmirne/ns2-homebrew-manager/commit/f039cc299de8a4ce0e3d4f62d5484ea08f0aa3ba"
       ],
       "eventIds": [],
       "repositories": [
@@ -7984,11 +7986,24 @@
           "type": "commit",
           "identifier": "523198237e37154dc59ab83ddbf3f391324fa829",
           "url": "https://github.com/fsmirne/ns2-homebrew-store/commit/523198237e37154dc59ab83ddbf3f391324fa829"
+        },
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
+          "type": "release",
+          "identifier": "v0.6.0",
+          "url": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.6.0"
+        },
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
+          "type": "commit",
+          "identifier": "f039cc299de8a4ce0e3d4f62d5484ea08f0aa3ba",
+          "url": "https://github.com/fsmirne/ns2-homebrew-manager/commit/f039cc299de8a4ce0e3d4f62d5484ea08f0aa3ba"
         }
       ],
       "versions": [
         "v0.1.1",
-        "v0.3.0"
+        "v0.3.0",
+        "v0.6.0"
       ]
     },
     {
@@ -9268,7 +9283,10 @@
         "https://github.com/capibawa/nx2-imgui/releases/tag/v0.10.0",
         "https://github.com/capibawa/nx2-imgui/commit/ebef9dcdd61cbf724b9ba69c388bc347d625d276",
         "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1",
-        "https://github.com/ppkantorski/Lite-Salt"
+        "https://github.com/ppkantorski/Lite-Salt",
+        "https://github.com/capibawa/nx2-imgui/commit/0b206477b947cc4197e2037c977ba25ea5a616f3",
+        "https://github.com/capibawa/nx2-imgui/commit/ce5163de1e2685c4cae5a4192c917469389441d3",
+        "https://github.com/capibawa/nx2-imgui/commit/0e94cdc3ea4ede5bc69e79f79d1d683ebbef931b"
       ],
       "eventIds": [],
       "repositories": [
@@ -9390,6 +9408,24 @@
           "type": "release",
           "identifier": "v0.11.1",
           "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "0b206477b947cc4197e2037c977ba25ea5a616f3",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/0b206477b947cc4197e2037c977ba25ea5a616f3"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "ce5163de1e2685c4cae5a4192c917469389441d3",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/ce5163de1e2685c4cae5a4192c917469389441d3"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "0e94cdc3ea4ede5bc69e79f79d1d683ebbef931b",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/0e94cdc3ea4ede5bc69e79f79d1d683ebbef931b"
         }
       ],
       "versions": [
@@ -10554,7 +10590,10 @@
         "https://github.com/appleforever11/orbit-switch/commit/715e763eec1c504dfcf4456edb736904bdc812e7",
         "https://github.com/appleforever11/orbit-switch/commit/4530fdc5ddc3cba754d8a1d7fd06366c4d6298a3",
         "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0",
-        "https://github.com/appleforever11/orbit-switch/blob/0b25608b9b8fda27e8a72b1610f225af97ef30ff/docs/Orbit-1.2.0.md"
+        "https://github.com/appleforever11/orbit-switch/blob/0b25608b9b8fda27e8a72b1610f225af97ef30ff/docs/Orbit-1.2.0.md",
+        "https://github.com/appleforever11/orbit-switch/releases/tag/v2.0.1",
+        "https://github.com/appleforever11/orbit-switch/commit/1dc388a612ef6c312ca5cc2ee75373dfc66ee883",
+        "https://github.com/appleforever11/orbit-switch/commit/60d104b1ed1fe9d67c8fbac2b1af049e737df373"
       ],
       "eventIds": [],
       "repositories": [
@@ -10602,12 +10641,31 @@
           "type": "release",
           "identifier": "v1.2.0",
           "url": "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "release",
+          "identifier": "v2.0.1",
+          "url": "https://github.com/appleforever11/orbit-switch/releases/tag/v2.0.1"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "commit",
+          "identifier": "1dc388a612ef6c312ca5cc2ee75373dfc66ee883",
+          "url": "https://github.com/appleforever11/orbit-switch/commit/1dc388a612ef6c312ca5cc2ee75373dfc66ee883"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "commit",
+          "identifier": "60d104b1ed1fe9d67c8fbac2b1af049e737df373",
+          "url": "https://github.com/appleforever11/orbit-switch/commit/60d104b1ed1fe9d67c8fbac2b1af049e737df373"
         }
       ],
       "versions": [
         "v0.1.0",
         "v0.2.2",
-        "v1.2.0"
+        "v1.2.0",
+        "v2.0.1"
       ]
     },
     {

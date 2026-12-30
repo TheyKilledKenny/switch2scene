@@ -7602,15 +7602,15 @@
     "name": "Orbit",
     "category": "pc-accessori",
     "author": "appleforever11",
-    "version": "1.2.0",
-    "status": "In sviluppo",
+    "version": "2.0.1",
+    "status": "Release pubblica",
     "description": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.",
     "requirements": "macOS 13+ su Apple Silicon o Linux x86-64 con glibc 2.39+; cattura, replay e MCP della 1.2.0 solo su Mac con Orbit Combo e console compatibile.",
-    "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB. La 1.2.0 aggiunge registrazione MP4, replay e 25 strumenti MCP con permessi distinti.",
+    "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB. La 1.2.0 aggiunge registrazione MP4, replay e 25 strumenti MCP con permessi distinti. La release 2.0.1 aggiunge configurazione guidata, demo, modello 3D aggiornato e pacchetti Linux AppImage, ZIP e DEB.",
     "limits": "L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati. L'autore segnala stalli a 1080p durante i trasferimenti; consiglia 720p60.",
     "repository": "https://github.com/appleforever11/orbit-switch",
-    "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v1.2.0",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v2.0.1",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-21",
@@ -7631,6 +7631,10 @@
       {
         "date": "2026-12-29",
         "text": "La documentazione della 1.2.0 precisa che Capture Studio può registrare in MP4 H.264 con audio stereo e salvare replay da 30, 60 o 120 secondi (la memoria disponibile può ridurre la durata effettiva). Il supporto MCP offre 25 strumenti con permessi separati per osservazione, input, registrazione e file, inizialmente disattivati e azzerati alla disconnessione. Sono funzioni riservate ai Mac Apple Silicon con Orbit Combo su console compatibile; non bastano una Switch 2 stock e un cavo USB. L'autore riferisce un replay di Zelda di 1.800 frame in 30 secondi senza frame persi dall'encoder, e trasferimenti simultanei a 720p60; segnala invece stalli nei trasferimenti a 1080p. Sono test dichiarati, non misure indipendenti."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Orbit 2.0.1 Eclipse, release del 30 dicembre 02:02 UTC: modello 3D rinnovato, configurazione guidata, demo senza hardware e pacchetti Linux AppImage, ZIP e DEB, oltre a macOS ARM64. Nessun aggiornamento console per il modello 3D; cattura su hardware Linux non verificata."
       }
     ],
     "cover": "images/covers/projects/orbit-switch.svg",
@@ -8214,15 +8218,15 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "0.11.1",
+    "version": "0.12.0 (sorgenti)",
     "status": "In sviluppo",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
     "requirements": "Le note della 0.11.1 indicano kaiHEN 1.0.0 o successivo; Lite Salt per il contatore FPS sulle nuove build. Incompatibile con Ultrahand in modalità overlay.",
-    "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller.",
+    "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller. I sorgenti della 0.12.0 introducono rendering su due core e modifiche FTP; le nuove note descrivono Game Speed e telemetria senza Lite Salt.",
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
     "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.11.1",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-24",
@@ -8267,6 +8271,10 @@
       {
         "date": "2026-12-29",
         "text": "Le note della release 0.11.1 confermano il pacchetto ZIP pubblicato il 29 dicembre alle 08:00 UTC e indicano ora kaiHEN 1.0.0 o successivo come requisito. Il salvataggio dei codici non sovrascrive più un file danneggiato o illeggibile; il menu segnala la riga problematica. Con Lite Salt tornano gli FPS, ma non il carico CPU; restano visibili temperatura, batteria e carico GPU. L'overlay non può convivere con Ultrahand. Non abbiamo effettuato test sulla console."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il 30 dicembre il codice della 0.12.0 distribuisce il rendering su due core, con fallback a un solo thread, e cambia la priorità del server FTP. Le note preparatorie descrivono Game Speed e il ritorno di FPS e carico CPU senza Lite Salt. Release 0.12.0 non confermata, nessun benchmark indipendente."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -9318,15 +9326,15 @@
     "name": "NS2 Homebrew Manager",
     "category": "pc-accessori",
     "author": "fsmirne",
-    "version": "0.3.0",
-    "status": "In sviluppo",
+    "version": "0.6.0",
+    "status": "Release pubblica",
     "description": "NS2 Homebrew Manager riunisce in una pagina locale sul PC un catalogo di homebrew e gli strumenti per sincronizzare i file con Switch 2. Si possono trasferire solo i file cambiati.",
     "requirements": "Il progetto documenta il collegamento MTP su Windows, Linux e macOS e la gestione diretta della microSD. Per eseguire le app sulla console serve un ambiente homebrew compatibile.",
-    "details": "Il catalogo associato, NS2 Homebrew Store, prevede un aggiornamento ogni sei ore. Si possono anche importare file NRO, ZIP e OVL. Il 26 dicembre gli sviluppatori hanno corretto il riconoscimento delle unità di Windows durante la ricerca dei dispositivi MTP.",
-    "limits": "La presenza di un’app nel catalogo non garantisce il funzionamento sulla propria configurazione. Il codice della 0.1.0 è pubblico. Non abbiamo provato il trasferimento su hardware.",
+    "details": "Il catalogo associato, NS2 Homebrew Store, prevede un aggiornamento ogni sei ore. Si possono anche importare file NRO, ZIP e OVL. Il 26 dicembre gli sviluppatori hanno corretto il riconoscimento delle unità di Windows durante la ricerca dei dispositivi MTP. La 0.6.0 aggiunge cataloghi HPAK, dipendenze e protezione dei file attribuiti ad altri pacchetti.",
+    "limits": "La presenza di un’app nel catalogo non garantisce il funzionamento sulla propria configurazione. Non abbiamo provato i binari 0.6.0 o il trasferimento su hardware.",
     "repository": "https://github.com/fsmirne/ns2-homebrew-manager",
-    "releases": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.3.0",
-    "checkedAt": "2026-12-28",
+    "releases": "https://github.com/fsmirne/ns2-homebrew-manager/releases/tag/v0.6.0",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
@@ -9339,6 +9347,10 @@
       {
         "date": "2026-12-28",
         "text": "NS2 Homebrew Manager 0.3.0 permette di aggiornare anche il gestore dal pannello sul computer. Prima di procedere si può distinguere la versione del programma da quelle delle app che compaiono nella libreria. Il catalogo associato al progetto viene aggiornato separatamente. Una modifica del 27 dicembre ha portato la raccolta a 226 app e introdotto ulteriori controlli sugli archivi ZIP."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release 0.6.0 del 30 dicembre 04:03 UTC aggiunge repository HPAK, dipendenze, dettagli dei pacchetti e protezione dei file ancora attribuiti ad altri pacchetti durante le rimozioni. Binari Windows/Linux x64 e macOS ARM64 con checksum presenti; test hardware non effettuati."
       }
     ],
     "cover": "images/covers/projects/ns2-homebrew-manager.svg",
