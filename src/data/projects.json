@@ -6792,7 +6792,7 @@
     "limits": "Le prestazioni dipendono da hardware e scena. Le nightly sono sperimentali.",
     "repository": "https://git.magicbean.dev/MagicBeanDev/Longshot",
     "releases": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
-    "checkedAt": "2026-12-27",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-18",
@@ -6825,6 +6825,10 @@
       {
         "date": "2026-12-27",
         "text": "Un cambiamento nel ramo principale di Longshot permette agli autori di mod di ridurre o disattivare gli effetti a schermo del gioco tramite la funzione gfx.setPost. Una mod può così dosare un effetto invece di eliminarlo del tutto. La modifica è entrata nei sorgenti il 27 dicembre. Per usarla occorre una build che la includa e una mod che la richiami. Non è un’opzione già presente in tutte le versioni del gioco."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La nightly 2075 del 30 dicembre per PC introduce un pannello con il menu di Longshot nel visore, controllabile puntando il controller, e una scheda dedicata alla VR. Il sistema di build può usare un runtime già compilato e tradurre separatamente il codice del gioco. Le note indicano anche interventi per PC limitati dalla CPU, ma non quantificano il guadagno. È una prerelease, con verifiche CI ancora pendenti al momento della consultazione, non una conferma di compatibilità con tutti i visori."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
@@ -8875,15 +8879,15 @@
     "name": "OunceControl",
     "category": "homebrew",
     "author": "rushinzz",
-    "version": "1.0.0",
-    "status": "In sviluppo",
+    "version": "1.0.1",
+    "status": "Release pubblica",
     "description": "Avete un DualSense o un controller Xbox in casa? OunceControl punta a farli usare su Switch 2 insieme ad altri pad, con un massimo dichiarato di quattro dispositivi. Il primo codice pubblico risale al 26 dicembre.",
     "requirements": "Serve una versione recente di kaiHEN. Il firmware di riferimento è 23.0.1. La compatibilità dei singoli controller va controllata nella documentazione.",
     "details": "Il progetto di rushinzz gestisce collegamenti USB, Bluetooth e ricevitori a 2,4 GHz. I profili permettono di rimappare i tasti. Una schermata di prova mostra il movimento degli stick e la risposta dei grilletti. Il supporto al giroscopio dipende dal modello.",
-    "limits": "Per ora la vibrazione funziona nelle prove e negli homebrew compatibili. Nei giochi commerciali resta esclusa, così come il risveglio della console tramite controller Bluetooth di terze parti. Non abbiamo testato i pad su console.",
+    "limits": "Per ora la vibrazione funziona nelle prove e negli homebrew compatibili. Nei giochi commerciali resta esclusa, così come il risveglio della console tramite controller Bluetooth di terze parti. Non abbiamo testato i pad su console. Il fork wouhliss 1.0.2-beta.1 avverte di evitare giochi avviati via USB con nx2-flow.",
     "repository": "https://github.com/rushinzz/OunceControl",
-    "releases": "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.1",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-26",
@@ -8892,6 +8896,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 1.0.0. Il primo pacchetto pubblico è destinato a kaiHEN. La compatibilità con un controller dipende anche dal modello e dal tipo di collegamento. Su DualShock 3 via USB e sui controller Xbox 360 e XInput compatibili, OunceControl legge la corsa dei grilletti analogici. Puoi regolare la soglia di attivazione dal 5% al 90%. Su DualSense puoi anche scegliere fra tre profili di resistenza, Off, Click e Rigid. Queste opzioni riguardano il controller. La risposta progressiva dell’acceleratore o del freno dipende dal gioco."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il progetto originale di rushinzz ha pubblicato la 1.0.1 il 28 dicembre alle 23:48 UTC, aggiungendo Xbox Nano via USB e Bluetooth LE, con indicazione della batteria in modalità wireless ma senza vibrazione. Il fork di wouhliss ha pubblicato la 1.0.2-beta.1 il 30 dicembre, con archivio ZIP e checksum. La documentazione del fork indica il firmware 23.0.1 e avverte di non usarlo con giochi caricati da USB tramite nx2-flow: la ricerca dei controller cablati può interrompere il collegamento al disco e causare un crash. Nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/ouncecontrol.svg",
@@ -10709,5 +10717,50 @@
     ],
     "cover": "images/covers/projects/openscreamer-rally-switch2.svg",
     "coverAlt": "Screamer Rally — Grafica 3Dfx via Vulkan"
+  },
+  {
+    "slug": "musenx2",
+    "name": "MuseNX2",
+    "author": "amariscalc",
+    "category": "homebrew",
+    "version": "0.2.0 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Un homebrew sperimentale prova a collegare ambienti animati e avatar al servizio Muse. Il codice è compilato per Switch 2, ma non ancora collaudato sulla console.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato. Per collegarsi al servizio Muse occorre un token SDK e un dispositivo Bluetooth per il bridge.",
+    "details": "Video H.264, audio degli ambienti, interfaccia touch/controller, collegamento sperimentale al Muse Gadget SDK.",
+    "limits": "Test su PC con server simulati; nessuna sessione reale Muse o prova su console. Conversazioni vocali non implementate. Nessuna release pubblicata verificata.",
+    "repository": "https://github.com/amariscalc/MuseNX2",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Un homebrew sperimentale prova a collegare ambienti animati e avatar al servizio Muse. Il codice è compilato per Switch 2, ma non ancora collaudato sulla console. Test su PC con server simulati; nessuna sessione reale Muse o prova su console. Conversazioni vocali non implementate. Nessuna release pubblicata verificata."
+      }
+    ],
+    "cover": "images/covers/projects/musenx2.svg",
+    "coverAlt": "MuseNX2 — Avatar e ambienti animati"
+  },
+  {
+    "slug": "yarg-nx2",
+    "name": "YARG-NX2",
+    "author": "fernandocrl",
+    "category": "porting",
+    "version": "0.1",
+    "status": "Prerelease",
+    "description": "Il progetto usa Autorun, Wine e FEX per eseguire YARG 0.15.0 sulla console. L'autore dichiara che si può giocare, ma i 60 FPS non sono ancora stabili.",
+    "requirements": "Switch 2 con kaiHEN, firmware 23.0.1 (unico testato), homebrew con memoria completa, circa 2 GB liberi più i brani e copia della build Windows di YARG 0.15.0.",
+    "details": "Esecuzione locale della versione Windows con traduzione x86 tramite FEX, compatibilità Wine/Autorun e Vulkan. Comandi adattati ai controller.",
+    "limits": "Anteprima, prestazioni sotto i 60 FPS stabili, funzioni non tutte testate. Non include il gioco originale o brani; nessun test indipendente.",
+    "repository": "https://github.com/fernandocrl/YARG-NX2",
+    "releases": "https://github.com/fernandocrl/YARG-NX2/releases/tag/v0.1",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Il progetto usa Autorun, Wine e FEX per eseguire YARG 0.15.0 sulla console. L'autore dichiara che si può giocare, ma i 60 FPS non sono ancora stabili. Anteprima, prestazioni sotto i 60 FPS stabili, funzioni non tutte testate. Non include il gioco originale o brani; nessun test indipendente."
+      }
+    ],
+    "cover": "images/covers/projects/yarg-nx2.svg",
+    "coverAlt": "YARG-NX2 — Gioco ritmico su Switch 2"
   }
 ]

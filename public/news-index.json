@@ -6540,7 +6540,8 @@
         "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/3802",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-1992-d7684033",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2012-eb6e84fb",
-        "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/4768"
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/pulls/4768",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2075-30495209"
       ],
       "eventIds": [],
       "repositories": [
@@ -7359,6 +7360,36 @@
       "versions": [
         "v1.0.0"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-30-musenx2.md",
+      "slug": "musenx2",
+      "title": "MuseNX2 porta avatar e stanze animate su Switch 2",
+      "description": "Un homebrew sperimentale prova a collegare ambienti animati e avatar al servizio Muse. Il codice è compilato per Switch 2, ma non ancora collaudato sulla console.",
+      "date": "2026-12-30",
+      "category": "homebrew",
+      "projects": [
+        "musenx2"
+      ],
+      "sources": [
+        "https://github.com/amariscalc/MuseNX2",
+        "https://github.com/amariscalc/MuseNX2/commit/6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905",
+        "https://github.com/meta/muse-gadget-sdk"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/amariscalc/musenx2",
+        "https://github.com/meta/muse-gadget-sdk"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/amariscalc/musenx2",
+          "type": "commit",
+          "identifier": "6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905",
+          "url": "https://github.com/amariscalc/MuseNX2/commit/6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-19-mw2sw2.md",
@@ -10659,11 +10690,16 @@
         "https://github.com/rushinzz/OunceControl",
         "https://github.com/rushinzz/OunceControl/commit/17d4050b240ebb7d04a636d019136bec1157d655",
         "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0",
-        "https://github.com/rushinzz/OunceControl/blob/fb74b4f85dc64eb44ace992eff369e03047b61e8/README.md"
+        "https://github.com/rushinzz/OunceControl/blob/fb74b4f85dc64eb44ace992eff369e03047b61e8/README.md",
+        "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.1",
+        "https://github.com/wouhliss/OunceControl/releases/tag/v1.0.2-beta.1",
+        "https://github.com/rushinzz/OunceControl/commit/13107efe27e4fcd2da361255ad62a5ea21fee5f0",
+        "https://github.com/wouhliss/OunceControl/commit/6597f1611804cf396ca860f1e0b84e30e87b5fd7"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/rushinzz/ouncecontrol"
+        "https://github.com/rushinzz/ouncecontrol",
+        "https://github.com/wouhliss/ouncecontrol"
       ],
       "events": [
         {
@@ -10677,10 +10713,36 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/rushinzz/ouncecontrol",
+          "type": "release",
+          "identifier": "v1.0.1",
+          "url": "https://github.com/rushinzz/OunceControl/releases/tag/v1.0.1"
+        },
+        {
+          "repository": "https://github.com/wouhliss/ouncecontrol",
+          "type": "release",
+          "identifier": "v1.0.2-beta.1",
+          "url": "https://github.com/wouhliss/OunceControl/releases/tag/v1.0.2-beta.1"
+        },
+        {
+          "repository": "https://github.com/rushinzz/ouncecontrol",
+          "type": "commit",
+          "identifier": "13107efe27e4fcd2da361255ad62a5ea21fee5f0",
+          "url": "https://github.com/rushinzz/OunceControl/commit/13107efe27e4fcd2da361255ad62a5ea21fee5f0"
+        },
+        {
+          "repository": "https://github.com/wouhliss/ouncecontrol",
+          "type": "commit",
+          "identifier": "6597f1611804cf396ca860f1e0b84e30e87b5fd7",
+          "url": "https://github.com/wouhliss/OunceControl/commit/6597f1611804cf396ca860f1e0b84e30e87b5fd7"
         }
       ],
       "versions": [
-        "v1.0.0"
+        "v1.0.0",
+        "v1.0.1",
+        "v1.0.2-beta.1"
       ]
     },
     {
@@ -15868,6 +15930,49 @@
         }
       ],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-30-yarg-nx2.md",
+      "slug": "yarg-nx2",
+      "title": "YARG su Switch 2: il rhythm game per PC arriva in anteprima",
+      "description": "Il progetto usa Autorun, Wine e FEX per eseguire YARG 0.15.0 sulla console. L'autore dichiara che si può giocare, ma i 60 FPS non sono ancora stabili.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "yarg-nx2"
+      ],
+      "sources": [
+        "https://github.com/fernandocrl/YARG-NX2",
+        "https://github.com/fernandocrl/YARG-NX2/releases/tag/v0.1",
+        "https://github.com/fernandocrl/YARG-NX2/commit/4372805fe2323f2d09f02caa3f000ff04bfdbed4",
+        "https://github.com/YARC-Official/YARG",
+        "https://github.com/autorunhq/autorun",
+        "https://github.com/FEX-Emu/FEX"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/autorunhq/autorun",
+        "https://github.com/fernandocrl/yarg-nx2",
+        "https://github.com/fex-emu/fex",
+        "https://github.com/yarc-official/yarg"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/fernandocrl/yarg-nx2",
+          "type": "release",
+          "identifier": "v0.1",
+          "url": "https://github.com/fernandocrl/YARG-NX2/releases/tag/v0.1"
+        },
+        {
+          "repository": "https://github.com/fernandocrl/yarg-nx2",
+          "type": "commit",
+          "identifier": "4372805fe2323f2d09f02caa3f000ff04bfdbed4",
+          "url": "https://github.com/fernandocrl/YARG-NX2/commit/4372805fe2323f2d09f02caa3f000ff04bfdbed4"
+        }
+      ],
+      "versions": [
+        "v0.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-20-zelda-notes-offline-nx2.md",
