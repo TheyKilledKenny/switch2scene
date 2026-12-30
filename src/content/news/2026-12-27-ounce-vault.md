@@ -5,7 +5,7 @@ description: "La beta per kaiHEN usa MTP via USB-C e include un companion per Ma
 date: "2026-12-27"
 category: homebrew
 projects: ["ounce-vault"]
-sources: ["https://github.com/345688646789-ui/ounce-vault","https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1","https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3"]
+sources: ["https://github.com/345688646789-ui/ounce-vault","https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1","https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3","https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b5","https://github.com/345688646789-ui/ounce-vault/commit/311d1f40a33c6dded2fe494a6716877ff18baae3"]
 cover: "images/covers/news/ounce-vault.svg"
 coverAlt: "OunceVault — Gestione offline USB"
 ---
@@ -29,3 +29,9 @@ Il 29 dicembre CATLANTERN ha pubblicato la beta 2.0.0-b3. Secondo le note origin
 La release elenca un NRO e un archivio per macOS, da aggiornare insieme. Il firmware specifico non è dichiarato, né sono disponibili test indipendenti per le nuove funzioni. Trattandosi di scrittura su memoria interna o SD e gestione dei salvataggi, effettuare backup separati.
 
 [Fonte 1](https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3)
+
+## Aggiornamento del 30 dicembre 2026 — La beta b5 mantiene attivo il collegamento USB
+
+La beta 2.0.0-b5 del 30 dicembre, pubblicata alle 04:25 italiane, elenca un NRO e un archivio per il companion Mac. Il collegamento USB/MTP resta attivo mentre si naviga nelle altre schede, con una barra di avanzamento condivisa. La ricerca offline degli extra raggruppa mod, salvataggi, copertine e contenuti locali per gioco; il companion Mac gestisce anche selezioni di più file o cartelle. Arrivano cinque tracce musicali selezionabili. Non sono stati verificati i binari su console o il firmware minimo; conservare backup indipendenti e usare esclusivamente contenuti legittimi.
+
+[Fonte originale 1](https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b5) · [Fonte originale 2](https://github.com/345688646789-ui/ounce-vault/commit/311d1f40a33c6dded2fe494a6716877ff18baae3)

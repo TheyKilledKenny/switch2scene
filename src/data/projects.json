@@ -2488,9 +2488,13 @@
       {
         "date": "2026-12-08",
         "text": "Sperimentazione overlay e notifiche nei giochi."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il commit del 30 dicembre integra nel fork alcune modifiche upstream della serie 1.0.0: aumenta le sessioni disponibili per il loader, corregge la gestione delle risorse e di LayeredFS durante la ricarica e passa al protocollo plugin v15. Sono modifiche ai sorgenti, non una conferma di compatibilità con tutti i plugin o con firmware più recenti. Il firmware di riferimento della scena kaiHEN resta 23.0.1; nessuna nuova vulnerabilità né release binaria del fork verificata."
       }
     ],
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-30",
     "cover": "images/covers/projects/okaihen.svg",
     "coverAlt": "okaihen — Fork sperimentale",
     "releases": "https://github.com/HerXayah/okaihen"
@@ -5334,6 +5338,10 @@
       {
         "date": "2026-12-30",
         "text": "Il 30 dicembre il fork di Franmarr ha modificato la gestione dell'attesa di sincronizzazione del rendering: l'obiettivo è evitare che il thread principale consumi inutilmente quasi un intero core mentre attende. Il commit include anche cambiamenti nella gestione dei buffer grafici e opzioni di compilazione. Il fork ha tre commit propri rispetto al ramo principale di MorpheusCode117 e non pubblica release. Non è un aggiornamento ufficiale della 0.0.4, né dimostra un aumento degli FPS; mancano confronti indipendenti prima/dopo. Si tratta sempre di ricompilazione per Windows x64 con Vulkan 1.3, non di un port eseguito sulla console."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Un secondo commit di Franmarr del 30 dicembre interviene sulla rilevazione delle scritture in memoria di Windows, raggruppando le interrogazioni GetWriteWatch in blocchi fino a 64 MiB anziché 2 MiB nella configurazione di cattura. L'obiettivo è ridurre il costo CPU della sincronizzazione delle copie destinate alla GPU. Il lavoro riguarda il fork per Windows, non la release ufficiale 0.0.4 e non un porting eseguito sulla console. Mancano confronti indipendenti delle prestazioni e non è stata verificata una nuova release binaria del fork."
       }
     ],
     "checkedAt": "2026-12-30",
@@ -9557,15 +9565,15 @@
     "name": "Model3NX2",
     "category": "emulatori",
     "author": "porkchopkilla",
-    "version": "1.0.0",
+    "version": "1.3.2",
     "status": "In sviluppo",
     "description": "La prima versione di Model3NX2 emula i giochi arcade Sega Model 3. La modalità più curiosa ricrea due cabinati collegati fra loro usando due Switch 2, ciascuna con il proprio schermo.",
     "requirements": "Il progetto deriva da Supermodel e SuperModel NX. La versione 1.0.0 del 27 dicembre supporta anche due giocatori sulla stessa console e permette di mirare con il giroscopio o con il Joy-Con 2 come mouse negli sparatutto. I giochi vanno forniti separatamente.",
     "details": "Nella prova descritta dall’autore, una Switch 2 con kaiHEN e firmware 23.0.1 ha ospitato la partita. Una seconda Switch 2 senza modifiche, aggiornata alla 23.6.0, ha partecipato tramite GameShare. Il numero 23.6.0 riguarda soltanto la console ospite. Dal 29 dicembre l'autore dichiara 38 titoli su 60 testati a piena velocità, di cui 20 Model 2; 17 compatibili con GameShare.",
-    "limits": "L’autore segnala un rischio di ban con GameShare. Restano da verificare la modalità TV e il collegamento in alcuni titoli, fra cui Daytona USA 2: Battle on the Edge.",
+    "limits": "GameShare può esporre entrambe le console al rischio di ban. I risultati di compatibilità sono dichiarati dall'autore; non sono test indipendenti.",
     "repository": "https://github.com/porkchopkilla/Model3-NX2",
-    "releases": "https://github.com/porkchopkilla/Model3-NX2/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/porkchopkilla/Model3-NX2/releases/tag/V1.3.2",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
@@ -9574,6 +9582,10 @@
       {
         "date": "2026-12-29",
         "text": "29 dicembre: test dichiarati a piena velocità di Sky Target, Virtua Cop 2 e Super GT 24h. 38/60 giochi provati, 17 con GameShare; nessuna nuova release."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release V1.3.2 pubblicata il 29 dicembre alle 12:01 italiane elenca il file NRO. Aggiunge 36 giochi Model 2 alla libreria supportata; l'autore dichiara di averne provati 17 a piena velocità. GameShare è indicato per sei titoli, tra cui Daytona USA e Sega Rally. Sono segnalate anche vibrazione nelle corse, correzioni della mira per due giocatori e dell'audio Model 3. Nessun gioco è incluso. Le misure e la compatibilità non sono state verificate indipendentemente. Il rischio di ban con GameShare riguarda entrambe le console, come avverte il progetto; non implica supporto del jailbreak su 23.6.0."
       }
     ],
     "cover": "images/covers/projects/model3nx2.svg",
@@ -10004,15 +10016,15 @@
     "name": "OunceVault",
     "category": "homebrew",
     "author": "CATLANTERN",
-    "version": "2.0.0-b3",
+    "version": "2.0.0-b5",
     "status": "Beta pubblica",
     "description": "La beta per kaiHEN usa MTP via USB-C e include un companion per Mac, senza richiedere Wi-Fi.",
     "requirements": "Switch 2 con kaiHEN; firmware specifico non dichiarato. Companion Mac con Python e libusb.",
     "details": "Gestisce mod ZIP64, backup e ripristino dei salvataggi, copertine e plugin. L'autore dichiara trasferimenti diretti di NUP superiori a 13 GB su hardware reale senza una copia temporanea completa. La release contiene NRO e companion Mac.",
     "limits": "Beta con operazioni di scrittura su console e salvataggi: mantenere backup indipendenti. Le protezioni dichiarate non equivalgono a una verifica di sicurezza.",
     "repository": "https://github.com/345688646789-ui/ounce-vault",
-    "releases": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b5",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-27",
@@ -10021,6 +10033,10 @@
       {
         "date": "2026-12-29",
         "text": "2.0.0-b3: trasferimenti USB estesi a copie legittime Switch 1 e companion Mac aggiornato; firmware non specificato, nessun test indipendente."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La beta 2.0.0-b5 del 30 dicembre, pubblicata alle 04:25 italiane, elenca un NRO e un archivio per il companion Mac. Il collegamento USB/MTP resta attivo mentre si naviga nelle altre schede, con una barra di avanzamento condivisa. La ricerca offline degli extra raggruppa mod, salvataggi, copertine e contenuti locali per gioco; il companion Mac gestisce anche selezioni di più file o cartelle. Arrivano cinque tracce musicali selezionabili. Non sono stati verificati i binari su console o il firmware minimo; conservare backup indipendenti e usare esclusivamente contenuti legittimi."
       }
     ],
     "cover": "images/covers/projects/ounce-vault.svg",
@@ -10478,14 +10494,14 @@
     "name": "The Witcher 2",
     "category": "porting",
     "author": "cyberpunkych",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "status": "In sviluppo",
     "description": "La release switch2-v0.1.0 contiene il programma per Switch 2 e due elenchi per gli shader. L’autore riferisce di aver provato tutorial, prologo e inizio del primo atto.",
     "requirements": "Occorrono una copia Xbox 360 del gioco e il relativo aggiornamento. Il file per Switch 2 è tw2de-switch2.nro.",
     "details": "Il progetto riprende la ricompilazione per la prima Switch. Su Switch 2 il motore grafico passa da deko3d a Vulkan tramite OunceVK. Le note indicano correzioni per le schermate nere tra filmati e gioco, il testo dei menu e gli elementi grafici mancanti. Le versioni 0.1.1 e 0.1.2 introducono correzioni Vulkan e gestione della risoluzione. La 0.1.2 è stata pubblicata il 30 dicembre; test su una build precedente in modalità portatile, non sul binario distribuito.",
     "limits": "La segnalazione di una partita completata riguarda la prima Switch. Per la nuova versione manca ancora una conferma equivalente. La 0.1.2 richiede un riavvio del gioco per applicare la risoluzione dell'altra modalità dopo docking/undocking. La release non è stata avviata su console dall'autore; i test riguardano build precedenti.",
     "repository": "https://github.com/cyberpunkych/tw2de_nx2",
-    "releases": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.2",
+    "releases": "https://github.com/cyberpunkych/tw2de_nx2/releases/tag/switch2-v0.1.3",
     "checkedAt": "2026-12-30",
     "history": [
       {
@@ -10495,6 +10511,10 @@
       {
         "date": "2026-12-30",
         "text": "Le versioni 0.1.1 e 0.1.2 introducono correzioni Vulkan e gestione della risoluzione. La 0.1.2 è stata pubblicata il 30 dicembre; test su una build precedente in modalità portatile, non sul binario distribuito."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release 0.1.3, pubblicata alle 20:48 italiane, elenca il programma NRO e le due liste shader. Aggiunge un obiettivo di 40 FPS su schermi a 120 Hz, con un fotogramma ogni tre aggiornamenti del display; su uno schermo a 60 Hz torna a 30 FPS. Le impostazioni portatile e dock sono separate e la modalità predefinita resta 30 FPS. Il nuovo limite non equivale a prestazioni stabili: l'autore cita precedenti misure di 38–42 FPS in alcune scene a 1080p e suggerisce che una risoluzione inferiore potrebbe aiutare. La logica è stata verificata su PC con display simulato; questa release non è stata eseguita su una console. Servono ancora i dati della propria copia Xbox 360."
       }
     ],
     "cover": "images/covers/projects/tw2de-nx2.svg",
@@ -11538,19 +11558,23 @@
     "name": "nx2-flow (fork wouhliss)",
     "category": "loaders",
     "author": "wouhliss",
-    "version": "0.9.3-beta.3 (sorgenti/tag), beta.2 con asset",
+    "version": "0.9.3-beta.4 (fork)",
     "status": "Release pubblica (sperimentale)",
     "description": "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tentano di risolvere arresti del loader. Non sono release ufficiali di Olmectron.",
     "requirements": "kaiHEN 20261201 o successivo secondo README. Solo copie legittime; backup dei salvataggi.",
     "details": "Beta.2 con asset Switch 2 e Switch 1, correzioni lettura DLC e programmi multipli. Beta.3: inizializzazione delle letture prima del caricamento dinamico e selezione dell'aggiornamento corretto nelle raccolte.",
-    "limits": "Beta.3 senza asset al controllo; due correzioni non ancora provate su console secondo il commit. Super Mario Bros. Wonder in NUP ancora segnalato come non funzionante. Upstream separato.",
+    "limits": "Le correzioni beta.3 e beta.4 non sono tutte provate su console. Super Mario Bros. Wonder in NUP era segnalato come problematico; nessuna conferma di risoluzione. Upstream separato.",
     "repository": "https://github.com/wouhliss/nx2-flow",
-    "releases": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2",
+    "releases": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.4",
     "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-30",
         "text": "Beta.2 con asset Switch 2 e Switch 1, correzioni lettura DLC e programmi multipli. Beta.3: inizializzazione delle letture prima del caricamento dinamico e selezione dell'aggiornamento corretto nelle raccolte."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Alle 20:55 italiane del 30 dicembre il fork di wouhliss ha pubblicato la 0.9.3-beta.4, con due ZIP (Switch 2 e Switch 1) e un file di checksum. Corregge il calcolo della memoria dei programmi Switch 1 in modalità compatibilità e dello spazio heap per i giochi Switch 2. Interviene anche sull'ordinamento degli accessi alla memoria per contrastare rari arresti 2168-0002. Il ripristino LayeredFS conserva i file in conflitto con un suffisso dedicato e la libreria gestisce meglio i nomi non ASCII. Le correzioni derivano dai log di una console, ma l'autore avverte che non sono state tutte provate su hardware. Non è una release dell'upstream Olmectron e non garantisce la compatibilità dei giochi."
       }
     ],
     "cover": "images/covers/projects/nx2-flow-wouhliss.svg",

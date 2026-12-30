@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["okaihen"]
-sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938","https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4"]
+sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938","https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4","https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc"]
 cover: "images/covers/news/okaihen-plugin-hot-reload.svg"
 coverAlt: "okaihen — Plugin senza riavvio"
 ---
@@ -38,3 +38,9 @@ Le notifiche, il menu Ultrahand e le notifiche globali sono disattivati per impo
 Il fork aggiunge nel codice CodeFS compatibilità con patch IPS per contenuti ZBIC, integrando un decoder e ampliando lo spazio riservato al codice residente. Non è una release ufficiale kaiHEN né una nuova escalation; test su console non accertati.
 
 [Fonte originale](https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4).
+
+## Aggiornamento del 30 dicembre 2026 — okaihen recepisce modifiche di kaiHEN 1.0.0
+
+Il commit del 30 dicembre integra nel fork alcune modifiche upstream della serie 1.0.0: aumenta le sessioni disponibili per il loader, corregge la gestione delle risorse e di LayeredFS durante la ricarica e passa al protocollo plugin v15. Sono modifiche ai sorgenti, non una conferma di compatibilità con tutti i plugin o con firmware più recenti. Il firmware di riferimento della scena kaiHEN resta 23.0.1; nessuna nuova vulnerabilità né release binaria del fork verificata.
+
+[Fonte originale](https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc)

@@ -5,7 +5,7 @@ description: "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tent
 date: "2026-12-30"
 category: loaders
 projects: ["nx2-flow-wouhliss"]
-sources: ["https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.3","https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82","https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2"]
+sources: ["https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.3","https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82","https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.4","https://github.com/wouhliss/nx2-flow/commit/6782dc88a522900557e950bf863dedbbf379ecd4"]
 cover: "images/covers/news/nx2-flow-wouhliss.svg"
 coverAlt: "nx2-flow (fork wouhliss) — Fork beta 0.9.3"
 ---
@@ -21,3 +21,9 @@ La beta.2, pubblicata alle 12:27 UTC, migliora l'individuazione di aggiornamenti
 Le due correzioni della beta.3 non sono ancora state provate su console secondo le note nel commit. Super Mario Bros. Wonder in NUP continua a essere indicato come problematico. Non confondere il tag con un pacchetto scaricabile: al controllo la beta.2 dispone di ZIP e checksum, la beta.3 no. La prerelease upstream di riferimento rimane 0.9.2 e la stabile 0.8.2. Usare soltanto copie legittime e conservare backup dei salvataggi.
 
 [Release del fork](https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2) · [Commit beta.3](https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82)
+
+## Aggiornamento del 30 dicembre 2026 — Beta.4: memoria e ripristino delle mod
+
+Alle 20:55 italiane del 30 dicembre il fork di wouhliss ha pubblicato la 0.9.3-beta.4, con due ZIP (Switch 2 e Switch 1) e un file di checksum. Corregge il calcolo della memoria dei programmi Switch 1 in modalità compatibilità e dello spazio heap per i giochi Switch 2. Interviene anche sull'ordinamento degli accessi alla memoria per contrastare rari arresti 2168-0002. Il ripristino LayeredFS conserva i file in conflitto con un suffisso dedicato e la libreria gestisce meglio i nomi non ASCII. Le correzioni derivano dai log di una console, ma l'autore avverte che non sono state tutte provate su hardware. Non è una release dell'upstream Olmectron e non garantisce la compatibilità dei giochi.
+
+[Fonte originale 1](https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.4) · [Fonte originale 2](https://github.com/wouhliss/nx2-flow/commit/6782dc88a522900557e950bf863dedbbf379ecd4)
