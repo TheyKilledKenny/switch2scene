@@ -6849,6 +6849,10 @@
       {
         "date": "2026-12-30",
         "text": "La nightly 2075 del 30 dicembre per PC introduce un pannello con il menu di Longshot nel visore, controllabile puntando il controller, e una scheda dedicata alla VR. Il sistema di build può usare un runtime già compilato e tradurre separatamente il codice del gioco. Le note indicano anche interventi per PC limitati dalla CPU, ma non quantificano il guadagno. È una prerelease, con verifiche CI ancora pendenti al momento della consultazione, non una conferma di compatibilità con tutti i visori."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Le prerelease 2080 e 2083 del 30 dicembre adattano la gestione della memoria grafica Vulkan alle GPU con poca VRAM e affinano il trasferimento dei dati in base alla velocità PCIe misurata. Il menu nel visore può essere spostato e ridimensionato. Le note non riportano nuovi benchmark e la CI risultava pendente: non è una nuova stabile né una garanzia di funzionamento su GPU da 4 GB."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
