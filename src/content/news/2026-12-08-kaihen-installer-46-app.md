@@ -6,7 +6,7 @@ date: "2026-12-08"
 category: homebrew
 featured: false
 projects: ["kaihen-installer"]
-sources: ["https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116","https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208","https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035","https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202","https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243","https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e"]
+sources: ["https://github.com/yyoossk/kaihen-installer/releases/tag/20261208-1116","https://github.com/yyoossk/kaihen-installer/releases/tag/20261210-1208","https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035","https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202","https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243","https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e","https://github.com/yyoossk/kaihen-installer/releases/tag/20261231-0010","https://github.com/yyoossk/kaihen-installer/commit/7f890e7c929a75070e1226cb5c3d740245d9389b"]
 cover: "images/covers/news/kaihen-installer-46-app.svg"
 coverAlt: "kaiHEN Installer — 46 app nel catalogo"
 ---
@@ -33,3 +33,9 @@ La versione **20261222-2243** integra la beta 1.7.0 di Civ-Autoloader. Lo svilup
 Il firmware di riferimento rimane 23.0.1. L’aggiornamento non dimostra l’estensione della compatibilità ad altri firmware e non elimina i rischi per i dati della console.
 
 [Fonte originale](https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243) · [Fonte complementare](https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e)
+
+## Aggiornamento del 30 dicembre 2026 — La build 20261231-0010 passa a kaiHEN 1.0.0
+
+Nonostante il nome della build, la release è stata pubblicata il 30 dicembre. Integra il motore Civ-Autoloader 1.7.8-beta e usa i file ufficiali di kaiHEN 1.0.0 per il percorso stock; la variante patched conserva invece la base 20261117.1. La pagina elenca quattro asset, ma non ne è stato verificato il contenuto. I requisiti dichiarati restano firmware 23.0.1 e Civilization VII per Switch 1 in versione 1.0.0; l'avvio diretto di kaiHEN da Android non è ancora testato secondo il README. Non è un nuovo exploit né una garanzia di avvio riuscito.
+
+[Fonte originale 1](https://github.com/yyoossk/kaihen-installer/releases/tag/20261231-0010) · [Fonte originale 2](https://github.com/yyoossk/kaihen-installer/commit/7f890e7c929a75070e1226cb5c3d740245d9389b)

@@ -4,8 +4,8 @@
     "name": "kaiHEN",
     "category": "jailbreak",
     "author": "ouncebrew",
-    "version": "1.0.0",
-    "checkedAt": "2026-12-29",
+    "version": "1.0.0 (release); sviluppi successivi nei sorgenti",
+    "checkedAt": "2026-12-30",
     "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
@@ -117,6 +117,10 @@
       {
         "date": "2026-12-29",
         "text": "Release ufficiale 1.0.0 (19:32 UTC): hot reload, plugin multicore e memoria condivisa, crash report, nuovo hbmenu e hpak incluso. SmileBASIC 4 unico metodo ufficialmente supportato; Civ VII e Minecraft possono richiedere modifiche. Asset ZIP elencato nella release."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il 30 dicembre, alle 20:47 e alle 21:30 italiane, due commit del progetto ufficiale estendono il sistema dei plugin. Il primo consente di scegliere un diverso processo ospitante (donor); il secondo permette a plugin ospitati da processi differenti di comunicare attraverso HEN. Per chi sviluppa mod significa maggiore flessibilità nella separazione dei componenti. Sono modifiche ai sorgenti successive alla 1.0.0, non una nuova release stabile: nessun risultato indipendente su console o estensione oltre il firmware di riferimento 23.0.1 è stato verificato."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -2199,15 +2203,15 @@
     "name": "kaiHEN Installer",
     "author": "yyoossk",
     "category": "pc-accessori",
-    "version": "20261222-2243",
-    "checkedAt": "2026-12-22",
+    "version": "20261231-0010",
+    "checkedAt": "2026-12-30",
     "status": "Release pubblica (sperimentale)",
     "description": "Strumento esterno per installare kaiHEN.",
-    "requirements": "Windows o Android; firmware 23.0.1 e kaiHEN 20261201.1 indicati.",
+    "requirements": "Windows o Android; firmware 23.0.1 e Civilization VII Switch 1 v1.0.0. Stock kaiHEN 1.0.0; patched 20261117.1.",
     "details": "Distribuzione con build stock kaiHEN.",
     "limits": "Avvio Android non verificato; rischio brick. Non dimostra compatibilità con altri firmware.",
     "repository": "https://github.com/yyoossk/kaihen-installer",
-    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243",
+    "releases": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261231-0010",
     "history": [
       {
         "date": "2026-12-03",
@@ -2232,6 +2236,10 @@
       {
         "date": "2026-12-22",
         "text": "La versione 20261222-2243 integra la beta 1.7.0 di Civ-Autoloader. Lo sviluppatore del componente riferisce che nelle proprie prove la seconda fase è passata da circa 35 a 14 secondi. Il dato riguarda quella fase specifica e non misura la durata complessiva della configurazione."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Nonostante il nome della build, la release è stata pubblicata il 30 dicembre. Integra il motore Civ-Autoloader 1.7.8-beta e usa i file ufficiali di kaiHEN 1.0.0 per il percorso stock; la variante patched conserva invece la base 20261117.1. La pagina elenca quattro asset, ma non ne è stato verificato il contenuto. I requisiti dichiarati restano firmware 23.0.1 e Civilization VII per Switch 1 in versione 1.0.0; l'avvio diretto di kaiHEN da Android non è ancora testato secondo il README. Non è un nuovo exploit né una garanzia di avvio riuscito."
       }
     ],
     "cover": "images/covers/projects/kaihen-installer.svg",
@@ -6664,15 +6672,15 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "2.0.4",
+    "version": "2.0.8 (release); 2.1.0 nei sorgenti",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
     "details": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch. Solo la variante standard su Snapdragon include il supporto Switch 2.",
     "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.8",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-18",
@@ -6701,6 +6709,10 @@
       {
         "date": "2026-12-29",
         "text": "La 2.0.4 aggiunge 57 giochi ed edizioni Switch 1 da provare e correzioni sperimentali per texture e luci UE5 su Switch 2. Mario Kart World invariato sul Galaxy Z Fold 6; Legacy e Mali non testati."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il 30 dicembre la release 2.0.8 ha aggiunto una funzione sperimentale per i sensori di movimento dei controller PS4 e PS5 collegati via cavo, non ancora provata dagli autori con un controller. I sorgenti del 30 dicembre descrivono inoltre la 2.1.0: un nuovo motore per i giochi Switch 2, con possibili miglioramenti o regressioni, un'impostazione per le temperature del telefono e supporto agli aggiornamenti e DLC separati anche per Switch 1. Il README avverte che tornare alla serie 2.0 richiede disinstallazione: conservare prima una copia dei salvataggi. Per la 2.1.0 il pacchetto pubblico non è stato verificato. Nessuna nuova compatibilità generalizzata è dimostrata."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -7235,15 +7247,15 @@
     "name": "Switch Discord Activity",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.1.10-s2",
+    "version": "1.1.10-s2.1; correzioni successive nei sorgenti",
     "status": "Release pubblica",
     "description": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay.",
     "requirements": "Switch 2 con kaiHEN e connessione Internet. Firmware preciso non dichiarato.",
     "details": "Se vuoi far sapere agli amici che hai iniziato una partita, puoi lasciare che sia la console ad aggiornare il tuo profilo. A differenza di OunceCord, che porta le conversazioni sulla console, Switch Discord Activity si occupa dello stato che gli altri vedono su Discord.",
     "limits": "Il menu in sovrimpressione è sperimentale e richiede il ramo Switch 2 di Ultrahand. Il test è dell’autore. Prima di attivare la condivisione, considera che il titolo sarà visibile ai contatti secondo le impostazioni di Discord.",
-    "repository": "https://github.com/Pyro1992/switch-discord-activity-switch-2",
-    "releases": "https://github.com/Pyro1992/switch-discord-activity-switch-2/releases",
-    "checkedAt": "2026-12-21",
+    "repository": "https://github.com/Pyro1992/switch2-discord-activity",
+    "releases": "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.1",
+    "checkedAt": "2026-12-30",
     "history": [
       {
         "date": "2026-12-20",
@@ -7252,6 +7264,10 @@
       {
         "date": "2026-12-21",
         "text": "La versione 1.1.10-s2 del 20 dicembre distingue il port di Pyro1992 dal progetto originale per la prima Switch. Il plugin aggiorna lo stato Discord in background e l’app gestisce le preferenze. Per queste due funzioni si può fare a meno del menu in sovrimpressione, che resta sperimentale e richiede Ultrahand per Switch 2."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "La release v1.1.10-s2.1 del 23 dicembre corregge un arresto delle impostazioni di sistema liberando la sessione del servizio del registro di gioco dopo ogni richiesta. Due commit del 29 e 30 dicembre migliorano il recupero dei nomi e impediscono la scrittura dei token di sessione nel log; inoltre il servizio APM viene aperto solo per leggere lo stato dock, per evitare di esaurire le sessioni necessarie ad altri homebrew. Queste ultime correzioni sono nei sorgenti, non in una nuova release verificata. L'overlay richiede Ultrahand 2.7.0 e kaiHEN 1.0.0 o successivi; plugin e app possono funzionare senza overlay. La connessione Internet su console modificata comporta rischi per l'account, senza garanzia anti-ban."
       }
     ],
     "cover": "images/covers/projects/switch-discord-activity.svg",
@@ -11566,7 +11582,7 @@
     "name": "nx2-flow (fork wouhliss)",
     "category": "loaders",
     "author": "wouhliss",
-    "version": "0.9.3-beta.4 (fork)",
+    "version": "0.9.3-beta.5 (sorgenti); beta.4 pubblica",
     "status": "Release pubblica (sperimentale)",
     "description": "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tentano di risolvere arresti del loader. Non sono release ufficiali di Olmectron.",
     "requirements": "kaiHEN 20261201 o successivo secondo README. Solo copie legittime; backup dei salvataggi.",
@@ -11583,6 +11599,10 @@
       {
         "date": "2026-12-30",
         "text": "Alle 20:55 italiane del 30 dicembre il fork di wouhliss ha pubblicato la 0.9.3-beta.4, con due ZIP (Switch 2 e Switch 1) e un file di checksum. Corregge il calcolo della memoria dei programmi Switch 1 in modalità compatibilità e dello spazio heap per i giochi Switch 2. Interviene anche sull'ordinamento degli accessi alla memoria per contrastare rari arresti 2168-0002. Il ripristino LayeredFS conserva i file in conflitto con un suffisso dedicato e la libreria gestisce meglio i nomi non ASCII. Le correzioni derivano dai log di una console, ma l'autore avverte che non sono state tutte provate su hardware. Non è una release dell'upstream Olmectron e non garantisce la compatibilità dei giochi."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "Il merge della PR 6 del 30 dicembre alle 21:12 italiane porta nei sorgenti la 0.9.3-beta.5. Le cartelle prive di info.txt possono mostrare titolo, editore, versione e icona leggendo i dati di controllo del gioco. Se manca la copertina, il menu usa l'icona e può recuperarla di nuovo dal gioco quando non è in cache. Il merge non prova la disponibilità di un nuovo pacchetto compilato né la compatibilità dei giochi; rimane distinto dall'upstream Olmectron."
       }
     ],
     "cover": "images/covers/projects/nx2-flow-wouhliss.svg",

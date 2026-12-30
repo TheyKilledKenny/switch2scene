@@ -21,7 +21,9 @@
         "https://github.com/3decker/3decker-NX/releases/tag/v1.8.3",
         "https://github.com/3decker/3decker-NX/releases/tag/v1.9.5",
         "https://github.com/3decker/3decker-NX/releases/tag/v2.0.3",
-        "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4"
+        "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4",
+        "https://github.com/3decker/3decker-NX/releases/tag/v2.0.8",
+        "https://github.com/3decker/3decker-NX/commit/e057dd42dd0be24bfb0ebfd07028cfc7c333f8c7"
       ],
       "eventIds": [],
       "repositories": [
@@ -81,6 +83,18 @@
           "type": "release",
           "identifier": "v2.0.4",
           "url": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v2.0.8",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.8"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "commit",
+          "identifier": "e057dd42dd0be24bfb0ebfd07028cfc7c333f8c7",
+          "url": "https://github.com/3decker/3decker-NX/commit/e057dd42dd0be24bfb0ebfd07028cfc7c333f8c7"
         }
       ],
       "versions": [
@@ -91,7 +105,8 @@
         "v1.8.4",
         "v1.9.5",
         "v2.0.3",
-        "v2.0.4"
+        "v2.0.4",
+        "v2.0.8"
       ]
     },
     {
@@ -4440,7 +4455,9 @@
       ],
       "sources": [
         "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
-        "https://github.com/ouncebrew/kaihen"
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/ouncebrew/kaihen/commit/052ce2558a958804591be7f473a2b553ee0fcafa",
+        "https://github.com/ouncebrew/kaihen/commit/0595f95bfcff0f6656dcb37c4efd4421c9620888"
       ],
       "eventIds": [],
       "repositories": [
@@ -4452,6 +4469,18 @@
           "type": "release",
           "identifier": "1.0.0",
           "url": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "052ce2558a958804591be7f473a2b553ee0fcafa",
+          "url": "https://github.com/ouncebrew/kaihen/commit/052ce2558a958804591be7f473a2b553ee0fcafa"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "0595f95bfcff0f6656dcb37c4efd4421c9620888",
+          "url": "https://github.com/ouncebrew/kaihen/commit/0595f95bfcff0f6656dcb37c4efd4421c9620888"
         }
       ],
       "versions": [
@@ -4539,7 +4568,9 @@
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261211-1035",
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261212-1202",
         "https://github.com/yyoossk/kaihen-installer/releases/tag/20261222-2243",
-        "https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e"
+        "https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e",
+        "https://github.com/yyoossk/kaihen-installer/releases/tag/20261231-0010",
+        "https://github.com/yyoossk/kaihen-installer/commit/7f890e7c929a75070e1226cb5c3d740245d9389b"
       ],
       "eventIds": [],
       "repositories": [
@@ -4581,6 +4612,18 @@
           "type": "commit",
           "identifier": "1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e",
           "url": "https://github.com/yyoossk/kaihen-installer/commit/1cc5f3bf7e8bc0cfb14b3e1808a8b71b80e4205e"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "release",
+          "identifier": "20261231-0010",
+          "url": "https://github.com/yyoossk/kaihen-installer/releases/tag/20261231-0010"
+        },
+        {
+          "repository": "https://github.com/yyoossk/kaihen-installer",
+          "type": "commit",
+          "identifier": "7f890e7c929a75070e1226cb5c3d740245d9389b",
+          "url": "https://github.com/yyoossk/kaihen-installer/commit/7f890e7c929a75070e1226cb5c3d740245d9389b"
         }
       ],
       "versions": [
@@ -4588,7 +4631,8 @@
         "20261210-1208",
         "20261211-1035",
         "20261212-1202",
-        "20261222-2243"
+        "20261222-2243",
+        "20261231-0010"
       ]
     },
     {
@@ -9720,7 +9764,8 @@
         "https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82",
         "https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2",
         "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.4",
-        "https://github.com/wouhliss/nx2-flow/commit/6782dc88a522900557e950bf863dedbbf379ecd4"
+        "https://github.com/wouhliss/nx2-flow/commit/6782dc88a522900557e950bf863dedbbf379ecd4",
+        "https://github.com/wouhliss/nx2-flow/commit/cd2d18d9ea6a1700a9328498ad968d16ab49a7e0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9763,6 +9808,12 @@
           "type": "commit",
           "identifier": "6782dc88a522900557e950bf863dedbbf379ecd4",
           "url": "https://github.com/wouhliss/nx2-flow/commit/6782dc88a522900557e950bf863dedbbf379ecd4"
+        },
+        {
+          "repository": "https://github.com/wouhliss/nx2-flow",
+          "type": "commit",
+          "identifier": "cd2d18d9ea6a1700a9328498ad968d16ab49a7e0",
+          "url": "https://github.com/wouhliss/nx2-flow/commit/cd2d18d9ea6a1700a9328498ad968d16ab49a7e0"
         }
       ],
       "versions": [
@@ -15466,12 +15517,16 @@
         "https://www.reddit.com/r/switch2hacks/comments/1ypc92v/switch_2_kaihen_port_of_switchdiscordactivity/",
         "https://github.com/Pyro1992/switch-discord-activity-switch-2/releases",
         "https://gbatemp.net/threads/switch-2-kaihen-port-of-switch-discord-activity.687763/",
-        "https://github.com/Pyro1992/switch-discord-activity-switch-2/tree/v1.1.10-s2"
+        "https://github.com/Pyro1992/switch-discord-activity-switch-2/tree/v1.1.10-s2",
+        "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.1",
+        "https://github.com/Pyro1992/switch2-discord-activity/commit/d44808ea176c46c1a528e3c4f92d0ec7e870160c",
+        "https://github.com/Pyro1992/switch2-discord-activity/commit/1c6c0de449b87e07a071a6f43fd5011df79f8097"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/ppkantorski/libultrahand",
-        "https://github.com/pyro1992/switch-discord-activity-switch-2"
+        "https://github.com/pyro1992/switch-discord-activity-switch-2",
+        "https://github.com/pyro1992/switch2-discord-activity"
       ],
       "events": [
         {
@@ -15479,9 +15534,29 @@
           "type": "commit",
           "identifier": "0a4f410dd1e2d34de90bdb59c6a585ba2e9c09e9",
           "url": "https://github.com/Pyro1992/switch-discord-activity-switch-2/commit/0a4f410dd1e2d34de90bdb59c6a585ba2e9c09e9"
+        },
+        {
+          "repository": "https://github.com/pyro1992/switch2-discord-activity",
+          "type": "release",
+          "identifier": "v1.1.10-s2.1",
+          "url": "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.1"
+        },
+        {
+          "repository": "https://github.com/pyro1992/switch2-discord-activity",
+          "type": "commit",
+          "identifier": "d44808ea176c46c1a528e3c4f92d0ec7e870160c",
+          "url": "https://github.com/Pyro1992/switch2-discord-activity/commit/d44808ea176c46c1a528e3c4f92d0ec7e870160c"
+        },
+        {
+          "repository": "https://github.com/pyro1992/switch2-discord-activity",
+          "type": "commit",
+          "identifier": "1c6c0de449b87e07a071a6f43fd5011df79f8097",
+          "url": "https://github.com/Pyro1992/switch2-discord-activity/commit/1c6c0de449b87e07a071a6f43fd5011df79f8097"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.1.10-s2.1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-18-switch2-2350-research.md",
