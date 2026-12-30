@@ -6332,6 +6332,46 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-linkpc-nx2.md",
+      "slug": "linkpc-nx2",
+      "title": "LinkPC NX2: trasferimenti dal PC alla Switch 2 con ripresa automatica",
+      "description": "Il nuovo strumento complementare a GameNativePC NX2 trasferisce cartelle sulla LAN e controlla i blocchi con SHA-256.",
+      "date": "2026-12-30",
+      "category": "homebrew",
+      "projects": [
+        "linkpc-nx2"
+      ],
+      "sources": [
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2",
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.2",
+        "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.1"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/megaslavman/gamenativepc-nx2",
+        "https://github.com/megaslavman/linkpc-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/megaslavman/linkpc-nx2",
+          "type": "release",
+          "identifier": "v0.2.2",
+          "url": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.2"
+        },
+        {
+          "repository": "https://github.com/megaslavman/linkpc-nx2",
+          "type": "release",
+          "identifier": "v0.2.1",
+          "url": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.1"
+        }
+      ],
+      "versions": [
+        "v0.2.1",
+        "v0.2.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-02-loader-donor-main-npdm.md",
       "slug": "loader-donor-main-npdm",
       "title": "Perché i game loader non avviano tutti i giochi? Il ruolo del donor e di main.npdm",
@@ -8215,6 +8255,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-29-nuplay-aurora.md",
+      "slug": "nuplay-aurora",
+      "title": "NUPlay Aurora 0.5.6: una libreria retro con copertine e cartelle personalizzate",
+      "description": "Il launcher per Switch 2 organizza più sistemi retro, aggiunge il download delle copertine e migliora il gestore dei file.",
+      "date": "2026-12-29",
+      "category": "homebrew",
+      "projects": [
+        "nuplay-aurora"
+      ],
+      "sources": [
+        "https://github.com/amariscalc/NUPlay",
+        "https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6",
+        "https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/amariscalc/nuplay"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/amariscalc/nuplay",
+          "type": "release",
+          "identifier": "v0.5.6",
+          "url": "https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6"
+        },
+        {
+          "repository": "https://github.com/amariscalc/nuplay",
+          "type": "commit",
+          "identifier": "5cdf99a1efc2c51e5d332f5124df6bc08316dd87",
+          "url": "https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87"
+        }
+      ],
+      "versions": [
+        "v0.5.6"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-21-nx2-amiibo.md",
       "slug": "nx2-amiibo",
       "title": "NX2 Amiibo porta gli amiibo virtuali nei giochi avviati dalla HOME",
@@ -9606,6 +9683,42 @@
         "v1.5.4",
         "v1.5.5",
         "v1.5.7"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-nx2apple-stream.md",
+      "slug": "nx2apple-stream",
+      "title": "NX2Apple-Stream: un fork per giocare in streaming da Mac a iPhone e Apple TV",
+      "description": "Il progetto integra la gestione dell'host Sunshine e usa NXStream come client in rete locale. La prima verifica su dispositivi reali è ancora attesa.",
+      "date": "2026-12-29",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2apple-stream"
+      ],
+      "sources": [
+        "https://github.com/Kleindonzz/NX2Apple-Stream",
+        "https://github.com/Kleindonzz/NX2Apple-Stream/releases/tag/v2026.12.29-2350",
+        "https://github.com/LNPANDY/NX2Apple",
+        "https://github.com/Kleindonzz/NXStream",
+        "https://github.com/LizardByte/Sunshine"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kleindonzz/nx2apple-stream",
+        "https://github.com/kleindonzz/nxstream",
+        "https://github.com/lizardbyte/sunshine",
+        "https://github.com/lnpandy/nx2apple"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kleindonzz/nx2apple-stream",
+          "type": "release",
+          "identifier": "v2026.12.29-2350",
+          "url": "https://github.com/Kleindonzz/NX2Apple-Stream/releases/tag/v2026.12.29-2350"
+        }
+      ],
+      "versions": [
+        "v2026.12.29-2350"
       ]
     },
     {
@@ -11498,6 +11611,47 @@
       ],
       "versions": [
         "v0.5.2"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-29-pokedaisy-nx2.md",
+      "slug": "pokedaisy-nx2",
+      "title": "PokeDaisy NX2 0.1.1: arriva anche l'emulazione Nintendo 3DS",
+      "description": "Un port distinto riunisce Game Boy, GBA, DS e 3DS nello stesso NRO. La release corregge la resa del testo e migliora melonDS.",
+      "date": "2026-12-29",
+      "category": "emulatori",
+      "projects": [
+        "pokedaisy-nx2"
+      ],
+      "sources": [
+        "https://github.com/megandil/pokedaisy-nx2",
+        "https://github.com/megandil/pokedaisy-nx2/releases/tag/v0.1.1",
+        "https://github.com/megandil/pokedaisy-nx2/commit/8774a1232e46dcca6f75fd0f47610170b0fa883f",
+        "https://github.com/wowilookgood/kaizhar",
+        "https://gitlab.com/pokedaisy/pokedaisy/-/tree/v1.7.3-beta.4"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/megandil/pokedaisy-nx2",
+        "https://github.com/wowilookgood/kaizhar",
+        "https://gitlab.com/pokedaisy/pokedaisy"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/megandil/pokedaisy-nx2",
+          "type": "release",
+          "identifier": "v0.1.1",
+          "url": "https://github.com/megandil/pokedaisy-nx2/releases/tag/v0.1.1"
+        },
+        {
+          "repository": "https://github.com/megandil/pokedaisy-nx2",
+          "type": "commit",
+          "identifier": "8774a1232e46dcca6f75fd0f47610170b0fa883f",
+          "url": "https://github.com/megandil/pokedaisy-nx2/commit/8774a1232e46dcca6f75fd0f47610170b0fa883f"
+        }
+      ],
+      "versions": [
+        "v0.1.1"
       ]
     },
     {

@@ -10775,5 +10775,97 @@
     ],
     "cover": "images/covers/projects/yarg-nx2.svg",
     "coverAlt": "YARG-NX2 — Gioco ritmico su Switch 2"
+  },
+  {
+    "slug": "pokedaisy-nx2",
+    "name": "PokeDaisy NX2",
+    "category": "emulatori",
+    "author": "megandil",
+    "version": "0.1.1",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un port distinto riunisce Game Boy, GBA, DS e 3DS nello stesso NRO. La release corregge la resa del testo e migliora melonDS.",
+    "requirements": "Switch 2 con kaiHEN e hbmenu in modalità applicazione a memoria completa; giochi propri. Il firmware numerico non è indicato nelle note della release.",
+    "details": "Basato su PokeDaisy 1.7.3-beta.4, integra Azahar e Kaizhar con Vulkan per 3DS, melonDS o DSperate per DS e mGBA per GB/GBC/GBA. NRO disponibile. La release riferisce una prova a 3x su DS e una correzione del testo widescreen di Pokémon Rubino Omega.",
+    "limits": "Test dichiarati su una sola console e pochi giochi. Il README descrive ancora 3x DS come non verificato, mentre le note 0.1.1 lo dichiarano provato. 3DS fino a 4x nel gioco provato, non tutti i titoli; GB/GBC/GBA non provati su console. DSperate può mostrare artefatti widescreen. Nessun test indipendente.",
+    "repository": "https://github.com/megandil/pokedaisy-nx2",
+    "releases": "https://github.com/megandil/pokedaisy-nx2/releases/tag/v0.1.1",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Basato su PokeDaisy 1.7.3-beta.4, integra Azahar e Kaizhar con Vulkan per 3DS, melonDS o DSperate per DS e mGBA per GB/GBC/GBA. NRO disponibile. La release riferisce una prova a 3x su DS e una correzione del testo widescreen di Pokémon Rubino Omega."
+      }
+    ],
+    "cover": "images/covers/projects/pokedaisy-nx2.svg",
+    "coverAlt": "PokeDaisy NX2 — Libreria ed emulatori portatili"
+  },
+  {
+    "slug": "nuplay-aurora",
+    "name": "NUPlay Aurora",
+    "category": "homebrew",
+    "author": "amariscalc / Riky_Xerez",
+    "version": "0.5.6",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il launcher per Switch 2 organizza più sistemi retro, aggiunge il download delle copertine e migliora il gestore dei file.",
+    "requirements": "Switch 2 con ambiente homebrew compatibile e hbmenu; copie originali dei giochi. Connessione Internet per scaricare copertine. Firmware numerico non specificato.",
+    "details": "La release 0.5.6 introduce percorsi personalizzati, gestione file con conferma per cancellazione e sovrascrittura e ricerca copertine online. Integra core retro e avvia emulatori esterni per altri sistemi, incluso Toronja per 3DS. Pacchetti SD e componenti disponibili.",
+    "limits": "Gli emulatori non cambiano rispetto a 0.5.5; compatibilità variabile per titolo. Mouse Joy-Con 2 sperimentale; nessuna prova indipendente di tutti i sistemi. Il software non include giochi, BIOS, firmware o chiavi.",
+    "repository": "https://github.com/amariscalc/NUPlay",
+    "releases": "https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "La release 0.5.6 introduce percorsi personalizzati, gestione file con conferma per cancellazione e sovrascrittura e ricerca copertine online. Integra core retro e avvia emulatori esterni per altri sistemi, incluso Toronja per 3DS. Pacchetti SD e componenti disponibili."
+      }
+    ],
+    "cover": "images/covers/projects/nuplay-aurora.svg",
+    "coverAlt": "NUPlay Aurora — Launcher e catalogo retro"
+  },
+  {
+    "slug": "linkpc-nx2",
+    "name": "LinkPC NX2 / DropLink",
+    "category": "homebrew",
+    "author": "MEGASLAVMAN",
+    "version": "0.2.2 (prerelease)",
+    "status": "Prerelease sperimentale",
+    "description": "Il nuovo strumento complementare a GameNativePC NX2 trasferisce cartelle sulla LAN e controlla i blocchi con SHA-256.",
+    "requirements": "Switch 2 con homebrew/libounce e hbmenu, PC Windows e rete locale fidata; firmware numerico non specificato.",
+    "details": "Coppia LinkPC NRO e DropLink EXE, trasferimenti a blocchi da 4 MB con verifica SHA-256 e ripresa, FTP opzionale. La prerelease 0.2.2 cambia la generazione del codice di abbinamento dopo segnalazioni di ripetizione. 23 test FTP e 20 di invio passati sul PC secondo l'autore.",
+    "limits": "Il nuovo codice non è ancora testato su console; il trasferimento reale dichiarato era di soli 32 MB in una versione precedente. FTP accede all'intera SD; traffico non cifrato, solo LAN fidata. Cartelle vuote possono apparire con data 1970.",
+    "repository": "https://github.com/MEGASLAVMAN/LinkPC-NX2",
+    "releases": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.2",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Coppia LinkPC NRO e DropLink EXE, trasferimenti a blocchi da 4 MB con verifica SHA-256 e ripresa, FTP opzionale. La prerelease 0.2.2 cambia la generazione del codice di abbinamento dopo segnalazioni di ripetizione. 23 test FTP e 20 di invio passati sul PC secondo l'autore."
+      }
+    ],
+    "cover": "images/covers/projects/linkpc-nx2.svg",
+    "coverAlt": "LinkPC NX2 / DropLink — File tra Windows e Switch 2"
+  },
+  {
+    "slug": "nx2apple-stream",
+    "name": "NX2Apple-Stream",
+    "category": "pc-accessori",
+    "author": "Kleindonzz",
+    "version": "2026.12.29-2350",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il progetto integra la gestione dell'host Sunshine e usa NXStream come client in rete locale. La prima verifica su dispositivi reali è ancora attesa.",
+    "requirements": "Mac Apple Silicon, Sunshine 2026.914 o successivo, client NXStream per iOS/tvOS, rete locale. Giochi propri già preparati con NX2Apple.",
+    "details": "Il gioco resta in esecuzione sul Mac; il fork gestisce avvio/arresto di Sunshine, abbinamento e indirizzo LAN. Parametri iniziali documentati 1080p60 HEVC 40 Mbps, non benchmark. Archivio macOS ARM64 disponibile.",
+    "limits": "Streaming su dispositivi reali non ancora verificato dagli autori. Sunshine resta separato; ritorno dei comandi richiede driver gamepad virtuale sul Mac. Nessuna nuova compatibilità giochi dimostrata; non è streaming direttamente da Switch 2.",
+    "repository": "https://github.com/Kleindonzz/NX2Apple-Stream",
+    "releases": "https://github.com/Kleindonzz/NX2Apple-Stream/releases/tag/v2026.12.29-2350",
+    "checkedAt": "2026-12-30",
+    "history": [
+      {
+        "date": "2026-12-29",
+        "text": "Il gioco resta in esecuzione sul Mac; il fork gestisce avvio/arresto di Sunshine, abbinamento e indirizzo LAN. Parametri iniziali documentati 1080p60 HEVC 40 Mbps, non benchmark. Archivio macOS ARM64 disponibile."
+      }
+    ],
+    "cover": "images/covers/projects/nx2apple-stream.svg",
+    "coverAlt": "NX2Apple-Stream — Streaming LAN per NX2Apple"
   }
 ]
