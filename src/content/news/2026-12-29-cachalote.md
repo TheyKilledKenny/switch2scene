@@ -34,3 +34,9 @@ La documentazione continua a indicare Switch 2 come sperimentale, con firmware 2
 Due commit del 31 dicembre affrontano il ritmo dei fotogrammi su Switch 2: l'autore descrive un limite di 35–40 immagini al secondo legato alla sincronizzazione con lo schermo a refresh variabile, anche quando il carico di calcolo è basso. Il codice disattiva il VRR per quella finestra, corregge il conteggio dei fotogrammi in coda e introduce un ritmo basato su un clock interno quando necessario, limitato a Switch 2. La documentazione indica una correzione nello ZIP del 31 dicembre, ma non è stato possibile verificare che entrambi i commit siano inclusi nel pacchetto pubblicato. Nessun nuovo valore FPS verificato.
 
 [Pre-release 0.1.4](https://github.com/Olmectron/cachalote/releases/tag/v0.1.4) · [Requisiti Switch 2](https://github.com/Olmectron/cachalote/blob/main/docs/wiki/Switch-2.md) · [Correzione sincronizzazione](https://github.com/Olmectron/cachalote/commit/161a3d5f2a74f4d3fd60f992941aec2c2386da4a) · [Modifica successiva](https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55)
+
+## Aggiornamento del 31 dicembre 2026 — Conferma dei pacchetti pubblici
+
+La pre-release 0.1.4 del 31 dicembre alle 13:10 italiane elenca ZIP distinti per Switch e Switch 2, oltre a SHA256SUMS.txt. Le note sono state integrate per segnalare la sostituzione del pacchetto Switch 2 nella stessa giornata: secondo l'autore corregge giochi che rimanevano a 35–40 fotogrammi al secondo. Il pacchetto Switch 1 non è cambiato. Non è una nuova versione numerica né una garanzia di 60 FPS; non abbiamo scaricato i binari o effettuato test indipendenti. La migrazione dei salvataggi resta un motivo per conservare un backup.
+
+[Release originale](https://github.com/Olmectron/cachalote/releases/tag/v0.1.4)

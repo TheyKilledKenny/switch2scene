@@ -8798,14 +8798,14 @@
     "name": "OunceTV",
     "category": "homebrew",
     "author": "JMUtechnologies",
-    "version": "1.01 (sorgenti)",
-    "status": "In sviluppo",
+    "version": "1.01",
+    "status": "Release pubblica",
     "description": "OunceTV raccoglie in un’unica interfaccia i canali in diretta e le serie della propria libreria. A differenza di OunceTube, che apre YouTube, questo lettore parte dalle sorgenti scelte dall’utente.",
     "requirements": "Servono una Switch 2 predisposta per gli homebrew e una playlist M3U personale o un account Xtream autorizzato. Il programma non include canali né abbonamenti.",
-    "details": "Home ridisegnata, guida TV con filtri, film e serie con ordinamento, ripresa visione. Limite configurato 60.000 canali live, test sintetico dichiarato su 41.000.",
+    "details": "Home ridisegnata, guida TV con filtri, film e serie con ordinamento, ripresa visione. Limite configurato 60.000 canali live, test sintetico dichiarato su 41.000. Release 1.01 confermata, ZIP e NRO elencati; companion necessario per le funzioni avanzate.",
     "limits": "NRO e ZIP indicati dall'autore, asset della 1.01 non verificati. Alcune dirette possono non aprirsi; 4K HEVC via software può scattare. Nessun test hardware indipendente o firmware preciso dichiarato.",
     "repository": "https://github.com/JMUtechnologies/OunceTV",
-    "releases": "https://github.com/JMUtechnologies/OunceTV",
+    "releases": "https://github.com/JMUtechnologies/OunceTV/releases/tag/v1.01",
     "checkedAt": "2026-12-31",
     "history": [
       {
@@ -8815,6 +8815,10 @@
       {
         "date": "2026-12-31",
         "text": "La 1.01, documentata nei sorgenti il 31 dicembre alle 14:00 italiane, ridisegna la home con suggerimenti, ripresa della visione e sport. La guida TV offre elenchi rapidi e filtri; film e serie hanno categorie accorpate, ordinamento e navigazione per lettera. Le raccomandazioni dipendono dai contenuti della libreria; le tendenze utilizzano un'istantanea delle classifiche Apple USA, non un aggiornamento in tempo reale. Il limite configurato è di 60.000 canali live; il test dichiarato usa 41.000 canali sintetici e 350 gruppi. Non misura la velocità di riproduzione. Alcune dirette possono non aprirsi e il 4K HEVC decodificato via software può scattare. Il README indica NRO e ZIP della 1.01, ma non abbiamo potuto verificare la pagina della release o gli asset. Nessun test indipendente su console; firmware preciso non dichiarato. Il lettore non include canali o abbonamenti."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La release pubblica v1.01, pubblicata il 31 dicembre alle 14:02 italiane, è ora confermata: GitHub elenca ZIP, NRO, sorgenti, relay.py e SHA256SUMS.txt. Le note precisano che anteprime video, conversione, telecomando e aggiornamento automatico delle classifiche richiedono un companion separato; senza di esso le classifiche usano una fotografia dei dati Apple statunitensi. Servono liste o account IPTV autorizzati. Non abbiamo scaricato i pacchetti o provato il programma su console."
       }
     ],
     "cover": "images/covers/projects/ouncetv.svg",
@@ -10945,7 +10949,7 @@
     "status": "Pre-release pubblica (sperimentale)",
     "description": "Il nuovo progetto di Olmectron traduce il codice dei giochi direttamente sulla console prima dell'avvio. La prima release include un pacchetto sperimentale per Switch 2.",
     "requirements": "Switch 2: firmware 23.0.1, kaiHEN 20261208.1, homebrew con memoria completa e dump personali. Pacchetto distinto da Switch 1.",
-    "details": "Ricompilazione sulla console; giochi da USB/rete, controlli a schermo, vibrazione, microfoni, texture e migrazione salvataggi. Correzioni al ritmo dei fotogrammi Switch 2 nei sorgenti.",
+    "details": "Ricompilazione sulla console; giochi da USB/rete, controlli a schermo, vibrazione, microfoni, texture e migrazione salvataggi. Correzioni al ritmo dei fotogrammi Switch 2 nei sorgenti. Pacchetti pubblici distinti per Switch e Switch 2; quello Switch 2 è stato sostituito il 31 dicembre per correggere problemi di pacing dichiarati.",
     "limits": "Switch 2 sperimentale; Wii U incompleto. ZIP indicato nelle note ma asset non verificati; compatibilità kaiHEN 1.0.0 e risultati prestazionali indipendenti non confermati.",
     "repository": "https://github.com/Olmectron/cachalote",
     "releases": "https://github.com/Olmectron/cachalote/releases/tag/v0.1.4",
@@ -10958,6 +10962,10 @@
       {
         "date": "2026-12-31",
         "text": "La pre-release 0.1.4 del 31 dicembre aggiunge l'accesso ai giochi da unità USB e rete, la visualizzazione dei comandi, vibrazione, microfoni, supporto ai pacchetti di texture e correzioni audio. L'interpolazione dei fotogrammi è opzionale e sperimentale. Cambiano le cartelle dei salvataggi secondo le convenzioni di Dolphin e Cemu: la migrazione è automatica e conserva il vecchio file con estensione .old. Fare comunque un backup prima di aggiornare. La documentazione continua a indicare Switch 2 come sperimentale, con firmware 23.0.1 e kaiHEN 20261208.1; la compatibilità con 1.0.0 non è esplicitata. I risultati a velocità piena annunciati nelle note riguardano soprattutto Switch 1. Wii U resta incompleto. La pagina della pre-release è pubblica e indica uno ZIP distinto per Switch 2, ma l'elenco degli asset non si è caricato: non abbiamo verificato il file né eseguito prove indipendenti. Due commit del 31 dicembre affrontano il ritmo dei fotogrammi su Switch 2: l'autore descrive un limite di 35–40 immagini al secondo legato alla sincronizzazione con lo schermo a refresh variabile, anche quando il carico di calcolo è basso. Il codice disattiva il VRR per quella finestra, corregge il conteggio dei fotogrammi in coda e introduce un ritmo basato su un clock interno quando necessario, limitato a Switch 2. La documentazione indica una correzione nello ZIP del 31 dicembre, ma non è stato possibile verificare che entrambi i commit siano inclusi nel pacchetto pubblicato. Nessun nuovo valore FPS verificato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La pre-release 0.1.4 del 31 dicembre alle 13:10 italiane elenca ZIP distinti per Switch e Switch 2, oltre a SHA256SUMS.txt. Le note sono state integrate per segnalare la sostituzione del pacchetto Switch 2 nella stessa giornata: secondo l'autore corregge giochi che rimanevano a 35–40 fotogrammi al secondo. Il pacchetto Switch 1 non è cambiato. Non è una nuova versione numerica né una garanzia di 60 FPS; non abbiamo scaricato i binari o effettuato test indipendenti. La migrazione dei salvataggi resta un motivo per conservare un backup."
       }
     ],
     "cover": "images/covers/projects/cachalote.svg",

@@ -13267,7 +13267,8 @@
       "sources": [
         "https://github.com/JMUtechnologies/OunceTV",
         "https://github.com/JMUtechnologies/OunceTV/commit/35f578e187f79710057822fd7f2971d996bb5f5d",
-        "https://github.com/JMUtechnologies/OunceTV/commit/5b1f0cf0f5baa6a555b6e4bb8c4c226f4b6706b5"
+        "https://github.com/JMUtechnologies/OunceTV/commit/5b1f0cf0f5baa6a555b6e4bb8c4c226f4b6706b5",
+        "https://github.com/JMUtechnologies/OunceTV/releases/tag/v1.01"
       ],
       "eventIds": [],
       "repositories": [
@@ -13285,9 +13286,17 @@
           "type": "commit",
           "identifier": "5b1f0cf0f5baa6a555b6e4bb8c4c226f4b6706b5",
           "url": "https://github.com/JMUtechnologies/OunceTV/commit/5b1f0cf0f5baa6a555b6e4bb8c4c226f4b6706b5"
+        },
+        {
+          "repository": "https://github.com/jmutechnologies/ouncetv",
+          "type": "release",
+          "identifier": "v1.01",
+          "url": "https://github.com/JMUtechnologies/OunceTV/releases/tag/v1.01"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.01"
+      ]
     },
     {
       "file": "src/content/news/2026-12-26-ounsu.md",
