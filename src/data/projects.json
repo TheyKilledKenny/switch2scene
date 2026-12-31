@@ -12232,5 +12232,28 @@
     ],
     "cover": "images/covers/projects/lunaria-nx2.svg",
     "coverAlt": "Lunaria NX2 — Runtime Android sperimentale"
+  },
+  {
+    "slug": "emerald-nx2",
+    "name": "Emerald NX2",
+    "author": "vFxMz",
+    "category": "porting",
+    "version": "0.6.1-NX2-r1",
+    "checkedAt": "2026-12-31",
+    "status": "Build pubblica dichiarata",
+    "description": "Il porting nativo 0.6.1-NX2-r1 aggiorna l'interfaccia, amplia la memoria del mondo voxel e propone risoluzioni fino al 4K in dock.",
+    "requirements": "Switch 2 con kaiHEN, dati ricavati dalla propria cartuccia Pokémon Smeraldo. Firmware esatto non dichiarato.",
+    "details": "Port nativo derivato da Emerald NX ed Emerald 3DS 0.6.0; mondo voxel opzionale, menu ridisegnati, impostazioni fino a 4K dock/1080p portatile e cinque lingue.",
+    "limits": "La maggioranza delle funzioni è dichiarata testata su console, non tutte le lingue. Nessun benchmark indipendente o pacchetto verificato direttamente.",
+    "repository": "https://github.com/vFxMz/Emerald-NX2",
+    "releases": "https://github.com/vFxMz/Emerald-NX2",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Prima build pubblica 0.6.1-NX2-r1 dichiarata nel changelog: interfaccia Switch 2, maggiore memoria per il mondo voxel e nuove opzioni."
+      }
+    ],
+    "cover": "images/covers/projects/emerald-nx2.svg",
+    "coverAlt": "Emerald NX2 — Porting nativo e mondo voxel"
   }
 ]

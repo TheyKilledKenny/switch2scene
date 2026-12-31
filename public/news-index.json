@@ -2238,6 +2238,39 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-emerald-nx2.md",
+      "slug": "emerald-nx2",
+      "title": "Emerald NX2 ridisegna Hoenn per Switch 2: 3D opzionale e nuovi menu",
+      "description": "Il porting nativo 0.6.1-NX2-r1 aggiorna l'interfaccia, amplia la memoria del mondo voxel e propone risoluzioni fino al 4K in dock.",
+      "date": "2026-12-31",
+      "category": "porting",
+      "projects": [
+        "emerald-nx2"
+      ],
+      "sources": [
+        "https://github.com/vFxMz/Emerald-NX2",
+        "https://github.com/vFxMz/Emerald-NX2/commit/feb4a4768f52dae1094fc4579ade9198f34bbdb4",
+        "https://github.com/vFxMz/Emerald-NX2/blob/main/CHANGELOG.md",
+        "https://github.com/eonlynx/emerald-nx",
+        "https://github.com/ZallaxDev/emerald-3ds"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/eonlynx/emerald-nx",
+        "https://github.com/vfxmz/emerald-nx2",
+        "https://github.com/zallaxdev/emerald-3ds"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/vfxmz/emerald-nx2",
+          "type": "commit",
+          "identifier": "feb4a4768f52dae1094fc4579ade9198f34bbdb4",
+          "url": "https://github.com/vFxMz/Emerald-NX2/commit/feb4a4768f52dae1094fc4579ade9198f34bbdb4"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-07-emulatori-rodpad-120hz.md",
       "slug": "emulatori-rodpad-120hz",
       "title": "SW2PS2, SW2SNES e SW2NES: emulazione più fluida a 120 Hz",
