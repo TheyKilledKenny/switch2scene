@@ -10858,15 +10858,15 @@
     "name": "KaiHEN Manager",
     "author": "kusan-reveur",
     "category": "homebrew",
-    "version": "3.5.0 (beta)",
-    "checkedAt": "2026-12-30",
+    "version": "3.6.0 (beta)",
+    "checkedAt": "2026-12-31",
     "status": "Release sperimentale",
     "description": "Gestore indipendente di kaiHEN, fork, plugin e app essenziali con catalogo aggiornabile.",
     "requirements": "Switch 2 con kaiHEN e hbmenu già funzionanti. Firmware di riferimento della scena: 23.0.1; il README non indica un firmware numerico testato per questo programma. Nessun supporto dimostrato per 23.5.0 o 23.6.0.",
-    "details": "Catalogo remoto di fork e plugin, Sphaira, SW2Transfer, tre backup e avvisi autoloader. Nei sorgenti 3.4.0 compare una categoria dedicata alle app di gestione degli autoloader; la release 3.3.0 è stata superata. 3.5.0: scelta di versioni precedenti di app e plugin, rilevazione di arresti spontanei e avvisi gialli. NRO elencato; autore riferisce ripristino di Discord Activity s2.2 su una console.",
+    "details": "Catalogo remoto di fork e plugin, Sphaira, SW2Transfer, tre backup e avvisi autoloader. Nei sorgenti 3.4.0 compare una categoria dedicata alle app di gestione degli autoloader; la release 3.3.0 è stata superata. 3.5.0: scelta di versioni precedenti di app e plugin, rilevazione di arresti spontanei e avvisi gialli. NRO elencato; autore riferisce ripristino di Discord Activity s2.2 su una console. 3.6.0: il catalogo evita di proporre automaticamente versioni di app e plugin con problemi noti; Discord Activity s2.3 è il primo caso. La scelta manuale resta disponibile. NRO pubblicato; test di selezione su PC dichiarato, prova specifica su console non documentata.",
     "limits": "Beta; test su una singola console dichiarati per il rollback di Discord Activity. Il catalogo non certifica i plugin; rischio brick, perdita dati e ban. Proteggere SW2Transfer con password.",
     "repository": "https://github.com/kusan-reveur/kaihen-manager",
-    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.5.0",
+    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.6.0",
     "history": [
       {
         "date": "2026-12-29",
@@ -10887,6 +10887,10 @@
       {
         "date": "2026-12-30",
         "text": "3.5.0: scelta di versioni precedenti di app e plugin, rilevazione di arresti spontanei e avvisi gialli. NRO elencato; autore riferisce ripristino di Discord Activity s2.2 su una console."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "3.6.0: il catalogo evita di proporre automaticamente versioni di app e plugin con problemi noti; Discord Activity s2.3 è il primo caso. La scelta manuale resta disponibile. NRO pubblicato; test di selezione su PC dichiarato, prova specifica su console non documentata."
       }
     ],
     "cover": "images/covers/projects/kaihen-manager.svg",
@@ -11905,5 +11909,28 @@
     "cover": "images/covers/projects/mafia-ii-nx2.svg",
     "coverAlt": "Mafia II NX2 — Ricompilazione Xbox 360",
     "releases": "https://github.com/cyberpunkych/mf2_nx2/releases/tag/switch2-v0.1.1"
+  },
+  {
+    "slug": "pulse-forza-horizon-nx2",
+    "name": "Pulse",
+    "author": "MiDeCo",
+    "category": "porting",
+    "version": "T110 RC1 (in preparazione)",
+    "status": "In sviluppo",
+    "description": "Due sessioni a 720p mostrano meno scatti con la cache Vulkan. Pulse Builder T110 RC1 resta in preparazione, senza build pubblica.",
+    "requirements": "Copia personale di Forza Horizon (2012), sorgenti C++ compatibili pregenerati e file locali degli effetti grafici. Builder in prova su Windows, macOS e Linux; firmware Switch 2 non indicato.",
+    "details": "Progetto indipendente per eseguire una versione compilata localmente del gioco. Due sessioni interne a 720p con Vulkan, Boost Auto e frame generation disattivata: 29,57 e 29,80 FPS medi, meno intervalli lunghi con la cache delle pipeline.",
+    "limits": "Una sola console, percorrenze di durata diversa, nessun test indipendente. Nessun eseguibile o builder pubblico verificato; frame generation opzionale con componente a licenza separata.",
+    "repository": "https://github.com/mideco-tech/pulse",
+    "releases": "https://github.com/mideco-tech/pulse",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Documentazione T110 RC1 e risultati dei due test interni a 720p; builder ancora in preparazione."
+      }
+    ],
+    "cover": "images/covers/projects/pulse-forza-horizon-nx2.svg",
+    "coverAlt": "Pulse — Forza Horizon su Switch 2"
   }
 ]

@@ -4753,7 +4753,10 @@
         "https://github.com/kusan-reveur/kaihen-manager/commit/a886a404da2200809b1d8df911459ae6f0c3488f",
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.5.0",
         "https://github.com/kusan-reveur/kaihen-manager/commit/ebb2278fbda46e7caafb9802bdc1b4a439d4f58a",
-        "https://github.com/kusan-reveur/kaihen-manager/commit/65e14729f16ec662ebf15de028b6604750788017"
+        "https://github.com/kusan-reveur/kaihen-manager/commit/65e14729f16ec662ebf15de028b6604750788017",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.6.0",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/bff513162fff4b4eef395b0341e93f8aee7d1d5f",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/8e76c37fd0c74789c6143c5cf7704fc72f9623ac"
       ],
       "eventIds": [],
       "repositories": [
@@ -4845,6 +4848,24 @@
           "type": "commit",
           "identifier": "65e14729f16ec662ebf15de028b6604750788017",
           "url": "https://github.com/kusan-reveur/kaihen-manager/commit/65e14729f16ec662ebf15de028b6604750788017"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "3.6.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.6.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "bff513162fff4b4eef395b0341e93f8aee7d1d5f",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/bff513162fff4b4eef395b0341e93f8aee7d1d5f"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "8e76c37fd0c74789c6143c5cf7704fc72f9623ac",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/8e76c37fd0c74789c6143c5cf7704fc72f9623ac"
         }
       ],
       "versions": [
@@ -4857,7 +4878,8 @@
         "3.1.0",
         "3.2.0",
         "3.3.0",
-        "3.5.0"
+        "3.5.0",
+        "3.6.0"
       ]
     },
     {
@@ -13514,6 +13536,35 @@
       "versions": [
         "build-5"
       ]
+    },
+    {
+      "file": "src/content/news/2026-12-31-pulse-forza-horizon-nx2.md",
+      "slug": "pulse-forza-horizon-nx2",
+      "title": "Pulse: Forza Horizon su Switch 2 sfiora i 30 FPS nei test interni",
+      "description": "Due sessioni a 720p mostrano meno scatti con la cache Vulkan. Pulse Builder T110 RC1 resta in preparazione, senza build pubblica.",
+      "date": "2026-12-31",
+      "category": "porting",
+      "projects": [
+        "pulse-forza-horizon-nx2"
+      ],
+      "sources": [
+        "https://github.com/mideco-tech/pulse",
+        "https://github.com/mideco-tech/pulse/commit/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb",
+        "https://github.com/mideco-tech/pulse/blob/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb/docs/testing.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/mideco-tech/pulse"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/mideco-tech/pulse",
+          "type": "commit",
+          "identifier": "fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb",
+          "url": "https://github.com/mideco-tech/pulse/commit/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-02-quattro-homebrew-kaiphotos-kaicanvas-kaijam-kaijisho.md",
