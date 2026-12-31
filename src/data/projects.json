@@ -2776,15 +2776,15 @@
     "name": "Ounce2NX",
     "author": "traumzip",
     "category": "porting",
-    "version": "0.1.7.1",
-    "checkedAt": "2026-12-30",
+    "version": "0.1.8",
+    "checkedAt": "2026-12-31",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
     "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco. 0.1.4: Nuova regolazione del dettaglio delle texture per Pokopia, Fast Fusion e Mario Tennis Fever; estrazione shader RE Engine e Unreal Engine; ottimizzazioni di rendering e latenza per Mario Tennis Fever.",
     "limits": "Pokopia e Mario Tennis Fever indicati nella FAQ; Fast Fusion in sviluppo. Calo di frame rate, difetti grafici, dock non testato, nessuna verifica indipendente.",
     "repository": "https://github.com/traumzip/Ounce2NX",
-    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.6.3",
+    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8",
     "history": [
       {
         "date": "2026-12-19",
@@ -2841,6 +2841,10 @@
       {
         "date": "2026-12-30",
         "text": "Il fork di P4rfa1t (distinto dall'upstream di traumzip) ha pubblicato v0.1.8-r3 il 30 dicembre alle 12:10 UTC. Il changelog descrive correzioni delle schermate nere dovute alla gestione dei pool NVN, memoria GPU compressa, swap su SD e ottimizzazioni dei profili di Persona 3 Reload, Fire Emblem: Fortune's Weave, The Adventures of Elliot e PRAGMATA. La release elenca toolkit Windows/Linux, AppImage e NRO con checksum; i test automatici dichiarati nel documento di sviluppo non sostituiscono il collaudo hardware, ancora pendente per la build r3. Non attribuiamo alla nuova versione i benchmark delle build precedenti. Il progetto resta destinato alla prima Switch modificata, non a Switch 2."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La versione ufficiale 0.1.8 di traumzip, pubblicata il 28 dicembre alle 20:26 UTC, permette di aggiornare i titoli già convertiti direttamente dalla prima Switch. Per Pokopia introduce gli eventi legati al calendario e la generazione opzionale di fotogrammi, che richiede una licenza personale di Lossless Scaling. L'autore segnala prestazioni migliori in modalità portatile, ma nelle aree affollate rimane il limite della CPU. Per Donkey Kong Bananza dichiara circa il 10% di velocità in più nelle scene impegnative e correzioni dei crash; Mario Tennis Fever recupera il disegno dell'erba tridimensionale. La release raccomanda di ricostruire titoli e shader di questi tre giochi. Sono elencati toolkit, AppImage, pacchetti Windows e macOS beta e NRO con checksum; non sono stati collaudati indipendentemente. È la release upstream, distinta dal fork di P4rfa1t."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
@@ -6190,16 +6194,20 @@
     "version": "Non verificata",
     "status": "Sperimentale",
     "description": "Streaming HDMI da browser o Moonlight",
-    "requirements": "Dock, acquisizione HDMI e Bluetooth; latenza non verificata.",
+    "requirements": "Dock, acquisizione HDMI, Bluetooth, host Linux con Docker Compose; git richiesto nei sorgenti del 31 dicembre. Latenza non verificata.",
     "details": "Host Linux acquisisce HDMI e simula un controller Bluetooth; nessuna installazione sulla console. Supporto a più giocatori con adattatori separati.",
     "limits": "Dock, acquisizione HDMI e Bluetooth; latenza non verificata.",
     "repository": "https://github.com/seungwook0417/switch2-remote",
     "releases": "https://github.com/seungwook0417/switch2-remote/releases",
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Host Linux acquisisce HDMI e simula un controller Bluetooth; nessuna installazione sulla console. Supporto a più giocatori con adattatori separati."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Nel codice del 30 dicembre il bridge Moonlight ignora la vibrazione di collegamento di un controller per i primi cinque secondi: prima poteva interpretarla come il segnale di cambio turno e spostare il gamepad inattivo su un altro giocatore. Il 31 dicembre cambia anche la distribuzione dell'encoder video: per ragioni di licenza l'immagine Docker viene costruita sull'host Linux, che ora richiede git. Arriva una nuova icona. Entrambe le modifiche sono indicate nel changelog come non ancora rilasciate; non risultano nuove misure indipendenti di latenza o prove su console."
       }
     ],
     "cover": "images/covers/projects/switch2-remote.svg",

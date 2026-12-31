@@ -12695,7 +12695,9 @@
         "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld",
         "https://github.com/bl3ff0/Ounce2NX-MarioKartWorld/commit/de5e2f3f125084fbd83f3ea711f7f30761319f7c",
         "https://github.com/P4rfa1t/Ounce2NX/releases/tag/v0.1.8-r3",
-        "https://github.com/P4rfa1t/Ounce2NX/commit/14a9b632d5aff8955fb721c7bebfec6a330c343c"
+        "https://github.com/P4rfa1t/Ounce2NX/commit/14a9b632d5aff8955fb721c7bebfec6a330c343c",
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8",
+        "https://github.com/traumzip/Ounce2NX/commit/78c3e2592fcfd89702694bae2733370a9336b427"
       ],
       "eventIds": [],
       "repositories": [
@@ -12873,6 +12875,18 @@
           "type": "commit",
           "identifier": "14a9b632d5aff8955fb721c7bebfec6a330c343c",
           "url": "https://github.com/P4rfa1t/Ounce2NX/commit/14a9b632d5aff8955fb721c7bebfec6a330c343c"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.8",
+          "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "commit",
+          "identifier": "78c3e2592fcfd89702694bae2733370a9336b427",
+          "url": "https://github.com/traumzip/Ounce2NX/commit/78c3e2592fcfd89702694bae2733370a9336b427"
         }
       ],
       "versions": [
@@ -12884,6 +12898,7 @@
         "v0.1.5",
         "v0.1.6",
         "v0.1.6.3",
+        "v0.1.8",
         "v0.1.8-r3",
         "vPKP1.1",
         "vPKP1.3.2"
@@ -17425,13 +17440,28 @@
         "switch2-remote"
       ],
       "sources": [
-        "https://github.com/seungwook0417/switch2-remote"
+        "https://github.com/seungwook0417/switch2-remote",
+        "https://github.com/seungwook0417/switch2-remote/commit/826089314efee3cd7ea38694390466ba00eab339",
+        "https://github.com/seungwook0417/switch2-remote/commit/5e1f1929f7875495aa06038c692b3cf4e752f14f"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/seungwook0417/switch2-remote"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/seungwook0417/switch2-remote",
+          "type": "commit",
+          "identifier": "826089314efee3cd7ea38694390466ba00eab339",
+          "url": "https://github.com/seungwook0417/switch2-remote/commit/826089314efee3cd7ea38694390466ba00eab339"
+        },
+        {
+          "repository": "https://github.com/seungwook0417/switch2-remote",
+          "type": "commit",
+          "identifier": "5e1f1929f7875495aa06038c692b3cf4e752f14f",
+          "url": "https://github.com/seungwook0417/switch2-remote/commit/5e1f1929f7875495aa06038c692b3cf4e752f14f"
+        }
+      ],
       "versions": []
     },
     {
