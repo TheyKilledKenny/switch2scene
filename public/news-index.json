@@ -11265,7 +11265,8 @@
         "https://github.com/Eidosper/NX2Maleoon/commit/fa4f01a51d4bdc3b86c688386c4e03354ea2c7c6",
         "https://github.com/Eidosper/NX2Maleoon/commit/a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8",
         "https://github.com/Eidosper/NX2Harmony",
-        "https://github.com/Eidosper/NX2Maleoon/commit/54e9d9377517e54b3bb92cefe41ef1781f2573d3"
+        "https://github.com/Eidosper/NX2Maleoon/commit/54e9d9377517e54b3bb92cefe41ef1781f2573d3",
+        "https://github.com/Eidosper/NX2Maleoon/commit/7bcb356cb603011a20c7cc621b885c2392895957"
       ],
       "eventIds": [],
       "repositories": [
@@ -11290,6 +11291,12 @@
           "type": "commit",
           "identifier": "54e9d9377517e54b3bb92cefe41ef1781f2573d3",
           "url": "https://github.com/Eidosper/NX2Maleoon/commit/54e9d9377517e54b3bb92cefe41ef1781f2573d3"
+        },
+        {
+          "repository": "https://github.com/eidosper/nx2maleoon",
+          "type": "commit",
+          "identifier": "7bcb356cb603011a20c7cc621b885c2392895957",
+          "url": "https://github.com/Eidosper/NX2Maleoon/commit/7bcb356cb603011a20c7cc621b885c2392895957"
         }
       ],
       "versions": []
@@ -13834,6 +13841,42 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-pulka.md",
+      "slug": "pulka",
+      "title": "Pulka integra il plugin Boréale per Home Assistant su Switch 2",
+      "description": "Nei sorgenti Pulka può gestire direttamente il plugin kaiHEN che mantiene la connessione remota, senza dipendere da PlayGuard. Mancano ancora prove su console.",
+      "date": "2026-12-31",
+      "category": "homebrew",
+      "projects": [
+        "pulka"
+      ],
+      "sources": [
+        "https://github.com/boreale-labs/Pulka",
+        "https://github.com/boreale-labs/Pulka/commit/cb9ce5e351f44f4ef0e7e3055213c51259758823",
+        "https://github.com/boreale-labs/boreale-kit/commit/aedef65b594690414acdb427a0a857bf3aaf6d86"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/boreale-labs/boreale-kit",
+        "https://github.com/boreale-labs/pulka"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/boreale-labs/pulka",
+          "type": "commit",
+          "identifier": "cb9ce5e351f44f4ef0e7e3055213c51259758823",
+          "url": "https://github.com/boreale-labs/Pulka/commit/cb9ce5e351f44f4ef0e7e3055213c51259758823"
+        },
+        {
+          "repository": "https://github.com/boreale-labs/boreale-kit",
+          "type": "commit",
+          "identifier": "aedef65b594690414acdb427a0a857bf3aaf6d86",
+          "url": "https://github.com/boreale-labs/boreale-kit/commit/aedef65b594690414acdb427a0a857bf3aaf6d86"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-31-pulse-forza-horizon-nx2.md",
       "slug": "pulse-forza-horizon-nx2",
       "title": "Pulse: Forza Horizon su Switch 2 sfiora i 30 FPS nei test interni",
@@ -15668,7 +15711,8 @@
         "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0",
         "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0",
         "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0",
-        "https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1"
+        "https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1",
+        "https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9"
       ],
       "eventIds": [],
       "repositories": [
@@ -15698,6 +15742,12 @@
           "type": "commit",
           "identifier": "63e4035e42af9b906bd4f052e047b1ec9223d1b1",
           "url": "https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "commit",
+          "identifier": "380102941b618dc95755bf10bee8ae8b9fe6d6c9",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9"
         }
       ],
       "versions": [
@@ -18084,7 +18134,10 @@
         "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4",
         "https://github.com/hpr/warmswitch/releases/tag/v16774db833ed",
         "https://github.com/hpr/warmswitch/commit/16774db833ed0755b3a0dca2fb64023be60bcfe5",
-        "https://github.com/hpr/warmswitch/blob/16774db833ed0755b3a0dca2fb64023be60bcfe5/docs/C_BUTTON_FINDINGS.md"
+        "https://github.com/hpr/warmswitch/blob/16774db833ed0755b3a0dca2fb64023be60bcfe5/docs/C_BUTTON_FINDINGS.md",
+        "https://github.com/hpr/warmswitch/commit/d81297587959a8c98c55c4dd4f9bef7cf0f36dc5",
+        "https://github.com/hpr/warmswitch/commit/605922fd3b209bce6b3685bcb6b688687b00ee7f",
+        "https://github.com/hpr/warmswitch/releases/tag/v605922fd3b20"
       ],
       "eventIds": [],
       "repositories": [
@@ -18120,12 +18173,31 @@
           "type": "commit",
           "identifier": "16774db833ed0755b3a0dca2fb64023be60bcfe5",
           "url": "https://github.com/hpr/warmswitch/commit/16774db833ed0755b3a0dca2fb64023be60bcfe5"
+        },
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "commit",
+          "identifier": "d81297587959a8c98c55c4dd4f9bef7cf0f36dc5",
+          "url": "https://github.com/hpr/warmswitch/commit/d81297587959a8c98c55c4dd4f9bef7cf0f36dc5"
+        },
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "commit",
+          "identifier": "605922fd3b209bce6b3685bcb6b688687b00ee7f",
+          "url": "https://github.com/hpr/warmswitch/commit/605922fd3b209bce6b3685bcb6b688687b00ee7f"
+        },
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "release",
+          "identifier": "v605922fd3b20",
+          "url": "https://github.com/hpr/warmswitch/releases/tag/v605922fd3b20"
         }
       ],
       "versions": [
         "v1.0.0",
         "v16774db833ed",
-        "v43549073a7a4"
+        "v43549073a7a4",
+        "v605922fd3b20"
       ]
     },
     {

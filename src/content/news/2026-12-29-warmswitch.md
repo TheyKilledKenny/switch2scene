@@ -5,7 +5,7 @@ description: "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda pe
 date: "2026-12-29"
 category: homebrew
 projects: ["warmswitch"]
-sources: ["https://github.com/hpr/warmswitch","https://github.com/hpr/warmswitch/releases/tag/v1.0.0","https://github.com/hpr/warmswitch/commit/43549073a7a408430a0e88541658d515c8191bc3","https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4","https://github.com/hpr/warmswitch/releases/tag/v16774db833ed","https://github.com/hpr/warmswitch/commit/16774db833ed0755b3a0dca2fb64023be60bcfe5","https://github.com/hpr/warmswitch/blob/16774db833ed0755b3a0dca2fb64023be60bcfe5/docs/C_BUTTON_FINDINGS.md"]
+sources: ["https://github.com/hpr/warmswitch","https://github.com/hpr/warmswitch/releases/tag/v1.0.0","https://github.com/hpr/warmswitch/commit/43549073a7a408430a0e88541658d515c8191bc3","https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4","https://github.com/hpr/warmswitch/releases/tag/v16774db833ed","https://github.com/hpr/warmswitch/commit/16774db833ed0755b3a0dca2fb64023be60bcfe5","https://github.com/hpr/warmswitch/blob/16774db833ed0755b3a0dca2fb64023be60bcfe5/docs/C_BUTTON_FINDINGS.md","https://github.com/hpr/warmswitch/commit/d81297587959a8c98c55c4dd4f9bef7cf0f36dc5","https://github.com/hpr/warmswitch/commit/605922fd3b209bce6b3685bcb6b688687b00ee7f","https://github.com/hpr/warmswitch/releases/tag/v605922fd3b20"]
 cover: "images/covers/news/warmswitch.svg"
 coverAlt: "WarmSwitch — Colori più caldi in partita"
 ---
@@ -37,3 +37,9 @@ La nuova build identificata come **v16774db833ed**, pubblicata alle 01:29 italia
 Non si tratta di una nuova funzione del tasto C. La release elenca ZIP, NSO, NRO, toolbox.json e checksum; non compare un OVL separato e non abbiamo verificato il contenuto dello ZIP. Le prove sono dichiarate dallo sviluppatore, non indipendenti; la conclusione riguarda l'architettura attuale del progetto.
 
 [Release](https://github.com/hpr/warmswitch/releases/tag/v16774db833ed) · [Analisi originale](https://github.com/hpr/warmswitch/blob/16774db833ed0755b3a0dca2fb64023be60bcfe5/docs/C_BUTTON_FINDINGS.md) · [Commit](https://github.com/hpr/warmswitch/commit/16774db833ed0755b3a0dca2fb64023be60bcfe5)
+
+## Aggiornamento del 31 dicembre 2026 — WarmSwitch diventa un unico overlay a schermo intero
+
+La build pubblica v605922fd3b20 del 31 dicembre alle 02:47 UTC sostituisce il vecchio daemon kaiHEN e l'app NRO con un unico overlay Ultrahand a schermo intero. Una modalità permette di regolare i 16 preset e i parametri avanzati; l'altra mantiene la tinta sul gioco lasciando passare i comandi. La configurazione viene migrata al primo salvataggio in /config/warmswitch/config.ini. La release elenca OVL, ZIP e checksum. Test delle transizioni su PC dichiarati; nessuna prova indipendente della nuova architettura su console.
+
+[Release e OVL](https://github.com/hpr/warmswitch/releases/tag/v605922fd3b20) · [Nuova architettura](https://github.com/hpr/warmswitch/commit/d81297587959a8c98c55c4dd4f9bef7cf0f36dc5) · [Migrazione della configurazione](https://github.com/hpr/warmswitch/commit/605922fd3b209bce6b3685bcb6b688687b00ee7f)

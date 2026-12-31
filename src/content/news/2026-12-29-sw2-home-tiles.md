@@ -5,7 +5,7 @@ description: "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere 
 date: "2026-12-29"
 category: homebrew
 projects: ["sw2-home-tiles"]
-sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0","https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1"]
+sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0","https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1","https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9"]
 cover: "images/covers/news/sw2-home-tiles.svg"
 coverAlt: "sw2-home-tiles — Una tessera per ogni app"
 ---
@@ -39,3 +39,9 @@ La release 0.3.0 del 29 dicembre (19:45 UTC) corregge un problema che impediva l
 La release del 30 dicembre alle 09:46 UTC introduce un ordine personalizzato opzionale tramite l'app complementare. Si può mantenere in testa l'ultima app o gioco utilizzato oppure scegliere una disposizione fissa; disattivando la funzione si torna all'ordine nativo senza perdere la configurazione. Il plugin applica la disposizione mentre un'app è in esecuzione e riutilizza le informazioni della HOME se nulla è cambiato. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main. Restano le precauzioni per il database titoli e l'assenza di prove indipendenti.
 
 [Release 0.4.0](https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0) · [Fonte 2](https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1)
+
+## Integrazione del 31 dicembre 2026 — Aggiornamenti dal gestore e altre funzioni della 0.4.0
+
+Le note ufficiali della 0.4.0, pubblicata il 30 dicembre alle 12:15 UTC (precisazione rispetto all'orario riportato sopra), confermano anche l'eliminazione di un'app senza cancellare gli altri file della sua cartella, l'avvio senza scelta utente e l'aggiornamento delle release successive dal gestore. La 0.4.0 va installata manualmente; il gestore può scaricare e verificare una versione successiva e conserva una copia del plugin precedente. Gli asset elencati sono NSO e NRO. Restano i requisiti firmware 23.0.1 e kaiHEN main recente; nessun test indipendente.
+
+[Note della release](https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0) · [Precisazione nella documentazione](https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9)

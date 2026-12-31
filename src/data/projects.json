@@ -10332,11 +10332,11 @@
     "status": "In sviluppo",
     "description": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew.",
     "requirements": "Firmware 23.0.1 e build recente kaiHEN main; compatibilità con 1.0.0 non esplicitamente testata nelle note.",
-    "details": "La 0.3.0 migliora la compatibilità NRO e corregge l'avvio di alcuni titoli installati e cartucce aggiornate; non lascia più salvataggi vuoti propri.",
+    "details": "La 0.4.0 aggiunge ordine personalizzato, eliminazione app senza rimuovere i file associati e aggiornamento dal gestore per le release successive; avvio senza selezione utente. Installazione manuale della 0.4.0.",
     "limits": "Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni. Scrive nel database titoli: backup della configurazione consigliato; il contenuto resta installato dopo lo spegnimento.",
     "repository": "https://github.com/ItsNerisma/sw2-home-tiles",
     "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-29",
@@ -10353,6 +10353,10 @@
       {
         "date": "2026-12-30",
         "text": "La release del 30 dicembre alle 09:46 UTC introduce un ordine personalizzato opzionale tramite l'app complementare. Si può mantenere in testa l'ultima app o gioco utilizzato oppure scegliere una disposizione fissa; disattivando la funzione si torna all'ordine nativo senza perdere la configurazione. Il plugin applica la disposizione mentre un'app è in esecuzione e riutilizza le informazioni della HOME se nulla è cambiato. L'autore indica firmware 23.0.1 e una build recente di kaiHEN main. Restano le precauzioni per il database titoli e l'assenza di prove indipendenti."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Le note ufficiali della 0.4.0, pubblicata il 30 dicembre alle 12:15 UTC (precisazione rispetto all'orario riportato sopra), confermano anche l'eliminazione di un'app senza cancellare gli altri file della sua cartella, l'avvio senza scelta utente e l'aggiornamento delle release successive dal gestore. La 0.4.0 va installata manualmente; il gestore può scaricare e verificare una versione successiva e conserva una copia del plugin precedente. Gli asset elencati sono NSO e NRO. Restano i requisiti firmware 23.0.1 e kaiHEN main recente; nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/sw2-home-tiles.svg",
@@ -10676,14 +10680,14 @@
     "name": "WarmSwitch",
     "category": "homebrew",
     "author": "hpr",
-    "version": "v16774db833ed (build del 31 dicembre)",
+    "version": "v605922fd3b20",
     "status": "Release pubblica (sperimentale)",
     "description": "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda per lo schermo durante il gioco. Un’app regola il filtro applicato dal plugin.",
-    "requirements": "Switch 2 con kaiHEN; prove del tasto C dichiarate su firmware 23.0.1. Il pacchetto contiene modulo e app di configurazione.",
-    "details": "Il cambiamento si nota anche passando dalla partita ai comandi di sistema. Per evitare problemi grafici il filtro si spegne nella schermata di blocco, nelle impostazioni rapide, durante la regolazione del volume e nel menu di spegnimento. Build v16774db833ed: l'autore documenta circa 15 esperimenti su firmware 23.0.1 con kaiHEN; nella configurazione provata il tasto C non può comandare il filtro persistente, mentre la combinazione configurabile funziona. OVL non elencato separatamente.",
-    "limits": "La tinta rossa simula la modalità notturna dei telefoni. L’autore precisa che la resa differisce da quella di Android. Nessuna conferma indipendente delle prove o del contenuto OVL nello ZIP.",
+    "requirements": "Switch 2 con kaiHEN e Ultrahand Overlay per Switch 2; precedente test del tasto C su 23.0.1, nuova revisione non verificata indipendentemente.",
+    "details": "Overlay unico a schermo intero, modalità configurazione e tinta durante il gioco; 16 preset e parametri avanzati. Migrazione della configurazione precedente al primo salvataggio.",
+    "limits": "La nuova architettura non dimostra un nuovo supporto per il tasto GameChat. Asset OVL, ZIP e checksum elencati, non testati indipendentemente.",
     "repository": "https://github.com/hpr/warmswitch",
-    "releases": "https://github.com/hpr/warmswitch/releases/tag/v16774db833ed",
+    "releases": "https://github.com/hpr/warmswitch/releases/tag/v605922fd3b20",
     "checkedAt": "2026-12-31",
     "history": [
       {
@@ -10697,6 +10701,10 @@
       {
         "date": "2026-12-31",
         "text": "Build v16774db833ed: l'autore documenta circa 15 esperimenti su firmware 23.0.1 con kaiHEN; nella configurazione provata il tasto C non può comandare il filtro persistente, mentre la combinazione configurabile funziona. OVL non elencato separatamente."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La build pubblica v605922fd3b20 del 31 dicembre alle 02:47 UTC sostituisce il vecchio daemon kaiHEN e l'app NRO con un unico overlay Ultrahand a schermo intero. Una modalità permette di regolare i 16 preset e i parametri avanzati; l'altra mantiene la tinta sul gioco lasciando passare i comandi. La configurazione viene migrata al primo salvataggio in /config/warmswitch/config.ini. La release elenca OVL, ZIP e checksum. Test delle transizioni su PC dichiarati; nessuna prova indipendente della nuova architettura su console."
       }
     ],
     "cover": "images/covers/projects/warmswitch.svg",
@@ -11334,15 +11342,15 @@
     "name": "NX2Maleoon",
     "category": "pc-accessori",
     "author": "Eidosper",
-    "version": "b442 (sorgenti)",
+    "version": "b513 sperimentale; b442 Vulkan",
     "status": "In sviluppo",
     "description": "Ricompilazione nativa di Breath of the Wild per HarmonyOS con backend grafico sperimentale MLN su Vulkan/Maleoon.",
     "requirements": "Dispositivo Huawei HarmonyOS compatibile, ambiente di sviluppo e dati della propria copia; compilazione locale del pacchetto HAP.",
-    "details": "Backend MLN sperimentale su Vulkan; prove di chiamate dirette alla API Maleoon, ancora senza backend completo. b442: 29,58 FPS dichiarati a 1080p.",
-    "limits": "Nessun pacchetto pronto verificato; test limitati a scene specifiche. Obiettivo 45 FPS non raggiunto. Non è un port per la console Switch 2.",
+    "details": "Percorso Mln diretto con composizione offscreen del menu salvataggi, ancora sperimentale. Vulkan rimane predefinito; b442 dichiara 29,58 FPS a 1080p.",
+    "limits": "Il nuovo percorso non ha ancora presentazione a schermo completa, gameplay o benchmark rappresentativi; nessun pacchetto pronto. Non è un port per Switch 2.",
     "repository": "https://github.com/Eidosper/NX2Maleoon",
     "releases": "https://github.com/Eidosper/NX2Maleoon",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-30",
@@ -11351,6 +11359,10 @@
       {
         "date": "2026-12-30",
         "text": "Il 30 dicembre l'autore documenta ulteriori prove dell'API proprietaria Maleoon direttamente su un dispositivo Huawei. I test isolati suggeriscono costi inferiori per alcune operazioni di binding rispetto all'attuale traduzione Vulkan, ma non costituiscono un backend grafico completo né un nuovo benchmark del gioco. La strada proposta mantiene un frontend comune con due percorsi grafici; Vulkan resta quello predefinito."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La documentazione aggiornata fra 30 e 31 dicembre descrive la linea sperimentale Mln diretta fino alla build b513: usa risorse reali del gioco per comporre fuori schermo il menu dei salvataggi (sfondo sfocato, cinque slot, miniature e testi). Da b509 a b513 sono in prova il rendering persistente e il raggruppamento dei comandi. Non è ancora una sostituzione del backend Vulkan predefinito: mancano presentazione a schermo WSI/HDR, gameplay completo e benchmark reali di questa linea. I 29,58 FPS a 1080p si riferiscono sempre alla precedente build Vulkan b442. Nessun pacchetto pronto."
       }
     ],
     "cover": "images/covers/projects/nx2maleoon.svg",
@@ -12108,5 +12120,28 @@
     ],
     "cover": "images/covers/projects/8bitdo-u2w-patcher.svg",
     "coverAlt": "8BitDo U2W Patcher — Firmware e diagnostica pad"
+  },
+  {
+    "slug": "pulka",
+    "name": "Pulka",
+    "category": "homebrew",
+    "author": "boreale-labs",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Applicazione per gestire librerie personali e homebrew, con integrazione del plugin di connessione Boréale nei sorgenti Switch 2.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo per l'agente; firmware specifico non accertato.",
+    "details": "Il 31 dicembre Pulka incorpora nei sorgenti il plugin kaiHEN dell'agente Boréale e la schermata condivisa per installarlo, avviarlo, fermarlo o rimuoverlo. Il collegamento remoto può rimanere attivo a programma chiuso, senza PlayGuard; non si avvia con la console. L'app non sovrascrive una versione più recente con una vecchia. Richiede kaiHEN 1.0.0 o successivo; il codice Switch 2 è indicato come compilabile, non ancora provato su console e senza installer. Nessuna release pubblica verificata.",
+    "limits": "Build Switch 2 non ancora provata su console secondo il Makefile; nessun installer o release verificata. Non è un nuovo exploit.",
+    "repository": "https://github.com/boreale-labs/Pulka",
+    "releases": "https://github.com/boreale-labs/Pulka",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Il 31 dicembre Pulka incorpora nei sorgenti il plugin kaiHEN dell'agente Boréale e la schermata condivisa per installarlo, avviarlo, fermarlo o rimuoverlo. Il collegamento remoto può rimanere attivo a programma chiuso, senza PlayGuard; non si avvia con la console. L'app non sovrascrive una versione più recente con una vecchia. Richiede kaiHEN 1.0.0 o successivo; il codice Switch 2 è indicato come compilabile, non ancora provato su console e senza installer. Nessuna release pubblica verificata."
+      }
+    ],
+    "cover": "images/covers/projects/pulka.svg",
+    "coverAlt": "Pulka — Libreria e connessione remota"
   }
 ]
