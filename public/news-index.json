@@ -8901,6 +8901,43 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2026-12-31-nightx2.md",
+      "slug": "nightx2",
+      "title": "nightx2: un filtro notturno per Switch 2, con supporto kaiHEN 1.0.0 dichiarato",
+      "description": "Il plugin sperimentale scalda e attenua i colori durante il gioco; l’autore segnala blocchi con LayeredFS e limiti nella cattura video.",
+      "date": "2026-12-31",
+      "category": "homebrew",
+      "projects": [
+        "nightx2"
+      ],
+      "sources": [
+        "https://github.com/MaurisioDTS/nightx2",
+        "https://github.com/MaurisioDTS/nightx2/releases/tag/0.1.0",
+        "https://github.com/MaurisioDTS/nightx2/commit/326ad1a7608fa4bddfa829665b331284dcdaafd9"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/maurisiodts/nightx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/maurisiodts/nightx2",
+          "type": "release",
+          "identifier": "0.1.0",
+          "url": "https://github.com/MaurisioDTS/nightx2/releases/tag/0.1.0"
+        },
+        {
+          "repository": "https://github.com/maurisiodts/nightx2",
+          "type": "commit",
+          "identifier": "326ad1a7608fa4bddfa829665b331284dcdaafd9",
+          "url": "https://github.com/MaurisioDTS/nightx2/commit/326ad1a7608fa4bddfa829665b331284dcdaafd9"
+        }
+      ],
+      "versions": [
+        "0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-30-nora2-semi-untethered.md",
       "slug": "nora2-semi-untethered",
       "title": "Nora 2 Demo: pubblicato il port semi-untethered di kaiHEN",

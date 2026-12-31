@@ -12440,5 +12440,32 @@
     "checkedAt": "2026-12-31",
     "cover": "images/covers/projects/talnx2.svg",
     "coverAlt": "TalNX2 — Editor memoria e trainer"
+  },
+  {
+    "slug": "nightx2",
+    "name": "nightx2",
+    "author": "MaurisioDTS",
+    "category": "homebrew",
+    "version": "0.1.0",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Plugin kaiHEN che applica un filtro caldo e attenuato durante il gioco.",
+    "requirements": "Switch 2 con kaiHEN dal 1° dicembre 2026; test autore su firmware 23.0.0 il 1° dicembre. Supporto kaiHEN 1.0.0 dichiarato il 31 dicembre, firmware del nuovo test non precisato.",
+    "details": "Plugin NSO con attivazione tramite combinazione di pulsanti; gestione delle transizioni HOME e dock sperimentale.",
+    "limits": "Blocchi dichiarati con giochi Switch 1 LayeredFS e filtro attivo; registrazione video disabilitata, overlay di sistema nascosti e tinta intermittente. Nessun test indipendente o verifica del binario scaricato.",
+    "repository": "https://github.com/MaurisioDTS/nightx2",
+    "releases": "https://github.com/MaurisioDTS/nightx2/releases/tag/0.1.0",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Release 0.1.0 con asset nightx2.nso elencato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "README aggiornato: compatibilità con kaiHEN 1.0.0 dichiarata; nessuna nuova release."
+      }
+    ],
+    "cover": "images/covers/projects/nightx2.svg",
+    "coverAlt": "nightx2 — Tinta calda e luminosità ridotta"
   }
 ]
