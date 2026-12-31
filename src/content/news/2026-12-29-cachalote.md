@@ -6,7 +6,7 @@ date: "2026-12-29"
 category: emulatori
 featured: true
 projects: ["cachalote"]
-sources: ["https://github.com/Olmectron/cachalote/releases/tag/v0.1.2","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/Switch-2.md","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/What-works.md","https://github.com/Olmectron/cachalote"]
+sources: ["https://github.com/Olmectron/cachalote/releases/tag/v0.1.2","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/Switch-2.md","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/What-works.md","https://github.com/Olmectron/cachalote","https://github.com/Olmectron/cachalote/releases/tag/v0.1.4","https://github.com/Olmectron/cachalote/blob/main/docs/wiki/Switch-2.md","https://github.com/Olmectron/cachalote/commit/161a3d5f2a74f4d3fd60f992941aec2c2386da4a","https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55"]
 cover: "images/covers/news/cachalote.svg"
 coverAlt: "Cachalote — GameCube, Wii e Wii U"
 ---
@@ -24,3 +24,13 @@ La documentazione riporta GameCube e Wii come sperimentali su Switch 2, Wii U an
 Per Switch 2 il riferimento dichiarato è firmware **23.0.1 con kaiHEN 20261208.1** e homebrew con memoria completa. Non è un nuovo exploit. La release include un archivio specifico per Switch 2 e checksum; il pacchetto non è stato testato indipendentemente. Conservate copie dei salvataggi e utilizzate esclusivamente dump personali.
 
 [Release 0.1.2](https://github.com/Olmectron/cachalote/releases/tag/v0.1.2) · [Requisiti Switch 2](https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/Switch-2.md) · [Compatibilità e prestazioni dichiarate](https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/What-works.md).
+
+## Aggiornamento del 31 dicembre 2026 — Cachalote 0.1.4 in pre-release
+
+La pre-release 0.1.4 del 31 dicembre aggiunge l'accesso ai giochi da unità USB e rete, la visualizzazione dei comandi, vibrazione, microfoni, supporto ai pacchetti di texture e correzioni audio. L'interpolazione dei fotogrammi è opzionale e sperimentale. Cambiano le cartelle dei salvataggi secondo le convenzioni di Dolphin e Cemu: la migrazione è automatica e conserva il vecchio file con estensione .old. Fare comunque un backup prima di aggiornare.
+
+La documentazione continua a indicare Switch 2 come sperimentale, con firmware 23.0.1 e kaiHEN 20261208.1; la compatibilità con 1.0.0 non è esplicitata. I risultati a velocità piena annunciati nelle note riguardano soprattutto Switch 1. Wii U resta incompleto. La pagina della pre-release è pubblica e indica uno ZIP distinto per Switch 2, ma l'elenco degli asset non si è caricato: non abbiamo verificato il file né eseguito prove indipendenti.
+
+Due commit del 31 dicembre affrontano il ritmo dei fotogrammi su Switch 2: l'autore descrive un limite di 35–40 immagini al secondo legato alla sincronizzazione con lo schermo a refresh variabile, anche quando il carico di calcolo è basso. Il codice disattiva il VRR per quella finestra, corregge il conteggio dei fotogrammi in coda e introduce un ritmo basato su un clock interno quando necessario, limitato a Switch 2. La documentazione indica una correzione nello ZIP del 31 dicembre, ma non è stato possibile verificare che entrambi i commit siano inclusi nel pacchetto pubblicato. Nessun nuovo valore FPS verificato.
+
+[Pre-release 0.1.4](https://github.com/Olmectron/cachalote/releases/tag/v0.1.4) · [Requisiti Switch 2](https://github.com/Olmectron/cachalote/blob/main/docs/wiki/Switch-2.md) · [Correzione sincronizzazione](https://github.com/Olmectron/cachalote/commit/161a3d5f2a74f4d3fd60f992941aec2c2386da4a) · [Modifica successiva](https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55)
