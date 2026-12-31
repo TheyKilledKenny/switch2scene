@@ -5,7 +5,7 @@ description: "Steamgrator è un client amatoriale che permette di consultare la 
 date: "2026-12-27"
 category: homebrew
 projects: ["steamgrator-switch"]
-sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/","https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510","https://github.com/marcussacana/Steamgrator-Switch/pull/7","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1","https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab","https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0"]
+sources: ["https://github.com/marcussacana/Steamgrator-Switch","https://github.com/marcussacana/Steamgrator-Switch/commit/c2b4e2b7598f4978f56359e949b5ab09b4d00be3","https://github.com/marcussacana/Steamgrator-Wine","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.0.19","https://www.reddit.com/r/switch2hacks/comments/1ytrmbj/a_steam_client_for_nintendo_switch_2/","https://github.com/marcussacana/Steamgrator-Switch/issues/1#issuecomment-8100950510","https://github.com/marcussacana/Steamgrator-Switch/pull/7","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1","https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab","https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b","https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0","https://github.com/marcussacana/Steamgrator-Switch/commit/c0922613ea6268d3cc7d3df68f7af1529128f1d3","https://github.com/marcussacana/Steamgrator-Switch/commit/e8a6bbc648524bc936e4531e0868281c7c57c959"]
 cover: "images/covers/news/steamgrator-switch.svg"
 coverAlt: "Steamgrator Switch — La libreria Steam su console"
 ---
@@ -61,3 +61,11 @@ Il progetto ha aggiunto un accesso Steam condiviso fra client e giochi tramite u
 Le note della release 1.1.0 del 28 dicembre documentano anche il supporto sperimentale all'esecuzione di giochi DirectX 12 tramite vkd3d-proton. Sono previsti moduli Wine Mono facoltativi per alcuni giochi .NET, la riduzione degli stutter in determinati carichi Direct3D 11 e correzioni a blocchi, input e sincronizzazione dei salvataggi. Il supporto all'API non equivale alla compatibilità di tutti i giochi DirectX 12. Nessun benchmark indipendente verificato.
 
 [Release 1.1.0](https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0)
+
+## Aggiornamento del 31 dicembre 2026 — Steamgrator 1.1.2: texture ridotte e nuove opzioni di compatibilità
+
+Il codice del 31 dicembre introduce un limite opzionale alla risoluzione delle texture nei giochi Direct3D 11: può ridurre l'uso di memoria a scapito del dettaglio. Si aggiungono impostazioni per la traduzione delle istruzioni x86, un avviso quando il gioco host limita la memoria disponibile e il riconoscimento automatico della radice della microSD durante l'aggiornamento. L'installazione mostra quanti file sono stati controllati. Il commit precedente aggiorna Wine e dichiara trasferimenti da PC più rapidi, senza misure comparative pubblicate.
+
+La 1.1.2 è nei sorgenti: l'ultima anteprima pubblica verificata resta la 1.1.1, mentre la 1.1.0 è la stabile del 28 dicembre. Non risultano prove indipendenti delle nuove opzioni o nuovi firmware compatibili.
+
+[Fonte 1](https://github.com/marcussacana/Steamgrator-Switch/commit/c0922613ea6268d3cc7d3df68f7af1529128f1d3) · [Fonte 2](https://github.com/marcussacana/Steamgrator-Switch/commit/e8a6bbc648524bc936e4531e0868281c7c57c959)

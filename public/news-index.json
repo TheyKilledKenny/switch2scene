@@ -4771,7 +4771,8 @@
         "https://github.com/kusan-reveur/kaihen-manager/commit/65e14729f16ec662ebf15de028b6604750788017",
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.6.0",
         "https://github.com/kusan-reveur/kaihen-manager/commit/bff513162fff4b4eef395b0341e93f8aee7d1d5f",
-        "https://github.com/kusan-reveur/kaihen-manager/commit/8e76c37fd0c74789c6143c5cf7704fc72f9623ac"
+        "https://github.com/kusan-reveur/kaihen-manager/commit/8e76c37fd0c74789c6143c5cf7704fc72f9623ac",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/87460db708d60942ed512b9e2699d52931ac529a"
       ],
       "eventIds": [],
       "repositories": [
@@ -4881,6 +4882,12 @@
           "type": "commit",
           "identifier": "8e76c37fd0c74789c6143c5cf7704fc72f9623ac",
           "url": "https://github.com/kusan-reveur/kaihen-manager/commit/8e76c37fd0c74789c6143c5cf7704fc72f9623ac"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "87460db708d60942ed512b9e2699d52931ac529a",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/87460db708d60942ed512b9e2699d52931ac529a"
         }
       ],
       "versions": [
@@ -7229,7 +7236,11 @@
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2075-30495209",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2080-7feb6b17",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2083-e86da851",
-        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2116-7bf10c0a"
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2116-7bf10c0a",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2088-6fccafb2",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2095-f5dfd6d4",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2101-66d4636e",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2105-58dba22b"
       ],
       "eventIds": [],
       "repositories": [
@@ -15336,7 +15347,9 @@
         "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1",
         "https://github.com/marcussacana/Steamgrator-Switch/commit/eb1c73c27fc841adfe7244c44536d7935bd618ab",
         "https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b",
-        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0"
+        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0",
+        "https://github.com/marcussacana/Steamgrator-Switch/commit/c0922613ea6268d3cc7d3df68f7af1529128f1d3",
+        "https://github.com/marcussacana/Steamgrator-Switch/commit/e8a6bbc648524bc936e4531e0868281c7c57c959"
       ],
       "eventIds": [],
       "repositories": [
@@ -15391,6 +15404,18 @@
           "type": "release",
           "identifier": "1.1.0",
           "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "commit",
+          "identifier": "c0922613ea6268d3cc7d3df68f7af1529128f1d3",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/c0922613ea6268d3cc7d3df68f7af1529128f1d3"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "commit",
+          "identifier": "e8a6bbc648524bc936e4531e0868281c7c57c959",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/e8a6bbc648524bc936e4531e0868281c7c57c959"
         }
       ],
       "versions": [
