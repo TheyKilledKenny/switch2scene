@@ -4205,7 +4205,7 @@
     "author": "azmasm",
     "category": "porting",
     "version": "0.5.1",
-    "checkedAt": "2026-12-20",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica (sperimentale)",
     "description": "Il progetto precedentemente chiamato switch2mac punta alla compilazione locale su Apple Silicon.",
     "requirements": "Mac Apple Silicon, Xcode con Metal Toolchain, .NET 10 e dump propri.",
@@ -4225,6 +4225,10 @@
       {
         "date": "2026-12-20",
         "text": "Hermit riconosce la versione Switch 2 di Assassin’s Creed Shadows grazie a un profilo derivato da nxnative. Il profilo identifica il gioco. Per stabilire se si riesce a completare una missione su Mac servono ancora prove in partita."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Hermit integra il profilo di nxnative per Virtua Fighter 5 R.E.V.O. World Stage 1.12 e usa lo stesso builder con la propria interfaccia. Il test dichiarato dall'autore di nxnative arriva al primo combattimento Arcade su Mac M6 con 16 GB. Non è una verifica indipendente di Hermit, né una nuova release autonoma del gioco."
       }
     ],
     "cover": "images/covers/projects/hermit.svg",
@@ -8322,7 +8326,7 @@
     "limits": "Le prestazioni dipendono dal gioco e dal dispositivo. I risultati riportati sono degli sviluppatori.",
     "repository": "https://github.com/seedds/nxnative",
     "releases": "https://github.com/seedds/nxnative",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-22",
@@ -8331,6 +8335,10 @@
       {
         "date": "2026-12-30",
         "text": "Mapping opzionale di paddle e touchpad su Mac/iOS nei sorgenti."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il nuovo profilo riguarda Virtua Fighter 5 R.E.V.O. World Stage versione Switch 2 1.12. Il 31 dicembre l'autore riferisce una prova su Mac M6 con 16 GB fino al combattimento Arcade Stage 1, con 1.140 stadi shader compilati senza errori. Hermit incorpora lo stesso profilo e il builder di nxnative, non costituisce un secondo test indipendente. Compatibilità iOS e partita completa non dimostrate; serve una copia personale del gioco."
       }
     ],
     "cover": "images/covers/projects/nxnative-apple.svg",
@@ -8593,11 +8601,15 @@
     "limits": "Il programma non aggiunge supporto a nuovi firmware. L’autore segnala che l’app non è firmata con un certificato Apple a pagamento. Non abbiamo verificato il pacchetto binario.",
     "repository": "https://github.com/narakai/civ-autoloader-kaihen-flasher-mac",
     "releases": "https://github.com/narakai/civ-autoloader-kaihen-flasher-mac",
-    "checkedAt": "2026-12-24",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-24",
         "text": "Il progetto indipendente di narakai riunisce in una finestra di macOS le operazioni di preparazione della scheda ESP32-S3 e della microSD per chi usa Civ-Autoloader."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il commit del 31 dicembre corregge problemi riscontrati dall'autore su hardware reale: il rilevamento della scheda ESP32-S3 nell'app impacchettata diventa più rapido, il ripristino della scheda durante il flashing viene adattato alle porte USB-Serial/JTAG problematiche e i download incompleti vengono respinti confrontando la dimensione con quella pubblicata da GitHub. Migliorano anche la gestione della cache e il riconoscimento del nuovo nome del pacchetto kaiHEN 1.0.0. Non è un nuovo exploit né una nuova compatibilità firmware. Le correzioni sono nei sorgenti; una nuova immagine DMG non è stata verificata."
       }
     ],
     "cover": "images/covers/projects/civ-autoloader-mac.svg",
@@ -12199,6 +12211,10 @@
       {
         "date": "2026-12-31",
         "text": "Sul lato Home Assistant è disponibile la pre-release Boréale 0.11.0-dev.133, pubblicata il 31 dicembre alle 00:18 UTC, con ZIP e checksum. Richiede Home Assistant 2026.11 o successivo e introduce una vista Pulka per progressi, spazio residuo, pausa e ripresa dei trasferimenti, eventi di completamento o errore; le entità compaiono solo quando Pulka comunica con il servizio. La dashboard distingue anche le console Switch 2. Questa pre-release dell'integrazione non dimostra che il plugin Pulka funzioni già su Switch 2: il collaudo con hardware reale rimane pendente."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Pulka e PlayGuard aggiornano la toolchain Switch 2 per compilare l'agente Boréale con una libkaihen che accetta anche il terzo handle previsto dal runtime plugin 3. La build per la prima Switch non cambia. È un adeguamento preventivo nei sorgenti, non l'annuncio di una nuova release kaiHEN né la prova che la connessione Home Assistant funzioni su hardware reale."
       }
     ],
     "cover": "images/covers/projects/pulka.svg",

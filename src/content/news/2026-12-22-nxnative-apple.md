@@ -5,7 +5,7 @@ description: "Il progetto distingue fra giochi avviati e sequenze effettivamente
 date: "2026-12-22"
 category: pc-accessori
 projects: ["nxnative-apple"]
-sources: ["https://github.com/seedds/nxnative","https://github.com/seedds/nxnative/commit/b0f82c2d90cb11139523ea7d0bae70ebb119dadc"]
+sources: ["https://github.com/seedds/nxnative","https://github.com/seedds/nxnative/commit/b0f82c2d90cb11139523ea7d0bae70ebb119dadc","https://github.com/seedds/nxnative/commit/155bc624bb3b3dc403469f6ff36f8e63072e19c2","https://github.com/azmasm/hermit/commit/3cec6f406d11b3c2002ac2a0076bb03b9be1f736"]
 cover: "images/covers/news/nxnative-apple.svg"
 coverAlt: "nxnative — Apple Silicon"
 ---
@@ -25,3 +25,9 @@ Mac con Apple Silicon e copia personale del titolo. Il progetto documenta anche 
 ## Aggiornamento del 30 dicembre 2026
 
 Un [commit del 30 dicembre](https://github.com/seedds/nxnative/commit/b0f82c2d90cb11139523ea7d0bae70ebb119dadc) amplia la mappatura dei controller attraverso GameController su Mac e iOS: i paddle posteriori e il click del touchpad possono essere associati a comandi di gioco. Restano non assegnati di default; gli ingressi duplicati vengono filtrati. Si tratta di codice host, non di una modifica al firmware Switch 2, e non è una nuova release o una prova di prestazioni.
+
+## Aggiornamento del 31 dicembre 2026 — Virtua Fighter 5 arriva al primo combattimento Arcade su Mac
+
+Il nuovo profilo riguarda Virtua Fighter 5 R.E.V.O. World Stage versione Switch 2 1.12. Il 31 dicembre l'autore riferisce una prova su Mac M6 con 16 GB fino al combattimento Arcade Stage 1, con 1.140 stadi shader compilati senza errori. Hermit incorpora lo stesso profilo e il builder di nxnative, non costituisce un secondo test indipendente. Compatibilità iOS e partita completa non dimostrate; serve una copia personale del gioco.
+
+[Fonte originale 1](https://github.com/seedds/nxnative/commit/155bc624bb3b3dc403469f6ff36f8e63072e19c2) · [Fonte originale 2](https://github.com/azmasm/hermit/commit/3cec6f406d11b3c2002ac2a0076bb03b9be1f736)

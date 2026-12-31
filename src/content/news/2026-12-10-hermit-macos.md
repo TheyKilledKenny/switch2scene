@@ -6,7 +6,7 @@ date: "2026-12-10"
 category: porting
 featured: false
 projects: ["hermit"]
-sources: ["https://github.com/azmasm/hermit/releases/tag/v0.5.1","https://github.com/azmasm/hermit","https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1","https://github.com/azmasm/hermit/commit/34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f"]
+sources: ["https://github.com/azmasm/hermit/releases/tag/v0.5.1","https://github.com/azmasm/hermit","https://github.com/azmasm/hermit/commit/5680e663e91aa849bddfc4a48cfa6d5a629102b1","https://github.com/azmasm/hermit/commit/34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f","https://github.com/azmasm/hermit/commit/3cec6f406d11b3c2002ac2a0076bb03b9be1f736","https://github.com/seedds/nxnative/commit/155bc624bb3b3dc403469f6ff36f8e63072e19c2"]
 cover: "images/covers/news/hermit-macos.svg"
 coverAlt: "Hermit — 0.5.1"
 ---
@@ -26,3 +26,9 @@ Il progetto nxnative documenta Jamboree TV su Mac, con 60 fps dichiarati dall'au
 Hermit riconosce la versione Switch 2 di Assassin’s Creed Shadows grazie a un profilo derivato da nxnative. Il profilo identifica il gioco. Per stabilire se si riesce a completare una missione su Mac servono ancora prove in partita.
 
 [Fonte originale](https://github.com/azmasm/hermit/commit/34db07d5d9dfcbc9d0e0304d7a74755d0cfad56f)
+
+## Aggiornamento del 31 dicembre 2026 — Nuovo profilo Virtua Fighter 5
+
+Hermit integra il profilo di nxnative per Virtua Fighter 5 R.E.V.O. World Stage 1.12 e usa lo stesso builder con la propria interfaccia. Il test dichiarato dall'autore di nxnative arriva al primo combattimento Arcade su Mac M6 con 16 GB. Non è una verifica indipendente di Hermit, né una nuova release autonoma del gioco.
+
+[Fonte originale 1](https://github.com/azmasm/hermit/commit/3cec6f406d11b3c2002ac2a0076bb03b9be1f736) · [Fonte originale 2](https://github.com/seedds/nxnative/commit/155bc624bb3b3dc403469f6ff36f8e63072e19c2)
