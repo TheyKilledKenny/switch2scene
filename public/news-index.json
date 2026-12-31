@@ -7541,6 +7541,41 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-lunaria-nx2.md",
+      "slug": "lunaria-nx2",
+      "title": "Lunaria NX2 0.28.0: nuovi test per le app Android su Switch 2",
+      "description": "Il runtime sperimentale esegue codice Dalvik e ARM64 senza installare Android, ma Apple Music non apre ancora la sua interfaccia.",
+      "date": "2026-12-31",
+      "category": "homebrew",
+      "projects": [
+        "lunaria-nx2"
+      ],
+      "sources": [
+        "https://github.com/amariscalc/LunariaNX2",
+        "https://github.com/amariscalc/LunariaNX2/commit/4cf0500076527d7f3d493a95547f4454e8f8c6df",
+        "https://github.com/amariscalc/LunariaNX2/commit/96a5dd9fa70188426a16ffdbb87efbadf4d58eef"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/amariscalc/lunarianx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/amariscalc/lunarianx2",
+          "type": "commit",
+          "identifier": "4cf0500076527d7f3d493a95547f4454e8f8c6df",
+          "url": "https://github.com/amariscalc/LunariaNX2/commit/4cf0500076527d7f3d493a95547f4454e8f8c6df"
+        },
+        {
+          "repository": "https://github.com/amariscalc/lunarianx2",
+          "type": "commit",
+          "identifier": "96a5dd9fa70188426a16ffdbb87efbadf4d58eef",
+          "url": "https://github.com/amariscalc/LunariaNX2/commit/96a5dd9fa70188426a16ffdbb87efbadf4d58eef"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-mac2jb.md",
       "slug": "mac2jb",
       "title": "mac2jb 0.9.5: più opzioni per kaiHEN su Mac",

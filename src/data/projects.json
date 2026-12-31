@@ -12209,5 +12209,28 @@
     ],
     "cover": "images/covers/projects/bg3-nx2.svg",
     "coverAlt": "bg3-nx2 — Porting sperimentale di Baldur's Gate 3"
+  },
+  {
+    "slug": "lunaria-nx2",
+    "name": "Lunaria NX2",
+    "author": "amariscalc",
+    "category": "homebrew",
+    "version": "0.28.0 (sorgenti)",
+    "checkedAt": "2026-12-31",
+    "status": "Ricerca sperimentale",
+    "description": "Il runtime sperimentale esegue codice Dalvik e ARM64 senza installare Android, ma Apple Music non apre ancora la sua interfaccia.",
+    "requirements": "Switch 2 predisposta per homebrew; ambiente diagnostico e copia propria dell'applicazione. Firmware esatto non dichiarato.",
+    "details": "Esecuzione sperimentale di codice Dalvik e ARM64; 18 caricamenti nativi e 69 punti di confronto riprodotti su console nella 0.27.1. La 0.28.0 prova i content provider su Linux.",
+    "limits": "Apple Music non crea MainActivity; login e riproduzione non verificati. La 0.28.0 non è ancora testata su console. Nessuna release stabile o prova indipendente.",
+    "repository": "https://github.com/amariscalc/LunariaNX2",
+    "releases": "https://github.com/amariscalc/LunariaNX2",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "0.28.0 nei sorgenti: quattro provider su sei terminano isolatamente su Linux; Apple Music non si avvia ancora. Prova fisica della precedente 0.27.1."
+      }
+    ],
+    "cover": "images/covers/projects/lunaria-nx2.svg",
+    "coverAlt": "Lunaria NX2 — Runtime Android sperimentale"
   }
 ]
