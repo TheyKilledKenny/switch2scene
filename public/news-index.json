@@ -512,7 +512,8 @@
         "https://github.com/zakthompson/bg3-nx2",
         "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.0",
         "https://github.com/zakthompson/bg3-nx2/commit/2efa726db8dc34fba483efa4846338d2f54ae1c7",
-        "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/"
+        "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/",
+        "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -530,10 +531,17 @@
           "type": "commit",
           "identifier": "2efa726db8dc34fba483efa4846338d2f54ae1c7",
           "url": "https://github.com/zakthompson/bg3-nx2/commit/2efa726db8dc34fba483efa4846338d2f54ae1c7"
+        },
+        {
+          "repository": "https://github.com/zakthompson/bg3-nx2",
+          "type": "release",
+          "identifier": "v0.1.1",
+          "url": "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.1"
         }
       ],
       "versions": [
-        "v0.1.0"
+        "v0.1.0",
+        "v0.1.1"
       ]
     },
     {
@@ -3094,7 +3102,9 @@
         "https://x.com/_itsPLK/status/2137536011072688392",
         "https://teapawt.net/_itsPLK/status/2137536011072688392",
         "https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator",
-        "https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99"
+        "https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99",
+        "https://github.com/ounce86/ounce86.github.io/commit/0a092462728d426ec6cd77e96cbc65c4d1663299",
+        "https://github.com/ounce86/ounce86.github.io/commit/8ab6447678bdd6538142eba1afb0aebfdefa3be8"
       ],
       "eventIds": [],
       "repositories": [
@@ -3119,6 +3129,18 @@
           "type": "commit",
           "identifier": "a743510144ee2c94d6e52d29cb846d59f74e3e99",
           "url": "https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99"
+        },
+        {
+          "repository": "https://github.com/ounce86/ounce86.github.io",
+          "type": "commit",
+          "identifier": "0a092462728d426ec6cd77e96cbc65c4d1663299",
+          "url": "https://github.com/ounce86/ounce86.github.io/commit/0a092462728d426ec6cd77e96cbc65c4d1663299"
+        },
+        {
+          "repository": "https://github.com/ounce86/ounce86.github.io",
+          "type": "commit",
+          "identifier": "8ab6447678bdd6538142eba1afb0aebfdefa3be8",
+          "url": "https://github.com/ounce86/ounce86.github.io/commit/8ab6447678bdd6538142eba1afb0aebfdefa3be8"
         }
       ],
       "versions": [
@@ -3840,7 +3862,9 @@
         "https://github.com/ouncebrew/hpak/releases/tag/1.0.1",
         "https://github.com/ouncebrew/hpak/pull/3",
         "https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1",
-        "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7"
+        "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7",
+        "https://github.com/NaGaa95/sphaira/commit/b2a7e3c19265eea1ff7dcf73d6c8350db36046fc",
+        "https://github.com/NaGaa95/sphaira/commit/08f210774fd25e98af8cda7926b0373f7e6710d1"
       ],
       "eventIds": [],
       "repositories": [
@@ -3935,6 +3959,18 @@
           "type": "release",
           "identifier": "1.1.7",
           "url": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7"
+        },
+        {
+          "repository": "https://github.com/nagaa95/sphaira",
+          "type": "commit",
+          "identifier": "b2a7e3c19265eea1ff7dcf73d6c8350db36046fc",
+          "url": "https://github.com/NaGaa95/sphaira/commit/b2a7e3c19265eea1ff7dcf73d6c8350db36046fc"
+        },
+        {
+          "repository": "https://github.com/nagaa95/sphaira",
+          "type": "commit",
+          "identifier": "08f210774fd25e98af8cda7926b0373f7e6710d1",
+          "url": "https://github.com/NaGaa95/sphaira/commit/08f210774fd25e98af8cda7926b0373f7e6710d1"
         }
       ],
       "versions": [
@@ -4736,7 +4772,8 @@
       "sources": [
         "https://github.com/skyerday/kaiDockPerf",
         "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0",
-        "https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122"
+        "https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122",
+        "https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b"
       ],
       "eventIds": [],
       "repositories": [
@@ -4754,6 +4791,12 @@
           "type": "commit",
           "identifier": "6b8b10bf9a066b708bf99bdc21d6ece446e99122",
           "url": "https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122"
+        },
+        {
+          "repository": "https://github.com/skyerday/kaidockperf",
+          "type": "commit",
+          "identifier": "3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b",
+          "url": "https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b"
         }
       ],
       "versions": [

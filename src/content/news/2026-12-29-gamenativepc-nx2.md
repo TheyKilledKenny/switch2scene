@@ -5,7 +5,7 @@ description: "FATE è dichiarato giocabile a 63–71 FPS con modifiche manuali; 
 date: "2026-12-29"
 category: homebrew
 projects: ["gamenativepc-nx2"]
-sources: ["https://github.com/MEGASLAVMAN/GameNativePC-NX2","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48","https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly","https://github.com/MEGASLAVMAN/GameNativePC-NX2#english","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68","https://x.com/_itsPLK/status/2137536011072688392","https://teapawt.net/_itsPLK/status/2137536011072688392","https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator","https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99"]
+sources: ["https://github.com/MEGASLAVMAN/GameNativePC-NX2","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.48","https://www.tomshardware.com/video-games/nintendo/unreleased-nintendo-switch-2-homebrew-said-to-put-pc-games-on-the-console-ounce86-runs-linux-with-windows-and-x86-translation-layers-to-play-various-3d-titles-smoothly","https://github.com/MEGASLAVMAN/GameNativePC-NX2#english","https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68","https://x.com/_itsPLK/status/2137536011072688392","https://teapawt.net/_itsPLK/status/2137536011072688392","https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator","https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99","https://github.com/ounce86/ounce86.github.io/commit/0a092462728d426ec6cd77e96cbc65c4d1663299","https://github.com/ounce86/ounce86.github.io/commit/8ab6447678bdd6538142eba1afb0aebfdefa3be8"]
 cover: "images/covers/news/gamenativepc-nx2.svg"
 coverAlt: "GameNativePC NX2 — Una libreria locale su Switch 2"
 ---
@@ -55,3 +55,9 @@ Si tratta di una dichiarazione dell'autore relativa a Ounce86, non di un risulta
 Il repository del sito Ounce86 contiene ora una tabella di prove datate 30 dicembre: a 1280 × 720, Bad North raggiunge 59,8 FPS dichiarati nel tutorial, Batman: Arkham Asylum 47,6–48,7 FPS in una prima area e Team Fortress 2 15–23 FPS in una partita offline con bot. Sono risultati circoscritti alle scene e configurazioni indicate dagli autori, non misure indipendenti né prove di giocabilità completa. Non si tratta di una release del runtime e questi risultati non vanno attribuiti a GameNativePC.
 
 [Repository dei risultati](https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99)
+
+## Aggiornamento del 31 dicembre 2026 — Ounce86 prova anche Ubisoft Connect
+
+La documentazione aggiornata il 31 dicembre dichiara l'installazione di giochi direttamente dalla console e l'avvio di Rayman Legends acquistato su Epic tramite Ubisoft Connect, con 60 FPS nel primo livello dopo modifiche specifiche. Rayman Origins è dichiarato a 60 FPS anche tramite Ubisoft Connect. Questi sono test degli autori di Ounce86, non di GameNativePC; non dimostrano la compatibilità generale dei launcher. Non è una release del runtime e non risultano verifiche indipendenti.
+
+[Fonte originale 1](https://github.com/ounce86/ounce86.github.io/commit/0a092462728d426ec6cd77e96cbc65c4d1663299) · [Fonte originale 2](https://github.com/ounce86/ounce86.github.io/commit/8ab6447678bdd6538142eba1afb0aebfdefa3be8)

@@ -1745,11 +1745,11 @@
     "author": "NaGaa95",
     "category": "homebrew",
     "version": "1.1.7",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica",
     "description": "Homebrew menu con gestione titoli e file.",
     "requirements": "Switch 2 con kaiHEN; video richiede kaiHEN 20261201 o successivo, reload una versione successiva a 20261201.1. Firmware numerico non dichiarato.",
-    "details": "Homebrew menu, gestione file e salvataggi; 1.1.7 aggiunge su Switch 2 USB FAT32/exFAT/NTFS, sezione Media con decodifica hardware H.264/VP8/VP9/AV1 e reload kaiHEN. Backup partizioni in sola lettura via MTP.",
+    "details": "Homebrew menu, gestione file e salvataggi; 1.1.7 aggiunge su Switch 2 USB FAT32/exFAT/NTFS, sezione Media con decodifica hardware H.264/VP8/VP9/AV1 e reload kaiHEN. Backup partizioni in sola lettura via MTP. Nei sorgenti del 31 dicembre: gestione kaiHEN e aggiornamento con backup, non ancora in release.",
     "limits": "Titoli con ticket personalizzato non esportabili; accesso partizioni delicato.",
     "repository": "https://github.com/NaGaa95/sphaira",
     "releases": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7",
@@ -1765,6 +1765,10 @@
       {
         "date": "2026-12-30",
         "text": "Release 1.1.7 del 29 dicembre con ZIP: USB, Media e reload kaiHEN su Switch 2, salvataggi e backup MTP."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "31 dicembre: menu di gestione kaiHEN e aggiornamento con backup/ripristino nei sorgenti, non ancora in release."
       }
     ],
     "cover": "images/covers/projects/sphaira.svg",
@@ -10549,7 +10553,7 @@
     "limits": "Prerelease; pacchetto SD non provato su microSD pulita, nessun benchmark indipendente. Non confondere con Ounce86. Compatibilità per titolo.",
     "repository": "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
     "releases": "https://github.com/MEGASLAVMAN/GameNativePC-NX2/releases/tag/v0.0.68",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-29",
@@ -10566,6 +10570,10 @@
       {
         "date": "2026-12-30",
         "text": "Ounce86, progetto separato: repository pubblico con risultati di test dichiarati, non release del runtime."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Ounce86 (progetto separato): dichiarati test Rayman Legends e Origins tramite Ubisoft Connect; nessuna release del runtime."
       }
     ],
     "cover": "images/covers/projects/gamenativepc-nx2.svg",
@@ -11929,11 +11937,11 @@
     "author": "skyerday",
     "category": "modding",
     "version": "0.4.0",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "status": "Release sperimentale",
     "description": "Il plugin di skyerday mantiene le prestazioni del profilo dock in portatile quando la console è alimentata. La nuova release è distinta dai fork.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo e hbmenu; alimentazione esterna. Firmware numerico non dichiarato.",
-    "details": "Plugin originale per mantenere profilo dock in portatile quando alimentata, con ripristino quando scollegata. 0.4.0 aggiorna la compatibilità con kaiHEN 1.0.0.",
+    "details": "Plugin originale per mantenere profilo dock in portatile quando alimentata, con ripristino quando scollegata. 0.4.0 aggiorna la compatibilità con kaiHEN 1.0.0. 0.6.0 nei sorgenti: overlay Ultrahand 2.7.0; release non verificata.",
     "limits": "Test dichiarati su una sola console e un solo gioco, Stellar Blade; sessioni prolungate non testate. Rischi termici, crash, dati e account. Nessuna prova indipendente.",
     "repository": "https://github.com/skyerday/kaiDockPerf",
     "releases": "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0",
@@ -11941,6 +11949,10 @@
       {
         "date": "2026-12-30",
         "text": "Release 0.4.0 con ZIP, supporto kaiHEN 1.0.0."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "0.6.0 nei sorgenti: overlay Ultrahand 2.7.0 e gestione delle sessioni; release non verificata."
       }
     ],
     "cover": "images/covers/projects/kaidockperf-skyerday.svg",
@@ -12324,19 +12336,23 @@
     "name": "bg3-nx2",
     "author": "zakthompson",
     "category": "porting",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "checkedAt": "2026-12-31",
     "status": "Release pubblica sperimentale",
     "description": "La prima release pubblica traduce il gioco Linux da x86-64 ad ARM64 direttamente sulla console. L'autore dichiara circa 30 FPS, ma la campagna completa non è ancora collaudata.",
-    "requirements": "Switch 2 con kaiHEN funzionante, copia propria Steam di Baldur's Gate 3 build Linux 4.1.1.7854485, microSD exFAT con circa 165 GB liberi; firmware numerico non dichiarato.",
-    "details": "Traduzione anticipata x86-64/ARM64 sulla console, runtime Linux e Vulkan, risoluzione dinamica 480–720p con FSR 2, Steam Cloud dichiarato. ZIP e SHA256SUMS pubblicati.",
-    "limits": "Circa 30 FPS dichiarati con cali nell'atto 3; campagna non completata, inglese e single player soltanto. Client Steam non ufficiale; nessuna verifica indipendente o dei firmware più recenti.",
+    "requirements": "Switch 2 con kaiHEN funzionante, copia propria Steam di Baldur's Gate 3 build Linux 4.1.1.7854485, microSD preferibilmente exFAT con circa 165 GB liberi; firmware numerico non dichiarato.",
+    "details": "Traduzione anticipata x86-64/ARM64 sulla console, runtime Linux e Vulkan, risoluzione dinamica 480–720p con FSR 2, Steam Cloud dichiarato. ZIP e SHA256SUMS pubblicati. 0.1.1 suddivide file per FAT32; test parziale su exFAT.",
+    "limits": "Circa 30 FPS dichiarati con cali nell'atto 3; campagna non completata, inglese e single player soltanto. Client Steam non ufficiale; nessuna verifica indipendente o dei firmware più recenti. Nessun test su scheda FAT32 reale.",
     "repository": "https://github.com/zakthompson/bg3-nx2",
-    "releases": "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.0",
+    "releases": "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.1",
     "history": [
       {
         "date": "2026-12-31",
         "text": "Prima release 0.1.0 pubblicata; test dichiarati in tutti e tre gli atti, non un playthrough completo."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "0.1.1 pubblicata: file suddivisi per FAT32; test parziale su exFAT, nessuna prova su FAT32 reale."
       }
     ],
     "cover": "images/covers/projects/bg3-nx2.svg",
