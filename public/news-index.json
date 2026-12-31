@@ -10236,7 +10236,8 @@
         "https://github.com/Olmectron/nx2-flow/pull/190",
         "https://github.com/Olmectron/nx2-flow/pull/217",
         "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.1",
-        "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.2"
+        "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.2",
+        "https://github.com/Olmectron/nx2-flow/issues/224"
       ],
       "eventIds": [],
       "repositories": [
@@ -10450,6 +10451,12 @@
           "type": "release",
           "identifier": "v0.9.2-modern.2",
           "url": "https://github.com/kvell36/nx2-flow/releases/tag/v0.9.2-modern.2"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "issue",
+          "identifier": "224",
+          "url": "https://github.com/Olmectron/nx2-flow/issues/224"
         }
       ],
       "versions": [

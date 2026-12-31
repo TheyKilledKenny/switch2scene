@@ -252,6 +252,10 @@
       {
         "date": "2026-12-31",
         "text": "Issue 213: crash dichiarato di Mario Tennis Fever prima del titolo con 0.9.2; manutentore annuncia lettura anticipata di tutti i file coinvolti nella prossima versione, come per PR212. Issue aperta, fix e avvio non verificati."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Una segnalazione del 31 dicembre descrive un problema durante gli avvii ripetuti da unità USB esterna: secondo un utente, HITMAN World of Assassination – Signature Edition e Dragon’s Dogma 2 partono al primo tentativo ma non ai successivi. L'utente riferisce che un avvio intermedio di un gioco su microSD ripristina temporaneamente il funzionamento, mentre il semplice spegnimento e riavvio del supporto USB non basta. La causa ipotizzata è uno stato residuo della sessione USB o del loader, ma non è stata dimostrata. Al momento della segnalazione la issue è aperta, senza risposta del manutentore, versione e firmware esatti non dichiarati e nessuna correzione verificata."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
