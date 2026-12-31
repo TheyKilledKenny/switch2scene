@@ -1731,15 +1731,15 @@
     "name": "Brewstore",
     "author": "HerXayah",
     "category": "homebrew",
-    "version": "1.6.0",
-    "checkedAt": "2026-12-17",
+    "version": "1.6.2",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica",
     "description": "Catalogo e gestore software homebrew.",
     "requirements": "kaiHEN, connessione Internet.",
-    "details": "Cataloghi, gestione dipendenze NRO/librerie e aggiornamenti; 1.4.1 sposta download/estrazione su thread dedicato e introduce download paralleli.",
+    "details": "Cataloghi, gestione dipendenze NRO/librerie e aggiornamenti; download ed estrazione in background. La 1.6.2 corregge la gestione temporale delle release e amplia le destinazioni dei pacchetti alle cartelle LayeredFS dei singoli programmi.",
     "limits": "Le release non documentano un benchmark indipendente; verificare provenienza dei pacchetti.",
     "repository": "https://github.com/HerXayah/brewstore",
-    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.6.0",
+    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.6.2",
     "history": [
       {
         "date": "2026-12-02",
@@ -1752,6 +1752,10 @@
       {
         "date": "2026-12-17",
         "text": "Scheda allineata alla release 1.6.0."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Le versioni 1.6.1 e 1.6.2 sono state pubblicate il 15 dicembre 2026 con NRO e checksum. Il confronto con 1.6.0 mostra una correzione nel riconoscimento temporale delle release e l'estensione delle destinazioni consentite ai pacchetti del catalogo, includendo le cartelle LayeredFS associate a un program ID. Non risultano prove indipendenti. Installare soltanto pacchetti di provenienza affidabile."
       }
     ],
     "cover": "images/covers/projects/brewstore.svg",
@@ -6692,15 +6696,15 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "2.0.8 (release); 2.1.0 nei sorgenti",
+    "version": "2.1.0",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
-    "details": "La 1.4.9 permette di cercare i giochi per nome o codice. I 18 profili aggiunti nella 1.4.5 riguardano la prima Switch. Solo la variante standard su Snapdragon include il supporto Switch 2.",
-    "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco.",
+    "details": "La versione 2.1.0 introduce un motore sperimentale per Switch 2, aggiornamento del codice dei giochi preparati, opzioni termiche e supporto agli aggiornamenti/DLC separati per Switch 1. Tre APK pubblicati; test dichiarati limitati su Galaxy Z Fold 6.",
+    "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco; le varianti Legacy, Mali e Xclipse non sono state provate nella 2.1.0. Backup dei salvataggi prima di tornare alla versione 2.0.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.0.8",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.1.0",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-18",
@@ -6733,6 +6737,10 @@
       {
         "date": "2026-12-30",
         "text": "Il 30 dicembre la release 2.0.8 ha aggiunto una funzione sperimentale per i sensori di movimento dei controller PS4 e PS5 collegati via cavo, non ancora provata dagli autori con un controller. I sorgenti del 30 dicembre descrivono inoltre la 2.1.0: un nuovo motore per i giochi Switch 2, con possibili miglioramenti o regressioni, un'impostazione per le temperature del telefono e supporto agli aggiornamenti e DLC separati anche per Switch 1. Il README avverte che tornare alla serie 2.0 richiede disinstallazione: conservare prima una copia dei salvataggi. Per la 2.1.0 il pacchetto pubblico non è stato verificato. Nessuna nuova compatibilità generalizzata è dimostrata."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La 2.1.0 è stata pubblicata il 30 dicembre alle 19:31 UTC con tre APK (standard, Legacy e Mali). Le note riportano prove limitate su Galaxy Z Fold 6: preparazione e brevi sessioni di Mario Kart World, Donkey Kong Bananza e Kirby and the Forgotten Land – Switch 2 Edition. Legacy, Mali e Xclipse non sono stati provati; il nuovo motore rimane sperimentale. Fare una copia separata dei salvataggi prima di aggiornare o tornare alla 2.0."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -11626,15 +11634,15 @@
     "name": "nx2-flow (fork wouhliss)",
     "category": "loaders",
     "author": "wouhliss",
-    "version": "0.9.3-beta.5 (sorgenti); beta.4 pubblica",
+    "version": "0.9.3-beta.5 (prerelease)",
     "status": "Release pubblica (sperimentale)",
     "description": "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tentano di risolvere arresti del loader. Non sono release ufficiali di Olmectron.",
     "requirements": "kaiHEN 20261201 o successivo secondo README. Solo copie legittime; backup dei salvataggi.",
-    "details": "Beta.2 con asset Switch 2 e Switch 1, correzioni lettura DLC e programmi multipli. Beta.3: inizializzazione delle letture prima del caricamento dinamico e selezione dell'aggiornamento corretto nelle raccolte.",
-    "limits": "Le correzioni beta.3 e beta.4 non sono tutte provate su console. Super Mario Bros. Wonder in NUP era segnalato come problematico; nessuna conferma di risoluzione. Upstream separato.",
+    "details": "Beta.5 con ZIP per Switch 2 e Switch 1 e checksum. Recupero di titolo, editore, versione e icona dai dati di controllo; fallback all'icona quando manca la copertina. Correzioni precedenti per moduli, aggiornamenti, memoria e ripristino LayeredFS.",
+    "limits": "Le correzioni derivate dai log non sono tutte provate su console. Super Mario Bros. Wonder in NUP era segnalato come problematico; nessuna conferma di risoluzione. Upstream separato.",
     "repository": "https://github.com/wouhliss/nx2-flow",
-    "releases": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.4",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.5",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-30",
@@ -11647,6 +11655,10 @@
       {
         "date": "2026-12-30",
         "text": "Il merge della PR 6 del 30 dicembre alle 21:12 italiane porta nei sorgenti la 0.9.3-beta.5. Le cartelle prive di info.txt possono mostrare titolo, editore, versione e icona leggendo i dati di controllo del gioco. Se manca la copertina, il menu usa l'icona e può recuperarla di nuovo dal gioco quando non è in cache. Il merge non prova la disponibilità di un nuovo pacchetto compilato né la compatibilità dei giochi; rimane distinto dall'upstream Olmectron."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La beta.5 è stata pubblicata il 30 dicembre alle 20:14 UTC: la prerelease contiene due ZIP per Switch 2 e Switch 1, oltre a SHA256SUMS. I dati dei giochi e le icone vengono recuperati dai file di controllo quando mancano le informazioni o le copertine. Le note avvertono che diversi fix derivati dai log non sono ancora stati provati su console; non è una release ufficiale Olmectron."
       }
     ],
     "cover": "images/covers/projects/nx2-flow-wouhliss.svg",
@@ -11795,19 +11807,23 @@
     "name": "open-pod (Switch 2)",
     "author": "Paskale84; upstream Wolfgang Berger",
     "category": "porting",
-    "version": "1.3.4 (sorgenti)",
-    "checkedAt": "2026-12-30",
-    "status": "In sviluppo",
-    "description": "Il port di Paskale84 aggiunge nei sorgenti 1.3.4 le gare locali per due giocatori, anche con un Joy-Con a testa.",
+    "version": "1.3.4 (prerelease)",
+    "checkedAt": "2026-12-31",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Il port di Paskale84 aggiunge nella prerelease 1.3.4 le gare locali per due giocatori, anche con un Joy-Con a testa.",
     "requirements": "Switch 2 con kaiHEN e libounce; copia originale di POD (POD Gold GOG citata come testata). Firmware minimo non dichiarato.",
     "details": "Port della reimplementazione open-source di POD. Split screen per due giocatori, vibrazione direzionale, piste e auto aggiuntive; 1080p portatile e 4K dock dichiarati.",
-    "limits": "Nessun multiplayer in rete; niente antialiasing a 4K. NRO 1.3.4 e prove indipendenti non verificati.",
+    "limits": "Nessun multiplayer in rete; niente antialiasing a 4K. L'autore dichiara prove su Switch 2; nessuna verifica indipendente del NRO o del multiplayer.",
     "repository": "https://github.com/Paskale84/port-openpod-switch2",
-    "releases": "https://github.com/Paskale84/port-openpod-switch2",
+    "releases": "https://github.com/Paskale84/port-openpod-switch2/releases/tag/v1.3.4",
     "history": [
       {
         "date": "2026-12-30",
         "text": "Sorgenti 1.3.4: split screen locale per due giocatori, con supporto ai controller separati."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La prerelease 1.3.4 è stata pubblicata il 30 dicembre alle 18:54 UTC con openpod.nro e il relativo SHA-256 nelle note. L'autore dichiara di aver provato il port su Switch 2; la modalità a due giocatori offre vibrazione separata per ciascun pilota. Il pacchetto non comprende i dati del gioco originale. Nessuna prova indipendente."
       }
     ],
     "cover": "images/covers/projects/open-pod-switch2.svg",
@@ -11842,22 +11858,26 @@
     "author": "EreCore",
     "category": "homebrew",
     "version": "0.1.0",
-    "status": "Sperimentale, pacchetto dichiarato",
+    "status": "Release pubblica (sperimentale)",
     "description": "Un ambiente LineageOS modificato esegue app ARM64 sulla CPU della console, senza dual boot o streaming.",
     "requirements": "Switch 2 già abilitata agli NRO, titolo host con almeno 8800 MiB di memoria, 64 MiB di risorse di sistema e sei core; microSD FAT32/exFAT con 8 GB liberi. Solo Mario Kart World testato; firmware non specificato.",
     "details": "LineageOS 24.0 modificato, kernel Linux 6.18 come libreria, app ARM64 native e grafica OpenGL ES via OunceVK. F-Droid, Fennec, touchscreen e controller dichiarati funzionanti.",
-    "limits": "Nessun isolamento hardware tra app, Google Play Services, app ARM32, Vulkan Android o JIT web. Non usare account sensibili. Nessuna verifica indipendente o conferma degli asset.",
+    "limits": "Nessun isolamento hardware tra app, Google Play Services, app ARM32, Vulkan Android o JIT web. Non usare account sensibili. Nessuna verifica indipendente; download e checksum non testati.",
     "repository": "https://github.com/EreCore/NX2Phone",
     "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-30",
         "text": "Prima pubblicazione dei sorgenti e versione 0.1.0 dichiarata; asset non verificati."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il 30 dicembre alle 23:14 UTC è stata pubblicata la release 0.1.0, con NX2Phone-0.1.0.zip (1,37 GB), checksum SHA-256 e archivi dei sorgenti. L'elenco degli asset è stato verificato; non abbiamo scaricato il pacchetto né effettuato prove indipendenti."
       }
     ],
     "cover": "images/covers/projects/nx2phone.svg",
     "coverAlt": "NX2Phone — Android 17 sulla console",
-    "releases": "https://github.com/EreCore/NX2Phone"
+    "releases": "https://github.com/EreCore/NX2Phone/releases/tag/v0.1.0"
   },
   {
     "slug": "mafia-ii-nx2",
@@ -11865,21 +11885,25 @@
     "author": "cyberpunkych",
     "category": "porting",
     "version": "switch2-v0.1.1",
-    "status": "Sperimentale, pacchetto dichiarato",
+    "status": "Release pubblica (sperimentale)",
     "description": "Il fork del port per Switch usa Vulkan tramite OunceVK e propone modalità a 30 e 40 FPS.",
     "requirements": "Switch 2 con kaiHEN e NRO in modalità applicazione completa, copia personale Xbox 360 con Title Update 4, circa 9 GB liberi. Firmware non specificato.",
     "details": "Ricompilazione statica basata su mf2_nx 0.2.0, Vulkan/OunceVK, sei core, modalità 30/40 FPS con fallback a 30 su schermo 60 Hz. Cache pipeline estesa.",
-    "limits": "Test dichiarati limitati al primo capitolo in portatile; dock, DLC e capitoli successivi non verificati. Risoluzione dinamica, SMAA e FSR 3.1 non operativi. Asset non verificati.",
+    "limits": "Test dichiarati limitati al primo capitolo in portatile; dock, DLC e capitoli successivi non verificati. Risoluzione dinamica, SMAA e FSR 3.1 non operativi. L'NRO distribuito non è stato avviato direttamente dall'autore; nessun test indipendente.",
     "repository": "https://github.com/cyberpunkych/mf2_nx2",
     "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-30",
         "text": "Prima pubblicazione dei sorgenti e versione switch2-v0.1.1 dichiarata; asset non verificati."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La release pubblicata il 30 dicembre alle 23:18 UTC contiene mf2_nx.nro, mf2_nx2-switch2.zip e SHA256SUMS. Le note precisano che il codice della 0.1.1 è stato provato su console, ma l'NRO distribuito non è stato avviato direttamente; secondo l'autore differisce da quello testato soltanto nei percorsi di diagnostica. Nessun nuovo benchmark."
       }
     ],
     "cover": "images/covers/projects/mafia-ii-nx2.svg",
     "coverAlt": "Mafia II NX2 — Ricompilazione Xbox 360",
-    "releases": "https://github.com/cyberpunkych/mf2_nx2"
+    "releases": "https://github.com/cyberpunkych/mf2_nx2/releases/tag/switch2-v0.1.1"
   }
 ]

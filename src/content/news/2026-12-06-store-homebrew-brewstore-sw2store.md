@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["brewstore","sw2store"]
-sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15","https://github.com/theeteempire/sw2store-backups","https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive","https://github.com/HerXayah/brewstore/releases/tag/1.6.0","https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0"]
+sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15","https://github.com/theeteempire/sw2store-backups","https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive","https://github.com/HerXayah/brewstore/releases/tag/1.6.0","https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0","https://github.com/HerXayah/brewstore/releases/tag/1.6.2","https://github.com/HerXayah/brewstore/releases/tag/1.6.1","https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2"]
 cover: "images/covers/news/store-homebrew-brewstore-sw2store.svg"
 coverAlt: "Homebrew store — Download e aggiornamenti"
 ---
@@ -34,3 +34,9 @@ Il progetto SW2 Store documenta un archivio separato per mantenere disponibili i
 La nuova release introduce filtri per categoria e modifiche al sistema di ricaricamento dei plugin. Il confronto con 1.4.1 mostra inoltre interventi sulla gestione delle dipendenze, dei manifest e delle installazioni, con nuovi test dedicati. La release non documenta una verifica indipendente su hardware: non va interpretata come garanzia di compatibilità con ogni plugin.
 
 [Release 1.6.0](https://github.com/HerXayah/brewstore/releases/tag/1.6.0) · [Confronto delle modifiche](https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0).
+
+## Aggiornamento del 31 dicembre 2026 — Brewstore 1.6.2
+
+Le versioni 1.6.1 e 1.6.2 sono state pubblicate il 15 dicembre 2026 con NRO e checksum. Il confronto con 1.6.0 mostra una correzione nel riconoscimento temporale delle release e l'estensione delle destinazioni consentite ai pacchetti del catalogo, includendo le cartelle LayeredFS associate a un program ID. Non risultano prove indipendenti. Installare soltanto pacchetti di provenienza affidabile.
+
+[Release e download](https://github.com/HerXayah/brewstore/releases/tag/1.6.2) · [Confronto delle modifiche](https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2).

@@ -5,7 +5,7 @@ description: "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tent
 date: "2026-12-30"
 category: loaders
 projects: ["nx2-flow-wouhliss"]
-sources: ["https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.3","https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82","https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.4","https://github.com/wouhliss/nx2-flow/commit/6782dc88a522900557e950bf863dedbbf379ecd4","https://github.com/wouhliss/nx2-flow/commit/cd2d18d9ea6a1700a9328498ad968d16ab49a7e0"]
+sources: ["https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.2","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.3","https://github.com/wouhliss/nx2-flow/commit/89cc09fce49d4392699b882e22f6cf9f3eb64a82","https://github.com/Olmectron/nx2-flow/releases/tag/v0.9.2","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.4","https://github.com/wouhliss/nx2-flow/commit/6782dc88a522900557e950bf863dedbbf379ecd4","https://github.com/wouhliss/nx2-flow/commit/cd2d18d9ea6a1700a9328498ad968d16ab49a7e0","https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.5"]
 cover: "images/covers/news/nx2-flow-wouhliss.svg"
 coverAlt: "nx2-flow (fork wouhliss) — Fork beta 0.9.3"
 ---
@@ -33,3 +33,9 @@ Alle 20:55 italiane del 30 dicembre il fork di wouhliss ha pubblicato la 0.9.3-b
 Il merge della PR 6 del 30 dicembre alle 21:12 italiane porta nei sorgenti la 0.9.3-beta.5. Le cartelle prive di info.txt possono mostrare titolo, editore, versione e icona leggendo i dati di controllo del gioco. Se manca la copertina, il menu usa l'icona e può recuperarla di nuovo dal gioco quando non è in cache. Il merge non prova la disponibilità di un nuovo pacchetto compilato né la compatibilità dei giochi; rimane distinto dall'upstream Olmectron.
 
 [Fonte originale 1](https://github.com/wouhliss/nx2-flow/commit/cd2d18d9ea6a1700a9328498ad968d16ab49a7e0)
+
+## Aggiornamento del 31 dicembre 2026 — Release 0.9.3-beta.5 confermata
+
+La beta.5 è stata pubblicata il 30 dicembre alle 20:14 UTC: la prerelease contiene due ZIP per Switch 2 e Switch 1, oltre a SHA256SUMS. I dati dei giochi e le icone vengono recuperati dai file di controllo quando mancano le informazioni o le copertine. Le note avvertono che diversi fix derivati dai log non sono ancora stati provati su console; non è una release ufficiale Olmectron.
+
+[Release e download](https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.5).
