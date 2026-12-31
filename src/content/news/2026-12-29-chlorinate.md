@@ -5,7 +5,7 @@ description: "Il plugin di Ben216k sposta sulla microSD la registrazione degli e
 date: "2026-12-29"
 category: homebrew
 projects: ["chlorinate"]
-sources: ["https://github.com/Ben216k/Chlorinate","https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0"]
+sources: ["https://github.com/Ben216k/Chlorinate","https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0","https://github.com/ouncebrew/hpak-repo/commit/2225e6981190cfc0120f163360378e952da98a40"]
 cover: "images/covers/news/chlorinate.svg"
 coverAlt: "Chlorinate — I rapporti di errore sulla scheda"
 ---
@@ -23,3 +23,9 @@ Per la deviazione della cronologia, la documentazione della 1.0.0 indica la vari
 Senza i requisiti per la deviazione, gli errori continuano a essere registrati nella memoria interna. Prima di condividere un rapporto è importante controllare se contiene informazioni personali.
 
 [Documentazione](https://github.com/Ben216k/Chlorinate) · [Versione 1.0.0](https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0)
+
+## Aggiornamento del 31 dicembre 2026 — Disponibile nel catalogo hpak
+
+Il merge del 31 dicembre inserisce Chlorinate 1.0.0 nel catalogo hpak insieme a Chlorine. Il manifesto richiede kaiHEN 1.0.0 o successivo; il reindirizzamento degli errori richiede la variante exFAT del firmware 23.0.1. La presenza nel catalogo non dimostra protezione dai ban né un nuovo test hardware; i log possono contenere dati personali.
+
+[Fonte originale](https://github.com/ouncebrew/hpak-repo/commit/2225e6981190cfc0120f163360378e952da98a40)

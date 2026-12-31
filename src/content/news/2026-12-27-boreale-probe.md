@@ -5,7 +5,7 @@ description: "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua c
 date: "2026-12-27"
 category: homebrew
 projects: ["boreale-probe"]
-sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8","https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md","https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc"]
+sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8","https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md","https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc","https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde"]
 cover: "images/covers/news/boreale-probe.svg"
 coverAlt: "Boréale Probe — Due rapporti a confronto"
 ---
@@ -37,3 +37,9 @@ Alcune operazioni sul controllo parentale non possono essere annullate. Per cons
 La modifica del 30 dicembre adatta i due plugin Switch 2 a libkaihen 1.0.0, con uno stack dedicato per superare il limite iniziale di 8 KiB del thread principale. Il programma evita di avviare i nuovi plugin sotto versioni precedenti di kaiHEN e registra nel rapporto il numero del protocollo HEN. Sono modifiche ai sorgenti: non risulta una release pubblica né una nuova prova hardware. Restano valide le cautele sulle prove che scrivono dati.
 
 [Fonte 1](https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc)
+
+## Aggiornamento del 31 dicembre 2026 — Preparativi per il runtime plugin 3
+
+Il commit del 31 dicembre aggiorna la toolchain Switch 2 per accettare anche il terzo handle previsto dal runtime plugin 3 di kaiHEN. Si tratta di compatibilità preparata nei sorgenti, non di una nuova release o di un collaudo hardware; restano valide le cautele sulle prove che scrivono dati.
+
+[Fonte originale](https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde)

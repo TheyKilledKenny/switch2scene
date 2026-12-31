@@ -3537,15 +3537,15 @@
     "name": "Chlorine",
     "author": "Ben216k",
     "category": "homebrew",
-    "version": "1.3.0",
+    "version": "1.3.1 (catalogo hpak)",
     "status": "Release pubblica",
     "description": "Crash reporter non cifrato per sviluppatori Switch 2.",
-    "requirements": "Switch 2 con fork kaiHEN 20261207.chlorine, basato sul commit 28e3044; firmware di riferimento della scena 23.0.1, non esplicitamente confermato per Chlorine.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo secondo il manifesto hpak; firmware di riferimento della scena 23.0.1.",
     "details": "Report con backtrace, registri e mappa memoria, esportabili su SD.",
-    "limits": "Sostituisce creport e scrive nella cronologia errori; rischio ban esplicitamente dichiarato. Non intercetta tutti i crash.",
+    "limits": "Non intercetta tutti i crash. I log possono contenere dati identificativi; nessun test indipendente.",
     "repository": "https://github.com/Ben216k/Chlorine",
     "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-17",
@@ -3574,6 +3574,10 @@
       {
         "date": "2026-12-29",
         "text": "Integrate le PR upstream kaiHEN #77 e #89; diagnostica nel codice main, non ancora in una nuova release stabile. Chlorine resta un visualizzatore distinto."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il merge del 31 dicembre aggiunge al catalogo hpak Chlorine 1.3.1 e Chlorinate 1.0.0. Per Chlorine, il manifesto indica kaiHEN 1.0.0 o successivo e la correzione di un avviso sulla compatibilità con 1.0.0. L'integrazione nel catalogo è confermata; non abbiamo verificato direttamente il nuovo binario né il funzionamento su console. I rapporti possono contenere dati identificativi e non vanno pubblicati senza controlli."
       }
     ],
     "cover": "images/covers/projects/chlorine.svg",
@@ -9648,6 +9652,10 @@
       {
         "date": "2026-12-31",
         "text": "Plugin Switch 2 adattati a kaiHEN 1.0.0 con stack dedicato e registrazione del protocollo HEN; nessuna release verificata."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il commit del 31 dicembre aggiorna la toolchain Switch 2 per accettare anche il terzo handle previsto dal runtime plugin 3 di kaiHEN. Si tratta di compatibilità preparata nei sorgenti, non di una nuova release o di un collaudo hardware; restano valide le cautele sulle prove che scrivono dati."
       }
     ],
     "cover": "images/covers/projects/boreale-probe.svg",
@@ -9766,7 +9774,7 @@
     "name": "rpynx-switch2",
     "category": "porting",
     "author": "Tiomehsh",
-    "version": "1.1.0",
+    "version": "1.1.1 (sorgenti)",
     "status": "Release pubblica",
     "description": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione.",
     "requirements": "Il progetto deriva da rpynx di nixentric ed è distinto da rpynx2. Servono un ambiente homebrew e una copia legittima senza DRM della visual novel. Il firmware minimo non è indicato.",
@@ -9774,7 +9782,7 @@
     "limits": "Non risultano prove indipendenti sulla compatibilità dei singoli titoli. La modalità applet non dispone di memoria sufficiente.",
     "repository": "https://github.com/Tiomehsh/rpynx-switch2",
     "releases": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-27",
@@ -9787,6 +9795,10 @@
       {
         "date": "2026-12-30",
         "text": "La release 1.1.0 del 30 dicembre (12:42 UTC) aumenta la cache delle immagini a 1200 MB e la predizione a 48 istruzioni. Il menu rapido L3 permette di cambiare fra 120 Hz VRR e 60 Hz, accedere ai salvataggi e visualizzare FPS, memoria, temperatura e batteria. Arrivano il mouse Joy-Con 2 e USB/Bluetooth e le gesture multitouch. Sono pubblicati ZIP, due NRO e file SHA-256; nessun test indipendente sui singoli giochi. Rimane necessaria la modalità homebrew a memoria piena."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il codice 1.1.1 del 31 dicembre esclude l'HUD persistente dalla selezione automatica dei pulsanti e dà priorità alle schermate modali: il pulsante A non dovrebbe più essere intercettato dall'HUD durante i dialoghi. Il README indica pacchetti 1.1.1, ma la disponibilità degli asset non è stata verificata. Rimane necessaria la modalità homebrew a memoria piena."
       }
     ],
     "cover": "images/covers/projects/rpynx-switch2.svg",
@@ -10483,16 +10495,20 @@
     "version": "1.0.0",
     "status": "In sviluppo",
     "description": "Il plugin di Ben216k sposta sulla microSD la registrazione degli errori mentre è attivo kaiHEN. Può inoltre estrarre i rapporti di arresto prodotti da Chlorine, così da trovarli più facilmente sulla scheda.",
-    "requirements": "Per la deviazione della cronologia, la documentazione della 1.0.0 indica la variante exFAT del firmware 23.0.1 e almeno 128 MB liberi. Per estrarre i rapporti serve anche un componente compatibile che li generi.",
+    "requirements": "kaiHEN 1.0.0 o successivo; variante exFAT del firmware 23.0.1 per il reindirizzamento e almeno 128 MB liberi.",
     "details": "Chlorine raccoglie i dettagli del crash. Chlorinate si occupa di dove vengono scritti e di come recuperarli. La presenza di uno dei due componenti non garantisce che tutte le funzioni dell’altro siano attive.",
     "limits": "Senza i requisiti per la deviazione, gli errori continuano a essere registrati nella memoria interna. Prima di condividere un rapporto è importante controllare se contiene informazioni personali.",
     "repository": "https://github.com/Ben216k/Chlorinate",
     "releases": "https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-29",
         "text": "Il plugin di Ben216k sposta sulla microSD la registrazione degli errori mentre è attivo kaiHEN. Può inoltre estrarre i rapporti di arresto prodotti da Chlorine, così da trovarli più facilmente sulla scheda."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il merge del 31 dicembre inserisce Chlorinate 1.0.0 nel catalogo hpak insieme a Chlorine. Il manifesto richiede kaiHEN 1.0.0 o successivo; il reindirizzamento degli errori richiede la variante exFAT del firmware 23.0.1. La presenza nel catalogo non dimostra protezione dai ban né un nuovo test hardware; i log possono contenere dati personali."
       }
     ],
     "cover": "images/covers/projects/chlorinate.svg",
@@ -11135,12 +11151,12 @@
     "name": "MuseNX2",
     "author": "amariscalc",
     "category": "homebrew",
-    "version": "0.9.0 (sorgenti)",
+    "version": "0.9.1 (sorgenti)",
     "status": "In sviluppo",
     "description": "Un homebrew sperimentale prova a collegare ambienti animati e avatar al servizio Muse. Il codice è compilato per Switch 2, ma non ancora collaudato sulla console.",
     "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato. Per collegarsi al servizio Muse occorre un token SDK e un dispositivo Bluetooth per il bridge.",
-    "details": "Ambientazioni animate, avatar, conversazioni vocali simulate e bridge di pairing ESP32-S3, Android e macOS in sviluppo.",
-    "limits": "Test su PC con server e microfono simulati; nessuna sessione reale Muse o prova su console. Bluetooth nativo e bridge aggiuntivi non collaudati; nessuna release pubblica verificata.",
+    "details": "Avatar e ambienti 3D, animazione scheletrica, 42 movimenti, chat e voce sperimentali.",
+    "limits": "Preview 0.9.1 eseguita soltanto su computer; versioni precedenti dichiarate funzionanti su Switch 2. Conversazioni simulate; nessuna nuova release pubblica verificata.",
     "repository": "https://github.com/amariscalc/MuseNX2",
     "checkedAt": "2026-12-31",
     "history": [
@@ -11155,6 +11171,10 @@
       {
         "date": "2026-12-31",
         "text": "La documentazione della 0.9.0 descrive chat e conversazioni vocali negli ambienti 3D. L'autore riporta 771 controlli di componenti e 88 prove di interoperabilità con server simulato, oltre a test di robustezza, tutti su computer. Resta una segnalazione del controllo di concorrenza relativo a cJSON. Non sono prove di funzionamento su Switch 2, né una nuova release binaria verificata; firmware minimo non dichiarato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La preview 0.9.1 descrive personaggi con animazioni scheletriche, 42 movimenti e ambienti interattivi in cui il personaggio può camminare, sedersi e gesticolare. L'autore chiarisce che versioni precedenti hanno funzionato su Switch 2, mentre la 0.9.1 è stata eseguita soltanto su computer, con conversazioni simulate. Nessun nuovo pacchetto installabile o test fisico confermato."
       }
     ],
     "cover": "images/covers/projects/musenx2.svg",
@@ -11304,19 +11324,23 @@
     "name": "FC 27 60 FPS (dancarvajc)",
     "category": "modding",
     "author": "dancarvajc",
-    "version": "0.1",
+    "version": "1.0.0 (sorgenti)",
     "status": "Release sperimentale",
     "description": "Modulo sperimentale che porta il limite delle partite di FC 27 per Switch 2 a 60 FPS.",
     "requirements": "FC 27 per Switch 2 versione 1.8f e build ID specificato dal progetto, kaiHEN; SeedSwap consigliato dall’autore.",
-    "details": "Modulo separato dal codice principale del gioco; target dinamico della risoluzione di 16 ms. L’autore riporta 59,79 FPS medi su 50 secondi.",
-    "limits": "Non modifica menu, replay e filmati. Prova portatile solo visiva. Possibile riduzione della risoluzione; nessun test indipendente.",
+    "details": "Menu in gioco per frame rate, risoluzione di uscita, VRR e DLSS sperimentale.",
+    "limits": "4K è una modalità di uscita, non una garanzia di 4K nativo a 60 FPS. Solo build 1.8f; nessun test indipendente o nuovo pacchetto verificato.",
     "repository": "https://github.com/dancarvajc/fc27-switch2-60fps",
     "releases": "https://github.com/dancarvajc/fc27-switch2-60fps/releases/tag/v0.1",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-30",
         "text": "Modulo sperimentale che porta il limite delle partite di FC 27 per Switch 2 a 60 FPS."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il codice 1.0.0 del 31 dicembre aggiunge un menu in gioco per regolare frame rate, risoluzione di uscita, VRR e DLSS sperimentale. La mod di dancarvajc resta legata alla build 1.8f di FC 27. I 60 FPS dichiarati dipendono anche dalla risoluzione interna dinamica: uscita fino a 4K in dock non significa 4K nativo a 60 FPS. Non è stato verificato un nuovo pacchetto compilato né un test indipendente."
       }
     ],
     "cover": "images/covers/projects/fc27-60fps-dancarvajc.svg",

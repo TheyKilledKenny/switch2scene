@@ -5,7 +5,7 @@ description: "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpy
 date: "2026-12-27"
 category: porting
 projects: ["rpynx-switch2"]
-sources: ["https://github.com/Tiomehsh/rpynx-switch2","https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0","https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b"]
+sources: ["https://github.com/Tiomehsh/rpynx-switch2","https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0","https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b","https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce"]
 cover: "images/covers/news/rpynx-switch2.svg"
 coverAlt: "rpynx-switch2 — Visual novel a 1080p"
 ---
@@ -35,3 +35,9 @@ La release v1.0.0, pubblicata il 27 dicembre, offre un archivio ZIP per la micro
 La release 1.1.0 del 30 dicembre (12:42 UTC) aumenta la cache delle immagini a 1200 MB e la predizione a 48 istruzioni. Il menu rapido L3 permette di cambiare fra 120 Hz VRR e 60 Hz, accedere ai salvataggi e visualizzare FPS, memoria, temperatura e batteria. Arrivano il mouse Joy-Con 2 e USB/Bluetooth e le gesture multitouch. Sono pubblicati ZIP, due NRO e file SHA-256; nessun test indipendente sui singoli giochi. Rimane necessaria la modalità homebrew a memoria piena.
 
 [Release](https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0) · [Modifica nei sorgenti](https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b)
+
+## Aggiornamento del 31 dicembre 2026 — Il pulsante A torna ai dialoghi
+
+Il codice 1.1.1 del 31 dicembre esclude l'HUD persistente dalla selezione automatica dei pulsanti e dà priorità alle schermate modali: il pulsante A non dovrebbe più essere intercettato dall'HUD durante i dialoghi. Il README indica pacchetti 1.1.1, ma la disponibilità degli asset non è stata verificata. Rimane necessaria la modalità homebrew a memoria piena.
+
+[Fonte originale](https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce)

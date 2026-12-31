@@ -649,7 +649,8 @@
         "https://github.com/boreale-labs/boreale-probe",
         "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8",
         "https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md",
-        "https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc"
+        "https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc",
+        "https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde"
       ],
       "eventIds": [],
       "repositories": [
@@ -667,6 +668,12 @@
           "type": "commit",
           "identifier": "fdf0338a5223700dace3cff4fcafe68c8c2ad3bc",
           "url": "https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc"
+        },
+        {
+          "repository": "https://github.com/boreale-labs/boreale-probe",
+          "type": "commit",
+          "identifier": "e25038b6237b757abe60f1a1bd287f118cc3cbde",
+          "url": "https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde"
         }
       ],
       "versions": []
@@ -859,11 +866,13 @@
       ],
       "sources": [
         "https://github.com/Ben216k/Chlorinate",
-        "https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0"
+        "https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0",
+        "https://github.com/ouncebrew/hpak-repo/commit/2225e6981190cfc0120f163360378e952da98a40"
       ],
       "eventIds": [],
       "repositories": [
-        "https://github.com/ben216k/chlorinate"
+        "https://github.com/ben216k/chlorinate",
+        "https://github.com/ouncebrew/hpak-repo"
       ],
       "events": [
         {
@@ -871,6 +880,12 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/Ben216k/Chlorinate/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak-repo",
+          "type": "commit",
+          "identifier": "2225e6981190cfc0120f163360378e952da98a40",
+          "url": "https://github.com/ouncebrew/hpak-repo/commit/2225e6981190cfc0120f163360378e952da98a40"
         }
       ],
       "versions": [
@@ -899,12 +914,14 @@
         "https://github.com/ouncebrew/kaihen/pull/89",
         "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0",
         "https://github.com/ouncebrew/kaihen/commit/87c460fadfa3f4c54484d4d24d2d5e271935cb48",
-        "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
+        "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef",
+        "https://github.com/ouncebrew/hpak-repo/commit/2225e6981190cfc0120f163360378e952da98a40"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/ben216k/chlorine",
         "https://github.com/ben216k/kaihen",
+        "https://github.com/ouncebrew/hpak-repo",
         "https://github.com/ouncebrew/kaihen"
       ],
       "events": [
@@ -973,6 +990,12 @@
           "type": "commit",
           "identifier": "ae516940b287d0f4e4a44e48d5fa7180f12f08ef",
           "url": "https://github.com/ouncebrew/kaihen/commit/ae516940b287d0f4e4a44e48d5fa7180f12f08ef"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak-repo",
+          "type": "commit",
+          "identifier": "2225e6981190cfc0120f163360378e952da98a40",
+          "url": "https://github.com/ouncebrew/hpak-repo/commit/2225e6981190cfc0120f163360378e952da98a40"
         }
       ],
       "versions": [
@@ -2441,7 +2464,8 @@
         "https://github.com/dancarvajc/fc27-switch2-60fps",
         "https://github.com/dancarvajc/fc27-switch2-60fps/releases/tag/v0.1",
         "https://github.com/GabrielDZN/fc27-switch2-60fps",
-        "https://github.com/GabrielDZN/fc27-switch2-60fps/releases/tag/1.0-beta"
+        "https://github.com/GabrielDZN/fc27-switch2-60fps/releases/tag/1.0-beta",
+        "https://github.com/dancarvajc/fc27-switch2-60fps/commit/02accc2f2aefc0de8c5b82d9d4e2604845135a19"
       ],
       "eventIds": [],
       "repositories": [
@@ -2460,6 +2484,12 @@
           "type": "release",
           "identifier": "1.0-beta",
           "url": "https://github.com/GabrielDZN/fc27-switch2-60fps/releases/tag/1.0-beta"
+        },
+        {
+          "repository": "https://github.com/dancarvajc/fc27-switch2-60fps",
+          "type": "commit",
+          "identifier": "02accc2f2aefc0de8c5b82d9d4e2604845135a19",
+          "url": "https://github.com/dancarvajc/fc27-switch2-60fps/commit/02accc2f2aefc0de8c5b82d9d4e2604845135a19"
         }
       ],
       "versions": [
@@ -8383,7 +8413,8 @@
         "https://github.com/amariscalc/MuseNX2/commit/6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905",
         "https://github.com/meta/muse-gadget-sdk",
         "https://github.com/amariscalc/MuseNX2/commit/2c926729e1b3d9714ca6ca7cebab6bb474cfdb37",
-        "https://github.com/amariscalc/MuseNX2/commit/8724659bb141f77db5069f5f6f6524c7979f5d94"
+        "https://github.com/amariscalc/MuseNX2/commit/8724659bb141f77db5069f5f6f6524c7979f5d94",
+        "https://github.com/amariscalc/MuseNX2/commit/156030b48c1d7a93ecd64e3378f6340e680fdfc5"
       ],
       "eventIds": [],
       "repositories": [
@@ -8408,6 +8439,12 @@
           "type": "commit",
           "identifier": "8724659bb141f77db5069f5f6f6524c7979f5d94",
           "url": "https://github.com/amariscalc/MuseNX2/commit/8724659bb141f77db5069f5f6f6524c7979f5d94"
+        },
+        {
+          "repository": "https://github.com/amariscalc/musenx2",
+          "type": "commit",
+          "identifier": "156030b48c1d7a93ecd64e3378f6340e680fdfc5",
+          "url": "https://github.com/amariscalc/MuseNX2/commit/156030b48c1d7a93ecd64e3378f6340e680fdfc5"
         }
       ],
       "versions": []
@@ -14526,7 +14563,8 @@
         "https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33",
         "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0",
         "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0",
-        "https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b"
+        "https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b",
+        "https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce"
       ],
       "eventIds": [],
       "repositories": [
@@ -14556,6 +14594,12 @@
           "type": "commit",
           "identifier": "20502e707b07787eb56578395bc1bf59e67d1f1b",
           "url": "https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/rpynx-switch2",
+          "type": "commit",
+          "identifier": "8d5df6db559ca337d0996898af62d905cc1551ce",
+          "url": "https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce"
         }
       ],
       "versions": [
