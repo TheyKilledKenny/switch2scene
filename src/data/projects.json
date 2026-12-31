@@ -3986,14 +3986,14 @@
     "name": "mac2jb",
     "author": "cpypwn",
     "category": "jailbreak",
-    "version": "0.9.6; 0.9.7 nei sorgenti",
+    "version": "0.9.7",
     "status": "Release pubblica (sperimentale)",
     "description": "Il tool per Apple Silicon aggiorna i componenti CivSwitch, SmileBASIC e Seedsow e migliora la gestione dei salvataggi.",
     "requirements": "Apple Silicon, macOS 14+; Switch 2 firmware 23.0.1 per CivSwitch e SmileBASIC; Seedsow con salvataggio Artemis compatibile.",
-    "details": "Percorsi semi-untethered riorganizzati nella 0.9.6; aggiornamento kaiHEN 1.0.0 e SaveKit nei sorgenti 0.9.7.",
+    "details": "Percorsi semi-untethered riorganizzati nella 0.9.6. 0.9.7 pubblica: ZIP macOS arm64 e file checksum elencati; kaiHEN 1.0.0, SaveKit ampliato, Civ-Autoloader 1.7.8 beta e ShareBridge. Nessun test indipendente.",
     "limits": "Semi-untethered sperimentale; driver USB opzionale non firmato; nessuna compatibilità 23.6.0 dimostrata.",
     "repository": "https://github.com/cpypwn/mac2jb",
-    "releases": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.6",
+    "releases": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.7",
     "history": [
       {
         "date": "2026-12-07",
@@ -4006,6 +4006,10 @@
       {
         "date": "2026-12-31",
         "text": "0.9.7 nei sorgenti: integrazione ShareBridge (relay Python 3), rimozione del percorso Seedsow tethered e selettore SD migliorato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "0.9.7 pubblica: ZIP macOS arm64 e file checksum elencati; kaiHEN 1.0.0, SaveKit ampliato, Civ-Autoloader 1.7.8 beta e ShareBridge. Nessun test indipendente."
       }
     ],
     "checkedAt": "2026-12-31",
@@ -10616,14 +10620,14 @@
     "name": "WarmSwitch",
     "category": "homebrew",
     "author": "hpr",
-    "version": "v43549073a7a4 (build del 30 dicembre)",
+    "version": "v16774db833ed (build del 31 dicembre)",
     "status": "Release pubblica (sperimentale)",
     "description": "WarmSwitch 1.0.0 permette di scegliere una tonalità più calda per lo schermo durante il gioco. Un’app regola il filtro applicato dal plugin.",
-    "requirements": "Il pacchetto contiene il modulo e il programma di configurazione per kaiHEN.",
-    "details": "Il cambiamento si nota anche passando dalla partita ai comandi di sistema. Per evitare problemi grafici il filtro si spegne nella schermata di blocco, nelle impostazioni rapide, durante la regolazione del volume e nel menu di spegnimento.",
-    "limits": "La tinta rossa simula la modalità notturna dei telefoni. L’autore precisa che la resa differisce da quella di Android.",
+    "requirements": "Switch 2 con kaiHEN; prove del tasto C dichiarate su firmware 23.0.1. Il pacchetto contiene modulo e app di configurazione.",
+    "details": "Il cambiamento si nota anche passando dalla partita ai comandi di sistema. Per evitare problemi grafici il filtro si spegne nella schermata di blocco, nelle impostazioni rapide, durante la regolazione del volume e nel menu di spegnimento. Build v16774db833ed: l'autore documenta circa 15 esperimenti su firmware 23.0.1 con kaiHEN; nella configurazione provata il tasto C non può comandare il filtro persistente, mentre la combinazione configurabile funziona. OVL non elencato separatamente.",
+    "limits": "La tinta rossa simula la modalità notturna dei telefoni. L’autore precisa che la resa differisce da quella di Android. Nessuna conferma indipendente delle prove o del contenuto OVL nello ZIP.",
     "repository": "https://github.com/hpr/warmswitch",
-    "releases": "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4",
+    "releases": "https://github.com/hpr/warmswitch/releases/tag/v16774db833ed",
     "checkedAt": "2026-12-31",
     "history": [
       {
@@ -10633,6 +10637,10 @@
       {
         "date": "2026-12-31",
         "text": "Overlay Ultrahand nei sorgenti, controllo condiviso della tonalità e passaggio del controllo grafico al menu. ZIP/NRO/NSO elencati, OVL nello ZIP non verificato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Build v16774db833ed: l'autore documenta circa 15 esperimenti su firmware 23.0.1 con kaiHEN; nella configurazione provata il tasto C non può comandare il filtro persistente, mentre la combinazione configurabile funziona. OVL non elencato separatamente."
       }
     ],
     "cover": "images/covers/projects/warmswitch.svg",

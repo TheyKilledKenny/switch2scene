@@ -7419,7 +7419,8 @@
         "https://github.com/cpypwn/mac2jb/commit/ebe24d44961bdfca9bf1b575773a895a6a30e43a",
         "https://github.com/cpypwn/mac2jb/commit/b37461a407a21345ca693c14909679306a25e964",
         "https://github.com/cpypwn/mac2jb/commit/83eb72c534eba404eaa6b711d21485579f0b50c6",
-        "https://github.com/cpypwn/mac2jb/commit/1677408b8a481d74f7fdd3f3876e5a378e765681"
+        "https://github.com/cpypwn/mac2jb/commit/1677408b8a481d74f7fdd3f3876e5a378e765681",
+        "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.7"
       ],
       "eventIds": [],
       "repositories": [
@@ -7461,11 +7462,18 @@
           "type": "commit",
           "identifier": "1677408b8a481d74f7fdd3f3876e5a378e765681",
           "url": "https://github.com/cpypwn/mac2jb/commit/1677408b8a481d74f7fdd3f3876e5a378e765681"
+        },
+        {
+          "repository": "https://github.com/cpypwn/mac2jb",
+          "type": "release",
+          "identifier": "v0.9.7",
+          "url": "https://github.com/cpypwn/mac2jb/releases/tag/v0.9.7"
         }
       ],
       "versions": [
         "v0.9.5",
-        "v0.9.6"
+        "v0.9.6",
+        "v0.9.7"
       ]
     },
     {
@@ -17717,7 +17725,10 @@
         "https://github.com/hpr/warmswitch",
         "https://github.com/hpr/warmswitch/releases/tag/v1.0.0",
         "https://github.com/hpr/warmswitch/commit/43549073a7a408430a0e88541658d515c8191bc3",
-        "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4"
+        "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4",
+        "https://github.com/hpr/warmswitch/releases/tag/v16774db833ed",
+        "https://github.com/hpr/warmswitch/commit/16774db833ed0755b3a0dca2fb64023be60bcfe5",
+        "https://github.com/hpr/warmswitch/blob/16774db833ed0755b3a0dca2fb64023be60bcfe5/docs/C_BUTTON_FINDINGS.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -17741,10 +17752,23 @@
           "type": "release",
           "identifier": "v43549073a7a4",
           "url": "https://github.com/hpr/warmswitch/releases/tag/v43549073a7a4"
+        },
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "release",
+          "identifier": "v16774db833ed",
+          "url": "https://github.com/hpr/warmswitch/releases/tag/v16774db833ed"
+        },
+        {
+          "repository": "https://github.com/hpr/warmswitch",
+          "type": "commit",
+          "identifier": "16774db833ed0755b3a0dca2fb64023be60bcfe5",
+          "url": "https://github.com/hpr/warmswitch/commit/16774db833ed0755b3a0dca2fb64023be60bcfe5"
         }
       ],
       "versions": [
         "v1.0.0",
+        "v16774db833ed",
         "v43549073a7a4"
       ]
     },
