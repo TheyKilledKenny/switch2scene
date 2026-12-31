@@ -2252,7 +2252,8 @@
         "https://github.com/vFxMz/Emerald-NX2/commit/feb4a4768f52dae1094fc4579ade9198f34bbdb4",
         "https://github.com/vFxMz/Emerald-NX2/blob/main/CHANGELOG.md",
         "https://github.com/eonlynx/emerald-nx",
-        "https://github.com/ZallaxDev/emerald-3ds"
+        "https://github.com/ZallaxDev/emerald-3ds",
+        "https://github.com/vFxMz/Emerald-NX2/releases/tag/0.6.1-NX2-r1"
       ],
       "eventIds": [],
       "repositories": [
@@ -2266,9 +2267,17 @@
           "type": "commit",
           "identifier": "feb4a4768f52dae1094fc4579ade9198f34bbdb4",
           "url": "https://github.com/vFxMz/Emerald-NX2/commit/feb4a4768f52dae1094fc4579ade9198f34bbdb4"
+        },
+        {
+          "repository": "https://github.com/vfxmz/emerald-nx2",
+          "type": "release",
+          "identifier": "0.6.1-NX2-r1",
+          "url": "https://github.com/vFxMz/Emerald-NX2/releases/tag/0.6.1-NX2-r1"
         }
       ],
-      "versions": []
+      "versions": [
+        "0.6.1-NX2-r1"
+      ]
     },
     {
       "file": "src/content/news/2026-12-07-emulatori-rodpad-120hz.md",
