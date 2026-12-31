@@ -9278,15 +9278,15 @@
     "name": "UltraNX2 Updater",
     "category": "homebrew",
     "author": "Ultra-NX",
-    "version": "1.3.0",
+    "version": "1.3.1",
     "status": "In sviluppo",
     "description": "UltraNX2 Updater è un progetto separato dalla raccolta UltraNX2. Permette di scegliere tra un file ZIP già presente sulla scheda e una versione pubblicata online.",
     "requirements": "Serve una versione di kaiHEN con supporto alla ricarica a caldo. Il firmware di riferimento è 23.0.1, ma il solo numero del firmware non basta per stabilire se la funzione sia presente.",
-    "details": "L’utilità deriva dall’aggiornatore di kaiHEN. Dopo aver copiato i file può chiedere a kaiHEN di ricaricarsi senza un riavvio completo della console.",
+    "details": "Derivato da kaiHEN Updater; hot reload dove supportato, selezione di una versione precedente e correzione dell'ordinamento RC/stabile nella 1.3.1.",
     "limits": "L’aggiornamento riguarda i file della raccolta. Il progetto non estende la compatibilità a nuovi firmware. Non abbiamo provato il programma su console.",
     "repository": "https://github.com/Ultra-NX/UltraNX2-Updater",
-    "releases": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.3.0",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/Ultra-NX/UltraNX2-Updater/releases/tag/1.3.1",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-26",
@@ -9299,6 +9299,10 @@
       {
         "date": "2026-12-30",
         "text": "Release 1.3.0 con NRO, aggiornamento della base a kaiHEN Updater 1.0.1; commit successivo ripristina la possibilità di scegliere una versione precedente della raccolta."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La release 1.3.1 del 31 dicembre alle 04:00 UTC corregge l'ordinamento delle versioni: una release candidate (RC) deve essere considerata precedente alla corrispondente versione stabile. GitHub elenca il file NRO. Il requisito di kaiHEN e il firmware di riferimento restano quelli indicati sopra; non abbiamo testato l'aggiornamento sulla console."
       }
     ],
     "cover": "images/covers/projects/ultranx2-updater.svg",
@@ -12131,7 +12135,7 @@
     "description": "Applicazione per gestire librerie personali e homebrew, con integrazione del plugin di connessione Boréale nei sorgenti Switch 2.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo per l'agente; firmware specifico non accertato.",
     "details": "Il 31 dicembre Pulka incorpora nei sorgenti il plugin kaiHEN dell'agente Boréale e la schermata condivisa per installarlo, avviarlo, fermarlo o rimuoverlo. Il collegamento remoto può rimanere attivo a programma chiuso, senza PlayGuard; non si avvia con la console. L'app non sovrascrive una versione più recente con una vecchia. Richiede kaiHEN 1.0.0 o successivo; il codice Switch 2 è indicato come compilabile, non ancora provato su console e senza installer. Nessuna release pubblica verificata.",
-    "limits": "Build Switch 2 non ancora provata su console secondo il Makefile; nessun installer o release verificata. Non è un nuovo exploit.",
+    "limits": "Build Switch 2 non ancora provata su console secondo il Makefile; nessun installer o release Pulka verificata. La pre-release Boréale per Home Assistant 0.11.0-dev.133 è disponibile ma non prova il funzionamento end-to-end su Switch 2.",
     "repository": "https://github.com/boreale-labs/Pulka",
     "releases": "https://github.com/boreale-labs/Pulka",
     "checkedAt": "2026-12-31",
@@ -12139,6 +12143,10 @@
       {
         "date": "2026-12-31",
         "text": "Il 31 dicembre Pulka incorpora nei sorgenti il plugin kaiHEN dell'agente Boréale e la schermata condivisa per installarlo, avviarlo, fermarlo o rimuoverlo. Il collegamento remoto può rimanere attivo a programma chiuso, senza PlayGuard; non si avvia con la console. L'app non sovrascrive una versione più recente con una vecchia. Richiede kaiHEN 1.0.0 o successivo; il codice Switch 2 è indicato come compilabile, non ancora provato su console e senza installer. Nessuna release pubblica verificata."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Sul lato Home Assistant è disponibile la pre-release Boréale 0.11.0-dev.133, pubblicata il 31 dicembre alle 00:18 UTC, con ZIP e checksum. Richiede Home Assistant 2026.11 o successivo e introduce una vista Pulka per progressi, spazio residuo, pausa e ripresa dei trasferimenti, eventi di completamento o errore; le entità compaiono solo quando Pulka comunica con il servizio. La dashboard distingue anche le console Switch 2. Questa pre-release dell'integrazione non dimostra che il plugin Pulka funzioni già su Switch 2: il collaudo con hardware reale rimane pendente."
       }
     ],
     "cover": "images/covers/projects/pulka.svg",
