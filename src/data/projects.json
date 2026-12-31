@@ -240,6 +240,10 @@
       {
         "date": "2026-12-31",
         "text": "Fork kvell36: build modern.1 e modern.2 basate su 0.9.2, menu moderno e scaling dichiarato da 720p a 4K; ZIP disponibile, PR upstream #217 aperta."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il 31 dicembre il manutentore ha dichiarato di aver accolto per la prossima versione le PR #208, #210, #215, #209 e #212, con ulteriori adattamenti. I cinque PR risultano ancora aperti e non è stata verificata la loro integrazione nel ramo pubblico. L'ultima prerelease resta 0.9.2, la stabile 0.8.2. Prove dichiarate: correzioni GPU/RO con circa 15 battaglie di Smash, indicatore RAM su Cyberpunk 2077 (23.0.1), lettura PC da 74 a 90 MB/s su un test Ethernet, patch IPS di Xenoblade 3 e correzione avvio Fantasy Life i con una revisione precedente (20.0.0). I risultati riguardano configurazioni e revisioni specifiche, non la futura release."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",

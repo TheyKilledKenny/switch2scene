@@ -9601,6 +9601,97 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-nx2-flow-prossima-versione-compatibilita.md",
+      "slug": "nx2-flow-prossima-versione-compatibilita",
+      "title": "nx2-flow prepara la prossima versione: più compatibilità e letture PC più rapide",
+      "description": "Il manutentore accoglie cinque contributi per il prossimo aggiornamento, fra correzioni GPU, memoria, mod IPS e letture da PC. Restano proposte aperte, senza nuova release.",
+      "date": "2026-12-31",
+      "category": "loaders",
+      "projects": [
+        "nx2-flow"
+      ],
+      "sources": [
+        "https://github.com/Olmectron/nx2-flow/pull/208",
+        "https://github.com/Olmectron/nx2-flow/pull/210",
+        "https://github.com/Olmectron/nx2-flow/pull/215",
+        "https://github.com/Olmectron/nx2-flow/pull/209",
+        "https://github.com/Olmectron/nx2-flow/pull/212",
+        "https://github.com/Olmectron/nx2-flow/pull/208#issuecomment-8241449416",
+        "https://github.com/Olmectron/nx2-flow/pull/210#issuecomment-8241448207",
+        "https://github.com/Olmectron/nx2-flow/pull/215#issuecomment-8241446942",
+        "https://github.com/Olmectron/nx2-flow/pull/209#issuecomment-8241446044",
+        "https://github.com/Olmectron/nx2-flow/pull/212#issuecomment-8241444772",
+        "https://github.com/Olmectron/nx2-flow/releases"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/olmectron/nx2-flow"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "208",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/208"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "210",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/210"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "215",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/215"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "209",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/209"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "212",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/212"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "208",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/208#issuecomment-8241449416"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "210",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/210#issuecomment-8241448207"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "215",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/215#issuecomment-8241446942"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "209",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/209#issuecomment-8241446044"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-flow",
+          "type": "pull",
+          "identifier": "212",
+          "url": "https://github.com/Olmectron/nx2-flow/pull/212#issuecomment-8241444772"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-nx2-flow-salvataggi-microsd.md",
       "slug": "nx2-flow-salvataggi-microsd",
       "title": "nx2-flow e nx2-layered: i salvataggi arrivano direttamente sulla microSD",
