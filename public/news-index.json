@@ -3314,7 +3314,8 @@
         "https://github.com/BlackDes1/GRRport-NX2",
         "https://github.com/BlackDes1/GRRport-NX2/commit/e893eb8a1258ef5cc01ee7d7a85baeccf9adfa98",
         "https://github.com/junminlee2004/GRRport",
-        "https://github.com/203Null/GR2port-NX2"
+        "https://github.com/203Null/GR2port-NX2",
+        "https://github.com/BlackDes1/GRRport-NX2/releases/tag/v0.10"
       ],
       "eventIds": [],
       "repositories": [
@@ -3328,9 +3329,17 @@
           "type": "commit",
           "identifier": "e893eb8a1258ef5cc01ee7d7a85baeccf9adfa98",
           "url": "https://github.com/BlackDes1/GRRport-NX2/commit/e893eb8a1258ef5cc01ee7d7a85baeccf9adfa98"
+        },
+        {
+          "repository": "https://github.com/blackdes1/grrport-nx2",
+          "type": "release",
+          "identifier": "v0.10",
+          "url": "https://github.com/BlackDes1/GRRport-NX2/releases/tag/v0.10"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.10"
+      ]
     },
     {
       "file": "src/content/news/2026-12-13-gsv6201-dock-flasher.md",
@@ -7901,6 +7910,45 @@
         "v0.9.5",
         "v0.9.6",
         "v0.9.7"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-31-macglantine.md",
+      "slug": "macglantine",
+      "title": "MacGlantine 0.3.3: The Duskbloods Network Test in solitaria su Mac",
+      "description": "Il fork macOS di Lichii aggiunge un server locale per giocare in solitaria al Network Test di The Duskbloods, senza collegarsi ai server ufficiali.",
+      "date": "2026-12-31",
+      "category": "pc-accessori",
+      "projects": [
+        "macglantine"
+      ],
+      "sources": [
+        "https://github.com/ScriptType/MacGlantine",
+        "https://github.com/ScriptType/MacGlantine/releases/tag/v0.3.3",
+        "https://github.com/ScriptType/MacGlantine/commit/c2fac0208962590792199c6fac499b7d9d71c8f0",
+        "https://github.com/zortos293/Lichii"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/scripttype/macglantine",
+        "https://github.com/zortos293/lichii"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/scripttype/macglantine",
+          "type": "release",
+          "identifier": "v0.3.3",
+          "url": "https://github.com/ScriptType/MacGlantine/releases/tag/v0.3.3"
+        },
+        {
+          "repository": "https://github.com/scripttype/macglantine",
+          "type": "commit",
+          "identifier": "c2fac0208962590792199c6fac499b7d9d71c8f0",
+          "url": "https://github.com/ScriptType/MacGlantine/commit/c2fac0208962590792199c6fac499b7d9d71c8f0"
+        }
+      ],
+      "versions": [
+        "v0.3.3"
       ]
     },
     {

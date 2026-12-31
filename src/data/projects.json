@@ -12493,22 +12493,49 @@
     "name": "GRRport-NX2",
     "author": "BlackDes1",
     "category": "porting",
-    "version": "",
-    "status": "In sviluppo",
+    "version": "v0.10",
+    "status": "Release pubblica",
     "description": "Il fork di GRRport porta il gioco PS4 su Switch 2 con codice compilato in anticipo e renderer Vulkan. L'autore dichiara 60 FPS in portatile, ma mancano test indipendenti.",
     "requirements": "Switch 2 con homebrew, propria copia PS4 CUSA01113 01.00 e circa 10 GB su SD; firmware esatto non dichiarato.",
     "details": "Port nativo del primo Gravity Rush Remastered con Vulkan, FSR 1, giroscopio, touch e vibrazione. Builder Windows/Linux x64 dichiarati provati.",
-    "limits": "60 FPS in portatile dichiarati dall'autore, non test indipendenti. Linux ARM64 provato solo in emulazione; macOS non provato. Asset di release non confermati.",
+    "limits": "60 FPS in portatile dichiarati dall'autore, non test indipendenti. Linux ARM64 provato solo in emulazione; macOS non provato. Cinque asset pubblici elencati; non scaricati né collaudati.",
     "repository": "https://github.com/BlackDes1/GRRport-NX2",
-    "releases": "https://github.com/BlackDes1/GRRport-NX2",
+    "releases": "https://github.com/BlackDes1/GRRport-NX2/releases/tag/v0.10",
     "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-31",
         "text": "Pubblicazione dei sorgenti del port nativo e del builder; 60 FPS dichiarati in modalità portatile."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Prima release v0.10: cinque builder pubblici per Windows, Linux e macOS; restano i limiti di collaudo dichiarati."
       }
     ],
     "cover": "images/covers/projects/grrport-nx2.svg",
     "coverAlt": "GRRport-NX2 — Gravity Rush Remastered"
+  },
+  {
+    "slug": "macglantine",
+    "name": "MacGlantine",
+    "author": "ScriptType",
+    "category": "pc-accessori",
+    "version": "0.3.3",
+    "status": "Release pubblica",
+    "description": "Il fork macOS di Lichii aggiunge un server locale per giocare in solitaria al Network Test di The Duskbloods, senza collegarsi ai server ufficiali.",
+    "requirements": "Mac Apple Silicon, macOS 27 o successivo, propri giochi.",
+    "details": "Fork di Lichii con interfaccia macOS e driver KosmicKrisp per Vulkan su Metal. La 0.3.3 include un server interno per il Network Test di The Duskbloods in solitaria, watchdog GPU, aggiornamenti shader, audio e controlli.",
+    "limits": "Frame rate ancora basso nel Network Test secondo il progetto; nessun multiplayer online o collegamento ai server ufficiali. Nessun test indipendente della release.",
+    "repository": "https://github.com/ScriptType/MacGlantine",
+    "releases": "https://github.com/ScriptType/MacGlantine/releases/tag/v0.3.3",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "0.3.3: Network Test in solitaria, watchdog GPU e correzioni a shader, audio e controller."
+      }
+    ],
+    "cover": "images/covers/projects/macglantine.svg",
+    "coverAlt": "MacGlantine — Emulazione su Apple Silicon"
   }
 ]
