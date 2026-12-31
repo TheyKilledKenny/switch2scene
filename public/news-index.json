@@ -6847,6 +6847,45 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-komono.md",
+      "slug": "komono",
+      "title": "Komono 0.1.0 porta la TV di casa su Switch 2",
+      "description": "Il client non ufficiale per KonomiTV riproduce dirette e registrazioni dalla rete locale. La prima release di test include un NRO per Switch 2.",
+      "date": "2027-01-01",
+      "category": "homebrew",
+      "projects": [
+        "komono"
+      ],
+      "sources": [
+        "https://github.com/Cememer/Komono",
+        "https://github.com/Cememer/Komono/releases/tag/v0.1.0",
+        "https://github.com/Cememer/Komono/commit/1c2200e24f2556dcac85314b8e737cdf6ee1b558",
+        "https://github.com/tsukumijima/KonomiTV"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cememer/komono",
+        "https://github.com/tsukumijima/konomitv"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cememer/komono",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/Cememer/Komono/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/cememer/komono",
+          "type": "commit",
+          "identifier": "1c2200e24f2556dcac85314b8e737cdf6ee1b558",
+          "url": "https://github.com/Cememer/Komono/commit/1c2200e24f2556dcac85314b8e737cdf6ee1b558"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-04-lastlight-debugging-sysprog.md",
       "slug": "lastlight-debugging-sysprog",
       "title": "Lastlight e kaiHEN sysprog: debugging dei programmi di sistema",
@@ -16453,6 +16492,36 @@
         "v2.15",
         "v2.9"
       ]
+    },
+    {
+      "file": "src/content/news/2027-01-01-sv-chain.md",
+      "slug": "sv-chain",
+      "title": "sv-chain: Pokémon Scarlatto e Violetto, una nuova pista per kaiHEN su Switch 2",
+      "description": "Un nuovo progetto dichiara un punto di ingresso alternativo attraverso Pokémon Scarlatto e Violetto, riutilizzando ns2jb su firmware 23.0.1.",
+      "date": "2027-01-01",
+      "category": "jailbreak",
+      "projects": [
+        "sv-chain"
+      ],
+      "sources": [
+        "https://github.com/itsneeku/sv-chain",
+        "https://github.com/itsneeku/sv-chain/commit/a11f0301a885d89c52736566852874f2f3da2913",
+        "https://gitlab.com/so1anum/ns2jb"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/itsneeku/sv-chain",
+        "https://gitlab.com/so1anum/ns2jb"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/itsneeku/sv-chain",
+          "type": "commit",
+          "identifier": "a11f0301a885d89c52736566852874f2f3da2913",
+          "url": "https://github.com/itsneeku/sv-chain/commit/a11f0301a885d89c52736566852874f2f3da2913"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-29-sw2-home-tiles.md",
