@@ -5961,15 +5961,15 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.1.5",
+    "version": "1.2.0 (sorgenti)",
     "status": "Sorgenti / sperimentale",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
-    "details": "Avvio ottimizzato, gestione della cache e dei salvataggi su microSD.",
+    "details": "Libreria giochi, gestione file e conversione durante il trasferimento. Nei sorgenti della 1.2.0 il Cheat Engine viene rimosso e sviluppato separatamente in NX2-Cheat. Correzioni per conservare le copie in libreria e le icone ed evitare conversioni duplicate. Il README cita una build dedicata kaiHEN 1.0.0 USB.",
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
     "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5",
-    "checkedAt": "2026-12-28",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-18",
@@ -6002,6 +6002,10 @@
       {
         "date": "2026-12-28",
         "text": "SeedFusion ora associa nomi e icone alla cartella del gioco corretto. In precedenza potevano comparire due voci per lo stesso slot oppure i dati del titolo usato come contenitore. La release del 28 dicembre interviene anche su un arresto all’avvio con alcune mod. Il requisito dichiarato per le funzioni in tempo reale resta kaiHEN 20261219.1."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il commit della 1.2.0, pubblicato il 31 dicembre alle 07:21 CET, conferma la rimozione del Cheat Engine, del pannello cheat e delle relative funzioni: sono ora sviluppati separatamente in NX2-Cheat. Resta una procedura di pulizia dei residui dei moduli precedenti per evitare crash dopo l’aggiornamento. Il progetto conserva inoltre le correzioni che evitano conversioni duplicate quando una versione del gioco è già in libreria e la scomparsa della copia in libreria e dell’icona durante l’aggiunta al menu HOME. Il README cita una build dedicata di kaiHEN 1.0.0 con supporto USB; non abbiamo verificato direttamente gli asset della release né effettuato prove su console. Non è un'estensione del supporto firmware."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",

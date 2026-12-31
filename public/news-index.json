@@ -14603,11 +14603,14 @@
         "https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146",
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1",
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2",
-        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5"
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5",
+        "https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69",
+        "https://github.com/yunwo-newbee/NX2-Cheat"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/oopuuu/seedfusion",
+        "https://github.com/yunwo-newbee/nx2-cheat",
         "https://github.com/yunwo-newbee/seedfusion"
       ],
       "events": [
@@ -14658,6 +14661,12 @@
           "type": "release",
           "identifier": "v1.1.5",
           "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "commit",
+          "identifier": "3375253bf77f4daf801bc676fd0581bce3c68c69",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69"
         }
       ],
       "versions": [
