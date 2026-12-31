@@ -5,7 +5,7 @@ description: "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpy
 date: "2026-12-27"
 category: porting
 projects: ["rpynx-switch2"]
-sources: ["https://github.com/Tiomehsh/rpynx-switch2","https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0","https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b","https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce"]
+sources: ["https://github.com/Tiomehsh/rpynx-switch2","https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0","https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b","https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1"]
 cover: "images/covers/news/rpynx-switch2.svg"
 coverAlt: "rpynx-switch2 — Visual novel a 1080p"
 ---
@@ -41,3 +41,9 @@ La release 1.1.0 del 30 dicembre (12:42 UTC) aumenta la cache delle immagini a 1
 Il codice 1.1.1 del 31 dicembre esclude l'HUD persistente dalla selezione automatica dei pulsanti e dà priorità alle schermate modali: il pulsante A non dovrebbe più essere intercettato dall'HUD durante i dialoghi. Il README indica pacchetti 1.1.1, ma la disponibilità degli asset non è stata verificata. Rimane necessaria la modalità homebrew a memoria piena.
 
 [Fonte originale](https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce)
+
+## Aggiornamento del 31 dicembre 2026 — Release 1.1.1 confermata
+
+La release pubblica delle 05:23 UTC del 31 dicembre elenca il launcher e il runtime NRO, il pacchetto ZIP per la microSD e SHA256SUMS.txt. Correzione del focus documentata; nessun nuovo test indipendente.
+
+[Release 1](https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1)

@@ -1331,15 +1331,15 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.16.7",
-    "checkedAt": "2026-12-30",
+    "version": "0.16.9",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione con gare online, nuovi personaggi e musica personalizzata.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
     "details": "0.14.0–0.14.1: Shadow's Shoes e Super Shadow online, CPU nelle gare, menu rinnovato e fix loop musicale. 0.14.4: Correzione della desincronizzazione online con Sonic's Shoes e Shadow's Shoes; aggiornamenti incrementali.",
     "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.9",
     "history": [
       {
         "date": "2026-12-02",
@@ -1376,6 +1376,10 @@
       {
         "date": "2026-12-30",
         "text": "La 0.16.7 del 29 dicembre introduce storia online fino a quattro giocatori sulle piattaforme compatibili. Il pacchetto Switch 2 è elencato ma resta sperimentale e offline-only. Asset Explorer 1.0 è un'app Windows separata per i dati del proprio disco, pubblicata il 30 dicembre; non modifica la versione del gioco."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La 0.16.8, pubblicata il 31 dicembre alle 03:58 UTC, aggiunge il Cyclone volante di Tails e la moto Dark Rider di Shadow, nuove difficoltà CPU opzionali con gestione dell'aria e progressione, e una pista casuale per la gara libera offline. La 0.16.9 (06:50 UTC) corregge un'animazione di Shadow prima della partenza. Entrambe le release elencano un pacchetto di setup Switch 2, espressamente sperimentale e solo offline; le novità online e di aggiornamento automatico delle altre piattaforme non vanno attribuite alla console. Non è disponibile un test hardware indipendente di questi pacchetti."
       }
     ],
     "cover": "images/covers/projects/sonic-riders-rebuilt.svg",
@@ -3541,14 +3545,14 @@
     "name": "Chlorine",
     "author": "Ben216k",
     "category": "homebrew",
-    "version": "1.3.1 (catalogo hpak)",
+    "version": "1.3.1",
     "status": "Release pubblica",
     "description": "Crash reporter non cifrato per sviluppatori Switch 2.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo secondo il manifesto hpak; firmware di riferimento della scena 23.0.1.",
-    "details": "Report con backtrace, registri e mappa memoria, esportabili su SD.",
+    "details": "Visualizzatore dei rapporti integrati in kaiHEN 1.0.0; NRO elencato nella release 1.3.1 e nel catalogo hpak.",
     "limits": "Non intercetta tutti i crash. I log possono contenere dati identificativi; nessun test indipendente.",
     "repository": "https://github.com/Ben216k/Chlorine",
-    "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.0",
+    "releases": "https://github.com/Ben216k/Chlorine/releases/tag/v1.3.1",
     "checkedAt": "2026-12-31",
     "history": [
       {
@@ -3582,6 +3586,10 @@
       {
         "date": "2026-12-31",
         "text": "Il merge del 31 dicembre aggiunge al catalogo hpak Chlorine 1.3.1 e Chlorinate 1.0.0. Per Chlorine, il manifesto indica kaiHEN 1.0.0 o successivo e la correzione di un avviso sulla compatibilità con 1.0.0. L'integrazione nel catalogo è confermata; non abbiamo verificato direttamente il nuovo binario né il funzionamento su console. I rapporti possono contenere dati identificativi e non vanno pubblicati senza controlli."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La release del 29 dicembre alle 22:31 UTC elenca chlorine.nro e conferma che non è più necessario un fork: kaiHEN 1.0.0 integra il crash reporter, mentre l'app estrae e visualizza i rapporti. Non è stato eseguito un test indipendente. La release non contiene più il sostituto rtld del crash reporter."
       }
     ],
     "cover": "images/covers/projects/chlorine.svg",
@@ -9778,14 +9786,14 @@
     "name": "rpynx-switch2",
     "category": "porting",
     "author": "Tiomehsh",
-    "version": "1.1.1 (sorgenti)",
+    "version": "1.1.1",
     "status": "Release pubblica",
     "description": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione.",
     "requirements": "Il progetto deriva da rpynx di nixentric ed è distinto da rpynx2. Servono un ambiente homebrew e una copia legittima senza DRM della visual novel. Il firmware minimo non è indicato.",
     "details": "La documentazione aggiornata il 27 dicembre indica Ren’Py 8.5.3 e Python 3.12.8. Il programma richiede una modalità a 120 Hz con frequenza variabile. Questo dato descrive il segnale richiesto al display e non garantisce 120 fotogrammi al secondo in ogni gioco.",
     "limits": "Non risultano prove indipendenti sulla compatibilità dei singoli titoli. La modalità applet non dispone di memoria sufficiente.",
     "repository": "https://github.com/Tiomehsh/rpynx-switch2",
-    "releases": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0",
+    "releases": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1",
     "checkedAt": "2026-12-31",
     "history": [
       {
@@ -9803,6 +9811,10 @@
       {
         "date": "2026-12-31",
         "text": "Il codice 1.1.1 del 31 dicembre esclude l'HUD persistente dalla selezione automatica dei pulsanti e dà priorità alle schermate modali: il pulsante A non dovrebbe più essere intercettato dall'HUD durante i dialoghi. Il README indica pacchetti 1.1.1, ma la disponibilità degli asset non è stata verificata. Rimane necessaria la modalità homebrew a memoria piena."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La release pubblica delle 05:23 UTC del 31 dicembre elenca il launcher e il runtime NRO, il pacchetto ZIP per la microSD e SHA256SUMS.txt. Correzione del focus documentata; nessun nuovo test indipendente."
       }
     ],
     "cover": "images/covers/projects/rpynx-switch2.svg",
@@ -11328,14 +11340,14 @@
     "name": "FC 27 60 FPS (dancarvajc)",
     "category": "modding",
     "author": "dancarvajc",
-    "version": "1.0.0 (sorgenti)",
+    "version": "1.0.0",
     "status": "Release sperimentale",
     "description": "Modulo sperimentale che porta il limite delle partite di FC 27 per Switch 2 a 60 FPS.",
     "requirements": "FC 27 per Switch 2 versione 1.8f e build ID specificato dal progetto, kaiHEN; SeedSwap consigliato dall’autore.",
     "details": "Menu in gioco per frame rate, risoluzione di uscita, VRR e DLSS sperimentale.",
-    "limits": "4K è una modalità di uscita, non una garanzia di 4K nativo a 60 FPS. Solo build 1.8f; nessun test indipendente o nuovo pacchetto verificato.",
+    "limits": "4K è una modalità di uscita, non garanzia di 4K nativo a 60 FPS. Solo build 1.8f; ZIP elencato nella release, nessun test indipendente.",
     "repository": "https://github.com/dancarvajc/fc27-switch2-60fps",
-    "releases": "https://github.com/dancarvajc/fc27-switch2-60fps/releases/tag/v0.1",
+    "releases": "https://github.com/dancarvajc/fc27-switch2-60fps/releases/tag/v1.0.0",
     "checkedAt": "2026-12-31",
     "history": [
       {
@@ -11345,6 +11357,10 @@
       {
         "date": "2026-12-31",
         "text": "Il codice 1.0.0 del 31 dicembre aggiunge un menu in gioco per regolare frame rate, risoluzione di uscita, VRR e DLSS sperimentale. La mod di dancarvajc resta legata alla build 1.8f di FC 27. I 60 FPS dichiarati dipendono anche dalla risoluzione interna dinamica: uscita fino a 4K in dock non significa 4K nativo a 60 FPS. Non è stato verificato un nuovo pacchetto compilato né un test indipendente."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La release pubblicata il 31 dicembre alle 02:11 UTC elenca FC27-60fps-1.0.0.zip. Il menu consente di scegliere separatamente i limiti 30/40/60/120 FPS per partite e menu/replay, oltre ai profili DLSS sperimentali. L'uscita TV può essere 1080p, 1440p (predefinita) o 4K. Queste opzioni non equivalgono a prestazioni misurate. Rimangono i requisiti della build 1.8f e l'assenza di prove indipendenti."
       }
     ],
     "cover": "images/covers/projects/fc27-60fps-dancarvajc.svg",
