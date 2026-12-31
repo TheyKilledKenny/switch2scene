@@ -12352,7 +12352,7 @@
     "description": "Il porting nativo 0.6.1-NX2-r1 aggiorna l'interfaccia, amplia la memoria del mondo voxel e propone risoluzioni fino al 4K in dock.",
     "requirements": "Switch 2 con kaiHEN, dati ricavati dalla propria cartuccia Pokémon Smeraldo. Firmware esatto non dichiarato.",
     "details": "Port nativo derivato da Emerald NX ed Emerald 3DS 0.6.0; mondo voxel opzionale, menu ridisegnati, impostazioni fino a 4K dock/1080p portatile e cinque lingue.",
-    "limits": "La maggioranza delle funzioni è dichiarata testata su console, non tutte le lingue. Nessun benchmark indipendente o pacchetto verificato direttamente.",
+    "limits": "La maggioranza delle funzioni è dichiarata testata su console, non tutte le lingue. Nessun benchmark indipendente o pacchetto verificato direttamente. Nella 0.6.1-NX2-r1 la creazione di una nuova partita è bloccata: i menu di genere e nome non compaiono; i salvataggi esistenti non sono interessati secondo l'autore. Hotfix annunciato, non ancora confermato.",
     "repository": "https://github.com/vFxMz/Emerald-NX2",
     "releases": "https://github.com/vFxMz/Emerald-NX2/releases/tag/0.6.1-NX2-r1",
     "history": [
@@ -12363,6 +12363,10 @@
       {
         "date": "2026-12-31",
         "text": "Confermata la release pubblica del 30 dicembre alle 21:59 UTC; nessun asset allegato alla release. Il builder non è stato collaudato indipendentemente."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Avviso dell'autore: nuova partita bloccata nella 0.6.1-NX2-r1; caricamento salvataggi esistenti dichiarato non affetto. Hotfix in preparazione."
       }
     ],
     "cover": "images/covers/projects/emerald-nx2.svg",

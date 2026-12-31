@@ -1570,7 +1570,7 @@
       "file": "src/content/news/2026-12-22-dock-usb-c-hdr.md",
       "slug": "dock-usb-c-hdr",
       "title": "Switch 2 e dock USB-C, perché il modello esatto cambia il risultato in HDR",
-      "description": "Due progetti indipendenti descrivono il comportamento di altrettanti hub. Il test a 4K e 60 Hz riguarda una specifica revisione del Baseus BS-OH102.",
+      "description": "Tre progetti indipendenti descrivono hub Baseus, Cable Matters e UGREEN. Il test a 4K e 60 Hz riguarda una specifica revisione del Baseus BS-OH102.",
       "date": "2026-12-22",
       "category": "pc-accessori",
       "projects": [],
@@ -1579,15 +1579,25 @@
         "https://github.com/acpatelmd/switch2-hub-patcher",
         "https://blog.nozomi.space/posts/sw2_dock/",
         "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
-        "https://github.com/gabireze/baseus-bs-oh102-research"
+        "https://github.com/gabireze/baseus-bs-oh102-research",
+        "https://github.com/czielin/ugreen-switch2-dock",
+        "https://github.com/czielin/ugreen-switch2-dock/commit/f0fbeb350dedea58debb889b62597a9d57b48603"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/acpatelmd/switch2-hub-patcher",
+        "https://github.com/czielin/ugreen-switch2-dock",
         "https://github.com/gabireze/baseus-bs-oh102-research",
         "https://github.com/gabireze/baseus-bs-oh102-switch2-dock"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/czielin/ugreen-switch2-dock",
+          "type": "commit",
+          "identifier": "f0fbeb350dedea58debb889b62597a9d57b48603",
+          "url": "https://github.com/czielin/ugreen-switch2-dock/commit/f0fbeb350dedea58debb889b62597a9d57b48603"
+        }
+      ],
       "versions": []
     },
     {
@@ -2318,7 +2328,8 @@
         "https://github.com/vFxMz/Emerald-NX2/blob/main/CHANGELOG.md",
         "https://github.com/eonlynx/emerald-nx",
         "https://github.com/ZallaxDev/emerald-3ds",
-        "https://github.com/vFxMz/Emerald-NX2/releases/tag/0.6.1-NX2-r1"
+        "https://github.com/vFxMz/Emerald-NX2/releases/tag/0.6.1-NX2-r1",
+        "https://github.com/vFxMz/Emerald-NX2/commit/535403a97d506c5586647666ce04003af8e8bb85"
       ],
       "eventIds": [],
       "repositories": [
@@ -2338,6 +2349,12 @@
           "type": "release",
           "identifier": "0.6.1-NX2-r1",
           "url": "https://github.com/vFxMz/Emerald-NX2/releases/tag/0.6.1-NX2-r1"
+        },
+        {
+          "repository": "https://github.com/vfxmz/emerald-nx2",
+          "type": "commit",
+          "identifier": "535403a97d506c5586647666ce04003af8e8bb85",
+          "url": "https://github.com/vFxMz/Emerald-NX2/commit/535403a97d506c5586647666ce04003af8e8bb85"
         }
       ],
       "versions": [
