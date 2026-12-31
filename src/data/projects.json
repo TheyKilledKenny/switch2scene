@@ -144,7 +144,7 @@
     "status": "Release pubblica (sperimentale)",
     "description": "Prerelease con lettura da USB o PC, correzioni di compatibilità e log versionati.",
     "requirements": "kaiHEN 20261201 o successivo; per le funzionalità LayeredFS avanzate, build HEN modificata compatibile. Per USB/PC servono HEN e RO del fork nx2 compatibile con kaiHEN 20261201.1 o autoloader 20261202.1 (quest'ultimo non testato). Per l'ottimizzazione 0.7.5 serve il fork dedicato basato su SeanHeuc/kaiHEN 20261208.1.",
-    "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura. La 0.7.0 legge i dati da USB FAT32/exFAT o PC con companion 0.6.0; il codice resta sulla microSD. La 0.7.1 corregge compatibilità e controllo NUP, la 0.7.2 semplifica il menu e la 0.7.3 introduce log versionati (loader 0.1.11). La 0.7.5 mantiene aperto RomFS su SD, riducendo l'overhead delle richieste di lettura.",
+    "details": "0.6.5: estrazione, segmentazione, ricomposizione e ripresa; 0.6.6: memoria GPU per gioco, rilevamento unità USB e benchmark di lettura. La 0.7.0 legge i dati da USB FAT32/exFAT o PC con companion 0.6.0; il codice resta sulla microSD. La 0.7.1 corregge compatibilità e controllo NUP, la 0.7.2 semplifica il menu e la 0.7.3 introduce log versionati (loader 0.1.11). La 0.7.5 mantiene aperto RomFS su SD, riducendo l'overhead delle richieste di lettura. Issue 213: crash dichiarato di Mario Tennis Fever prima del titolo con 0.9.2; manutentore annuncia lettura anticipata di tutti i file coinvolti nella prossima versione, come per PR212. Issue aperta, fix e avvio non verificati.",
     "limits": "Prerelease: test su una console, pochi giochi; Wi-Fi non testato, titoli Switch 2 possono bloccarsi per throughput insufficiente. Firmware esatto non indicato. Rischi per dati e account; 0.6.6 consigliata per uso solo SD. La 0.7.3 non è stata testata su console dall’autore; USB/PC invariati rispetto alla 0.7.0. La 0.7.5 è stata provata su una sola console; nessuna accelerazione USB/PC o con kaiHEN ufficiale.",
     "repository": "https://github.com/Olmectron/nx2-flow",
     "releases": "https://github.com/Olmectron/nx2-flow/releases",
@@ -244,6 +244,10 @@
       {
         "date": "2026-12-31",
         "text": "Il 31 dicembre il manutentore ha dichiarato di aver accolto per la prossima versione le PR #208, #210, #215, #209 e #212, con ulteriori adattamenti. I cinque PR risultano ancora aperti e non è stata verificata la loro integrazione nel ramo pubblico. L'ultima prerelease resta 0.9.2, la stabile 0.8.2. Prove dichiarate: correzioni GPU/RO con circa 15 battaglie di Smash, indicatore RAM su Cyberpunk 2077 (23.0.1), lettura PC da 74 a 90 MB/s su un test Ethernet, patch IPS di Xenoblade 3 e correzione avvio Fantasy Life i con una revisione precedente (20.0.0). I risultati riguardano configurazioni e revisioni specifiche, non la futura release."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Issue 213: crash dichiarato di Mario Tennis Fever prima del titolo con 0.9.2; manutentore annuncia lettura anticipata di tutti i file coinvolti nella prossima versione, come per PR212. Issue aperta, fix e avvio non verificati."
       }
     ],
     "cover": "images/covers/projects/nx2-flow.svg",
