@@ -478,11 +478,11 @@
     "category": "loaders",
     "author": "davidkalil10",
     "version": "0.0.53",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica (sperimentale)",
     "description": "Game manager sperimentale con gestione salvataggi SD, mod e profili memoria.",
     "requirements": "kaiHEN compatibile; 20261201.1+ raccomandato per LayeredFS Switch 1 (20261128.1 minimo). Firmware numerico non dichiarato.",
-    "details": "La 0.0.53 estende la scelta della lingua ai due percorsi Switch 1 e riconosce i NUP Switch 2 con tabella dei contenuti finale. 36 titoli Switch 2 dichiarati funzionanti, incluso Indiana Jones.",
+    "details": "La 0.0.53 estende la scelta della lingua ai due percorsi Switch 1 e riconosce i NUP Switch 2 con tabella dei contenuti finale. 36 titoli Switch 2 dichiarati funzionanti, incluso Indiana Jones. Il 30 dicembre l'autore ha annunciato 57 titoli funzionanti, 36 Switch 2 e 21 Switch 1. La tabella ufficiale consultata il 31 dicembre riporta rispettivamente 36 e 21 voci Working nei percorsi NUP Switch 2 e LayeredFS Switch 1; le sei voci Working della tabella separata per l'avvio diretto a 64 bit non vanno sommate automaticamente al totale. Si tratta di risultati dichiarati dagli sviluppatori e dalla community per specifici titoli, versioni e configurazioni, non di una certificazione indipendente o di una nuova release.",
     "limits": "Compatibilità dipendente da titolo e donor; risultati dell'autore, non indipendenti. Backup dei salvataggi consigliato.",
     "repository": "https://github.com/davidkalil10/n-launcher",
     "releases": "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.53",
@@ -534,6 +534,10 @@
       {
         "date": "2026-12-30",
         "text": "0.0.53: lingua di gioco in avvio diretto e LayeredFS Switch 1, supporto NUP con TOC finale, 36 titoli Switch 2 dichiarati funzionanti. Release e asset elencati."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il 30 dicembre l'autore ha annunciato 57 titoli funzionanti, 36 Switch 2 e 21 Switch 1. La tabella ufficiale consultata il 31 dicembre riporta rispettivamente 36 e 21 voci Working nei percorsi NUP Switch 2 e LayeredFS Switch 1; le sei voci Working della tabella separata per l'avvio diretto a 64 bit non vanno sommate automaticamente al totale. Si tratta di risultati dichiarati dagli sviluppatori e dalla community per specifici titoli, versioni e configurazioni, non di una certificazione indipendente o di una nuova release."
       }
     ],
     "cover": "images/covers/projects/n-launcher.svg",
