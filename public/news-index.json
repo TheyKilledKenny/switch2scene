@@ -4379,6 +4379,41 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-kaiclock.md",
+      "slug": "kaiclock",
+      "title": "KaiClock prepara i profili CPU, GPU e RAM per kaiHEN 1.0",
+      "description": "Il plugin sperimentale distingue i profili Switch 1 e Switch 2, con correzioni al runtime e alle frequenze nei sorgenti 1.2.1.",
+      "date": "2026-12-31",
+      "category": "modding",
+      "projects": [
+        "kaiclock"
+      ],
+      "sources": [
+        "https://github.com/bokalmaga/kaiclock",
+        "https://github.com/bokalmaga/kaiclock/commit/0732aa79b92857a05a4af1594753191b4c2de060",
+        "https://github.com/bokalmaga/kaiclock/commit/70f96d19520b00a559fd2798ba0f74a0c5c9ae34"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bokalmaga/kaiclock"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/bokalmaga/kaiclock",
+          "type": "commit",
+          "identifier": "0732aa79b92857a05a4af1594753191b4c2de060",
+          "url": "https://github.com/bokalmaga/kaiclock/commit/0732aa79b92857a05a4af1594753191b4c2de060"
+        },
+        {
+          "repository": "https://github.com/bokalmaga/kaiclock",
+          "type": "commit",
+          "identifier": "70f96d19520b00a559fd2798ba0f74a0c5c9ae34",
+          "url": "https://github.com/bokalmaga/kaiclock/commit/70f96d19520b00a559fd2798ba0f74a0c5c9ae34"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-20-kaidockperf-bokalmaga.md",
       "slug": "kaidockperf-bokalmaga",
       "title": "kaiDockPerf spinge le frequenze oltre il profilo dock in portatile",

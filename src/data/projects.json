@@ -12151,5 +12151,27 @@
     ],
     "cover": "images/covers/projects/pulka.svg",
     "coverAlt": "Pulka — Libreria e connessione remota"
+  },
+  {
+    "slug": "kaiclock",
+    "name": "KaiClock",
+    "author": "bokalmaga",
+    "category": "modding",
+    "version": "1.2.1 (sorgenti)",
+    "checkedAt": "2026-12-31",
+    "status": "In sviluppo",
+    "description": "Il plugin sperimentale distingue i profili Switch 1 e Switch 2, con correzioni al runtime e alle frequenze nei sorgenti 1.2.1.",
+    "requirements": "Switch 2 con firmware 23.0.1, kaiHEN 1.0.0 e libounce; Ultrahand per l'interfaccia prevista.",
+    "details": "Profili CPU/GPU/RAM distinti per Switch 1 e Switch 2 e per gioco; monitoraggio temperatura e batteria con ripristino previsto delle frequenze originali. Correzione Hz/kHz nel commit 1.2.1.",
+    "limits": "Test host dichiarati; verifica su console e pacchetto pubblico 1.2.1 non confermati. Le modifiche delle frequenze possono causare instabilità e surriscaldamento.",
+    "repository": "https://github.com/bokalmaga/kaiclock",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Sorgenti adeguati a kaiHEN 1.0; la versione interna 1.2.1 corregge la conversione Hz/kHz. Collaudo su console ancora pendente."
+      }
+    ],
+    "cover": "images/covers/projects/kaiclock.svg",
+    "coverAlt": "KaiClock — Gestione sperimentale delle frequenze"
   }
 ]
