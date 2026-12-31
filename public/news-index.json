@@ -5118,7 +5118,8 @@
         "https://github.com/SeanHeuc/Civ-Autoloader/pull/38",
         "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8210486319",
         "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8237035323",
-        "https://github.com/SeanHeuc/Civ-Autoloader/tree/1.7.9"
+        "https://github.com/SeanHeuc/Civ-Autoloader/tree/1.7.9",
+        "https://github.com/SeanHeuc/Civ-Autoloader/issues/41"
       ],
       "eventIds": [],
       "repositories": [
@@ -5228,6 +5229,12 @@
           "type": "pull",
           "identifier": "38",
           "url": "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8237035323"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "issue",
+          "identifier": "41",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/issues/41"
         }
       ],
       "versions": [

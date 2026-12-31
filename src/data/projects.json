@@ -841,6 +841,10 @@
       {
         "date": "2026-12-31",
         "text": "ESP32-C3: integrazione dichiarata nel ramo 1.7.9, compilazione C3/S3 dichiarata e avvio Super Mini con adattamenti. Prova end-to-end con Switch 2 ancora assente; 1.7.8-beta ultima release."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Nella issue #41 aperta il 29 dicembre, più utenti segnalano un blocco al 42% della fase di avvio con le beta 1.7.x. Due descrivono Switch 2 su firmware 23.0.1, Civilization VII su cartuccia e microSD Express ufficiale da 256 GB; anche la 1.7.8 fallisce nei loro tentativi. Il primo riferisce che la 1.6.1 funzionava; altri utenti hanno invece ottenuto un avvio dopo diversi tentativi, anche con una scheda diversa. Le segnalazioni aggiornate al 31 dicembre non provano che la scheda sia la causa o che tornare a una beta precedente sia più sicuro. La issue è aperta, nessuna correzione verificata né nuova compatibilità firmware."
       }
     ],
     "name": "Civ-Autoloader",
