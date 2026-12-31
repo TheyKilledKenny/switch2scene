@@ -1,18 +1,25 @@
 ---
 slug: "funkin-switch2"
 title: "Friday Night Funkin' 1.2.0 arriva su Switch 2"
-description: "Build per kaiHEN e aggiornamenti automatici."
+description: "La 1.3.1 migliora la gestione delle mod con molti script e corregge problemi delle tracce vocali, con NRO per entrambe le Switch."
 date: "2026-12-14"
 category: porting
 featured: false
 projects: []
-sources: ["https://github.com/leleletus/Funkin/releases/tag/v1.2.0"]
+sources: ["https://github.com/leleletus/Funkin/releases/tag/v1.2.0","https://github.com/leleletus/Funkin/releases/tag/v1.3.1"]
 cover: "images/covers/news/funkin-switch2.svg"
 coverAlt: "Friday Night Funkin' 1.2.0 arriva su Switch 2 — Build per kaiHEN e aggiornamenti automatici."
 ---
 
 Il port di leleletus introduce un NRO dedicato alla Switch 2 con kaiHEN su firmware 23.0.1. Il gioco controlla gli aggiornamenti all'avvio, verifica il nuovo file tramite SHA-256 e conserva salvataggi, impostazioni e mod. La build richiede i file del gioco e un ambiente homebrew funzionante. Non è una release ufficiale Nintendo né un nuovo jailbreak. Non abbiamo effettuato test hardware.
 
+## Aggiornamento del 31 dicembre 2026 — versione 1.3.1
+
+La release pubblicata alle 06:34 UTC (07:34 in Italia) ottimizza le mod ricche di script, velocizza l'apertura del menu Freeplay e corregge problemi di sincronizzazione e silenziamento delle tracce vocali. Secondo l'autore, su **Switch 1** alcuni brani prima a 23–30 FPS raggiungono circa 60 FPS; non si tratta di misure su Switch 2. Le note dichiarano inoltre un'apertura di Freeplay fino a tre volte più rapida e un avvio con mod di circa quattro secondi più breve, senza specificare la console per queste ultime misure.
+
+Le modifiche sono incluse in entrambe le build: la release elenca Funkin-Switch2.nro, il suo file SHA-256 e i corrispondenti file per Switch 1. Salvataggi, impostazioni e mod vengono conservati secondo l'autore. Non abbiamo verificato direttamente i binari né le prestazioni su Switch 2.
+
 ## Fonti
 
-- [Release e note originali](https://github.com/leleletus/Funkin/releases/tag/v1.2.0)
+- [Release e note originali 1.2.0](https://github.com/leleletus/Funkin/releases/tag/v1.2.0)
+- [Release 1.3.1](https://github.com/leleletus/Funkin/releases/tag/v1.3.1)

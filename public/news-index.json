@@ -2807,12 +2807,13 @@
       "file": "src/content/news/2026-12-14-funkin-switch2.md",
       "slug": "funkin-switch2",
       "title": "Friday Night Funkin' 1.2.0 arriva su Switch 2",
-      "description": "Build per kaiHEN e aggiornamenti automatici.",
+      "description": "La 1.3.1 migliora la gestione delle mod con molti script e corregge problemi delle tracce vocali, con NRO per entrambe le Switch.",
       "date": "2026-12-14",
       "category": "porting",
       "projects": [],
       "sources": [
-        "https://github.com/leleletus/Funkin/releases/tag/v1.2.0"
+        "https://github.com/leleletus/Funkin/releases/tag/v1.2.0",
+        "https://github.com/leleletus/Funkin/releases/tag/v1.3.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -2824,10 +2825,17 @@
           "type": "release",
           "identifier": "v1.2.0",
           "url": "https://github.com/leleletus/Funkin/releases/tag/v1.2.0"
+        },
+        {
+          "repository": "https://github.com/leleletus/funkin",
+          "type": "release",
+          "identifier": "v1.3.1",
+          "url": "https://github.com/leleletus/Funkin/releases/tag/v1.3.1"
         }
       ],
       "versions": [
-        "v1.2.0"
+        "v1.2.0",
+        "v1.3.1"
       ]
     },
     {
