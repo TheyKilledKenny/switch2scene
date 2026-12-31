@@ -12378,5 +12378,28 @@
     ],
     "cover": "images/covers/projects/nx2vision.svg",
     "coverAlt": "NX2Vision — Secondo giocatore via Safari"
+  },
+  {
+    "slug": "ounce-controllers",
+    "name": "Ounce Controllers",
+    "category": "pc-accessori",
+    "author": "Common-Leap",
+    "version": "1.3.0",
+    "checkedAt": "2026-12-31",
+    "status": "Release pubblica",
+    "description": "Applicazione PC per modificare i colori visualizzati per Joy-Con 2 e Pro Controller 2 e salvare la memoria dei controller.",
+    "requirements": "Windows, Linux o macOS 11+ (Intel/Apple Silicon); USB o Bluetooth; impugnatura con USB per Joy-Con 2. Firmware console non dichiarato.",
+    "details": "Con la 1.3.0 (già Ounce Controller Kit) arriva il collegamento USB; backup di circa 10 secondi contro almeno 17 minuti Bluetooth secondo l'autore. Supporta anche backup del controller GameCube.",
+    "limits": "Cambio modalità colore, Pro Controller 2 via USB e macOS non testati secondo le note di release; backup contengono numeri di serie e chiavi Bluetooth, mantenerli privati. Nessun test indipendente.",
+    "repository": "https://github.com/Common-Leap/ounce-controller-kit",
+    "releases": "https://github.com/Common-Leap/ounce-controller-kit/releases/tag/v1.3.0",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Release 1.3.0 pubblicata 03:27 UTC: nuovo nome Ounce Controllers, USB, pacchetti Windows/Linux/macOS. Test hardware dichiarati parziali."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-controllers.svg",
+    "coverAlt": "Ounce Controllers — Gestione dei controller da PC"
   }
 ]

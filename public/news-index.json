@@ -12393,6 +12393,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-ounce-controllers.md",
+      "slug": "ounce-controllers",
+      "title": "Ounce Controllers 1.3.0: backup via USB e colori personalizzati",
+      "description": "Il programma PC per Joy-Con 2 e Pro Controller 2 cambia nome e aggiunge il collegamento USB. Il backup passa da almeno 17 minuti via Bluetooth a circa 10 secondi via cavo secondo l'autore.",
+      "date": "2026-12-31",
+      "category": "pc-accessori",
+      "projects": [
+        "ounce-controllers"
+      ],
+      "sources": [
+        "https://github.com/Common-Leap/ounce-controller-kit",
+        "https://github.com/Common-Leap/ounce-controller-kit/releases/tag/v1.3.0",
+        "https://github.com/Common-Leap/ounce-controller-kit/commit/a0392d286769097a020443685671aafbda973cbf"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/common-leap/ounce-controller-kit"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/common-leap/ounce-controller-kit",
+          "type": "release",
+          "identifier": "v1.3.0",
+          "url": "https://github.com/Common-Leap/ounce-controller-kit/releases/tag/v1.3.0"
+        },
+        {
+          "repository": "https://github.com/common-leap/ounce-controller-kit",
+          "type": "commit",
+          "identifier": "a0392d286769097a020443685671aafbda973cbf",
+          "url": "https://github.com/Common-Leap/ounce-controller-kit/commit/a0392d286769097a020443685671aafbda973cbf"
+        }
+      ],
+      "versions": [
+        "v1.3.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-29-ounce-locale.md",
       "slug": "ounce-locale",
       "title": "Ounce Locale Switcher cambia la lingua di un singolo gioco su Switch 2",
