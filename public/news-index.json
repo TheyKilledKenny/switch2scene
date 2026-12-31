@@ -3456,7 +3456,8 @@
         "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2",
         "https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7",
         "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5",
-        "https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612"
+        "https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612",
+        "https://github.com/Garnet0115/hen-switcher/commit/bc8d9b27222ca48dfd639650d915d306a336b0c4"
       ],
       "eventIds": [],
       "repositories": [
@@ -3486,6 +3487,12 @@
           "type": "commit",
           "identifier": "964bdd0c3f958494eb18ae39292fd7369a1e6612",
           "url": "https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612"
+        },
+        {
+          "repository": "https://github.com/garnet0115/hen-switcher",
+          "type": "commit",
+          "identifier": "bc8d9b27222ca48dfd639650d915d306a336b0c4",
+          "url": "https://github.com/Garnet0115/hen-switcher/commit/bc8d9b27222ca48dfd639650d915d306a336b0c4"
         }
       ],
       "versions": [
@@ -9479,6 +9486,35 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-nx2-cheat.md",
+      "slug": "nx2-cheat",
+      "title": "NX2-Cheat si separa da SeedFusion: overlay cheat per Switch 2",
+      "description": "Il modulo cheat diventa un progetto autonomo con overlay Ultrahand, plugin kaiHEN e supporto ai giochi a 64 bit avviati con un host compatibile.",
+      "date": "2026-12-31",
+      "category": "modding",
+      "projects": [
+        "nx2-cheat"
+      ],
+      "sources": [
+        "https://github.com/yunwo-newbee/NX2-Cheat",
+        "https://github.com/yunwo-newbee/NX2-Cheat/commit/d002380b730f304e03a45aa3f5864dd562ba301b",
+        "https://github.com/yunwo-newbee/NX2-Cheat/blob/d002380b730f304e03a45aa3f5864dd562ba301b/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yunwo-newbee/nx2-cheat"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/yunwo-newbee/nx2-cheat",
+          "type": "commit",
+          "identifier": "d002380b730f304e03a45aa3f5864dd562ba301b",
+          "url": "https://github.com/yunwo-newbee/NX2-Cheat/commit/d002380b730f304e03a45aa3f5864dd562ba301b"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-24-nx2-control.md",
       "slug": "nx2-control",
       "title": "NX2 Control, un test da Windows a Switch 2 con una griglia interattiva",
@@ -13033,6 +13069,44 @@
       ],
       "versions": [
         "v0.9.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-31-overlay-inator.md",
+      "slug": "overlay-inator",
+      "title": "overlay-inator collega i plugin kaiHEN alle notifiche di Ultrahand",
+      "description": "Un servizio leggero propone un ponte per notifiche e registro di app e mod, lasciando a Ultrahand originale la visualizzazione degli overlay.",
+      "date": "2026-12-31",
+      "category": "homebrew",
+      "projects": [
+        "overlay-inator"
+      ],
+      "sources": [
+        "https://github.com/Doofenshmirtz-Homebrew-Incorporated/overlay-inator",
+        "https://github.com/Doofenshmirtz-Homebrew-Incorporated/overlay-inator/commit/16ebe88d4adf290b94ccd393baa8dfc4fee70d69",
+        "https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/doofenshmirtz-homebrew-incorporated/overlay-inator",
+        "https://github.com/ppkantorski/nx-ovlloader"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/doofenshmirtz-homebrew-incorporated/overlay-inator",
+          "type": "commit",
+          "identifier": "16ebe88d4adf290b94ccd393baa8dfc4fee70d69",
+          "url": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/overlay-inator/commit/16ebe88d4adf290b94ccd393baa8dfc4fee70d69"
+        },
+        {
+          "repository": "https://github.com/ppkantorski/nx-ovlloader",
+          "type": "release",
+          "identifier": "v2.1.0",
+          "url": "https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0"
+        }
+      ],
+      "versions": [
+        "v2.1.0"
       ]
     },
     {

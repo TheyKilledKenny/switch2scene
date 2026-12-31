@@ -6447,15 +6447,15 @@
     "name": "HEN Switcher",
     "category": "modding",
     "author": "Muse feat.Garnet",
-    "version": "0.1.5",
+    "version": "0.1.6 (sorgenti)",
     "status": "Prototipo pubblico",
     "description": "Il prototipo conserva una copia della configurazione precedente e controlla i file prima del cambio.",
     "requirements": "Ambiente homebrew già funzionante. Riferimento dichiarato 23.0.1 con autoloader Civ VII.",
-    "details": "Profili separati, gestione plugin, copie di sicurezza e controllo di integrità; riconosce il pacchetto ufficiale kaiHEN 1.0.0.",
+    "details": "Profili separati, gestione plugin, copie di sicurezza e controllo di integrità; riconosce il pacchetto ufficiale kaiHEN 1.0.0. Liste scorrevoli, raggruppamento colorato per famiglia HEN e preselezione del profilo attivo nei sorgenti 0.1.6.",
     "limits": "Prototipo con test hardware incompleti; avvio Civ VII con kaiHEN 1.0.0 non garantito.",
     "repository": "https://github.com/Garnet0115/hen-switcher",
     "releases": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-18",
@@ -6468,6 +6468,10 @@
       {
         "date": "2026-12-30",
         "text": "La 0.1.5 riconosce il nuovo nome del pacchetto ufficiale di kaiHEN 1.0.0 e lo salva in un profilo separato da quello della 20261201.1, senza sostituire la configurazione in uso. Il cambio richiede un riavvio; l'autore avverte che l'avvio tramite Civ VII con 1.0.0 non è garantito. Riferimento: firmware 23.0.1. La release del 30 dicembre include un NRO, ma il prototipo non è completamente verificato su hardware."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "I sorgenti della 0.1.6, aggiornati il 31 dicembre alle 06:20 CET, correggono la navigazione quando i profili non entrano tutti sullo schermo: liste scorrevoli anche per plugin e backup, indicatore della posizione e gruppi colorati per famiglia HEN. Il profilo corrispondente alla configurazione in uso viene preselezionato. I colori sono solo un aiuto visivo, non una verifica di compatibilità; le regole di sicurezza del cambio profilo restano invariate. Il progetto rimane un prototipo per firmware 23.0.1 con autoloader Civ VII; non è stata verificata la disponibilità del pacchetto compilato."
       }
     ],
     "cover": "images/covers/projects/hen-switcher.svg",
@@ -12031,5 +12035,74 @@
     ],
     "cover": "images/covers/projects/ns2jb-solanum.svg",
     "coverAlt": "ns2jb — Solanum — Percorso semi-untethered"
+  },
+  {
+    "slug": "nx2-cheat",
+    "name": "NX2-Cheat",
+    "category": "modding",
+    "author": "yunwo-newbee",
+    "version": "1.0.0 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Il modulo cheat diventa un progetto autonomo con overlay Ultrahand, plugin kaiHEN e supporto ai giochi a 64 bit avviati con un host compatibile.",
+    "requirements": "kaiHEN 1.0.0 con interfaccia henAddGameModules, Ultrahand e host compatibile; il README indica un fork nx2-flow. Riferimento scena: firmware 23.0.1, non confermato un firmware superiore.",
+    "details": "Formati TXT Atmosphère/Lichii e SFCE. Il modulo helper opera nel processo del gioco e l’overlay consente di gestire le voci disponibili.",
+    "limits": "Scansione valori e puntatori non ancora migrata; vecchi riferimenti ai moduli possono fallire. Nessun pacchetto di release o test indipendente verificato. Modifiche alla memoria possono causare crash o perdita di progressi; evitare il gioco online.",
+    "repository": "https://github.com/yunwo-newbee/NX2-Cheat",
+    "releases": "https://github.com/yunwo-newbee/NX2-Cheat",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Primo commit documentato della 1.0.0: componente cheat separato da SeedFusion, overlay e helper per giochi 64 bit; disponibilità binari non verificata."
+      }
+    ],
+    "cover": "images/covers/projects/nx2-cheat.svg",
+    "coverAlt": "NX2-Cheat — Overlay cheat autonomo"
+  },
+  {
+    "slug": "overlay-inator",
+    "name": "overlay-inator",
+    "category": "homebrew",
+    "author": "Doofenshmirtz-Homebrew-Incorporated",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Un servizio leggero propone un ponte per notifiche e registro di app e mod, lasciando a Ultrahand originale la visualizzazione degli overlay.",
+    "requirements": "kaiHEN 1.0.0+ oppure okaihen, Ultrahand 2.7.0+ e nx-ovlloader 2.1.0+. Firmware numerico non dichiarato.",
+    "details": "Servizio IPC, conversione delle notifiche nel formato Ultrahand, registro fino a 16 voci e interruttore notifiche nelle impostazioni plugin.",
+    "limits": "Primo commit; test host previsti dal progetto, nessuna release o prova su console verificata. Non è un renderer né un sostituto di Ultrahand.",
+    "repository": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/overlay-inator",
+    "releases": "https://github.com/Doofenshmirtz-Homebrew-Incorporated/overlay-inator",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Primo commit alle 19:46 CET del 30 dicembre, servizio notifiche e registro applicazioni; due formati plugin alternativi, test host previsti."
+      }
+    ],
+    "cover": "images/covers/projects/overlay-inator.svg",
+    "coverAlt": "overlay-inator — Notifiche e registro app"
+  },
+  {
+    "slug": "8bitdo-u2w-patcher",
+    "name": "8BitDo U2W Patcher",
+    "category": "pc-accessori",
+    "author": "sibwase",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Patcher non ufficiale per Ultimate 2 Wireless e relativo dongle, con profilo Bluetooth LE Switch 2 Pro dichiarato e strumenti diagnostici WebHID.",
+    "requirements": "Solo Ultimate 2 Wireless PID 0x6012 firmware originale 1.10 e dongle PID 0x6013 firmware 1.06, secondo il README. Browser Chromium compatibile per WebHID.",
+    "details": "Profili BLE, diagnostica input, stick e IMU, regolazioni USB, modifiche al ritmo dei report. Il progetto cita compatibilità Switch 2 Pro BLE, senza necessità documentata di kaiHEN.",
+    "limits": "Non usare su Ultimate 2 Bluetooth, Ultimate 2C o altre varianti; il flash non ufficiale può rendere inutilizzabile il dispositivo. Nessun test indipendente su console o data del commit candidato confermati.",
+    "repository": "https://github.com/sibwase/8BitDo-U2W-Patcher",
+    "releases": "https://github.com/sibwase/8BitDo-U2W-Patcher",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Scheda del progetto rilevato il 31 dicembre: README verificato, data di introduzione delle funzioni non accertata; nessun test indipendente."
+      }
+    ],
+    "cover": "images/covers/projects/8bitdo-u2w-patcher.svg",
+    "coverAlt": "8BitDo U2W Patcher — Firmware e diagnostica pad"
   }
 ]
