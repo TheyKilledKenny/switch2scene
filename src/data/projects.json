@@ -7037,6 +7037,10 @@
       {
         "date": "2026-12-31",
         "text": "Nightly 2088–2105 del 30 dicembre: download builder ridotto del 40% dichiarato, FSR 3.1 asincrono, fino al 10% di FPS in più nelle zone affollate dichiarato e pulsanti posteriori Steam Controller 2026. Anteprime PC, CI non integrale e nessun benchmark indipendente."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Le anteprime 2121 e 2124, pubblicate il 31 dicembre rispettivamente alle 04:52 e 06:51 UTC, ampliano gli strumenti per le mod del port PC. La prima introduce più controllo sui colori del personaggio, modelli del mondo con texture glTF, impostazione HDR automatica e riduzione automatica della risoluzione delle ombre del sole sotto 3,5 GiB di VRAM. La seconda aggiunge eventi di gioco richiamabili per nome, logo e video personalizzabili nella schermata iniziale e la scelta dell'ingresso della mappa negli spostamenti delle mod. Non sono indicati guadagni misurati di FPS. La 2121 presenta verifiche CI fallite e la 2124 controlli pendenti: si tratta di anteprime per Windows e Linux, non di una nuova stabile né di test su Switch 2."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
