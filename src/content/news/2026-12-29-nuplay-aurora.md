@@ -5,7 +5,7 @@ description: "Il launcher per Switch 2 organizza più sistemi retro, aggiunge il
 date: "2026-12-29"
 category: homebrew
 projects: ["nuplay-aurora"]
-sources: ["https://github.com/amariscalc/NUPlay","https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6","https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87"]
+sources: ["https://github.com/amariscalc/NUPlay","https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6","https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87","https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f","https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0"]
 cover: "images/covers/news/nuplay-aurora.svg"
 coverAlt: "NUPlay Aurora — Libreria retro e copertine"
 ---
@@ -23,3 +23,13 @@ Il launcher combina core integrati per diversi sistemi retro e programmi separat
 La release offre un archivio SD completo e uno con i soli componenti software. Chi usa già la 0.5.5 può sostituire il solo NRO di Aurora secondo gli autori. Non sono inclusi giochi, BIOS, firmware o chiavi. Il firmware minimo preciso non è dichiarato nelle note consultate.
 
 [Repository](https://github.com/amariscalc/NUPlay) · [Release](https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6)
+
+## Aggiornamento del 31 dicembre 2026 — Aurora 0.6.0 è disponibile: nuovo loader, copertine e icona HOME
+
+La versione 0.6.0, pubblicata il 31 dicembre alle 20:19 italiane, introduce un nuovo loader per i giochi Switch 2 (quello precedente resta selezionabile), il supporto ai pacchetti di miglioramento Switch 2 Edition e una modalità diretta sperimentale per giochi Switch 1 a 64 bit. Gli autori segnalano correzioni di compatibilità per Super Mario Bros. Wonder, Cyberpunk 2077, Zelda: Breath of the Wild – Switch 2 Edition e Mario Kart 8 Deluxe aggiornato. Non è una garanzia di compatibilità universale.
+
+Arrivano anche le lingue inglese, spagnola e giapponese, le copertine Switch 2 da nlib e le immagini personali dalla microSD, un'icona per aprire Aurora dalla HOME quando kaiHEN è attivo, avvisi sulla memoria, diagnostica più dettagliata e una funzione di backup della NAND riprendibile. È previsto il dump delle proprie cartucce; la release non include giochi, BIOS, firmware o chiavi. Gli autori raccomandano kaiHEN 1.0.0, ma non indicano un nuovo firmware minimo né dimostrano un nuovo metodo di accesso alla console. L'installazione di titoli non firmati può compromettere la console o l'account; l'icona HOME è una funzione facoltativa.
+
+Sono elencati due ZIP pubblici (pacchetto SD e soli componenti) e un file SHA256SUMS. Non abbiamo effettuato test indipendenti né scaricato i pacchetti.
+
+[Fonte originale 1](https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f) · [Fonte originale 2](https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0)

@@ -9711,8 +9711,8 @@
     "status": "In sviluppo",
     "description": "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua console? Boréale Probe esegue i controlli che scegli e distingue ciò che è disponibile, ciò che è escluso e ciò che resta da misurare.",
     "requirements": "Esistono compilazioni separate per Switch e Switch 2. Serve un ambiente homebrew già funzionante e una scheda per conservare i risultati. PlayGuard e Pulka funzionano anche senza questa utilità.",
-    "details": "Con la modifica del 27 dicembre puoi confrontare due rapporti salvati sulla microSD. Se una funzione smette di rispondere dopo un cambio di configurazione, la scheda Compare permette di individuare le differenze senza scorrere due registri riga per riga.",
-    "limits": "Il rapporto descrive i servizi accessibili durante la prova. Un controllo saltato lascia la domanda aperta. La novità è documentata nei sorgenti, senza conferma del pacchetto compilato o di un firmware minimo.",
+    "details": "Con la modifica del 27 dicembre puoi confrontare due rapporti salvati sulla microSD. Se una funzione smette di rispondere dopo un cambio di configurazione, la scheda Compare permette di individuare le differenze senza scorrere due registri riga per riga. Il 31 dicembre è stato aggiunto anche hbicon, esperimento separato di icona HOME per il menu homebrew.",
+    "limits": "Il rapporto descrive i servizi accessibili durante la prova. Un controllo saltato lascia la domanda aperta. La novità è documentata nei sorgenti, senza conferma del pacchetto compilato o di un firmware minimo. hbicon non è in alcuna release: test sintetici, nessuna prova hardware confermata; l'installazione di titoli non firmati comporta rischi per la console e l'account.",
     "repository": "https://github.com/boreale-labs/boreale-probe",
     "releases": "https://github.com/boreale-labs/boreale-probe",
     "checkedAt": "2026-12-31",
@@ -9732,6 +9732,10 @@
       {
         "date": "2026-12-31",
         "text": "Il commit del 31 dicembre aggiorna la toolchain Switch 2 per accettare anche il terzo handle previsto dal runtime plugin 3 di kaiHEN. Si tratta di compatibilità preparata nei sorgenti, non di una nuova release o di un collaudo hardware; restano valide le cautele sulle prove che scrivono dati."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "hbicon sperimenta un'icona HOME per il menu homebrew tramite SeedSwap, senza release o test su console confermato; rischio di blocco e ban."
       }
     ],
     "cover": "images/covers/projects/boreale-probe.svg",
@@ -11320,19 +11324,23 @@
     "name": "NUPlay Aurora",
     "category": "homebrew",
     "author": "amariscalc / Riky_Xerez",
-    "version": "0.5.6",
+    "version": "0.6.0",
     "status": "Release pubblica (sperimentale)",
     "description": "Il launcher per Switch 2 organizza più sistemi retro, aggiunge il download delle copertine e migliora il gestore dei file.",
-    "requirements": "Switch 2 con ambiente homebrew compatibile e hbmenu; copie originali dei giochi. Connessione Internet per scaricare copertine. Firmware numerico non specificato.",
-    "details": "La release 0.5.6 introduce percorsi personalizzati, gestione file con conferma per cancellazione e sovrascrittura e ricerca copertine online. Integra core retro e avvia emulatori esterni per altri sistemi, incluso Toronja per 3DS. Pacchetti SD e componenti disponibili.",
-    "limits": "Gli emulatori non cambiano rispetto a 0.5.5; compatibilità variabile per titolo. Mouse Joy-Con 2 sperimentale; nessuna prova indipendente di tutti i sistemi. Il software non include giochi, BIOS, firmware o chiavi.",
+    "requirements": "Switch 2 con ambiente homebrew funzionante; kaiHEN 1.0.0 consigliato dagli autori. Copie originali dei giochi e connessione per le copertine online. Firmware minimo non dichiarato.",
+    "details": "Nuovo loader Switch 2, pacchetti Switch 2 Edition, modalità diretta Switch 1 a 64 bit sperimentale, lingue inglese/spagnola/giapponese, copertine personalizzate, icona HOME facoltativa, backup NAND riprendibile e diagnostica. ZIP SD e componenti pubblici.",
+    "limits": "Compatibilità dichiarata dagli autori, nessun test indipendente. L'installazione di titoli non firmati può comportare blocco della console e ban; non sono inclusi giochi, BIOS, firmware o chiavi.",
     "repository": "https://github.com/amariscalc/NUPlay",
-    "releases": "https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-29",
         "text": "La release 0.5.6 introduce percorsi personalizzati, gestione file con conferma per cancellazione e sovrascrittura e ricerca copertine online. Integra core retro e avvia emulatori esterni per altri sistemi, incluso Toronja per 3DS. Pacchetti SD e componenti disponibili."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Release 0.6.0 con nuovo loader, supporto upgrade Switch 2 Edition, modalità diretta Switch 1 a 64 bit sperimentale, copertine personalizzabili e icona HOME. Disponibili due ZIP; nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/nuplay-aurora.svg",

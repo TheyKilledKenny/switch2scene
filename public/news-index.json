@@ -665,7 +665,8 @@
         "https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8",
         "https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md",
         "https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc",
-        "https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde"
+        "https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde",
+        "https://github.com/boreale-labs/boreale-probe/commit/07fccc972f4d72e46c7a6a381c3e88acd48dce21"
       ],
       "eventIds": [],
       "repositories": [
@@ -689,6 +690,12 @@
           "type": "commit",
           "identifier": "e25038b6237b757abe60f1a1bd287f118cc3cbde",
           "url": "https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde"
+        },
+        {
+          "repository": "https://github.com/boreale-labs/boreale-probe",
+          "type": "commit",
+          "identifier": "07fccc972f4d72e46c7a6a381c3e88acd48dce21",
+          "url": "https://github.com/boreale-labs/boreale-probe/commit/07fccc972f4d72e46c7a6a381c3e88acd48dce21"
         }
       ],
       "versions": []
@@ -9792,7 +9799,9 @@
       "sources": [
         "https://github.com/amariscalc/NUPlay",
         "https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6",
-        "https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87"
+        "https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87",
+        "https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f",
+        "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9810,10 +9819,23 @@
           "type": "commit",
           "identifier": "5cdf99a1efc2c51e5d332f5124df6bc08316dd87",
           "url": "https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87"
+        },
+        {
+          "repository": "https://github.com/amariscalc/nuplay",
+          "type": "commit",
+          "identifier": "e3470d4c0353b7dfef1213c0239c74ee40adf09f",
+          "url": "https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f"
+        },
+        {
+          "repository": "https://github.com/amariscalc/nuplay",
+          "type": "release",
+          "identifier": "v0.6.0",
+          "url": "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0"
         }
       ],
       "versions": [
-        "v0.5.6"
+        "v0.5.6",
+        "v0.6.0"
       ]
     },
     {

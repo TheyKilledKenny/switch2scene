@@ -5,7 +5,7 @@ description: "Quali funzioni di PlayGuard e Pulka possono funzionare sulla tua c
 date: "2026-12-27"
 category: homebrew
 projects: ["boreale-probe"]
-sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8","https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md","https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc","https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde"]
+sources: ["https://github.com/boreale-labs/boreale-probe","https://github.com/boreale-labs/boreale-probe/commit/339d3fd2bded76a25fb3d6fd1068c82a8faf79a8","https://github.com/boreale-labs/boreale-probe/blob/9485665461809a4308f3ed3c4995f094363ad18b/README.md","https://github.com/boreale-labs/boreale-probe/commit/fdf0338a5223700dace3cff4fcafe68c8c2ad3bc","https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde","https://github.com/boreale-labs/boreale-probe/commit/07fccc972f4d72e46c7a6a381c3e88acd48dce21"]
 cover: "images/covers/news/boreale-probe.svg"
 coverAlt: "Boréale Probe — Due rapporti a confronto"
 ---
@@ -43,3 +43,9 @@ La modifica del 30 dicembre adatta i due plugin Switch 2 a libkaihen 1.0.0, con 
 Il commit del 31 dicembre aggiorna la toolchain Switch 2 per accettare anche il terzo handle previsto dal runtime plugin 3 di kaiHEN. Si tratta di compatibilità preparata nei sorgenti, non di una nuova release o di un collaudo hardware; restano valide le cautele sulle prove che scrivono dati.
 
 [Fonte originale](https://github.com/boreale-labs/boreale-probe/commit/e25038b6237b757abe60f1a1bd287f118cc3cbde)
+
+## Aggiornamento del 31 dicembre 2026 — Un esperimento per aprire il menu homebrew dalla HOME
+
+Il commit del 31 dicembre introduce hbicon, un esperimento separato per ottenere una voce HOME che apre il menu homebrew. Richiede un ambiente kaiHEN già funzionante e SeedSwap; non è un nuovo entrypoint. I sorgenti comprendono test sintetici del pacchetto e una configurazione CI per il relativo artefatto, ma non dimostrano un avvio su console e l'autore esclude esplicitamente questa funzione dalle release. L'installazione di titoli non firmati modifica il database dei titoli e comporta rischi di blocco della console e ban: non è una funzione pronta per l'uso ordinario.
+
+[Fonte originale 1](https://github.com/boreale-labs/boreale-probe/commit/07fccc972f4d72e46c7a6a381c3e88acd48dce21)
