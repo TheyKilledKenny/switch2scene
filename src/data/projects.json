@@ -9,7 +9,7 @@
     "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
-    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew.",
+    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Non è confermato un bypass per firmware 23.5.0 o 23.6.0; verificare la compatibilità dei loader e dei plugin prima di aggiornare. Nessuna prova indipendente della nuova release.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
@@ -129,6 +129,10 @@
       {
         "date": "2026-12-31",
         "text": "Il ramo di sviluppo successivo alla 1.0.0 introduce il runtime plugin v3. Il commento nel codice ufficiale specifica che i plugin v2 devono essere ricompilati; secondo il manutentore di KaiHEN Manager, quelli compilati per v3 non si avviano sulla 1.0.0 o precedenti. È una modifica dei sorgenti, non una nuova release. Verificare la disponibilità dei plugin compatibili prima di passare a una futura versione; nessun nuovo firmware supportato dimostrato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "PR #107: correzioni proposte al packaging 1.0.0 (hbloader, nome ZIP e libkaihen); PR #108: compatibilità bidirezionale proposta per plugin precedenti a 0595f95 e runtime nuovo. Entrambe aperte; test del workflow nel fork e test ABI simulati su PC, non su console. Nessuna release corretta confermata."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",

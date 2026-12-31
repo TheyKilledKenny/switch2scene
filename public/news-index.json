@@ -4532,7 +4532,9 @@
         "https://github.com/ouncebrew/kaihen",
         "https://github.com/ouncebrew/kaihen/commit/052ce2558a958804591be7f473a2b553ee0fcafa",
         "https://github.com/ouncebrew/kaihen/commit/0595f95bfcff0f6656dcb37c4efd4421c9620888",
-        "https://github.com/kusan-reveur/kaihen-manager/commit/cbb12c0d80d31fcb6a63673eaff4374b15f9839f"
+        "https://github.com/kusan-reveur/kaihen-manager/commit/cbb12c0d80d31fcb6a63673eaff4374b15f9839f",
+        "https://github.com/ouncebrew/kaihen/pull/107",
+        "https://github.com/ouncebrew/kaihen/pull/108"
       ],
       "eventIds": [],
       "repositories": [
@@ -4563,6 +4565,18 @@
           "type": "commit",
           "identifier": "cbb12c0d80d31fcb6a63673eaff4374b15f9839f",
           "url": "https://github.com/kusan-reveur/kaihen-manager/commit/cbb12c0d80d31fcb6a63673eaff4374b15f9839f"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "107",
+          "url": "https://github.com/ouncebrew/kaihen/pull/107"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "108",
+          "url": "https://github.com/ouncebrew/kaihen/pull/108"
         }
       ],
       "versions": [
