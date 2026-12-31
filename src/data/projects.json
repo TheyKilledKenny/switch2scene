@@ -9,7 +9,7 @@
     "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
-    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate.",
+    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate. PR #109 aperta per reload asincrono da plugin e overlay; KaiHEN Reload 0.2.0 è un progetto indipendente che richiede 1.0.0 modificato.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Non è confermato un bypass per firmware 23.5.0 o 23.6.0; verificare la compatibilità dei loader e dei plugin prima di aggiornare. Nessuna prova indipendente della nuova release.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
@@ -133,6 +133,10 @@
       {
         "date": "2026-12-31",
         "text": "PR #107: correzioni proposte al packaging 1.0.0 (hbloader, nome ZIP e libkaihen); PR #108: compatibilità bidirezionale proposta per plugin precedenti a 0595f95 e runtime nuovo. Entrambe aperte; test del workflow nel fork e test ABI simulati su PC, non su console. Nessuna release corretta confermata."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "PR #109 aperta: reload asincrono richiesto da overlay/plugin, attende la chiusura del gioco; variante 1.0.0 provata dall'autore, ramo PR solo build e test automatici. Overlay indipendente KaiHEN Reload 0.2.0 pubblicato con OVL e ZIP, richiede kaiHEN 1.0.0 modificato e Ultrahand; aggiornare kaiHEN rimuove la modifica. Riferimento 23.0.1, nessun nuovo exploit."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -4069,15 +4073,15 @@
     "name": "SW2Transfer",
     "author": "Rodpad",
     "category": "homebrew",
-    "version": "2.2.2",
-    "checkedAt": "2026-12-19",
+    "version": "2.3.0",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
-    "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato.",
-    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0 o 20261201.1; firmware di riferimento 23.0.1, altri firmware non verificati.",
+    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile. La 2.3.0 riduce la memoria del plugin da circa 83 a 15 MB, supporta sleep/resume e avvio immediato su kaiHEN 1.0.0.",
     "limits": "Traffico non cifrato, password disattivata di default; prestazioni dichiarate dall'autore.",
     "repository": "https://github.com/Rodpad/SW2Transfer",
-    "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2",
+    "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.3.0",
     "history": [
       {
         "date": "2026-12-19",
@@ -4098,6 +4102,10 @@
       {
         "date": "2026-12-10",
         "text": "Commit 2.2.1: checksum dei file sulla console, interfaccia web adattata ai telefoni; release non verificata."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Release 2.3.0 del 31/12 14:33 UTC: NRO, client Python e SHA256SUMS elencati. Plugin da circa 83 a 15 MB dichiarati, sleep/resume, avvio senza riavvio su kaiHEN 1.0.0, supporto 20261201.1, correzione checksum; un riavvio dopo l'aggiornamento per il pieno risparmio. Nessun benchmark indipendente."
       }
     ],
     "cover": "images/covers/projects/sw2transfer.svg",
@@ -9388,14 +9396,14 @@
     "name": "Steamgrator Switch",
     "category": "homebrew",
     "author": "marcussacana",
-    "version": "1.1.2 (sorgenti)",
-    "status": "In sviluppo",
+    "version": "1.2.0 (stabile); 1.2.1 (anteprima)",
+    "status": "Release pubblica (sperimentale)",
     "description": "Steamgrator è un client amatoriale che permette di consultare la libreria Steam e scaricare i giochi su Switch 2. Per eseguire un titolo Windows sulla console serve un secondo progetto, Steamgrator Wine.",
     "requirements": "Servono una Switch 2 in grado di eseguire homebrew e giochi compatibili della propria libreria. Il progetto non specifica un firmware minimo.",
-    "details": "Il client documenta accesso tramite QR, obiettivi e salvataggi cloud. Un programma facoltativo sul PC può dare accesso ai file dei giochi già installati. In questo caso è la console a elaborare le immagini, mentre il computer mette a disposizione i dati. Il codice del 26 dicembre corregge un problema audio nei giochi con un buffer breve. La release 1.1.0 documenta DirectX 12 via vkd3d-proton, Wine Mono opzionale e correzioni di stutter, crash e salvataggi. 1.1.2 nei sorgenti del 31 dicembre: limite texture D3D11, impostazioni di traduzione x86, avviso memoria host, rilevamento microSD e conteggio file; commit precedente aggiorna Wine e copia da PC. Ultima anteprima verificata 1.1.1; nessun benchmark o binario 1.1.2 confermato.",
+    "details": "Il client documenta accesso tramite QR, obiettivi e salvataggi cloud. Un programma facoltativo sul PC può dare accesso ai file dei giochi già installati. In questo caso è la console a elaborare le immagini, mentre il computer mette a disposizione i dati. Il codice del 26 dicembre corregge un problema audio nei giochi con un buffer breve. La release 1.1.0 documenta DirectX 12 via vkd3d-proton, Wine Mono opzionale e correzioni di stutter, crash e salvataggi. La 1.2.0 stabile include texture DX11 ridotte opzionali, download/copia PC e gestione errori migliorati; 1.2.1 in anteprima, changelog non verificato.",
     "limits": "Il client include componenti precompilati di cui non è disponibile il sorgente. Il proxy per PC non richiede autenticazione. Tenete conto dei rischi per la rete e per l’account prima di affidare il login a software di terze parti. Non abbiamo verificato direttamente prestazioni o compatibilità dei giochi.",
     "repository": "https://github.com/marcussacana/Steamgrator-Switch",
-    "releases": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.1",
+    "releases": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.2.0",
     "checkedAt": "2026-12-31",
     "history": [
       {
@@ -9425,6 +9433,10 @@
       {
         "date": "2026-12-31",
         "text": "1.1.2 nei sorgenti del 31 dicembre: limite texture D3D11, impostazioni di traduzione x86, avviso memoria host, rilevamento microSD e conteggio file; commit precedente aggiorna Wine e copia da PC. Ultima anteprima verificata 1.1.1; nessun benchmark o binario 1.1.2 confermato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "1.2.0 stabile del 31/12 04:29 UTC e 1.2.1 pre-release 05:22 UTC, asset client/proxy/update elencati. Texture DX11 ridotte, download e copie da PC migliorati, ordinamento, fix schermo nero e blocchi di avvio. API non espone changelog 1.2.1; nessun nuovo benchmark o test indipendente."
       }
     ],
     "cover": "images/covers/projects/steamgrator-switch.svg",
@@ -12158,6 +12170,10 @@
       {
         "date": "2026-12-31",
         "text": "Primo commit documentato della 1.0.0: componente cheat separato da SeedFusion, overlay e helper per giochi 64 bit; disponibilità binari non verificata."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Commit 31/12 06:44 UTC: numerazione overlay ripristinata a 1.0.0, 1.1.0 in attesa di test locali; nessuna nuova release."
       }
     ],
     "cover": "images/covers/projects/nx2-cheat.svg",

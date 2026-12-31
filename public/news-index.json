@@ -1577,11 +1577,14 @@
       "sources": [
         "https://github.com/gabireze/baseus-bs-oh102-switch2-dock",
         "https://github.com/acpatelmd/switch2-hub-patcher",
-        "https://blog.nozomi.space/posts/sw2_dock/"
+        "https://blog.nozomi.space/posts/sw2_dock/",
+        "https://www.tomshardware.com/video-games/nintendo/software-engineer-cracks-nintendo-switch-2-dock-check-with-gpt-6-3-astra-and-gemini-neon-1-907-byte-patch-turns-baseus-usb-c-hub-into-a-4k-60hz-hdr-dock",
+        "https://github.com/gabireze/baseus-bs-oh102-research"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/acpatelmd/switch2-hub-patcher",
+        "https://github.com/gabireze/baseus-bs-oh102-research",
         "https://github.com/gabireze/baseus-bs-oh102-switch2-dock"
       ],
       "events": [],
@@ -4765,12 +4768,16 @@
         "https://github.com/ouncebrew/kaihen/commit/0595f95bfcff0f6656dcb37c4efd4421c9620888",
         "https://github.com/kusan-reveur/kaihen-manager/commit/cbb12c0d80d31fcb6a63673eaff4374b15f9839f",
         "https://github.com/ouncebrew/kaihen/pull/107",
-        "https://github.com/ouncebrew/kaihen/pull/108"
+        "https://github.com/ouncebrew/kaihen/pull/108",
+        "https://github.com/ouncebrew/kaihen/pull/109",
+        "https://github.com/stevSTANY/kaihen-reload-overlay/releases/tag/0.2.0",
+        "https://github.com/stevSTANY/kaihen-reload-overlay/commit/37c5ed1be63f63f1a5841c6f134b8f07a673fe7e"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/kusan-reveur/kaihen-manager",
-        "https://github.com/ouncebrew/kaihen"
+        "https://github.com/ouncebrew/kaihen",
+        "https://github.com/stevstany/kaihen-reload-overlay"
       ],
       "events": [
         {
@@ -4808,9 +4815,28 @@
           "type": "pull",
           "identifier": "108",
           "url": "https://github.com/ouncebrew/kaihen/pull/108"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "109",
+          "url": "https://github.com/ouncebrew/kaihen/pull/109"
+        },
+        {
+          "repository": "https://github.com/stevstany/kaihen-reload-overlay",
+          "type": "release",
+          "identifier": "0.2.0",
+          "url": "https://github.com/stevSTANY/kaihen-reload-overlay/releases/tag/0.2.0"
+        },
+        {
+          "repository": "https://github.com/stevstany/kaihen-reload-overlay",
+          "type": "commit",
+          "identifier": "37c5ed1be63f63f1a5841c6f134b8f07a673fe7e",
+          "url": "https://github.com/stevSTANY/kaihen-reload-overlay/commit/37c5ed1be63f63f1a5841c6f134b8f07a673fe7e"
         }
       ],
       "versions": [
+        "0.2.0",
         "1.0.0"
       ]
     },
@@ -9801,7 +9827,8 @@
       "sources": [
         "https://github.com/yunwo-newbee/NX2-Cheat",
         "https://github.com/yunwo-newbee/NX2-Cheat/commit/d002380b730f304e03a45aa3f5864dd562ba301b",
-        "https://github.com/yunwo-newbee/NX2-Cheat/blob/d002380b730f304e03a45aa3f5864dd562ba301b/README.md"
+        "https://github.com/yunwo-newbee/NX2-Cheat/blob/d002380b730f304e03a45aa3f5864dd562ba301b/README.md",
+        "https://github.com/yunwo-newbee/NX2-Cheat/commit/64fd17ce5f8a8edc917d280414e434b3c20662ac"
       ],
       "eventIds": [],
       "repositories": [
@@ -9813,6 +9840,12 @@
           "type": "commit",
           "identifier": "d002380b730f304e03a45aa3f5864dd562ba301b",
           "url": "https://github.com/yunwo-newbee/NX2-Cheat/commit/d002380b730f304e03a45aa3f5864dd562ba301b"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/nx2-cheat",
+          "type": "commit",
+          "identifier": "64fd17ce5f8a8edc917d280414e434b3c20662ac",
+          "url": "https://github.com/yunwo-newbee/NX2-Cheat/commit/64fd17ce5f8a8edc917d280414e434b3c20662ac"
         }
       ],
       "versions": []
@@ -15961,7 +15994,9 @@
         "https://github.com/marcussacana/Steamgrator-Switch/commit/b85c47374eb3be9ee28e283245503559ff095d7b",
         "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.1.0",
         "https://github.com/marcussacana/Steamgrator-Switch/commit/c0922613ea6268d3cc7d3df68f7af1529128f1d3",
-        "https://github.com/marcussacana/Steamgrator-Switch/commit/e8a6bbc648524bc936e4531e0868281c7c57c959"
+        "https://github.com/marcussacana/Steamgrator-Switch/commit/e8a6bbc648524bc936e4531e0868281c7c57c959",
+        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.2.0",
+        "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.2.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -16028,12 +16063,26 @@
           "type": "commit",
           "identifier": "e8a6bbc648524bc936e4531e0868281c7c57c959",
           "url": "https://github.com/marcussacana/Steamgrator-Switch/commit/e8a6bbc648524bc936e4531e0868281c7c57c959"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "release",
+          "identifier": "1.2.0",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.2.0"
+        },
+        {
+          "repository": "https://github.com/marcussacana/steamgrator-switch",
+          "type": "release",
+          "identifier": "1.2.1",
+          "url": "https://github.com/marcussacana/Steamgrator-Switch/releases/tag/1.2.1"
         }
       ],
       "versions": [
         "1.0.19",
         "1.1.0",
-        "1.1.1"
+        "1.1.1",
+        "1.2.0",
+        "1.2.1"
       ]
     },
     {
@@ -16550,7 +16599,9 @@
         "https://github.com/Rodpad/SW2Transfer/commit/7a8a4796e3331e3d8b4c820d360a501c512ac9a6",
         "https://github.com/Rodpad/SW2Transfer/commit/a7f151c36c465c022682711f93cc267f4771f7cc",
         "https://github.com/Rodpad/SW2Transfer/tree/v2.2.2",
-        "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2"
+        "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2",
+        "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.3.0",
+        "https://github.com/Rodpad/SW2Transfer/commit/7d8621c3bdcff8ee25fdbdd4079fd46f44422c16"
       ],
       "eventIds": [],
       "repositories": [
@@ -16580,11 +16631,24 @@
           "type": "release",
           "identifier": "v2.2.2",
           "url": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "release",
+          "identifier": "v2.3.0",
+          "url": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.3.0"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "commit",
+          "identifier": "7d8621c3bdcff8ee25fdbdd4079fd46f44422c16",
+          "url": "https://github.com/Rodpad/SW2Transfer/commit/7d8621c3bdcff8ee25fdbdd4079fd46f44422c16"
         }
       ],
       "versions": [
         "v2.2.0",
-        "v2.2.2"
+        "v2.2.2",
+        "v2.3.0"
       ]
     },
     {
