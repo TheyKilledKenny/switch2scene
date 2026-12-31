@@ -6312,7 +6312,7 @@
     "limits": "Test dichiarato su POCO F7 Ultra con Swap2-Turnip: 29 FPS del gioco e 57–60 immagini visualizzate, non aumento della simulazione. Nessuna prova indipendente o APK successivo al merge.",
     "repository": "https://github.com/mamcjr/Swap2-Native",
     "releases": "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8.1-beta",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-18",
@@ -6329,6 +6329,10 @@
       {
         "date": "2026-12-30",
         "text": "La pre-release 0.2.8.1-beta, pubblicata il 29 dicembre alle 18:21 UTC, introduce il generatore di fotogrammi S2NFG per Zelda: Ocarina of Time. Su POCO F7 Ultra con Swap2-Turnip l'autore riferisce circa 29 FPS del gioco e 57–60 immagini diverse mostrate al secondo: non aumenta la velocità della simulazione. Ripristinata anche la preparazione grafica di Mario Tennis Fever. APK e checksum sono elencati nella release; non abbiamo provato il pacchetto. Il 30 dicembre, una modifica successiva nei sorgenti verifica un campione della cache prima di rifare il lavoro grafico: sullo stesso telefono l'autore misura 0,6 secondi anziché 15 per Ocarina dopo un aggiornamento dell'app. Il miglioramento non è confermato nell'APK già distribuito e una libreria shader nuova richiede ancora la preparazione completa."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Nelle prove del codice 0.2.9 del 30 dicembre il tutorial World Tour ha nuovamente provocato un blocco GPU. Al riavvio il passaggio è riuscito e l'autore ha ottenuto una partita Versus a 52–60 FPS con immagine corretta. Un altro test dell'APK su telefono caldo riportava 28–50 FPS: non è una prestazione garantita. Il merge #73 del 31 dicembre corregge inoltre la schermata di preparazione quando si riprova dopo un errore, ristabilendo il collegamento al servizio. Sono modifiche nei sorgenti; la pre-release pubblica già verificata resta la 0.2.8.1-beta. Le librerie degli altri giochi e la stabilità prolungata non sono ancora accertate."
       }
     ],
     "cover": "images/covers/projects/swap2-native.svg",
@@ -10605,7 +10609,7 @@
     "name": "Final Fantasy XIII-2",
     "category": "porting",
     "author": "wesleyxdz",
-    "version": "1.0",
+    "version": "1.0 (release); 1.1 nei sorgenti",
     "status": "In sviluppo",
     "description": "La prima versione di FF XIII-2 recomp combina il progetto FNXF XIII-2 di recomp-nx con il codice di Gungnir per Switch 2. La distribuzione contiene solo sorgenti e strumenti di compilazione.",
     "requirements": "Il progetto richiede kaiHEN e una copia Xbox 360 con Media ID 02E81F15 e Title Update 6. Manca un eseguibile NRO già pronto.",
@@ -10613,7 +10617,7 @@
     "limits": "Un solo tester ha provato la parte iniziale su una console. L’autore avverte di possibili crash, scatti e disallineamenti dell’immagine durante i filmati.",
     "repository": "https://github.com/wesleyxdz/ffxiii-2-switch2",
     "releases": "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-29",
@@ -10622,6 +10626,10 @@
       {
         "date": "2026-12-29",
         "text": "Il tester riferisce di aver superato il primo boss e di aver salvato la partita. Il contatore interno ha mostrato 60 fps nella sequenza iniziale in TV. I filmati possono comunque procedere a scatti. La prova riguarda una console con firmware 23.0.1 e il fork di kaiHEN 20261208.1 di SeanHeuc. Il resto della campagna e i contenuti aggiuntivi rimangono da verificare."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il commit del 30 dicembre, documentato come versione 1.1 il 31 dicembre, introduce l'ottimizzazione guidata dal profilo di esecuzione (PGO). L'autore riferisce circa 48–58 FPS nelle rovine di Bresha, contro 38–42 nella 1.0, e circa 60 FPS all'inizio su TV. Sono risultati di una sola console con firmware 23.0.1, Civ-Autoloader 1.5 e kaiHEN 20261208.1 di SeanHeuc. Salvataggio e caricamento funzionano nella prova, ma DLC, zone successive e campagna completa restano da verificare. Non risulta accertato un nuovo pacchetto della 1.1: il gioco va compilato dalla propria copia."
       }
     ],
     "cover": "images/covers/projects/ffxiii-2-switch2.svg",
@@ -10995,7 +11003,7 @@
     "author": "exploitizm",
     "category": "porting",
     "version": "0.5.0",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica (sperimentale)",
     "description": "Fork di mkw-recomp dedicato alla ricompilazione nativa del gioco Switch 2 su PS5.",
     "requirements": "PS5 compatibile e modificata; copia propria del gioco 1.0.0, 1.8.0 o 1.9.0. Firmware PS5 preciso non verificato.",
@@ -11011,6 +11019,10 @@
       {
         "date": "2026-12-29",
         "text": "Commit 65e2709: benchmark dichiarato con tempo di frame ridotto di circa 0,92 ms in sei gare a quattro giocatori. Modifica ai sorgenti, non release."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La PR #129, integrata il 30 dicembre, aggiunge al runtime PS5 la gestione della chiamata SetProtocol richiesta dal gioco 1.9.0 dopo l'inizializzazione della comunicazione locale. Il progetto attribuisce a quella chiamata mancante il crash. Si tratta di codice integrato, non di una nuova release verificata; non dimostra l'interoperabilità con console Nintendo o il funzionamento di tutte le modalità multiplayer."
       }
     ],
     "cover": "images/covers/projects/mkw-pit-stop.svg",
@@ -11429,7 +11441,7 @@
     "author": "NaGaa95",
     "category": "emulatori",
     "version": "1.5.3",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica",
     "description": "Fork per emulare PlayStation Vita su Nintendo Switch e Switch 2.",
     "requirements": "Ambiente homebrew compatibile su Switch 2; copie personali dei giochi e file richiesti dall'emulatore. Firmware minimo non dichiarato nelle note.",
@@ -11441,6 +11453,10 @@
       {
         "date": "2026-12-30",
         "text": "1.5.3: Decodifica video hardware opzionale, correzioni grafiche, salvataggi e installer."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Una modifica successiva alle note della 1.5.3 imposta Drako3D come scelta iniziale su Switch 2, al posto di Vulkan. Il codice conserva le impostazioni grafiche già selezionate dall'utente. Non è confermato che la modifica faccia parte del NRO della 1.5.3 né un vantaggio prestazionale misurato."
       }
     ],
     "cover": "images/covers/projects/vita3k-nagaa-nx.svg",

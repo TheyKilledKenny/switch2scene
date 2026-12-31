@@ -5,7 +5,7 @@ description: "Tre release di NaGaa95 aggiornano Mesa e introducono dischi USB e 
 date: "2026-12-30"
 category: emulatori
 projects: ["dolphin-nagaa-nx","cemu-nagaa-nx","vita3k-nagaa-nx","drasticds-nx"]
-sources: ["https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7","https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"]
+sources: ["https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7","https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872","https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7"]
 cover: "images/covers/news/nagaa95-emulatori-usb-lsfg4.svg"
 coverAlt: "Dolphin, Cemu e Vita3K — USB e LSFG 4"
 ---
@@ -25,3 +25,9 @@ La [modifica LSFG del 30 dicembre](https://github.com/NaGaa95/DrasticDS_nx/commi
 ## Requisiti e limiti
 
 Cemu e Vita3K documentano esplicitamente kaiHEN per Switch 2. Le note non indicano un firmware minimo preciso. I file dei giochi e gli eventuali componenti richiesti devono provenire dalle proprie copie. La generazione di fotogrammi non equivale a maggiore velocità di emulazione. Le tre release sono confermate anche nei metadati ufficiali: ciascuna elenca un NRO per Switch 2 e uno per la prima Switch. Non abbiamo scaricato o provato i binari su console.
+
+## Aggiornamento del 31 dicembre 2026 — Vita3K cambia il renderer predefinito nei sorgenti
+
+Una modifica successiva alle note della 1.5.3 imposta Drako3D come scelta iniziale su Switch 2, al posto di Vulkan. Il codice conserva le impostazioni grafiche già selezionate dall'utente. Non è confermato che la modifica faccia parte del NRO della 1.5.3 né un vantaggio prestazionale misurato.
+
+[Fonte 1](https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7)

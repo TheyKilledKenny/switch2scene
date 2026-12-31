@@ -2511,7 +2511,8 @@
       "sources": [
         "https://github.com/wesleyxdz/ffxiii-2-switch2",
         "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0",
-        "https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md"
+        "https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md",
+        "https://github.com/wesleyxdz/ffxiii-2-switch2/commit/72c27331dcdbce8520a2519874679213555957e9"
       ],
       "eventIds": [],
       "repositories": [
@@ -2523,6 +2524,12 @@
           "type": "release",
           "identifier": "v1.0",
           "url": "https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0"
+        },
+        {
+          "repository": "https://github.com/wesleyxdz/ffxiii-2-switch2",
+          "type": "commit",
+          "identifier": "72c27331dcdbce8520a2519874679213555957e9",
+          "url": "https://github.com/wesleyxdz/ffxiii-2-switch2/commit/72c27331dcdbce8520a2519874679213555957e9"
         }
       ],
       "versions": [
@@ -7785,7 +7792,8 @@
       "sources": [
         "https://github.com/exploitizm/mkw-pit-stop",
         "https://github.com/exploitizm/mkw-pit-stop/releases/tag/ps5-0.5.0",
-        "https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662"
+        "https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662",
+        "https://github.com/exploitizm/mkw-pit-stop/commit/28954122c96301141005adee1edc2756a95f242e"
       ],
       "eventIds": [],
       "repositories": [
@@ -7803,6 +7811,12 @@
           "type": "commit",
           "identifier": "65e2709da772f51865b836f85ffe3c9540577662",
           "url": "https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662"
+        },
+        {
+          "repository": "https://github.com/exploitizm/mkw-pit-stop",
+          "type": "commit",
+          "identifier": "28954122c96301141005adee1edc2756a95f242e",
+          "url": "https://github.com/exploitizm/mkw-pit-stop/commit/28954122c96301141005adee1edc2756a95f242e"
         }
       ],
       "versions": [
@@ -8363,7 +8377,8 @@
         "https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6",
         "https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7",
         "https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3",
-        "https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"
+        "https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872",
+        "https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7"
       ],
       "eventIds": [],
       "repositories": [
@@ -8396,6 +8411,12 @@
           "type": "commit",
           "identifier": "784f3c4ab7ca408275c8dc93122ad52dcd3ec872",
           "url": "https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872"
+        },
+        {
+          "repository": "https://github.com/nagaa95/vita3k-nx",
+          "type": "commit",
+          "identifier": "9a24aeab62e570e78d03bf817b7828953134fed7",
+          "url": "https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7"
         }
       ],
       "versions": [
@@ -15938,7 +15959,9 @@
         "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8-beta",
         "https://github.com/mamcjr/Swap2-Native/releases/tag/v0.2.8.1-beta",
         "https://github.com/mamcjr/Swap2-Native/commit/46882ffdcf7f0766471d147311bf1f361bc15ace",
-        "https://github.com/mamcjr/Swap2-Native/commit/224df786ce7b4a613863a76743782f2b59c421f7"
+        "https://github.com/mamcjr/Swap2-Native/commit/224df786ce7b4a613863a76743782f2b59c421f7",
+        "https://github.com/mamcjr/Swap2-Native/commit/b6c263d0bf013262ab43bd5f4bf5da67d033a566",
+        "https://github.com/mamcjr/Swap2-Native/commit/3e917019dcdf7e09ff40abcdddb61bef09ebdddf"
       ],
       "eventIds": [],
       "repositories": [
@@ -15975,6 +15998,18 @@
           "type": "commit",
           "identifier": "224df786ce7b4a613863a76743782f2b59c421f7",
           "url": "https://github.com/mamcjr/Swap2-Native/commit/224df786ce7b4a613863a76743782f2b59c421f7"
+        },
+        {
+          "repository": "https://github.com/mamcjr/swap2-native",
+          "type": "commit",
+          "identifier": "b6c263d0bf013262ab43bd5f4bf5da67d033a566",
+          "url": "https://github.com/mamcjr/Swap2-Native/commit/b6c263d0bf013262ab43bd5f4bf5da67d033a566"
+        },
+        {
+          "repository": "https://github.com/mamcjr/swap2-native",
+          "type": "commit",
+          "identifier": "3e917019dcdf7e09ff40abcdddb61bef09ebdddf",
+          "url": "https://github.com/mamcjr/Swap2-Native/commit/3e917019dcdf7e09ff40abcdddb61bef09ebdddf"
         }
       ],
       "versions": [

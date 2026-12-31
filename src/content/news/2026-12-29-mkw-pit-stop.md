@@ -5,7 +5,7 @@ description: "Un nuovo intervento nel fork PS5 di mkw-recomp riduce il lavoro su
 date: "2026-12-29"
 category: porting
 projects: ["mkw-pit-stop"]
-sources: ["https://github.com/exploitizm/mkw-pit-stop","https://github.com/exploitizm/mkw-pit-stop/releases/tag/ps5-0.5.0","https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662"]
+sources: ["https://github.com/exploitizm/mkw-pit-stop","https://github.com/exploitizm/mkw-pit-stop/releases/tag/ps5-0.5.0","https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662","https://github.com/exploitizm/mkw-pit-stop/commit/28954122c96301141005adee1edc2756a95f242e"]
 cover: "images/covers/news/mkw-pit-stop.svg"
 coverAlt: "Mario Kart World su PS5 — Pit Stop, nuovi test"
 ---
@@ -23,3 +23,9 @@ La 0.5.0 risale al 10 dicembre e aggiunge il supporto al gioco 1.9.0, oltre alle
 Richiede una PS5 compatibile e modificata e una copia propria del gioco. Il firmware PS5 preciso non è stato verificato, nessun dato di gioco è incluso e non abbiamo effettuato prove indipendenti.
 
 [Repository](https://github.com/exploitizm/mkw-pit-stop) · [Release 0.5.0](https://github.com/exploitizm/mkw-pit-stop/releases/tag/ps5-0.5.0) · [Commit del 29 dicembre](https://github.com/exploitizm/mkw-pit-stop/commit/65e2709da772f51865b836f85ffe3c9540577662)
+
+## Aggiornamento del 31 dicembre 2026 — Correzione del crash Local Wireless nella 1.9.0
+
+La PR #129, integrata il 30 dicembre, aggiunge al runtime PS5 la gestione della chiamata SetProtocol richiesta dal gioco 1.9.0 dopo l'inizializzazione della comunicazione locale. Il progetto attribuisce a quella chiamata mancante il crash. Si tratta di codice integrato, non di una nuova release verificata; non dimostra l'interoperabilità con console Nintendo o il funzionamento di tutte le modalità multiplayer.
+
+[Fonte 1](https://github.com/exploitizm/mkw-pit-stop/commit/28954122c96301141005adee1edc2756a95f242e)

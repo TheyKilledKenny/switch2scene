@@ -5,7 +5,7 @@ description: "La prima versione di FF XIII-2 recomp combina il progetto FNXF XII
 date: "2026-12-29"
 category: porting
 projects: ["ffxiii-2-switch2"]
-sources: ["https://github.com/wesleyxdz/ffxiii-2-switch2","https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0","https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md"]
+sources: ["https://github.com/wesleyxdz/ffxiii-2-switch2","https://github.com/wesleyxdz/ffxiii-2-switch2/releases/tag/v1.0","https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md","https://github.com/wesleyxdz/ffxiii-2-switch2/commit/72c27331dcdbce8520a2519874679213555957e9"]
 cover: "images/covers/news/ffxiii-2-switch2.svg"
 coverAlt: "Final Fantasy XIII-2 — I primi test su una console"
 ---
@@ -31,3 +31,9 @@ Il tester riferisce di aver superato il primo boss e di aver salvato la partita.
 La prova riguarda una console con firmware 23.0.1 e il fork di kaiHEN 20261208.1 di SeanHeuc. Il resto della campagna e i contenuti aggiuntivi rimangono da verificare.
 
 [Fonte 1](https://github.com/wesleyxdz/ffxiii-2-switch2/blob/main/.github/README.md)
+
+## Aggiornamento del 31 dicembre 2026 — Versione 1.1 nei sorgenti: più veloce nelle rovine di Bresha
+
+Il commit del 30 dicembre, documentato come versione 1.1 il 31 dicembre, introduce l'ottimizzazione guidata dal profilo di esecuzione (PGO). L'autore riferisce circa 48–58 FPS nelle rovine di Bresha, contro 38–42 nella 1.0, e circa 60 FPS all'inizio su TV. Sono risultati di una sola console con firmware 23.0.1, Civ-Autoloader 1.5 e kaiHEN 20261208.1 di SeanHeuc. Salvataggio e caricamento funzionano nella prova, ma DLC, zone successive e campagna completa restano da verificare. Non risulta accertato un nuovo pacchetto della 1.1: il gioco va compilato dalla propria copia.
+
+[Fonte 1](https://github.com/wesleyxdz/ffxiii-2-switch2/commit/72c27331dcdbce8520a2519874679213555957e9)
