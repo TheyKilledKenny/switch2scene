@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: modding
 featured: true
 projects: ["ultrahand-overlay-switch2"]
-sources: ["https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/","https://github.com/ppkantorski/Ultrahand-Overlay","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0","https://github.com/ouncebrew/kaihen/releases","https://github.com/ouncebrew/kaihen/releases/tag/1.0.0","https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0"]
+sources: ["https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/","https://github.com/ppkantorski/Ultrahand-Overlay","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0","https://github.com/ouncebrew/kaihen/releases","https://github.com/ouncebrew/kaihen/releases/tag/1.0.0","https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1"]
 cover: "images/covers/news/ultrahand-overlay-switch2.svg"
 coverAlt: "Ultrahand su Switch 2 — Anteprima kaiHEN"
 ---
@@ -44,3 +44,9 @@ Con kaiHEN 1.0.0 pubblicato il 29 dicembre, il requisito di Ultrahand è ora sod
 ## Precisazione del 30 dicembre 2026 — Stato delle release
 
 I metadati GitHub di entrambe le versioni ora indicano release pubbliche, non prerelease. Gli archivi dedicati `sdout-ounce.zip` e `nx-ovlloader-ounce.zip` sono elencati nelle rispettive release del 29 dicembre. Questo non equivale a una verifica indipendente della stabilità su console.
+
+## Aggiornamento del 31 dicembre 2026 — Ultrahand 2.7.1 ripristina i controlli
+
+La release 2.7.1 corregge un problema presente su entrambe le console: la pagina dei controlli predefiniti poteva non apparire dopo un'installazione pulita o un aggiornamento dalla 2.6.5 o precedente. Su Switch 2 resta necessario kaiHEN 1.0.0 o successivo. Non è un'estensione del supporto firmware; non abbiamo provato il pacchetto su console.
+
+[Fonte 1](https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1)
