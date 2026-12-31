@@ -5,7 +5,7 @@ description: "Il runner PS4 integra LSFG-VK nei sorgenti; la release 0.1.1 è gi
 date: "2026-12-30"
 category: porting
 projects: ["sons-of-sparta-nx2"]
-sources: ["https://github.com/davidkalil10/Sons_of_Sparta_NX2","https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1","https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f"]
+sources: ["https://github.com/davidkalil10/Sons_of_Sparta_NX2","https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1","https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f","https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/3bc5926dc2d1b6dea7f8051fb9ac293ccd74a8a8"]
 cover: "images/covers/news/sons-of-sparta-nx2.svg"
 coverAlt: "Sons of Sparta NX2 — Runner PS4 e frame generation"
 ---
@@ -21,3 +21,9 @@ Il README descrive ancora circa 20–25 FPS in gioco e 40 FPS nel menu per la ve
 Il progetto richiede kaiHEN 20261201.1 o successivo e una copia propria del gioco PS4. Nessun nuovo firmware numerico verificato; la release 0.1.1 elenca un NRO, ma non abbiamo effettuato prove indipendenti.
 
 [Repository](https://github.com/davidkalil10/Sons_of_Sparta_NX2) · [Release 0.1.1](https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1) · [Commit del 30 dicembre](https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f)
+
+## Aggiornamento del 31 dicembre 2026
+
+La generazione di fotogrammi LSFG 2x ora ha un interruttore nel launcher e nel menu durante il gioco. È disattivata per impostazione iniziale e richiede Lossless.dll fornita dall'utente. Il commit non dimostra un aumento delle prestazioni effettive né una nuova release binaria.
+
+[Commit originale](https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/3bc5926dc2d1b6dea7f8051fb9ac293ccd74a8a8)

@@ -484,6 +484,44 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-bg3-nx2.md",
+      "slug": "bg3-nx2",
+      "title": "Baldur's Gate 3 su Switch 2: arriva bg3-nx2 0.1.0",
+      "description": "La prima release pubblica traduce il gioco Linux da x86-64 ad ARM64 direttamente sulla console. L'autore dichiara circa 30 FPS, ma la campagna completa non è ancora collaudata.",
+      "date": "2026-12-31",
+      "category": "porting",
+      "projects": [
+        "bg3-nx2"
+      ],
+      "sources": [
+        "https://github.com/zakthompson/bg3-nx2",
+        "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.0",
+        "https://github.com/zakthompson/bg3-nx2/commit/2efa726db8dc34fba483efa4846338d2f54ae1c7",
+        "https://www.reddit.com/r/switch2hacks/comments/1yxycbx/bg3nx2_baldurs_gate_3_for_switch_2/"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/zakthompson/bg3-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/zakthompson/bg3-nx2",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/zakthompson/bg3-nx2",
+          "type": "commit",
+          "identifier": "2efa726db8dc34fba483efa4846338d2f54ae1c7",
+          "url": "https://github.com/zakthompson/bg3-nx2/commit/2efa726db8dc34fba483efa4846338d2f54ae1c7"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-25-bivouac.md",
       "slug": "bivouac",
       "title": "Bivouac raccoglie gli homebrew per Switch 2 e altre piattaforme",
@@ -7701,7 +7739,8 @@
         "https://github.com/Clutch0011/melonDS-NX2/commit/381cf571e585a3986a9285d328cf5fe32159d616",
         "https://github.com/Clutch0011/melonDS-NX2/releases/tag/v5.0",
         "https://github.com/Clutch0011/melonDS-NX2/commit/6be9de12f83caffa450bbccac66dbe0c447c37f2",
-        "https://github.com/Clutch0011/melonDS-NX2/commit/936c14dd616dd3820079cf1456ae02ebdff7c158"
+        "https://github.com/Clutch0011/melonDS-NX2/commit/936c14dd616dd3820079cf1456ae02ebdff7c158",
+        "https://github.com/Clutch0011/melonDS-NX2/commit/76864b42305214924bc1369c5f1de0387d6da2bb"
       ],
       "eventIds": [],
       "repositories": [
@@ -7810,6 +7849,12 @@
           "type": "commit",
           "identifier": "936c14dd616dd3820079cf1456ae02ebdff7c158",
           "url": "https://github.com/Clutch0011/melonDS-NX2/commit/936c14dd616dd3820079cf1456ae02ebdff7c158"
+        },
+        {
+          "repository": "https://github.com/clutch0011/melonds-nx2",
+          "type": "commit",
+          "identifier": "76864b42305214924bc1369c5f1de0387d6da2bb",
+          "url": "https://github.com/Clutch0011/melonDS-NX2/commit/76864b42305214924bc1369c5f1de0387d6da2bb"
         }
       ],
       "versions": [
@@ -15337,7 +15382,8 @@
       "sources": [
         "https://github.com/davidkalil10/Sons_of_Sparta_NX2",
         "https://github.com/davidkalil10/Sons_of_Sparta_NX2/releases/tag/v0.1.1",
-        "https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f"
+        "https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f",
+        "https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/3bc5926dc2d1b6dea7f8051fb9ac293ccd74a8a8"
       ],
       "eventIds": [],
       "repositories": [
@@ -15355,6 +15401,12 @@
           "type": "commit",
           "identifier": "a805298a75f8886989d457c6e72fff28ae65094f",
           "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/a805298a75f8886989d457c6e72fff28ae65094f"
+        },
+        {
+          "repository": "https://github.com/davidkalil10/sons_of_sparta_nx2",
+          "type": "commit",
+          "identifier": "3bc5926dc2d1b6dea7f8051fb9ac293ccd74a8a8",
+          "url": "https://github.com/davidkalil10/Sons_of_Sparta_NX2/commit/3bc5926dc2d1b6dea7f8051fb9ac293ccd74a8a8"
         }
       ],
       "versions": [

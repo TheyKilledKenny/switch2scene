@@ -370,7 +370,7 @@
     "category": "emulatori",
     "author": "Clutch0011",
     "version": "5.0",
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica",
     "description": "Porting nativo di melonDS 1.1 per Nintendo Switch 2.",
     "requirements": "kaiHEN; dump dei propri giochi. Firmware 23.0.1 documentato per la beta precedente; compatibilità 1.1 non estesa ad altri firmware.",
@@ -426,6 +426,10 @@
       {
         "date": "2026-12-29",
         "text": "La release 5.0 del 29 dicembre (14:48 UTC) introduce gli aggiornamenti dall'app: il controllo su GitHub può essere disattivato, l'installazione richiede conferma e la versione precedente viene conservata fino al corretto avvio della nuova. RetroAchievements è disponibile in modalità casual nei giochi DS, con notifiche, progressi e sincronizzazione successiva per gli obiettivi ottenuti offline dopo un primo avvio connesso. Non sono supportati modalità hardcore, classifiche o DSi; le ROM non riconosciute dal servizio non offrono obiettivi. Il core upstream resta quello della 4.1. Il file NRO è presente nella release, ma non abbiamo effettuato prove indipendenti."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il nuovo commit ottimizza la ricerca del prossimo evento dello scheduler e il clipping dei poligoni, prendendo spunto da WatermelonDS. L'obiettivo è ridurre il lavoro della CPU senza cambiare il risultato dell'emulazione. Sono modifiche ai sorgenti successive alla 5.0, non una nuova release verificata."
       }
     ],
     "cover": "images/covers/projects/melonds-nx2.svg",
@@ -11439,11 +11443,15 @@
       {
         "date": "2026-12-30",
         "text": "Sorgenti: nuove istruzioni vettoriali e generazione di fotogrammi LSFG-VK."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La generazione di fotogrammi LSFG 2x ora ha un interruttore nel launcher e nel menu durante il gioco. È disattivata per impostazione iniziale e richiede Lossless.dll fornita dall'utente. Il commit non dimostra un aumento delle prestazioni effettive né una nuova release binaria."
       }
     ],
     "cover": "images/covers/projects/sons-of-sparta-nx2.svg",
     "coverAlt": "Sons of Sparta NX2 — Runner PS4 per Switch 2",
-    "checkedAt": "2026-12-30"
+    "checkedAt": "2026-12-31"
   },
   {
     "slug": "dolphin-nagaa-nx",
@@ -12172,6 +12180,30 @@
       }
     ],
     "cover": "images/covers/projects/kaiclock.svg",
-    "coverAlt": "KaiClock — Gestione sperimentale delle frequenze"
+    "coverAlt": "KaiClock — Gestione sperimentale delle frequenze",
+    "releases": "https://github.com/bokalmaga/kaiclock"
+  },
+  {
+    "slug": "bg3-nx2",
+    "name": "bg3-nx2",
+    "author": "zakthompson",
+    "category": "porting",
+    "version": "0.1.0",
+    "checkedAt": "2026-12-31",
+    "status": "Release pubblica sperimentale",
+    "description": "La prima release pubblica traduce il gioco Linux da x86-64 ad ARM64 direttamente sulla console. L'autore dichiara circa 30 FPS, ma la campagna completa non è ancora collaudata.",
+    "requirements": "Switch 2 con kaiHEN funzionante, copia propria Steam di Baldur's Gate 3 build Linux 4.1.1.7854485, microSD exFAT con circa 165 GB liberi; firmware numerico non dichiarato.",
+    "details": "Traduzione anticipata x86-64/ARM64 sulla console, runtime Linux e Vulkan, risoluzione dinamica 480–720p con FSR 2, Steam Cloud dichiarato. ZIP e SHA256SUMS pubblicati.",
+    "limits": "Circa 30 FPS dichiarati con cali nell'atto 3; campagna non completata, inglese e single player soltanto. Client Steam non ufficiale; nessuna verifica indipendente o dei firmware più recenti.",
+    "repository": "https://github.com/zakthompson/bg3-nx2",
+    "releases": "https://github.com/zakthompson/bg3-nx2/releases/tag/v0.1.0",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Prima release 0.1.0 pubblicata; test dichiarati in tutti e tre gli atti, non un playthrough completo."
+      }
+    ],
+    "cover": "images/covers/projects/bg3-nx2.svg",
+    "coverAlt": "bg3-nx2 — Porting sperimentale di Baldur's Gate 3"
   }
 ]
