@@ -7439,6 +7439,35 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-30-mafia-ii-nx2.md",
+      "slug": "mafia-ii-nx2",
+      "title": "Mafia II NX2: la ricompilazione Xbox 360 arriva su Switch 2",
+      "description": "Il fork del port per Switch usa Vulkan tramite OunceVK e propone modalità a 30 e 40 FPS.",
+      "date": "2026-12-30",
+      "category": "porting",
+      "projects": [
+        "mafia-ii-nx2"
+      ],
+      "sources": [
+        "https://github.com/cyberpunkych/mf2_nx2",
+        "https://github.com/cyberpunkych/mf2_nx2/blob/main/README.md",
+        "https://github.com/cyberpunkych/mf2_nx2/commit/e2a0ea25e29f49abcb8df615a83bb25b7b711861"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cyberpunkych/mf2_nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/cyberpunkych/mf2_nx2",
+          "type": "commit",
+          "identifier": "e2a0ea25e29f49abcb8df615a83bb25b7b711861",
+          "url": "https://github.com/cyberpunkych/mf2_nx2/commit/e2a0ea25e29f49abcb8df615a83bb25b7b711861"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-21-mango.md",
       "slug": "mango",
       "title": "Mango riunisce in una libreria le ricompilazioni per PC di più console",
@@ -11001,6 +11030,35 @@
           "type": "commit",
           "identifier": "a3c980b87398405083ac39d2f2adcf345500ac15",
           "url": "https://github.com/mio-aotearoa/nx2netoffline/commit/a3c980b87398405083ac39d2f2adcf345500ac15"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-30-nx2phone.md",
+      "slug": "nx2phone",
+      "title": "NX2Phone 0.1.0: Android 17 gira direttamente su Switch 2",
+      "description": "Un ambiente LineageOS modificato esegue app ARM64 sulla CPU della console, senza dual boot o streaming.",
+      "date": "2026-12-30",
+      "category": "homebrew",
+      "projects": [
+        "nx2phone"
+      ],
+      "sources": [
+        "https://github.com/EreCore/NX2Phone",
+        "https://github.com/EreCore/NX2Phone/blob/main/README.md",
+        "https://github.com/EreCore/NX2Phone/commit/9095bea22cae7c53019f37b002b57ab11b705628"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/erecore/nx2phone"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/erecore/nx2phone",
+          "type": "commit",
+          "identifier": "9095bea22cae7c53019f37b002b57ab11b705628",
+          "url": "https://github.com/EreCore/NX2Phone/commit/9095bea22cae7c53019f37b002b57ab11b705628"
         }
       ],
       "versions": []

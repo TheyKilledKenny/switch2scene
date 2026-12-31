@@ -11835,5 +11835,49 @@
     ],
     "cover": "images/covers/projects/bravestore.svg",
     "coverAlt": "BraveStore — Catalogo homebrew"
+  },
+  {
+    "slug": "nx2phone",
+    "name": "NX2Phone",
+    "author": "EreCore",
+    "category": "homebrew",
+    "version": "0.1.0",
+    "status": "Sperimentale, pacchetto dichiarato",
+    "description": "Un ambiente LineageOS modificato esegue app ARM64 sulla CPU della console, senza dual boot o streaming.",
+    "requirements": "Switch 2 già abilitata agli NRO, titolo host con almeno 8800 MiB di memoria, 64 MiB di risorse di sistema e sei core; microSD FAT32/exFAT con 8 GB liberi. Solo Mario Kart World testato; firmware non specificato.",
+    "details": "LineageOS 24.0 modificato, kernel Linux 6.18 come libreria, app ARM64 native e grafica OpenGL ES via OunceVK. F-Droid, Fennec, touchscreen e controller dichiarati funzionanti.",
+    "limits": "Nessun isolamento hardware tra app, Google Play Services, app ARM32, Vulkan Android o JIT web. Non usare account sensibili. Nessuna verifica indipendente o conferma degli asset.",
+    "repository": "https://github.com/EreCore/NX2Phone",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Prima pubblicazione dei sorgenti e versione 0.1.0 dichiarata; asset non verificati."
+      }
+    ],
+    "cover": "images/covers/projects/nx2phone.svg",
+    "coverAlt": "NX2Phone — Android 17 sulla console"
+  },
+  {
+    "slug": "mafia-ii-nx2",
+    "name": "Mafia II NX2",
+    "author": "cyberpunkych",
+    "category": "porting",
+    "version": "switch2-v0.1.1",
+    "status": "Sperimentale, pacchetto dichiarato",
+    "description": "Il fork del port per Switch usa Vulkan tramite OunceVK e propone modalità a 30 e 40 FPS.",
+    "requirements": "Switch 2 con kaiHEN e NRO in modalità applicazione completa, copia personale Xbox 360 con Title Update 4, circa 9 GB liberi. Firmware non specificato.",
+    "details": "Ricompilazione statica basata su mf2_nx 0.2.0, Vulkan/OunceVK, sei core, modalità 30/40 FPS con fallback a 30 su schermo 60 Hz. Cache pipeline estesa.",
+    "limits": "Test dichiarati limitati al primo capitolo in portatile; dock, DLC e capitoli successivi non verificati. Risoluzione dinamica, SMAA e FSR 3.1 non operativi. Asset non verificati.",
+    "repository": "https://github.com/cyberpunkych/mf2_nx2",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Prima pubblicazione dei sorgenti e versione switch2-v0.1.1 dichiarata; asset non verificati."
+      }
+    ],
+    "cover": "images/covers/projects/mafia-ii-nx2.svg",
+    "coverAlt": "Mafia II NX2 — Ricompilazione Xbox 360"
   }
 ]
