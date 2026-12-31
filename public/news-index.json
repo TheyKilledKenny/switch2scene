@@ -5181,7 +5181,10 @@
         "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8210486319",
         "https://github.com/SeanHeuc/Civ-Autoloader/pull/38#issuecomment-8237035323",
         "https://github.com/SeanHeuc/Civ-Autoloader/tree/1.7.9",
-        "https://github.com/SeanHeuc/Civ-Autoloader/issues/41"
+        "https://github.com/SeanHeuc/Civ-Autoloader/issues/41",
+        "https://github.com/SeanHeuc/Civ-Autoloader/issues/41#issuecomment-8255778347",
+        "https://github.com/SeanHeuc/Civ-Autoloader/issues/41#issuecomment-8255859130",
+        "https://github.com/SeanHeuc/Civ-Autoloader/issues/41#issuecomment-8256276314"
       ],
       "eventIds": [],
       "repositories": [
@@ -5297,6 +5300,24 @@
           "type": "issue",
           "identifier": "41",
           "url": "https://github.com/SeanHeuc/Civ-Autoloader/issues/41"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "issue",
+          "identifier": "41",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/issues/41#issuecomment-8255778347"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "issue",
+          "identifier": "41",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/issues/41#issuecomment-8255859130"
+        },
+        {
+          "repository": "https://github.com/seanheuc/civ-autoloader",
+          "type": "issue",
+          "identifier": "41",
+          "url": "https://github.com/SeanHeuc/Civ-Autoloader/issues/41#issuecomment-8256276314"
         }
       ],
       "versions": [

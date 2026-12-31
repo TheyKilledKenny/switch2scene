@@ -849,6 +849,10 @@
       {
         "date": "2026-12-31",
         "text": "Nella issue #41 aperta il 29 dicembre, più utenti segnalano un blocco al 42% della fase di avvio con le beta 1.7.x. Due descrivono Switch 2 su firmware 23.0.1, Civilization VII su cartuccia e microSD Express ufficiale da 256 GB; anche la 1.7.8 fallisce nei loro tentativi. Il primo riferisce che la 1.6.1 funzionava; altri utenti hanno invece ottenuto un avvio dopo diversi tentativi, anche con una scheda diversa. Le segnalazioni aggiornate al 31 dicembre non provano che la scheda sia la causa o che tornare a una beta precedente sia più sicuro. La issue è aperta, nessuna correzione verificata né nuova compatibilità firmware."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Nel pomeriggio del 31 dicembre due ulteriori utenti riferiscono che anche la 1.6.1-beta non si avvia sulle loro console. Uno dichiara di avere la revisione con batteria rimovibile, firmware 23.0.1 e microSD non Express FAT32: anche dopo dieci tentativi la verifica di accesso allo storage fallisce. L'altro riferisce successivamente un avvio riuscito con un nuovo profilo utente, senza ulteriori dettagli. Sono testimonianze, non una diagnosi: non è dimostrato che la revisione hardware o il profilo utente siano la causa, né che cambiare profilo risolva generalmente il problema. La issue rimane aperta."
       }
     ],
     "name": "Civ-Autoloader",
