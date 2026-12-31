@@ -4524,10 +4524,12 @@
         "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
         "https://github.com/ouncebrew/kaihen",
         "https://github.com/ouncebrew/kaihen/commit/052ce2558a958804591be7f473a2b553ee0fcafa",
-        "https://github.com/ouncebrew/kaihen/commit/0595f95bfcff0f6656dcb37c4efd4421c9620888"
+        "https://github.com/ouncebrew/kaihen/commit/0595f95bfcff0f6656dcb37c4efd4421c9620888",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/cbb12c0d80d31fcb6a63673eaff4374b15f9839f"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/kusan-reveur/kaihen-manager",
         "https://github.com/ouncebrew/kaihen"
       ],
       "events": [
@@ -4548,6 +4550,12 @@
           "type": "commit",
           "identifier": "0595f95bfcff0f6656dcb37c4efd4421c9620888",
           "url": "https://github.com/ouncebrew/kaihen/commit/0595f95bfcff0f6656dcb37c4efd4421c9620888"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "cbb12c0d80d31fcb6a63673eaff4374b15f9839f",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/cbb12c0d80d31fcb6a63673eaff4374b15f9839f"
         }
       ],
       "versions": [
@@ -8153,7 +8161,8 @@
         "https://github.com/amariscalc/MuseNX2",
         "https://github.com/amariscalc/MuseNX2/commit/6d1b8d0eff3792e72ec1b8ba0e01f7f7c1106905",
         "https://github.com/meta/muse-gadget-sdk",
-        "https://github.com/amariscalc/MuseNX2/commit/2c926729e1b3d9714ca6ca7cebab6bb474cfdb37"
+        "https://github.com/amariscalc/MuseNX2/commit/2c926729e1b3d9714ca6ca7cebab6bb474cfdb37",
+        "https://github.com/amariscalc/MuseNX2/commit/8724659bb141f77db5069f5f6f6524c7979f5d94"
       ],
       "eventIds": [],
       "repositories": [
@@ -8172,6 +8181,12 @@
           "type": "commit",
           "identifier": "2c926729e1b3d9714ca6ca7cebab6bb474cfdb37",
           "url": "https://github.com/amariscalc/MuseNX2/commit/2c926729e1b3d9714ca6ca7cebab6bb474cfdb37"
+        },
+        {
+          "repository": "https://github.com/amariscalc/musenx2",
+          "type": "commit",
+          "identifier": "8724659bb141f77db5069f5f6f6524c7979f5d94",
+          "url": "https://github.com/amariscalc/MuseNX2/commit/8724659bb141f77db5069f5f6f6524c7979f5d94"
         }
       ],
       "versions": []
@@ -8700,6 +8715,36 @@
       ],
       "versions": [
         "v1.1.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2026-12-31-ns2jb-solanum.md",
+      "slug": "ns2jb-solanum",
+      "title": "ns2jb di Solanum: SmileBASIC 4 senza host dopo la preparazione",
+      "description": "La v1.0.0 del fork semi-untethered dichiara l’avvio di kaiHEN offline da SmileBASIC 4 Full e Demo su firmware 23.0.1.",
+      "date": "2026-12-31",
+      "category": "jailbreak",
+      "projects": [
+        "ns2jb-solanum"
+      ],
+      "sources": [
+        "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0",
+        "https://gitlab.com/so1anum/ns2jb"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://gitlab.com/so1anum/ns2jb"
+      ],
+      "events": [
+        {
+          "repository": "https://gitlab.com/so1anum/ns2jb",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
       ]
     },
     {
@@ -15908,7 +15953,9 @@
         "https://github.com/Pyro1992/switch2-discord-activity/commit/1c6c0de449b87e07a071a6f43fd5011df79f8097",
         "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.2",
         "https://github.com/Pyro1992/switch2-discord-activity/releases/tag/v1.1.10-s2.3",
-        "https://github.com/kusan-reveur/kaihen-manager/commit/edae8967e284309e856b1b0b4a9e6199799b76d5"
+        "https://github.com/kusan-reveur/kaihen-manager/commit/edae8967e284309e856b1b0b4a9e6199799b76d5",
+        "https://github.com/Pyro1992/switch2-discord-activity/pull/2",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/4540de2ed1fe0162c2463b6208edc1ea475691b9"
       ],
       "eventIds": [],
       "repositories": [
@@ -15959,6 +16006,18 @@
           "type": "commit",
           "identifier": "edae8967e284309e856b1b0b4a9e6199799b76d5",
           "url": "https://github.com/kusan-reveur/kaihen-manager/commit/edae8967e284309e856b1b0b4a9e6199799b76d5"
+        },
+        {
+          "repository": "https://github.com/pyro1992/switch2-discord-activity",
+          "type": "pull",
+          "identifier": "2",
+          "url": "https://github.com/Pyro1992/switch2-discord-activity/pull/2"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "4540de2ed1fe0162c2463b6208edc1ea475691b9",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/4540de2ed1fe0162c2463b6208edc1ea475691b9"
         }
       ],
       "versions": [

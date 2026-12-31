@@ -4,8 +4,8 @@
     "name": "kaiHEN",
     "category": "jailbreak",
     "author": "ouncebrew",
-    "version": "1.0.0 (release); sviluppi successivi nei sorgenti",
-    "checkedAt": "2026-12-30",
+    "version": "1.0.0 (release); runtime v3 nei sorgenti",
+    "checkedAt": "2026-12-31",
     "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
@@ -125,6 +125,10 @@
       {
         "date": "2026-12-30",
         "text": "PR #106 aperta: proposta di estendere LayeredFS RomFS alle applet di sistema, ricaricamento senza riavvio e recupero della memoria; test su nove applet con firmware 23.0.1 dichiarati dall’autore, non ancora integrata."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Il ramo di sviluppo successivo alla 1.0.0 introduce il runtime plugin v3. Il commento nel codice ufficiale specifica che i plugin v2 devono essere ricompilati; secondo il manutentore di KaiHEN Manager, quelli compilati per v3 non si avviano sulla 1.0.0 o precedenti. È una modifica dei sorgenti, non una nuova release. Verificare la disponibilità dei plugin compatibili prima di passare a una futura versione; nessun nuovo firmware supportato dimostrato."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -7279,7 +7283,7 @@
     "name": "Switch Discord Activity",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "1.1.10-s2.3",
+    "version": "1.1.10-s2.3 (release); correzione proposta",
     "status": "Release pubblica",
     "description": "Il port di Pyro1992 aggiorna lo stato Discord con il titolo e l’icona del gioco in corso. Il plugin funziona anche senza overlay.",
     "requirements": "Switch 2 con kaiHEN e connessione Internet. Firmware preciso non dichiarato.",
@@ -7304,6 +7308,10 @@
       {
         "date": "2026-12-31",
         "text": "s2.2 e s2.3 pubblicate; la s2.3 libera sessioni APM ma un test di terzi segnala chiusura del plugin e rollback a s2.2 funzionante. Diagnosi stack senza crash report."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La PR #2 propone di aumentare lo stack del plugin per risolvere la chiusura della s2.3 su kaiHEN 1.0.0. L'autore della proposta dichiara che il plugin modificato rimane in esecuzione sulla propria console; non ha consultato un crash report. La PR è aperta, non integrata: non è una release corretta pubblicata."
       }
     ],
     "cover": "images/covers/projects/switch-discord-activity.svg",
@@ -11055,14 +11063,14 @@
     "name": "MuseNX2",
     "author": "amariscalc",
     "category": "homebrew",
-    "version": "0.6.0 (sorgenti; README preview 0.5.0)",
+    "version": "0.9.0 (sorgenti)",
     "status": "In sviluppo",
     "description": "Un homebrew sperimentale prova a collegare ambienti animati e avatar al servizio Muse. Il codice è compilato per Switch 2, ma non ancora collaudato sulla console.",
     "requirements": "Switch 2 con kaiHEN e hbmenu; firmware numerico non dichiarato. Per collegarsi al servizio Muse occorre un token SDK e un dispositivo Bluetooth per il bridge.",
     "details": "Ambientazioni animate, avatar, conversazioni vocali simulate e bridge di pairing ESP32-S3, Android e macOS in sviluppo.",
     "limits": "Test su PC con server e microfono simulati; nessuna sessione reale Muse o prova su console. Bluetooth nativo e bridge aggiuntivi non collaudati; nessuna release pubblica verificata.",
     "repository": "https://github.com/amariscalc/MuseNX2",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-30",
@@ -11071,6 +11079,10 @@
       {
         "date": "2026-12-30",
         "text": "Il README della preview 0.5.0 descrive conversazioni vocali provate su PC con server e microfono simulati, stanze e avatar personalizzabili. Il commit del 30 dicembre porta il file VERSION a 0.6.0 e aggiunge bridge Android/macOS e tentativi con la radio della console. Non è una release collaudata: audio, microfono, decoder e Bluetooth su Switch 2, oltre a una sessione reale Muse, restano da verificare. Serve un token SDK per il servizio reale; il firmware minimo non è dichiarato."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La documentazione della 0.9.0 descrive chat e conversazioni vocali negli ambienti 3D. L'autore riporta 771 controlli di componenti e 88 prove di interoperabilità con server simulato, oltre a test di robustezza, tutti su computer. Resta una segnalazione del controllo di concorrenza relativo a cJSON. Non sono prove di funzionamento su Switch 2, né una nuova release binaria verificata; firmware minimo non dichiarato."
       }
     ],
     "cover": "images/covers/projects/musenx2.svg",
@@ -11940,5 +11952,28 @@
     ],
     "cover": "images/covers/projects/pulse-forza-horizon-nx2.svg",
     "coverAlt": "Pulse — Forza Horizon su Switch 2"
+  },
+  {
+    "slug": "ns2jb-solanum",
+    "name": "ns2jb — Solanum",
+    "author": "Solanum",
+    "category": "jailbreak",
+    "version": "1.0.0",
+    "checkedAt": "2026-12-31",
+    "status": "Release pubblica (sperimentale)",
+    "description": "La v1.0.0 del fork semi-untethered dichiara l’avvio di kaiHEN offline da SmileBASIC 4 Full e Demo su firmware 23.0.1.",
+    "requirements": "Switch 2 con firmware 23.0.1 e SmileBASIC 4 Full o Demo; computer o telefono per la preparazione iniziale e gli aggiornamenti.",
+    "details": "Edizione semi-untethered di ns2jb. Avvio offline di kaiHEN senza host dopo la preparazione, secondo le note di rilascio. Installer, archivi di salvataggio opzionali e checksum elencati.",
+    "limits": "Non è un nuovo exploit kernel o un CFW persistente. Rischi per NAND e salvataggi; nessun bypass 23.5.0/23.6.0 dimostrato. Pacchetti e test indipendenti non verificati.",
+    "repository": "https://gitlab.com/so1anum/ns2jb",
+    "releases": "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Release v1.0.0 consultata il 31 dicembre: percorso SmileBASIC 4 Full e Demo su 23.0.1, avvio senza host dopo la preparazione. Orario assoluto di pubblicazione non accertato."
+      }
+    ],
+    "cover": "images/covers/projects/ns2jb-solanum.svg",
+    "coverAlt": "ns2jb — Solanum — Percorso semi-untethered"
   }
 ]
