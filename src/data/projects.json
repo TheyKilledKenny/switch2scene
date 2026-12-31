@@ -12283,5 +12283,28 @@
     ],
     "cover": "images/covers/projects/emerald-nx2.svg",
     "coverAlt": "Emerald NX2 — Porting nativo e mondo voxel"
+  },
+  {
+    "slug": "nx2vision",
+    "name": "NX2Vision",
+    "author": "gydisme",
+    "category": "pc-accessori",
+    "version": "Snapshot sorgenti 31/12/2026",
+    "status": "In sviluppo",
+    "description": "Un'estensione sperimentale di NX2Apple trasmette audio, video e comandi in rete locale. Il progetto è una preview dei sorgenti, senza app pronta.",
+    "requirements": "Vision Pro con target visionOS 26, Mac Apple Silicon con Xcode e SDK visionOS, NX2Apple, titolo proprio compatibile con multiplayer locale; iPhone e rete Wi-Fi privata.",
+    "details": "Host visionOS, guest Safari via WebRTC con video, audio e comandi. Profili obiettivo 540p/60 o 720p/30.",
+    "limits": "Nessun pacchetto installabile. Build precedente provata su Vision Pro M2 secondo l'autore; snapshot finale verificato con build non firmata e test sintetici. Nessuna prova completa di gioco a due; manutenzione futura non prevista.",
+    "repository": "https://github.com/gydisme/NX2Vision",
+    "releases": "https://github.com/gydisme/NX2Vision",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Pubblicato snapshot sorgenti dell'estensione indipendente NX2Apple con host visionOS e guest Safari via WebRTC."
+      }
+    ],
+    "cover": "images/covers/projects/nx2vision.svg",
+    "coverAlt": "NX2Vision — Secondo giocatore via Safari"
   }
 ]

@@ -11702,6 +11702,43 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-nx2vision.md",
+      "slug": "nx2vision",
+      "title": "NX2Vision: un Vision Pro e un iPhone per giocare in due",
+      "description": "Un'estensione sperimentale di NX2Apple trasmette audio, video e comandi in rete locale. Il progetto è una preview dei sorgenti, senza app pronta.",
+      "date": "2026-12-31",
+      "category": "pc-accessori",
+      "projects": [
+        "nx2vision"
+      ],
+      "sources": [
+        "https://github.com/gydisme/NX2Vision",
+        "https://github.com/gydisme/NX2Vision/commit/7911ef04d19295508b35ce969523e54f8d9045de",
+        "https://github.com/gydisme/NX2Vision/blob/visionos/README.md",
+        "https://github.com/LNPANDY/NX2Apple/commit/8d13f1071af87a2a6fd60fc5b91427953b451b43"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/gydisme/nx2vision",
+        "https://github.com/lnpandy/nx2apple"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/gydisme/nx2vision",
+          "type": "commit",
+          "identifier": "7911ef04d19295508b35ce969523e54f8d9045de",
+          "url": "https://github.com/gydisme/NX2Vision/commit/7911ef04d19295508b35ce969523e54f8d9045de"
+        },
+        {
+          "repository": "https://github.com/lnpandy/nx2apple",
+          "type": "commit",
+          "identifier": "8d13f1071af87a2a6fd60fc5b91427953b451b43",
+          "url": "https://github.com/LNPANDY/NX2Apple/commit/8d13f1071af87a2a6fd60fc5b91427953b451b43"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-22-nxnative-apple.md",
       "slug": "nxnative-apple",
       "title": "nxnative su Mac, come leggere le prove dei giochi Switch 2",
