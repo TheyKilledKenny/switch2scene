@@ -6936,7 +6936,7 @@
     "limits": "Le prestazioni dipendono da hardware e scena. Le nightly sono sperimentali.",
     "repository": "https://git.magicbean.dev/MagicBeanDev/Longshot",
     "releases": "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/v4.2.0",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "history": [
       {
         "date": "2026-12-18",
@@ -6977,6 +6977,10 @@
       {
         "date": "2026-12-30",
         "text": "Le prerelease 2080 e 2083 del 30 dicembre adattano la gestione della memoria grafica Vulkan alle GPU con poca VRAM e affinano il trasferimento dei dati in base alla velocità PCIe misurata. Il menu nel visore può essere spostato e ridimensionato. Le note non riportano nuovi benchmark e la CI risultava pendente: non è una nuova stabile né una garanzia di funzionamento su GPU da 4 GB."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "La nightly 2116 del 31 dicembre, pubblicata alle 02:33 UTC, aggiunge il rendering separato dell'occhio destro dietro un'opzione sperimentale e una scelta per la visione stereoscopica nel menu VR. Lo strumento per le mod consente inoltre di lavorare con il catalogo, i modelli e le mappe in Blender. Sotto 3,5 GiB di VRAM le impostazioni automatiche riducono la risoluzione di bloom e nebbia volumetrica; le note indicano anche una conversione delle texture più rapida. Non risultano benchmark indipendenti né conferme di compatibilità con tutti i visori. È una prerelease, con CI ancora pendente al momento della consultazione, non una nuova stabile."
       }
     ],
     "cover": "images/covers/projects/longshot.svg",
