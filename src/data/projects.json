@@ -11856,7 +11856,8 @@
       }
     ],
     "cover": "images/covers/projects/nx2phone.svg",
-    "coverAlt": "NX2Phone — Android 17 sulla console"
+    "coverAlt": "NX2Phone — Android 17 sulla console",
+    "releases": "https://github.com/EreCore/NX2Phone"
   },
   {
     "slug": "mafia-ii-nx2",
@@ -11878,6 +11879,7 @@
       }
     ],
     "cover": "images/covers/projects/mafia-ii-nx2.svg",
-    "coverAlt": "Mafia II NX2 — Ricompilazione Xbox 360"
+    "coverAlt": "Mafia II NX2 — Ricompilazione Xbox 360",
+    "releases": "https://github.com/cyberpunkych/mf2_nx2"
   }
 ]
