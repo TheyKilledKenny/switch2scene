@@ -4428,7 +4428,7 @@
       "file": "src/content/news/2026-12-31-kaiclock.md",
       "slug": "kaiclock",
       "title": "KaiClock prepara i profili CPU, GPU e RAM per kaiHEN 1.0",
-      "description": "Il plugin sperimentale distingue i profili Switch 1 e Switch 2, con correzioni al runtime e alle frequenze nei sorgenti 1.2.1.",
+      "description": "KaiClock 1.2.2 è disponibile con pacchetto SD, telemetria aggiornata e controlli più rigorosi delle configurazioni; test su hardware ancora da confermare.",
       "date": "2026-12-31",
       "category": "modding",
       "projects": [
@@ -4437,7 +4437,8 @@
       "sources": [
         "https://github.com/bokalmaga/kaiclock",
         "https://github.com/bokalmaga/kaiclock/commit/0732aa79b92857a05a4af1594753191b4c2de060",
-        "https://github.com/bokalmaga/kaiclock/commit/70f96d19520b00a559fd2798ba0f74a0c5c9ae34"
+        "https://github.com/bokalmaga/kaiclock/commit/70f96d19520b00a559fd2798ba0f74a0c5c9ae34",
+        "https://github.com/bokalmaga/kaiclock/releases/tag/v1.2.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -4455,9 +4456,17 @@
           "type": "commit",
           "identifier": "70f96d19520b00a559fd2798ba0f74a0c5c9ae34",
           "url": "https://github.com/bokalmaga/kaiclock/commit/70f96d19520b00a559fd2798ba0f74a0c5c9ae34"
+        },
+        {
+          "repository": "https://github.com/bokalmaga/kaiclock",
+          "type": "release",
+          "identifier": "v1.2.2",
+          "url": "https://github.com/bokalmaga/kaiclock/releases/tag/v1.2.2"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.2.2"
+      ]
     },
     {
       "file": "src/content/news/2026-12-20-kaidockperf-bokalmaga.md",

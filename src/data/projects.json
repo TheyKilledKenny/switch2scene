@@ -12165,23 +12165,27 @@
     "name": "KaiClock",
     "author": "bokalmaga",
     "category": "modding",
-    "version": "1.2.1 (sorgenti)",
+    "version": "1.2.2",
     "checkedAt": "2026-12-31",
-    "status": "In sviluppo",
-    "description": "Il plugin sperimentale distingue i profili Switch 1 e Switch 2, con correzioni al runtime e alle frequenze nei sorgenti 1.2.1.",
+    "status": "Release pubblica sperimentale",
+    "description": "KaiClock 1.2.2 è disponibile con pacchetto SD, telemetria aggiornata e controlli più rigorosi delle configurazioni; test su hardware ancora da confermare.",
     "requirements": "Switch 2 con firmware 23.0.1, kaiHEN 1.0.0 e libounce; Ultrahand per l'interfaccia prevista.",
-    "details": "Profili CPU/GPU/RAM distinti per Switch 1 e Switch 2 e per gioco; monitoraggio temperatura e batteria con ripristino previsto delle frequenze originali. Correzione Hz/kHz nel commit 1.2.1.",
-    "limits": "Test host dichiarati; verifica su console e pacchetto pubblico 1.2.1 non confermati. Le modifiche delle frequenze possono causare instabilità e surriscaldamento.",
+    "details": "Profili CPU/GPU/RAM distinti per Switch 1 e Switch 2 e per gioco; monitoraggio temperatura e batteria con ripristino previsto delle frequenze originali. Correzione Hz/kHz nel commit 1.2.1. La 1.2.2 riduce le scritture SD della telemetria, valida configurazioni e ritenta cambi di clock falliti.",
+    "limits": "ZIP sorgenti e pacchetto SD elencati; contenuti binari e test su console non verificati indipendentemente. Modificare le frequenze può causare instabilità o surriscaldamento.",
     "repository": "https://github.com/bokalmaga/kaiclock",
     "history": [
       {
         "date": "2026-12-31",
         "text": "Sorgenti adeguati a kaiHEN 1.0; la versione interna 1.2.1 corregge la conversione Hz/kHz. Collaudo su console ancora pendente."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Release 1.2.2 alle 08:43 UTC, con telemetria e controlli di configurazione migliorati; ZIP sorgenti e SD pubblicati."
       }
     ],
     "cover": "images/covers/projects/kaiclock.svg",
     "coverAlt": "KaiClock — Gestione sperimentale delle frequenze",
-    "releases": "https://github.com/bokalmaga/kaiclock"
+    "releases": "https://github.com/bokalmaga/kaiclock/releases/tag/v1.2.2"
   },
   {
     "slug": "bg3-nx2",
