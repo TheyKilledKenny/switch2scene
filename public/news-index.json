@@ -17906,6 +17906,52 @@
       ]
     },
     {
+      "file": "src/content/news/2026-12-31-talnx2.md",
+      "slug": "talnx2",
+      "title": "TalNX2 1.13.0: il cheat menu arriva anche su Ultrahand",
+      "description": "Plugin kaiHEN e applicazione Windows per creare e gestire modifiche ai giochi: la nuova release supporta due ambienti overlay, uno alla volta.",
+      "date": "2026-12-31",
+      "category": "modding",
+      "projects": [
+        "talnx2"
+      ],
+      "sources": [
+        "https://github.com/Talixme/TalNX2",
+        "https://github.com/Talixme/TalNX2/releases/tag/v1.11.0",
+        "https://github.com/Talixme/TalNX2/releases/tag/v1.12.0",
+        "https://github.com/Talixme/TalNX2/releases/tag/v1.13.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/talixme/talnx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/talixme/talnx2",
+          "type": "release",
+          "identifier": "v1.11.0",
+          "url": "https://github.com/Talixme/TalNX2/releases/tag/v1.11.0"
+        },
+        {
+          "repository": "https://github.com/talixme/talnx2",
+          "type": "release",
+          "identifier": "v1.12.0",
+          "url": "https://github.com/Talixme/TalNX2/releases/tag/v1.12.0"
+        },
+        {
+          "repository": "https://github.com/talixme/talnx2",
+          "type": "release",
+          "identifier": "v1.13.0",
+          "url": "https://github.com/Talixme/TalNX2/releases/tag/v1.13.0"
+        }
+      ],
+      "versions": [
+        "v1.11.0",
+        "v1.12.0",
+        "v1.13.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-27-tdu2-nx2.md",
       "slug": "tdu2-nx2",
       "title": "Test Drive Unlimited 2 arriva su Switch 2 con la prima versione pubblica di TDU2-NX2",

@@ -12409,5 +12409,32 @@
     ],
     "cover": "images/covers/projects/ounce-controllers.svg",
     "coverAlt": "Ounce Controllers — Gestione dei controller da PC"
+  },
+  {
+    "slug": "talnx2",
+    "name": "TalNX2",
+    "author": "Talixme",
+    "category": "modding",
+    "version": "1.13.0",
+    "status": "Release pubblica",
+    "description": "Plugin kaiHEN con menu modifiche ai giochi e programma Windows per editor di memoria e trainer.",
+    "requirements": "kaiHEN dal 19/12/2026, nx2-imgui 0.11.0+ oppure kaiHEN 1.0.0+ con Ultrahand 2.7.0+; Python 3.10+ su PC. Firmware numerico non dichiarato nella release.",
+    "details": "1.13.0: menu compatibile con Ultrahand e nx2-imgui, uno alla volta. 1.12.0: adattamento sperimentale dei trainer a revisioni di giochi a 64 bit.",
+    "limits": "Plugin senza password sulla rete locale; rischi di crash e modifiche ai salvataggi. Evitare gioco online; nessuna compatibilità indipendente verificata.",
+    "repository": "https://github.com/Talixme/TalNX2",
+    "releases": "https://github.com/Talixme/TalNX2/releases/tag/v1.13.0",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "1.11.0: menu rinnovato e tentativo di riutilizzo di trainer per altre revisioni."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "1.12.0: adattamento trainer 64 bit; 1.13.0: integrazione Ultrahand e pacchetto ZIP pubblico."
+      }
+    ],
+    "checkedAt": "2026-12-31",
+    "cover": "images/covers/projects/talnx2.svg",
+    "coverAlt": "TalNX2 — Editor memoria e trainer"
   }
 ]
