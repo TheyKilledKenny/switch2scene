@@ -5630,21 +5630,29 @@
     "name": "Akira",
     "author": "chiaki-ng",
     "category": "homebrew",
-    "version": "1.0.9",
+    "version": "1.2.0",
     "status": "Release pubblica",
     "description": "Client Remote Play per PS4 e PS5",
     "requirements": "Switch 2 con ambiente homebrew compatibile, PS4 o PS5 propria e connessione di rete.",
-    "details": "Client non ufficiale basato sul core chiaki-ng, con build dedicata a Switch 2, renderer Vulkan o drako3d e opzioni di streaming.",
+    "details": "Client non ufficiale basato sul core chiaki-ng, con build dedicata a Switch 2, renderer Vulkan o drako3d e opzioni di streaming.\n\nIl 25 dicembre è uscita la versione 1.2.0, con pacchetto ZIP e NRO pubblici. Ripristina i test della dimensione dei pacchetti sulle connessioni Internet: un MTU fisso poteva causare la perdita dei pacchetti video della PS5 e lasciare lo schermo senza immagine. Il 31 dicembre alle 14:38 italiane un nuovo commit introduce nei sorgenti generazione dei fotogrammi facoltativa e frame pacing, con shader e moduli di temporizzazione per i backend grafici. La funzione non fa parte della release 1.2.0. Non sono disponibili misure su Switch 2 che permettano di quantificare il guadagno, né è verificata la compatibilità del nuovo commit con kaiHEN 1.0.0.",
     "limits": "Le build Switch 1 e Switch 2 non sono intercambiabili. Prestazioni e compatibilità dipendono dalla rete e dall'ambiente homebrew; nessun test indipendente effettuato.",
     "repository": "https://github.com/chiaki-ng/akira-ounce",
-    "releases": "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.0.9",
+    "releases": "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.2.0",
     "history": [
       {
         "date": "2026-12-14",
         "text": "Versione 1.0.9: indirizzi, cache immagini e richiesta 1080p per PS4."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Versione 1.2.0: ripristinati i test MTU su Internet per evitare la perdita di pacchetti video PS5."
+      },
+      {
+        "date": "2026-12-31",
+        "text": "Frame generation facoltativa e frame pacing nei sorgenti; non ancora in una release verificata."
       }
     ],
-    "checkedAt": "2026-12-15",
+    "checkedAt": "2026-12-31",
     "cover": "images/covers/projects/akira-ounce.svg",
     "coverAlt": "Akira — Remote Play PlayStation"
   },
@@ -12479,5 +12487,28 @@
     ],
     "cover": "images/covers/projects/nightx2.svg",
     "coverAlt": "nightx2 — Tinta calda e luminosità ridotta"
+  },
+  {
+    "slug": "grrport-nx2",
+    "name": "GRRport-NX2",
+    "author": "BlackDes1",
+    "category": "porting",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il fork di GRRport porta il gioco PS4 su Switch 2 con codice compilato in anticipo e renderer Vulkan. L'autore dichiara 60 FPS in portatile, ma mancano test indipendenti.",
+    "requirements": "Switch 2 con homebrew, propria copia PS4 CUSA01113 01.00 e circa 10 GB su SD; firmware esatto non dichiarato.",
+    "details": "Port nativo del primo Gravity Rush Remastered con Vulkan, FSR 1, giroscopio, touch e vibrazione. Builder Windows/Linux x64 dichiarati provati.",
+    "limits": "60 FPS in portatile dichiarati dall'autore, non test indipendenti. Linux ARM64 provato solo in emulazione; macOS non provato. Asset di release non confermati.",
+    "repository": "https://github.com/BlackDes1/GRRport-NX2",
+    "releases": "https://github.com/BlackDes1/GRRport-NX2",
+    "checkedAt": "2026-12-31",
+    "history": [
+      {
+        "date": "2026-12-31",
+        "text": "Pubblicazione dei sorgenti del port nativo e del builder; 60 FPS dichiarati in modalità portatile."
+      }
+    ],
+    "cover": "images/covers/projects/grrport-nx2.svg",
+    "coverAlt": "GRRport-NX2 — Gravity Rush Remastered"
   }
 ]

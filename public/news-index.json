@@ -279,7 +279,9 @@
       "sources": [
         "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.0.9",
         "https://github.com/chiaki-ng/akira",
-        "https://github.com/chiaki-ng/akira/compare/v1.0.8...v1.0.9"
+        "https://github.com/chiaki-ng/akira/compare/v1.0.8...v1.0.9",
+        "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.2.0",
+        "https://github.com/chiaki-ng/akira-ounce/commit/ea16593015ee06037099bd107fc3860c6e9682d8"
       ],
       "eventIds": [],
       "repositories": [
@@ -292,10 +294,23 @@
           "type": "release",
           "identifier": "v1.0.9",
           "url": "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.0.9"
+        },
+        {
+          "repository": "https://github.com/chiaki-ng/akira-ounce",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/chiaki-ng/akira-ounce/releases/tag/v1.2.0"
+        },
+        {
+          "repository": "https://github.com/chiaki-ng/akira-ounce",
+          "type": "commit",
+          "identifier": "ea16593015ee06037099bd107fc3860c6e9682d8",
+          "url": "https://github.com/chiaki-ng/akira-ounce/commit/ea16593015ee06037099bd107fc3860c6e9682d8"
         }
       ],
       "versions": [
-        "v1.0.9"
+        "v1.0.9",
+        "v1.2.0"
       ]
     },
     {
@@ -3283,6 +3298,38 @@
         "https://github.com/megaslavman/grok-nx-2"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2026-12-31-grrport-nx2.md",
+      "slug": "grrport-nx2",
+      "title": "Gravity Rush Remastered arriva su Switch 2 con GRRport-NX2",
+      "description": "Il fork di GRRport porta il gioco PS4 su Switch 2 con codice compilato in anticipo e renderer Vulkan. L'autore dichiara 60 FPS in portatile, ma mancano test indipendenti.",
+      "date": "2026-12-31",
+      "category": "porting",
+      "projects": [
+        "grrport-nx2"
+      ],
+      "sources": [
+        "https://github.com/BlackDes1/GRRport-NX2",
+        "https://github.com/BlackDes1/GRRport-NX2/commit/e893eb8a1258ef5cc01ee7d7a85baeccf9adfa98",
+        "https://github.com/junminlee2004/GRRport",
+        "https://github.com/203Null/GR2port-NX2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/203null/gr2port-nx2",
+        "https://github.com/blackdes1/grrport-nx2",
+        "https://github.com/junminlee2004/grrport"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/blackdes1/grrport-nx2",
+          "type": "commit",
+          "identifier": "e893eb8a1258ef5cc01ee7d7a85baeccf9adfa98",
+          "url": "https://github.com/BlackDes1/GRRport-NX2/commit/e893eb8a1258ef5cc01ee7d7a85baeccf9adfa98"
+        }
+      ],
       "versions": []
     },
     {
