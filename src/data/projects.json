@@ -12433,15 +12433,19 @@
     "status": "In sviluppo",
     "description": "Un'estensione sperimentale di NX2Apple trasmette audio, video e comandi in rete locale. Il progetto è una preview dei sorgenti, senza app pronta.",
     "requirements": "Vision Pro con target visionOS 26, Mac Apple Silicon con Xcode e SDK visionOS, NX2Apple, titolo proprio compatibile con multiplayer locale; iPhone e rete Wi-Fi privata.",
-    "details": "Host visionOS, guest Safari via WebRTC con video, audio e comandi. Profili obiettivo 540p/60 o 720p/30.",
+    "details": "Host visionOS, guest Safari via WebRTC con video, audio e comandi. Profili obiettivo 540p/60 o 720p/30. La PR 1, integrata il 31 dicembre alle 13:57 italiane, estende l'idea all'iPhone come host: un secondo giocatore può collegarsi da Safari, con inviti AirDrop e menu localizzato. Il trasporto è condiviso con Vision Pro. L'autore riferisce una build iOS non firmata, controlli del menu in simulatore e test di loopback WebKit con input simulato. Non è stato provato il multiplayer fisico né l'installazione firmata di questa revisione. Restano sorgenti sperimentali, non un'app pronta da scaricare.",
     "limits": "Nessun pacchetto installabile. Build precedente provata su Vision Pro M2 secondo l'autore; snapshot finale verificato con build non firmata e test sintetici. Nessuna prova completa di gioco a due; manutenzione futura non prevista.",
     "repository": "https://github.com/gydisme/NX2Vision",
     "releases": "https://github.com/gydisme/NX2Vision",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-31",
         "text": "Pubblicato snapshot sorgenti dell'estensione indipendente NX2Apple con host visionOS e guest Safari via WebRTC."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La PR 1, integrata il 31 dicembre alle 13:57 italiane, estende l'idea all'iPhone come host: un secondo giocatore può collegarsi da Safari, con inviti AirDrop e menu localizzato. Il trasporto è condiviso con Vision Pro. L'autore riferisce una build iOS non firmata, controlli del menu in simulatore e test di loopback WebKit con input simulato. Non è stato provato il multiplayer fisico né l'installazione firmata di questa revisione. Restano sorgenti sperimentali, non un'app pronta da scaricare."
       }
     ],
     "cover": "images/covers/projects/nx2vision.svg",

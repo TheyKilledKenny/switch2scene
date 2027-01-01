@@ -12148,7 +12148,8 @@
         "https://github.com/gydisme/NX2Vision",
         "https://github.com/gydisme/NX2Vision/commit/7911ef04d19295508b35ce969523e54f8d9045de",
         "https://github.com/gydisme/NX2Vision/blob/visionos/README.md",
-        "https://github.com/LNPANDY/NX2Apple/commit/8d13f1071af87a2a6fd60fc5b91427953b451b43"
+        "https://github.com/LNPANDY/NX2Apple/commit/8d13f1071af87a2a6fd60fc5b91427953b451b43",
+        "https://github.com/gydisme/NX2Vision/pull/1"
       ],
       "eventIds": [],
       "repositories": [
@@ -12167,6 +12168,12 @@
           "type": "commit",
           "identifier": "8d13f1071af87a2a6fd60fc5b91427953b451b43",
           "url": "https://github.com/LNPANDY/NX2Apple/commit/8d13f1071af87a2a6fd60fc5b91427953b451b43"
+        },
+        {
+          "repository": "https://github.com/gydisme/nx2vision",
+          "type": "pull",
+          "identifier": "1",
+          "url": "https://github.com/gydisme/NX2Vision/pull/1"
         }
       ],
       "versions": []
