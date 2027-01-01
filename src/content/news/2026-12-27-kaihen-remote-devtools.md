@@ -5,7 +5,7 @@ description: "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un pl
 date: "2026-12-27"
 category: homebrew
 projects: ["kaihen-remote-devtools"]
-sources: ["https://github.com/ItsNerisma/kaihen-remote-devtools","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-notify-lib","https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a"]
+sources: ["https://github.com/ItsNerisma/kaihen-remote-devtools","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-notify-lib","https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a"]
 cover: "images/covers/news/kaihen-remote-devtools.svg"
 coverAlt: "kaiHEN Remote DevTools — Plugin e schermate dal PC"
 ---
@@ -37,3 +37,9 @@ Le notifiche arrivano da sw2-notify-lib, libreria C dello stesso autore utilizza
 La release pubblicata il 30 dicembre alle 09:22 UTC aggiunge sequenze di input con pulsanti, stick e attese, utili per riprodurre problemi in modo ripetibile. Il client può esaminare codice e dati dell'applicazione in esecuzione e campionare intervalli di memoria; la memoria heap non è leggibile e il comando per l'heap FS è disabilitato. Il monitor mostra il carico dei core accessibili al plugin: serve kaiHEN 1.0.0 o successivo e il runtime multicore per avere una visione completa. Per le altre funzioni il README indica almeno il commit 4ca9fe7 di kaiHEN e Node.js 22 sul PC. Sono pubblicati il plugin NSO e il pacchetto del client; non abbiamo provato i binari. Mancano ancora i crash report. Il servizio non ha autenticazione, quindi va confinato a una rete fidata.
 
 [Release 0.4.0](https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0) · [Fonte 2](https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a)
+
+## Aggiornamento del 1° gennaio 2027 — La 0.4.1 corregge il controller virtuale nelle app a un giocatore
+
+La release del 1° gennaio alle 17:23 italiane corregge il rifiuto del controller virtuale nelle applicazioni che accettano un solo giocatore. Se necessario, il plugin spegne il controller fisico del giocatore 1 e segnala l'operazione; se lo slot resta indisponibile, non invia input. L'autore dichiara una prova con un controller wireless, ma non con controller USB, una coppia di Joy-Con o un gioco commerciale. Sono disponibili il plugin NSO e il client TGZ, entrambi da aggiornare; la build usa kaiHEN 1.0.0. Il firmware numerico non è indicato per questa prova. Il servizio resta senza autenticazione: usarlo solo su reti fidate.
+
+[Release 0.4.1](https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1) · [Modifiche ai sorgenti](https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a)

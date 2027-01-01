@@ -6292,7 +6292,9 @@
         "https://github.com/ItsNerisma/sw2-notify-lib",
         "https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0",
         "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0",
-        "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a"
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a",
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1",
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a"
       ],
       "eventIds": [],
       "repositories": [
@@ -6329,13 +6331,26 @@
           "type": "commit",
           "identifier": "47adf122a313dcbdf87021e06cfaaede0cc1579a",
           "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/kaihen-remote-devtools",
+          "type": "release",
+          "identifier": "v0.4.1",
+          "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/kaihen-remote-devtools",
+          "type": "commit",
+          "identifier": "590b5014fc071582ad549fe3bd74a83c95b37c9a",
+          "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a"
         }
       ],
       "versions": [
         "v0.1.0",
         "v0.2.0",
         "v0.3.0",
-        "v0.4.0"
+        "v0.4.0",
+        "v0.4.1"
       ]
     },
     {
@@ -13008,7 +13023,9 @@
         "https://github.com/appleforever11/orbit-switch/commit/1dc388a612ef6c312ca5cc2ee75373dfc66ee883",
         "https://github.com/appleforever11/orbit-switch/commit/60d104b1ed1fe9d67c8fbac2b1af049e737df373",
         "https://github.com/appleforever11/orbit-switch/releases/tag/v2.1.0",
-        "https://github.com/appleforever11/orbit-switch/commit/5f5f1b87d1a085e50380558de8813cf3d14c651a"
+        "https://github.com/appleforever11/orbit-switch/commit/5f5f1b87d1a085e50380558de8813cf3d14c651a",
+        "https://github.com/appleforever11/orbit-switch/releases/tag/v2.1.1",
+        "https://github.com/appleforever11/orbit-switch/commit/df76f5b797b8a65d9e1fa4de3093aefbce479b17"
       ],
       "eventIds": [],
       "repositories": [
@@ -13086,6 +13103,18 @@
           "type": "commit",
           "identifier": "5f5f1b87d1a085e50380558de8813cf3d14c651a",
           "url": "https://github.com/appleforever11/orbit-switch/commit/5f5f1b87d1a085e50380558de8813cf3d14c651a"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "release",
+          "identifier": "v2.1.1",
+          "url": "https://github.com/appleforever11/orbit-switch/releases/tag/v2.1.1"
+        },
+        {
+          "repository": "https://github.com/appleforever11/orbit-switch",
+          "type": "commit",
+          "identifier": "df76f5b797b8a65d9e1fa4de3093aefbce479b17",
+          "url": "https://github.com/appleforever11/orbit-switch/commit/df76f5b797b8a65d9e1fa4de3093aefbce479b17"
         }
       ],
       "versions": [
@@ -13093,7 +13122,8 @@
         "v0.2.2",
         "v1.2.0",
         "v2.0.1",
-        "v2.1.0"
+        "v2.1.0",
+        "v2.1.1"
       ]
     },
     {

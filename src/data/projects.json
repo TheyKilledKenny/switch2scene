@@ -7934,14 +7934,14 @@
     "name": "Orbit",
     "category": "pc-accessori",
     "author": "appleforever11",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "status": "Release pubblica",
     "description": "Orbit raccoglie in una finestra la galleria 3D, i trasferimenti USB e le copie delle esportazioni di JKSV e Checkpoint. È disponibile anche per Linux.",
     "requirements": "PC con piattaforma supportata, Switch 2 con kaiHEN e servizio Orbit compatibile; firmware numerico non indicato.",
-    "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB. La 1.2.0 aggiunge registrazione MP4, replay e 25 strumenti MCP con permessi distinti. La release 2.0.1 aggiunge configurazione guidata, demo, modello 3D aggiornato e pacchetti Linux AppImage, ZIP e DEB. La release stabile 2.1.0, pubblicata il 1° gennaio alle 03:17 italiane, amplia la gestione della console con collegamento USB-C o Wi-Fi, controllo remoto con video e audio stereo, controller e touch, gestione file e ripristino delle installazioni interrotte. La documentazione indica pacchetti macOS e Linux; un commit successivo riguarda i feed di aggiornamento firmati per Mac Intel e Apple Silicon. Non tutte le funzionalità sono necessariamente disponibili su ogni piattaforma. Serve una console con kaiHEN e servizio Orbit compatibile; il firmware numerico non è indicato nel materiale di questa versione. Nessuna prova indipendente.",
+    "details": "Orbit 0.2.2 trasferisce e verifica più file a blocchi senza il vecchio limite di 128 MiB. La 1.2.0 aggiunge registrazione MP4, replay e 25 strumenti MCP con permessi distinti. La release 2.0.1 aggiunge configurazione guidata, demo, modello 3D aggiornato e pacchetti Linux AppImage, ZIP e DEB. La release stabile 2.1.0, pubblicata il 1° gennaio alle 03:17 italiane, amplia la gestione della console con collegamento USB-C o Wi-Fi, controllo remoto con video e audio stereo, controller e touch, gestione file e ripristino delle installazioni interrotte. La documentazione indica pacchetti macOS e Linux; un commit successivo riguarda i feed di aggiornamento firmati per Mac Intel e Apple Silicon. Non tutte le funzionalità sono necessariamente disponibili su ogni piattaforma. Serve una console con kaiHEN e servizio Orbit compatibile; il firmware numerico non è indicato nel materiale di questa versione. Nessuna prova indipendente. La release pubblicata il 1° gennaio alle 17:05 italiane riguarda il programma desktop: i componenti console sono invariati rispetto alla 2.1.0. Su macOS Orbit può ricordare le autorizzazioni estese per sessioni verificate di ChatGPT, ZCode e Claude Desktop, mentre i profili limitati restano tali. L'autorizzazione estesa comprende anche scritture sulla microSD e controllo remoto; concederla solo ad applicazioni fidate. L'autore dichiara una prova su Mac Apple Silicon e Switch 2, limitata alla verifica dei permessi e all'attivazione e rilascio del controllo, senza pressioni di pulsanti né scritture sulla scheda. L'API elenca pacchetti Mac Intel e ARM, Linux, due NRO e checksum; nessuna verifica indipendente dei binari. La modifica dei permessi non riguarda Linux.",
     "limits": "L’accesso USB da Linux su console fisica resta da verificare. Le copie di JKSV e Checkpoint riguardano salvataggi già esportati. L'autore segnala stalli a 1080p durante i trasferimenti; consiglia 720p60.",
     "repository": "https://github.com/appleforever11/orbit-switch",
-    "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v2.1.0",
+    "releases": "https://github.com/appleforever11/orbit-switch/releases/tag/v2.1.1",
     "checkedAt": "2027-01-01",
     "history": [
       {
@@ -7971,6 +7971,10 @@
       {
         "date": "2027-01-01",
         "text": "La release stabile 2.1.0, pubblicata il 1° gennaio alle 03:17 italiane, amplia la gestione della console con collegamento USB-C o Wi-Fi, controllo remoto con video e audio stereo, controller e touch, gestione file e ripristino delle installazioni interrotte. La documentazione indica pacchetti macOS e Linux; un commit successivo riguarda i feed di aggiornamento firmati per Mac Intel e Apple Silicon. Non tutte le funzionalità sono necessariamente disponibili su ogni piattaforma. Serve una console con kaiHEN e servizio Orbit compatibile; il firmware numerico non è indicato nel materiale di questa versione. Nessuna prova indipendente."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release pubblicata il 1° gennaio alle 17:05 italiane riguarda il programma desktop: i componenti console sono invariati rispetto alla 2.1.0. Su macOS Orbit può ricordare le autorizzazioni estese per sessioni verificate di ChatGPT, ZCode e Claude Desktop, mentre i profili limitati restano tali. L'autorizzazione estesa comprende anche scritture sulla microSD e controllo remoto; concederla solo ad applicazioni fidate. L'autore dichiara una prova su Mac Apple Silicon e Switch 2, limitata alla verifica dei permessi e all'attivazione e rilascio del controllo, senza pressioni di pulsanti né scritture sulla scheda. L'API elenca pacchetti Mac Intel e ARM, Linux, due NRO e checksum; nessuna verifica indipendente dei binari. La modifica dei permessi non riguarda Linux."
       }
     ],
     "cover": "images/covers/projects/orbit-switch.svg",
@@ -10005,15 +10009,15 @@
     "name": "kaiHEN Remote DevTools",
     "category": "homebrew",
     "author": "ItsNerisma",
-    "version": "0.4.0",
-    "status": "In sviluppo",
+    "version": "0.4.1",
+    "status": "Release pubblica",
     "description": "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un plugin può riavviarlo dal computer e catturare una schermata del gioco o della HOME senza passare ogni volta dai menu della console.",
     "requirements": "kaiHEN almeno commit 4ca9fe7; monitor CPU richiede 1.0.0 o successivo. Node.js 22+ sul PC.",
-    "details": "Il progetto di ItsNerisma abbina un plugin per Switch 2 a un programma da terminale. Dal PC si possono controllare i plugin in esecuzione e trasferire file sulla microSD. I comandi consentono anche di cancellare intere cartelle.",
+    "details": "Il progetto di ItsNerisma abbina un plugin per Switch 2 a un programma da terminale. Dal PC si possono controllare i plugin in esecuzione e trasferire file sulla microSD. I comandi consentono anche di cancellare intere cartelle. La release del 1° gennaio alle 17:23 italiane corregge il rifiuto del controller virtuale nelle applicazioni che accettano un solo giocatore. Se necessario, il plugin spegne il controller fisico del giocatore 1 e segnala l'operazione; se lo slot resta indisponibile, non invia input. L'autore dichiara una prova con un controller wireless, ma non con controller USB, una coppia di Joy-Con o un gioco commerciale. Sono disponibili il plugin NSO e il client TGZ, entrambi da aggiornare; la build usa kaiHEN 1.0.0. Il firmware numerico non è indicato per questa prova. Il servizio resta senza autenticazione: usarlo solo su reti fidate.",
     "limits": "Il servizio accetta comandi senza autenticazione. Chi riesce a raggiungerlo sulla rete può controllarlo. L’autore raccomanda di usarlo soltanto su reti fidate.",
     "repository": "https://github.com/ItsNerisma/kaihen-remote-devtools",
-    "releases": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-27",
@@ -10026,6 +10030,10 @@
       {
         "date": "2026-12-30",
         "text": "La release pubblicata il 30 dicembre alle 09:22 UTC aggiunge sequenze di input con pulsanti, stick e attese, utili per riprodurre problemi in modo ripetibile. Il client può esaminare codice e dati dell'applicazione in esecuzione e campionare intervalli di memoria; la memoria heap non è leggibile e il comando per l'heap FS è disabilitato. Il monitor mostra il carico dei core accessibili al plugin: serve kaiHEN 1.0.0 o successivo e il runtime multicore per avere una visione completa. Per le altre funzioni il README indica almeno il commit 4ca9fe7 di kaiHEN e Node.js 22 sul PC. Sono pubblicati il plugin NSO e il pacchetto del client; non abbiamo provato i binari. Mancano ancora i crash report. Il servizio non ha autenticazione, quindi va confinato a una rete fidata."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release del 1° gennaio alle 17:23 italiane corregge il rifiuto del controller virtuale nelle applicazioni che accettano un solo giocatore. Se necessario, il plugin spegne il controller fisico del giocatore 1 e segnala l'operazione; se lo slot resta indisponibile, non invia input. L'autore dichiara una prova con un controller wireless, ma non con controller USB, una coppia di Joy-Con o un gioco commerciale. Sono disponibili il plugin NSO e il client TGZ, entrambi da aggiornare; la build usa kaiHEN 1.0.0. Il firmware numerico non è indicato per questa prova. Il servizio resta senza autenticazione: usarlo solo su reti fidate."
       }
     ],
     "cover": "images/covers/projects/kaihen-remote-devtools.svg",
