@@ -5,7 +5,7 @@ description: "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere 
 date: "2026-12-29"
 category: homebrew
 projects: ["sw2-home-tiles"]
-sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0","https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1","https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9"]
+sources: ["https://github.com/ItsNerisma/sw2-home-tiles","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.1.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0","https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1","https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9","https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.1","https://github.com/ItsNerisma/sw2-home-tiles/commit/ad4ad566f68f2e6d477d833f9805b4ec90410bbf"]
 cover: "images/covers/news/sw2-home-tiles.svg"
 coverAlt: "sw2-home-tiles — Una tessera per ogni app"
 ---
@@ -45,3 +45,9 @@ La release del 30 dicembre alle 09:46 UTC introduce un ordine personalizzato opz
 Le note ufficiali della 0.4.0, pubblicata il 30 dicembre alle 12:15 UTC (precisazione rispetto all'orario riportato sopra), confermano anche l'eliminazione di un'app senza cancellare gli altri file della sua cartella, l'avvio senza scelta utente e l'aggiornamento delle release successive dal gestore. La 0.4.0 va installata manualmente; il gestore può scaricare e verificare una versione successiva e conserva una copia del plugin precedente. Gli asset elencati sono NSO e NRO. Restano i requisiti firmware 23.0.1 e kaiHEN main recente; nessun test indipendente.
 
 [Note della release](https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0) · [Precisazione nella documentazione](https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9)
+
+## Aggiornamento del 1° gennaio 2027 — Home Tiles 0.5.1 e compatibilità kaiHEN
+
+La release 0.5.1, pubblicata alle 18:49 italiane, introduce un gestore ridisegnato, l'ordinamento comune di giochi e homebrew, il ripristino dell'ordine per ultima esecuzione e il riconoscimento automatico del gioco nativo necessario per creare le tessere. L'ordine della HOME viene conservato al riavvio. La release elenca il plugin NSO e il gestore NRO. Le note indicano firmware 23.0.1 e una build recente di kaiHEN main. Un commit successivo, delle 19:04, sostituisce la libreria del fork okaihen con quella di kaiHEN 1.0.0 ufficiale: il nuovo codice usa il protocollo di avvio plugin 2, mentre main dal 30 dicembre usa il 3. L'autore avverte che queste build main rifiutano i plugin compilati per la 1.0.0. Non attribuiamo questa modifica al binario pubblicato prima del commit; non risultano test indipendenti. Restano i rischi per il database titoli.
+
+[Release 0.5.1](https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.1) · [Modifica successiva](https://github.com/ItsNerisma/sw2-home-tiles/commit/ad4ad566f68f2e6d477d833f9805b4ec90410bbf)

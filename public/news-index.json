@@ -7849,7 +7849,9 @@
         "https://github.com/MEGASLAVMAN/LinkPC-NX2",
         "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.2",
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
-        "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.1"
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.1",
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.3.0",
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2/commit/96a1c98a1a07896b0339f674da883c11a50f0b3d"
       ],
       "eventIds": [],
       "repositories": [
@@ -7868,11 +7870,24 @@
           "type": "release",
           "identifier": "v0.2.1",
           "url": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.1"
+        },
+        {
+          "repository": "https://github.com/megaslavman/linkpc-nx2",
+          "type": "release",
+          "identifier": "v0.3.0",
+          "url": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.3.0"
+        },
+        {
+          "repository": "https://github.com/megaslavman/linkpc-nx2",
+          "type": "commit",
+          "identifier": "96a1c98a1a07896b0339f674da883c11a50f0b3d",
+          "url": "https://github.com/MEGASLAVMAN/LinkPC-NX2/commit/96a1c98a1a07896b0339f674da883c11a50f0b3d"
         }
       ],
       "versions": [
         "v0.2.1",
-        "v0.2.2"
+        "v0.2.2",
+        "v0.3.0"
       ]
     },
     {
@@ -8552,6 +8567,35 @@
         "01.000.003",
         "01.000.004"
       ]
+    },
+    {
+      "file": "src/content/news/2027-01-01-mega-overlay-nx2.md",
+      "slug": "mega-overlay-nx2",
+      "title": "Mega Overlay NX2 riunisce statistiche, plugin e chat in un pannello",
+      "description": "Un nuovo overlay per kaiHEN con statistiche, gestione delle app e conversazioni con agenti AI tramite un ponte Windows.",
+      "date": "2027-01-01",
+      "category": "homebrew",
+      "projects": [
+        "mega-overlay-nx2"
+      ],
+      "sources": [
+        "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2",
+        "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/commit/a0b8e079cefa6023e48937d76139667fb7041427",
+        "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/blob/main/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/megaslavman/mega-overlay-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/megaslavman/mega-overlay-nx2",
+          "type": "commit",
+          "identifier": "a0b8e079cefa6023e48937d76139667fb7041427",
+          "url": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/commit/a0b8e079cefa6023e48937d76139667fb7041427"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-06-melonds-nx2-11-online-microfono.md",
@@ -14753,6 +14797,35 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-plaza-nx2.md",
+      "slug": "plaza-nx2",
+      "title": "Plaza-NX2 sperimenta un launcher homebrew personalizzabile",
+      "description": "Sei layout, preferiti, cartelle virtuali e strumenti contestuali: il nuovo ramo è ancora un prototipo verificato su PC.",
+      "date": "2027-01-01",
+      "category": "homebrew",
+      "projects": [
+        "plaza-nx2"
+      ],
+      "sources": [
+        "https://github.com/JULEKYO/PlazaNX2",
+        "https://github.com/JULEKYO/PlazaNX2/commit/4fd6a4f3608fa1487a8adbaa6f4f330bab009e31",
+        "https://github.com/JULEKYO/PlazaNX2/blob/main/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/julekyo/plazanx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/julekyo/plazanx2",
+          "type": "commit",
+          "identifier": "4fd6a4f3608fa1487a8adbaa6f4f330bab009e31",
+          "url": "https://github.com/JULEKYO/PlazaNX2/commit/4fd6a4f3608fa1487a8adbaa6f4f330bab009e31"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-29-pokedaisy-nx2.md",
       "slug": "pokedaisy-nx2",
       "title": "PokeDaisy NX2 0.1.1: arriva anche l'emulazione Nintendo 3DS",
@@ -17394,7 +17467,9 @@
         "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.3.0",
         "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0",
         "https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1",
-        "https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9"
+        "https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9",
+        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.1",
+        "https://github.com/ItsNerisma/sw2-home-tiles/commit/ad4ad566f68f2e6d477d833f9805b4ec90410bbf"
       ],
       "eventIds": [],
       "repositories": [
@@ -17430,12 +17505,25 @@
           "type": "commit",
           "identifier": "380102941b618dc95755bf10bee8ae8b9fe6d6c9",
           "url": "https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "release",
+          "identifier": "v0.5.1",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.1"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "commit",
+          "identifier": "ad4ad566f68f2e6d477d833f9805b4ec90410bbf",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/commit/ad4ad566f68f2e6d477d833f9805b4ec90410bbf"
         }
       ],
       "versions": [
         "v0.1.0",
         "v0.3.0",
-        "v0.4.0"
+        "v0.4.0",
+        "v0.5.1"
       ]
     },
     {

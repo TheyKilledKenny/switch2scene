@@ -10560,15 +10560,15 @@
     "name": "sw2-home-tiles",
     "category": "homebrew",
     "author": "ItsNerisma",
-    "version": "0.4.0",
+    "version": "0.5.1 (release; modifica successiva nei sorgenti)",
     "status": "In sviluppo",
     "description": "Con sw2-home-tiles 0.1.0 ogni applicazione compatibile può avere un nome e una propria icona sulla HOME. Per riaprirla non serve più passare ogni volta dal menu homebrew.",
-    "requirements": "Firmware 23.0.1 e build recente kaiHEN main; compatibilità con 1.0.0 non esplicitamente testata nelle note.",
-    "details": "La 0.4.0 aggiunge ordine personalizzato, eliminazione app senza rimuovere i file associati e aggiornamento dal gestore per le release successive; avvio senza selezione utente. Installazione manuale della 0.4.0.",
+    "requirements": "Firmware 23.0.1 nelle note della release 0.5.1; build recente kaiHEN main per il pacchetto pubblicato. Sorgenti successivi compilati per kaiHEN 1.0.0 ufficiale, non per main dal 30 dicembre (protocollo plugin diverso).",
+    "details": "0.5.1: interfaccia del gestore ridisegnata, ordinamento comune giochi/homebrew, ripristino ordine, rilevamento automatico del titolo nativo e mantenimento dell’ordine al riavvio. Successivo commit cambia libreria plugin da okaihen a kaiHEN 1.0.0. Non verificato in un nuovo binario.",
     "limits": "Il rilevamento di un programma durante la scansione non garantisce che la sua icona sia stata creata. Non sono disponibili prove indipendenti su tutte le applicazioni. Scrive nel database titoli: backup della configurazione consigliato; il contenuto resta installato dopo lo spegnimento.",
     "repository": "https://github.com/ItsNerisma/sw2-home-tiles",
-    "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.4.0",
-    "checkedAt": "2026-12-31",
+    "releases": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.1",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-29",
@@ -10589,6 +10589,10 @@
       {
         "date": "2026-12-31",
         "text": "Le note ufficiali della 0.4.0, pubblicata il 30 dicembre alle 12:15 UTC (precisazione rispetto all'orario riportato sopra), confermano anche l'eliminazione di un'app senza cancellare gli altri file della sua cartella, l'avvio senza scelta utente e l'aggiornamento delle release successive dal gestore. La 0.4.0 va installata manualmente; il gestore può scaricare e verificare una versione successiva e conserva una copia del plugin precedente. Gli asset elencati sono NSO e NRO. Restano i requisiti firmware 23.0.1 e kaiHEN main recente; nessun test indipendente."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release 0.5.1, pubblicata alle 18:49 italiane, introduce un gestore ridisegnato, l'ordinamento comune di giochi e homebrew, il ripristino dell'ordine per ultima esecuzione e il riconoscimento automatico del gioco nativo necessario per creare le tessere. L'ordine della HOME viene conservato al riavvio. La release elenca il plugin NSO e il gestore NRO. Le note indicano firmware 23.0.1 e una build recente di kaiHEN main. Un commit successivo, delle 19:04, sostituisce la libreria del fork okaihen con quella di kaiHEN 1.0.0 ufficiale: il nuovo codice usa il protocollo di avvio plugin 2, mentre main dal 30 dicembre usa il 3. L'autore avverte che queste build main rifiutano i plugin compilati per la 1.0.0. Non attribuiamo questa modifica al binario pubblicato prima del commit; non risultano test indipendenti. Restano i rischi per il database titoli."
       }
     ],
     "cover": "images/covers/projects/sw2-home-tiles.svg",
@@ -11495,19 +11499,23 @@
     "name": "LinkPC NX2 / DropLink",
     "category": "homebrew",
     "author": "MEGASLAVMAN",
-    "version": "0.2.2 (prerelease)",
+    "version": "0.3.0 (prerelease)",
     "status": "Prerelease sperimentale",
     "description": "Il nuovo strumento complementare a GameNativePC NX2 trasferisce cartelle sulla LAN e controlla i blocchi con SHA-256.",
-    "requirements": "Switch 2 con homebrew/libounce e hbmenu, PC Windows e rete locale fidata; firmware numerico non specificato.",
-    "details": "Coppia LinkPC NRO e DropLink EXE, trasferimenti a blocchi da 4 MB con verifica SHA-256 e ripresa, FTP opzionale. La prerelease 0.2.2 cambia la generazione del codice di abbinamento dopo segnalazioni di ripetizione. 23 test FTP e 20 di invio passati sul PC secondo l'autore.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0 e hbmenu, Windows 10/11, rete locale fidata; firmware numerico non specificato.",
+    "details": "Coppia LinkPC NRO e DropLink EXE, trasferimenti a blocchi SHA-256 e ripresa, FTP opzionale. La 0.3.0 aggiunge coda, cronologia, pausa/ripresa e suoni. ZIP indicato nelle note, asset release vuoti; test PC dichiarati, prova nuova versione su console non confermata.",
     "limits": "Il nuovo codice non è ancora testato su console; il trasferimento reale dichiarato era di soli 32 MB in una versione precedente. FTP accede all'intera SD; traffico non cifrato, solo LAN fidata. Cartelle vuote possono apparire con data 1970.",
     "repository": "https://github.com/MEGASLAVMAN/LinkPC-NX2",
-    "releases": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.2",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.3.0",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-30",
         "text": "Coppia LinkPC NRO e DropLink EXE, trasferimenti a blocchi da 4 MB con verifica SHA-256 e ripresa, FTP opzionale. La prerelease 0.2.2 cambia la generazione del codice di abbinamento dopo segnalazioni di ripetizione. 23 test FTP e 20 di invio passati sul PC secondo l'autore."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La prerelease del 1° gennaio alle 18:53 italiane aggiunge coda di cartelle, pausa e ripresa tra blocchi, cronologia, suggerimento del nome della cartella e suoni. Il progetto prevede l'inserimento dei giochi trasferiti nella lista di GameNativePC. Richiede kaiHEN 1.0.0, Windows 10 o 11 e rete locale; ricevitore e client devono avere la stessa versione. Le note rimandano allo ZIP nel repository, non a un asset allegato alla release. L'autore dichiara test su PC; pausa, suoni e lista GameNativePC non sono ancora confermati su console. Il traffico non è cifrato: usare solo reti fidate."
       }
     ],
     "cover": "images/covers/projects/linkpc-nx2.svg",
@@ -13179,5 +13187,51 @@
     ],
     "cover": "images/covers/projects/versionedit.svg",
     "coverAlt": "VersionEdit — Editor delle versioni richieste"
+  },
+  {
+    "slug": "mega-overlay-nx2",
+    "name": "Mega Overlay NX2",
+    "author": "MEGASLAVMAN",
+    "category": "homebrew",
+    "version": "0.1.0",
+    "status": "In sviluppo",
+    "description": "Un nuovo overlay per kaiHEN con statistiche, gestione delle app e conversazioni con agenti AI tramite un ponte Windows.",
+    "requirements": "kaiHEN 1.0.0, Ultrahand 2.7.0 con nx-ovlloader, plugin Grok NX 2 adattato a kaiHEN 1.0.0; ponte Windows per la chat. Firmware numerico non indicato.",
+    "details": "Pannello laterale con FPS/RAM, app, plugin, impostazioni e chat con agenti AI su PC. ZIP 0.1.0 presente nel repository (570071 byte), non verificato internamente.",
+    "limits": "Interfaccia portoghese; FPS/RAM non visibili in tutti i programmi; la chat richiede il ponte e account propri. Compatibilità plugin e prove indipendenti su console non confermate.",
+    "repository": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2",
+    "releases": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Pannello laterale con FPS/RAM, app, plugin, impostazioni e chat con agenti AI su PC. ZIP 0.1.0 presente nel repository (570071 byte), non verificato internamente."
+      }
+    ],
+    "cover": "images/covers/projects/mega-overlay-nx2.svg",
+    "coverAlt": "Mega Overlay NX2 — Statistiche, app e plugin"
+  },
+  {
+    "slug": "plaza-nx2",
+    "name": "Plaza-NX2",
+    "author": "JULEKYO",
+    "category": "homebrew",
+    "version": "R15 (sorgenti)",
+    "status": "In sviluppo",
+    "description": "Sei layout, preferiti, cartelle virtuali e strumenti contestuali: il nuovo ramo è ancora un prototipo verificato su PC.",
+    "requirements": "Toolchain ounce-devkit e libounce per le build diagnostiche Switch 2. Firmware e ambiente di avvio non verificati su hardware.",
+    "details": "Riscrittura in C del launcher con sei layout, preferiti, cartelle virtuali e categorie. R15 aggiunge gestione delle cartelle da controller e strumenti contestuali. Test host dichiarati; nessuna build del nuovo ramo verificata su console.",
+    "limits": "Inventario archivi in sola lettura; non installa giochi né migra salvataggi. Avvio NRO, audio, aggiornamento HTTPS e integrazione reale ancora da validare. Non sostituire hbmenu con build diagnostiche.",
+    "repository": "https://github.com/JULEKYO/PlazaNX2",
+    "releases": "https://github.com/JULEKYO/PlazaNX2",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Riscrittura in C del launcher con sei layout, preferiti, cartelle virtuali e categorie. R15 aggiunge gestione delle cartelle da controller e strumenti contestuali. Test host dichiarati; nessuna build del nuovo ramo verificata su console."
+      }
+    ],
+    "cover": "images/covers/projects/plaza-nx2.svg",
+    "coverAlt": "Plaza-NX2 — Launcher e libreria personalizzabili"
   }
 ]
