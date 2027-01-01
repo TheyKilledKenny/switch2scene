@@ -5478,7 +5478,9 @@
         "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.6.0",
         "https://github.com/kusan-reveur/kaihen-manager/commit/bff513162fff4b4eef395b0341e93f8aee7d1d5f",
         "https://github.com/kusan-reveur/kaihen-manager/commit/8e76c37fd0c74789c6143c5cf7704fc72f9623ac",
-        "https://github.com/kusan-reveur/kaihen-manager/commit/87460db708d60942ed512b9e2699d52931ac529a"
+        "https://github.com/kusan-reveur/kaihen-manager/commit/87460db708d60942ed512b9e2699d52931ac529a",
+        "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.7.0",
+        "https://github.com/kusan-reveur/kaihen-manager/commit/2dcc2899e50846a54d2436588ce6a9caf1fff6f1"
       ],
       "eventIds": [],
       "repositories": [
@@ -5594,6 +5596,18 @@
           "type": "commit",
           "identifier": "87460db708d60942ed512b9e2699d52931ac529a",
           "url": "https://github.com/kusan-reveur/kaihen-manager/commit/87460db708d60942ed512b9e2699d52931ac529a"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "release",
+          "identifier": "3.7.0",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.7.0"
+        },
+        {
+          "repository": "https://github.com/kusan-reveur/kaihen-manager",
+          "type": "commit",
+          "identifier": "2dcc2899e50846a54d2436588ce6a9caf1fff6f1",
+          "url": "https://github.com/kusan-reveur/kaihen-manager/commit/2dcc2899e50846a54d2436588ce6a9caf1fff6f1"
         }
       ],
       "versions": [
@@ -5607,7 +5621,8 @@
         "3.2.0",
         "3.3.0",
         "3.5.0",
-        "3.6.0"
+        "3.6.0",
+        "3.7.0"
       ]
     },
     {
@@ -7851,7 +7866,8 @@
         "https://github.com/MEGASLAVMAN/GameNativePC-NX2",
         "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.2.1",
         "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.3.0",
-        "https://github.com/MEGASLAVMAN/LinkPC-NX2/commit/96a1c98a1a07896b0339f674da883c11a50f0b3d"
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2/commit/96a1c98a1a07896b0339f674da883c11a50f0b3d",
+        "https://github.com/MEGASLAVMAN/LinkPC-NX2/tree/v0.3.0/download"
       ],
       "eventIds": [],
       "repositories": [
@@ -8581,7 +8597,8 @@
       "sources": [
         "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2",
         "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/commit/a0b8e079cefa6023e48937d76139667fb7041427",
-        "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/blob/main/README.md"
+        "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/blob/main/README.md",
+        "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/releases/tag/v0.1.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -8593,9 +8610,17 @@
           "type": "commit",
           "identifier": "a0b8e079cefa6023e48937d76139667fb7041427",
           "url": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/commit/a0b8e079cefa6023e48937d76139667fb7041427"
+        },
+        {
+          "repository": "https://github.com/megaslavman/mega-overlay-nx2",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/releases/tag/v0.1.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.1.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-06-melonds-nx2-11-online-microfono.md",

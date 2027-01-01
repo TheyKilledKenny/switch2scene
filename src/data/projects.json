@@ -11194,15 +11194,15 @@
     "name": "KaiHEN Manager",
     "author": "kusan-reveur",
     "category": "homebrew",
-    "version": "3.7.0 (sorgenti, beta)",
-    "checkedAt": "2026-12-31",
+    "version": "3.7.0 (release, beta)",
+    "checkedAt": "2027-01-01",
     "status": "Release sperimentale",
     "description": "Gestore indipendente di kaiHEN, fork, plugin e app essenziali con catalogo aggiornabile.",
     "requirements": "Switch 2 con kaiHEN e hbmenu già funzionanti. Firmware di riferimento della scena: 23.0.1; il README non indica un firmware numerico testato per questo programma. Nessun supporto dimostrato per 23.5.0 o 23.6.0.",
-    "details": "Catalogo remoto di fork e plugin, Sphaira, SW2Transfer, tre backup e avvisi autoloader. Nei sorgenti 3.4.0 compare una categoria dedicata alle app di gestione degli autoloader; la release 3.3.0 è stata superata. 3.5.0: scelta di versioni precedenti di app e plugin, rilevazione di arresti spontanei e avvisi gialli. NRO elencato; autore riferisce ripristino di Discord Activity s2.2 su una console. 3.6.0: il catalogo evita di proporre automaticamente versioni di app e plugin con problemi noti; Discord Activity s2.3 è il primo caso. La scelta manuale resta disponibile. NRO pubblicato; test di selezione su PC dichiarato, prova specifica su console non documentata. 3.7.0 nei sorgenti: supporto alle impostazioni proxy della console, autenticazione Basic; prova con proxy valido su hardware non confermata. Ultima release verificata 3.6.0; non garantisce isolamento della rete.",
+    "details": "Catalogo remoto di fork e plugin, Sphaira, SW2Transfer, tre backup e avvisi autoloader. Nei sorgenti 3.4.0 compare una categoria dedicata alle app di gestione degli autoloader; la release 3.3.0 è stata superata. 3.5.0: scelta di versioni precedenti di app e plugin, rilevazione di arresti spontanei e avvisi gialli. NRO elencato; autore riferisce ripristino di Discord Activity s2.2 su una console. 3.6.0: il catalogo evita di proporre automaticamente versioni di app e plugin con problemi noti; Discord Activity s2.3 è il primo caso. La scelta manuale resta disponibile. NRO pubblicato; test di selezione su PC dichiarato, prova specifica su console non documentata. 3.7.0: supporto alle impostazioni proxy della console, autenticazione Basic; prova con proxy valido su hardware non confermata. Release 3.7.0 pubblicata con NRO; non garantisce isolamento della rete.",
     "limits": "Beta; test su una singola console dichiarati per il rollback di Discord Activity. Il catalogo non certifica i plugin; rischio brick, perdita dati e ban. Proteggere SW2Transfer con password.",
     "repository": "https://github.com/kusan-reveur/kaihen-manager",
-    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.6.0",
+    "releases": "https://github.com/kusan-reveur/kaihen-manager/releases/tag/3.7.0",
     "history": [
       {
         "date": "2026-12-29",
@@ -11231,6 +11231,10 @@
       {
         "date": "2026-12-31",
         "text": "3.7.0 nei sorgenti: supporto alle impostazioni proxy della console, autenticazione Basic; prova con proxy valido su hardware non confermata. Ultima release verificata 3.6.0; non garantisce isolamento della rete."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Alle 17:46 italiane è stata pubblicata la release 3.7.0, con `kaihen-manager.nro` elencato. Le note confermano che i controlli degli aggiornamenti e i download utilizzano il proxy configurato nelle impostazioni Internet della console, se attivo; inoltre il programma indica kusan-reveur come autore. Restano valide le limitazioni già documentate e la natura beta: la prova specifica su console con proxy valido non è confermata indipendentemente e il proxy non garantisce protezione da ban o aggiornamenti."
       }
     ],
     "cover": "images/covers/projects/kaihen-manager.svg",
@@ -11503,7 +11507,7 @@
     "status": "Prerelease sperimentale",
     "description": "Il nuovo strumento complementare a GameNativePC NX2 trasferisce cartelle sulla LAN e controlla i blocchi con SHA-256.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 e hbmenu, Windows 10/11, rete locale fidata; firmware numerico non specificato.",
-    "details": "Coppia LinkPC NRO e DropLink EXE, trasferimenti a blocchi SHA-256 e ripresa, FTP opzionale. La 0.3.0 aggiunge coda, cronologia, pausa/ripresa e suoni. ZIP indicato nelle note, asset release vuoti; test PC dichiarati, prova nuova versione su console non confermata.",
+    "details": "Coppia LinkPC NRO e DropLink EXE, trasferimenti a blocchi SHA-256 e ripresa, FTP opzionale. La 0.3.0 aggiunge coda, cronologia, pausa/ripresa e suoni. ZIP presente nel tag (834060 byte), asset release vuoti; test PC dichiarati, prova nuova versione su console non confermata.",
     "limits": "Il nuovo codice non è ancora testato su console; il trasferimento reale dichiarato era di soli 32 MB in una versione precedente. FTP accede all'intera SD; traffico non cifrato, solo LAN fidata. Cartelle vuote possono apparire con data 1970.",
     "repository": "https://github.com/MEGASLAVMAN/LinkPC-NX2",
     "releases": "https://github.com/MEGASLAVMAN/LinkPC-NX2/releases/tag/v0.3.0",
@@ -11516,6 +11520,10 @@
       {
         "date": "2027-01-01",
         "text": "La prerelease del 1° gennaio alle 18:53 italiane aggiunge coda di cartelle, pausa e ripresa tra blocchi, cronologia, suggerimento del nome della cartella e suoni. Il progetto prevede l'inserimento dei giochi trasferiti nella lista di GameNativePC. Richiede kaiHEN 1.0.0, Windows 10 o 11 e rete locale; ricevitore e client devono avere la stessa versione. Le note rimandano allo ZIP nel repository, non a un asset allegato alla release. L'autore dichiara test su PC; pausa, suoni e lista GameNativePC non sono ancora confermati su console. Il traffico non è cifrato: usare solo reti fidate."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Nel tag v0.3.0 è presente LinkPC-NX2-0.3.0.zip (834.060 byte). Non abbiamo scaricato il pacchetto, né verificato i binari o la compatibilità su console. La release resta sperimentale."
       }
     ],
     "cover": "images/covers/projects/linkpc-nx2.svg",
@@ -13193,19 +13201,23 @@
     "name": "Mega Overlay NX2",
     "author": "MEGASLAVMAN",
     "category": "homebrew",
-    "version": "0.1.0",
-    "status": "In sviluppo",
+    "version": "0.1.0 (release pubblica)",
+    "status": "Release sperimentale",
     "description": "Un nuovo overlay per kaiHEN con statistiche, gestione delle app e conversazioni con agenti AI tramite un ponte Windows.",
     "requirements": "kaiHEN 1.0.0, Ultrahand 2.7.0 con nx-ovlloader, plugin Grok NX 2 adattato a kaiHEN 1.0.0; ponte Windows per la chat. Firmware numerico non indicato.",
     "details": "Pannello laterale con FPS/RAM, app, plugin, impostazioni e chat con agenti AI su PC. ZIP 0.1.0 presente nel repository (570071 byte), non verificato internamente.",
     "limits": "Interfaccia portoghese; FPS/RAM non visibili in tutti i programmi; la chat richiede il ponte e account propri. Compatibilità plugin e prove indipendenti su console non confermate.",
     "repository": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2",
-    "releases": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2",
+    "releases": "https://github.com/MEGASLAVMAN/Mega-Overlay-NX2/releases/tag/v0.1.0",
     "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2027-01-01",
         "text": "Pannello laterale con FPS/RAM, app, plugin, impostazioni e chat con agenti AI su PC. ZIP 0.1.0 presente nel repository (570071 byte), non verificato internamente."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La prima release ufficiale 0.1.0 è stata pubblicata alle 18:48 italiane. Le note rimandano allo ZIP nel repository, non a un asset allegato. Confermati i requisiti kaiHEN 1.0.0 e Ultrahand 2.7.0; alcune funzioni necessitano anche del plugin Grok NX 2 adattato. Il pacchetto non è stato collaudato indipendentemente."
       }
     ],
     "cover": "images/covers/projects/mega-overlay-nx2.svg",
