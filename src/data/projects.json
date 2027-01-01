@@ -1787,15 +1787,15 @@
     "name": "Brewstore",
     "author": "HerXayah",
     "category": "homebrew",
-    "version": "1.6.2",
+    "version": "1.6.3",
     "checkedAt": "2027-01-01",
     "status": "Release pubblica",
     "description": "Catalogo e gestore software homebrew.",
     "requirements": "kaiHEN, connessione Internet.",
-    "details": "Cataloghi, gestione dipendenze NRO/librerie e aggiornamenti; download ed estrazione in background. La 1.6.2 corregge la gestione temporale delle release e amplia le destinazioni dei pacchetti alle cartelle LayeredFS dei singoli programmi.",
+    "details": "Cataloghi, gestione dipendenze NRO/librerie e aggiornamenti; download ed estrazione in background. La 1.6.2 corregge la gestione temporale delle release e amplia le destinazioni dei pacchetti alle cartelle LayeredFS dei singoli programmi. La versione 1.6.3 di Brewstore è stata pubblicata il 1° gennaio alle 01:19 italiane. La release elenca brewstore.nro e SHA256SUMS.txt; il changelog conferma l'integrazione della PR 5 per rendere più chiari gli errori TLS durante il recupero dei cataloghi. Non sono documentate altre novità funzionali rispetto alle correzioni descritte sopra. Nessun test indipendente del binario o nuova compatibilità firmware verificata.",
     "limits": "Le release non documentano un benchmark indipendente; verificare provenienza dei pacchetti.",
     "repository": "https://github.com/HerXayah/brewstore",
-    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.6.2",
+    "releases": "https://github.com/HerXayah/brewstore/releases/tag/1.6.3",
     "history": [
       {
         "date": "2026-12-02",
@@ -1816,6 +1816,10 @@
       {
         "date": "2027-01-01",
         "text": "Il 1° gennaio alle 01:09 italiane è stata integrata una modifica che rende più comprensibili gli errori TLS durante il download dei cataloghi. L'app distingue gli errori di certificato e segnala possibili problemi di data e ora della console; in caso di catalogo vuoto conserva il messaggio specifico invece di mostrare soltanto un avviso generico. La verifica dei certificati non viene disattivata. Il codice include nuovi test, ma non abbiamo verificato una nuova release o il funzionamento su console. La versione 1.6.3 indicata da un catalogo esterno non è ancora confermata dalle fonti originali."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La versione 1.6.3 di Brewstore è stata pubblicata il 1° gennaio alle 01:19 italiane. La release elenca brewstore.nro e SHA256SUMS.txt; il changelog conferma l'integrazione della PR 5 per rendere più chiari gli errori TLS durante il recupero dei cataloghi. Non sono documentate altre novità funzionali rispetto alle correzioni descritte sopra. Nessun test indipendente del binario o nuova compatibilità firmware verificata."
       }
     ],
     "cover": "images/covers/projects/brewstore.svg",

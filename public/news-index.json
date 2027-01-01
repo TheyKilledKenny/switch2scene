@@ -17093,7 +17093,8 @@
         "https://github.com/HerXayah/brewstore/releases/tag/1.6.2",
         "https://github.com/HerXayah/brewstore/releases/tag/1.6.1",
         "https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2",
-        "https://github.com/HerXayah/brewstore/commit/32b717c10dfde479404e27e8c9f6e641a12370b8"
+        "https://github.com/HerXayah/brewstore/commit/32b717c10dfde479404e27e8c9f6e641a12370b8",
+        "https://github.com/HerXayah/brewstore/releases/tag/1.6.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -17155,6 +17156,12 @@
           "type": "commit",
           "identifier": "32b717c10dfde479404e27e8c9f6e641a12370b8",
           "url": "https://github.com/HerXayah/brewstore/commit/32b717c10dfde479404e27e8c9f6e641a12370b8"
+        },
+        {
+          "repository": "https://github.com/herxayah/brewstore",
+          "type": "release",
+          "identifier": "1.6.3",
+          "url": "https://github.com/HerXayah/brewstore/releases/tag/1.6.3"
         }
       ],
       "versions": [
@@ -17162,6 +17169,7 @@
         "1.6.0",
         "1.6.1",
         "1.6.2",
+        "1.6.3",
         "nro-archive",
         "v2.13",
         "v2.15",
