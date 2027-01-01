@@ -7262,7 +7262,9 @@
         "https://github.com/zortos293/Lichii/commit/b473b4198d0b703e60f57b3ec29008956b93635e",
         "https://github.com/zortos293/Lichii/commit/e4892a73fda5fcfcb348eeafaf4cb2c61becb23a",
         "https://github.com/zortos293/Lichii/commit/5e8a152b3e3980f60aca1fd4f1f0bc879772b80e",
-        "https://github.com/zortos293/Lichii/releases/tag/build-861"
+        "https://github.com/zortos293/Lichii/releases/tag/build-861",
+        "https://github.com/zortos293/Lichii/commit/a0bd13e247800d969a588e89d9af37b20318f277",
+        "https://github.com/zortos293/Lichii/commit/09c600628a569a4b503ea9d3f45c9d13bc178353"
       ],
       "eventIds": [],
       "repositories": [
@@ -7394,6 +7396,18 @@
           "type": "release",
           "identifier": "build-861",
           "url": "https://github.com/zortos293/Lichii/releases/tag/build-861"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "a0bd13e247800d969a588e89d9af37b20318f277",
+          "url": "https://github.com/zortos293/Lichii/commit/a0bd13e247800d969a588e89d9af37b20318f277"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "09c600628a569a4b503ea9d3f45c9d13bc178353",
+          "url": "https://github.com/zortos293/Lichii/commit/09c600628a569a4b503ea9d3f45c9d13bc178353"
         }
       ],
       "versions": [
