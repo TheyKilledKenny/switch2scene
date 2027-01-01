@@ -19189,7 +19189,8 @@
         "https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0",
         "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1",
         "https://github.com/ppkantorski/Ultrahand-Overlay/commit/73a21ca1cff1d20276c24b2b34388e9778cea6c1",
-        "https://github.com/ppkantorski/Ultrahand-Overlay/commit/d855b63f0a8e35c3f7834fe45c0d2332cae03c68"
+        "https://github.com/ppkantorski/Ultrahand-Overlay/commit/d855b63f0a8e35c3f7834fe45c0d2332cae03c68",
+        "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -19239,6 +19240,12 @@
           "type": "commit",
           "identifier": "d855b63f0a8e35c3f7834fe45c0d2332cae03c68",
           "url": "https://github.com/ppkantorski/Ultrahand-Overlay/commit/d855b63f0a8e35c3f7834fe45c0d2332cae03c68"
+        },
+        {
+          "repository": "https://github.com/ppkantorski/ultrahand-overlay",
+          "type": "release",
+          "identifier": "v2.7.2",
+          "url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.2"
         }
       ],
       "versions": [
@@ -19246,7 +19253,8 @@
         "v2.1.0",
         "v2.6.5",
         "v2.7.0",
-        "v2.7.1"
+        "v2.7.1",
+        "v2.7.2"
       ]
     },
     {
