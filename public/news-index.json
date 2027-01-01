@@ -836,7 +836,9 @@
         "https://github.com/Olmectron/cachalote/releases/tag/v0.1.4",
         "https://github.com/Olmectron/cachalote/blob/main/docs/wiki/Switch-2.md",
         "https://github.com/Olmectron/cachalote/commit/161a3d5f2a74f4d3fd60f992941aec2c2386da4a",
-        "https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55"
+        "https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55",
+        "https://github.com/Olmectron/cachalote/commit/3e547164559cfb42544b8dcf16610b096b31bcc8",
+        "https://github.com/Olmectron/cachalote/releases"
       ],
       "eventIds": [],
       "repositories": [
@@ -866,6 +868,12 @@
           "type": "commit",
           "identifier": "dd592eff8fde18f7fea35b6718165f608d8dfa55",
           "url": "https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55"
+        },
+        {
+          "repository": "https://github.com/olmectron/cachalote",
+          "type": "commit",
+          "identifier": "3e547164559cfb42544b8dcf16610b096b31bcc8",
+          "url": "https://github.com/Olmectron/cachalote/commit/3e547164559cfb42544b8dcf16610b096b31bcc8"
         }
       ],
       "versions": [
@@ -14926,7 +14934,10 @@
         "https://github.com/JULEKYO/PlazaNX2/commit/2c5234acc36d7158b6aead40c9cd4e0d1cbdb5dc",
         "https://github.com/JULEKYO/PlazaNX2/commit/706ab4ec07a7c67464fb220ab5b9c04c1f673ba2",
         "https://github.com/JULEKYO/PlazaNX2/commit/b6fb396df41f52574d35a58c114d62c3d3b670b8",
-        "https://github.com/JULEKYO/PlazaNX2/blob/b6fb396df41f52574d35a58c114d62c3d3b670b8/docs/STATUS.md"
+        "https://github.com/JULEKYO/PlazaNX2/blob/b6fb396df41f52574d35a58c114d62c3d3b670b8/docs/STATUS.md",
+        "https://github.com/JULEKYO/PlazaNX2/commit/62dc52ccc6c02fa767d5fd36acab137bf99434b5",
+        "https://github.com/JULEKYO/PlazaNX2/commit/429667dbb88f83e8f4e14ef8751910b7ccec4bad",
+        "https://github.com/JULEKYO/PlazaNX2/blob/429667dbb88f83e8f4e14ef8751910b7ccec4bad/docs/STATUS.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -15010,6 +15021,18 @@
           "type": "commit",
           "identifier": "b6fb396df41f52574d35a58c114d62c3d3b670b8",
           "url": "https://github.com/JULEKYO/PlazaNX2/commit/b6fb396df41f52574d35a58c114d62c3d3b670b8"
+        },
+        {
+          "repository": "https://github.com/julekyo/plazanx2",
+          "type": "commit",
+          "identifier": "62dc52ccc6c02fa767d5fd36acab137bf99434b5",
+          "url": "https://github.com/JULEKYO/PlazaNX2/commit/62dc52ccc6c02fa767d5fd36acab137bf99434b5"
+        },
+        {
+          "repository": "https://github.com/julekyo/plazanx2",
+          "type": "commit",
+          "identifier": "429667dbb88f83e8f4e14ef8751910b7ccec4bad",
+          "url": "https://github.com/JULEKYO/PlazaNX2/commit/429667dbb88f83e8f4e14ef8751910b7ccec4bad"
         }
       ],
       "versions": []

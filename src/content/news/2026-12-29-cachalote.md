@@ -6,7 +6,7 @@ date: "2026-12-29"
 category: emulatori
 featured: true
 projects: ["cachalote"]
-sources: ["https://github.com/Olmectron/cachalote/releases/tag/v0.1.2","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/Switch-2.md","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/What-works.md","https://github.com/Olmectron/cachalote","https://github.com/Olmectron/cachalote/releases/tag/v0.1.4","https://github.com/Olmectron/cachalote/blob/main/docs/wiki/Switch-2.md","https://github.com/Olmectron/cachalote/commit/161a3d5f2a74f4d3fd60f992941aec2c2386da4a","https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55"]
+sources: ["https://github.com/Olmectron/cachalote/releases/tag/v0.1.2","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/Switch-2.md","https://github.com/Olmectron/cachalote/blob/15372b1d99ba5f78ff8945cce2736df2e0cf5184/docs/wiki/What-works.md","https://github.com/Olmectron/cachalote","https://github.com/Olmectron/cachalote/releases/tag/v0.1.4","https://github.com/Olmectron/cachalote/blob/main/docs/wiki/Switch-2.md","https://github.com/Olmectron/cachalote/commit/161a3d5f2a74f4d3fd60f992941aec2c2386da4a","https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55","https://github.com/Olmectron/cachalote/commit/3e547164559cfb42544b8dcf16610b096b31bcc8","https://github.com/Olmectron/cachalote/releases"]
 cover: "images/covers/news/cachalote.svg"
 coverAlt: "Cachalote — GameCube, Wii e Wii U"
 ---
@@ -40,3 +40,9 @@ Due commit del 31 dicembre affrontano il ritmo dei fotogrammi su Switch 2: l'aut
 La pre-release 0.1.4 del 31 dicembre alle 13:10 italiane elenca ZIP distinti per Switch e Switch 2, oltre a SHA256SUMS.txt. Le note sono state integrate per segnalare la sostituzione del pacchetto Switch 2 nella stessa giornata: secondo l'autore corregge giochi che rimanevano a 35–40 fotogrammi al secondo. Il pacchetto Switch 1 non è cambiato. Non è una nuova versione numerica né una garanzia di 60 FPS; non abbiamo scaricato i binari o effettuato test indipendenti. La migrazione dei salvataggi resta un motivo per conservare un backup.
 
 [Release originale](https://github.com/Olmectron/cachalote/releases/tag/v0.1.4)
+
+## Aggiornamento del 2 gennaio 2027 — Cachalote 0.2.0 aggiunge Nintendo 64 nei sorgenti
+
+Il commit del 1° gennaio alle 23:08 italiane introduce il supporto sperimentale alle cartucce Nintendo 64 da dump personali, inclusi Rumble Pak, Controller Pak e Transfer Pak, oltre a GameCube, Wii e Wii U. Arrivano anche aggiornamenti dal programma, condivisione dei log, supporto Windows e interventi sulla regolarità di esecuzione. La documentazione classifica Nintendo 64 come sperimentale su entrambe le Switch. Il commit contiene i sorgenti, ma la pagina delle release consultata mostra ancora la pre-release 0.1.4: nessun pacchetto 0.2.0 o nuovo risultato prestazionale su Switch 2 è stato verificato. Restano da confermare compatibilità con kaiHEN 1.0.0 e funzionamento su hardware; Wii U resta incompleto.
+
+[Fonte originale 1](https://github.com/Olmectron/cachalote/commit/3e547164559cfb42544b8dcf16610b096b31bcc8) · [Fonte originale 2](https://github.com/Olmectron/cachalote/releases)
