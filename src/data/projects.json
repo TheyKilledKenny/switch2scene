@@ -1347,15 +1347,15 @@
     "name": "Sonic Riders Rebuilt",
     "category": "porting",
     "author": "teclilla18",
-    "version": "0.16.9",
-    "checkedAt": "2026-12-31",
+    "version": "0.16.10",
+    "checkedAt": "2027-01-01",
     "status": "Release pubblica (sperimentale)",
     "description": "Ricompilazione con gare online, nuovi personaggi e musica personalizzata.",
     "requirements": "Ambiente homebrew compatibile; immagine USA del gioco originale posseduto. Su Switch 2 il target è sperimentale.",
     "details": "0.14.0–0.14.1: Shadow's Shoes e Super Shadow online, CPU nelle gare, menu rinnovato e fix loop musicale. 0.14.4: Correzione della desincronizzazione online con Sonic's Shoes e Shadow's Shoes; aggiornamenti incrementali.",
     "limits": "Nuova prova su console non verificata.",
     "repository": "https://github.com/teclilla18/sonic-riders-recomp",
-    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.9",
+    "releases": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.10",
     "history": [
       {
         "date": "2026-12-02",
@@ -1396,6 +1396,10 @@
       {
         "date": "2026-12-31",
         "text": "La 0.16.8, pubblicata il 31 dicembre alle 03:58 UTC, aggiunge il Cyclone volante di Tails e la moto Dark Rider di Shadow, nuove difficoltà CPU opzionali con gestione dell'aria e progressione, e una pista casuale per la gara libera offline. La 0.16.9 (06:50 UTC) corregge un'animazione di Shadow prima della partenza. Entrambe le release elencano un pacchetto di setup Switch 2, espressamente sperimentale e solo offline; le novità online e di aggiornamento automatico delle altre piattaforme non vanno attribuite alla console. Non è disponibile un test hardware indipendente di questi pacchetti."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release 0.16.10, pubblicata il 1° gennaio, migliora la guida degli avversari controllati dalla CPU: frenano prima delle curve e sono stati corretti diversi blocchi durante il volo. Nei test automatizzati su PC gli autori riportano 55 cadute contro 90 in modalità Hard e 67 contro 97 in Expert, su 15 tracciati. La difficoltà Unfair torna a disporre di aria illimitata. Il setup Switch 2 è elencato nelle note di rilascio, ancora sperimentale e solo offline; gli autori precisano di non avere eseguito questa versione sulla console. Non è stato verificato direttamente il file ZIP."
       }
     ],
     "cover": "images/covers/projects/sonic-riders-rebuilt.svg",

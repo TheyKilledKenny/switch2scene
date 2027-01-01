@@ -16307,7 +16307,8 @@
         "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.7",
         "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/asset-explorer-v1.0",
         "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.8",
-        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.9"
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.9",
+        "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.10"
       ],
       "eventIds": [],
       "repositories": [
@@ -16349,11 +16350,18 @@
           "type": "release",
           "identifier": "v0.16.9",
           "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.9"
+        },
+        {
+          "repository": "https://github.com/teclilla18/sonic-riders-recomp",
+          "type": "release",
+          "identifier": "v0.16.10",
+          "url": "https://github.com/teclilla18/sonic-riders-recomp/releases/tag/v0.16.10"
         }
       ],
       "versions": [
         "asset-explorer-v1.0",
         "v0.13.7",
+        "v0.16.10",
         "v0.16.4",
         "v0.16.7",
         "v0.16.8",
