@@ -12888,5 +12888,28 @@
     ],
     "cover": "images/covers/projects/jksv-ns2.svg",
     "coverAlt": "JKSV-NS2 — Backup e ripristino"
+  },
+  {
+    "slug": "dns-guard",
+    "name": "DNS Guard",
+    "author": "kirbsnet",
+    "category": "homebrew",
+    "version": "Sorgenti del 1 gennaio 2027",
+    "status": "Sperimentale, test autore",
+    "description": "App e plugin kaiHEN per controllare i DNS delle reti salvate e gestire IPv6.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo; firmware esatto non dichiarato.",
+    "details": "Profili 90DNS o DNS personalizzati, verifica integrata, disattivazione facoltativa di IPv6 e blocco Wi-Fi in caso di configurazione non verificata; riavvio richiesto per applicare le modifiche IPv6.",
+    "limits": "Test dichiarato su una sola console, nessun test indipendente o pacchetto verificato. Non opera prima di kaiHEN; non può disattivare Ethernet, una nuova rete può connettersi brevemente e la disattivazione del plugin non ripristina le impostazioni. Non garantisce protezione dai ban.",
+    "repository": "https://github.com/kirbsnet/dnsguard",
+    "releases": "https://github.com/kirbsnet/dnsguard",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Sorgenti aggiornati con gestione IPv6 e attesa del riavvio; l'autore dichiara una prova su una console. Release binaria non verificata."
+      }
+    ],
+    "cover": "images/covers/projects/dns-guard.svg",
+    "coverAlt": "DNS Guard — Gestione dei profili di rete"
   }
 ]

@@ -1597,6 +1597,42 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-dns-guard.md",
+      "slug": "dns-guard",
+      "title": "DNS Guard: un plugin kaiHEN controlla DNS e IPv6 su Switch 2",
+      "description": "Il progetto sperimentale verifica le impostazioni di rete e può disattivare il Wi-Fi, ma non garantisce protezione dai ban.",
+      "date": "2027-01-01",
+      "category": "homebrew",
+      "projects": [
+        "dns-guard"
+      ],
+      "sources": [
+        "https://github.com/kirbsnet/dnsguard",
+        "https://github.com/kirbsnet/dnsguard/blob/bd9319dffdea222a4551e7eeea0917ecebc8e919/README.md",
+        "https://github.com/kirbsnet/dnsguard/commit/24aafe70908847c0343799b5e284eac1e8341c76",
+        "https://github.com/kirbsnet/dnsguard/commit/bd9319dffdea222a4551e7eeea0917ecebc8e919"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kirbsnet/dnsguard"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kirbsnet/dnsguard",
+          "type": "commit",
+          "identifier": "24aafe70908847c0343799b5e284eac1e8341c76",
+          "url": "https://github.com/kirbsnet/dnsguard/commit/24aafe70908847c0343799b5e284eac1e8341c76"
+        },
+        {
+          "repository": "https://github.com/kirbsnet/dnsguard",
+          "type": "commit",
+          "identifier": "bd9319dffdea222a4551e7eeea0917ecebc8e919",
+          "url": "https://github.com/kirbsnet/dnsguard/commit/bd9319dffdea222a4551e7eeea0917ecebc8e919"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-22-dock-usb-c-hdr.md",
       "slug": "dock-usb-c-hdr",
       "title": "Switch 2 e dock USB-C, perché il modello esatto cambia il risultato in HDR",
