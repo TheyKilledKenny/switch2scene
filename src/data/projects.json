@@ -6563,14 +6563,14 @@
     "name": "HEN Switcher",
     "category": "modding",
     "author": "Muse feat.Garnet",
-    "version": "0.1.7",
+    "version": "0.1.9",
     "status": "Release pubblica (sperimentale)",
     "description": "Il prototipo conserva una copia della configurazione precedente e controlla i file prima del cambio.",
     "requirements": "Riferimento 23.0.1; hot reload con kaiHEN 1.0.0 o fork compatibile.",
-    "details": "Profili separati, gestione plugin, copie di sicurezza e controllo di integrità; riconosce il pacchetto ufficiale kaiHEN 1.0.0. Liste scorrevoli, raggruppamento colorato per famiglia HEN e preselezione del profilo attivo nei sorgenti 0.1.6. La release 0.1.7, pubblicata alle 01:19 italiane del 1° gennaio, include un NRO. Su kaiHEN 1.0.0 e fork compatibili il programma può ricaricare l'ambiente e riavviare i plugin senza riavviare la console. Le versioni prive di hot reload, come 20261201.1, restano escluse. È inoltre possibile eliminare copie salvate e scegliere un limite di conservazione di 3, 5 o 10 copie, oppure lasciarlo illimitato (impostazione predefinita). L'ambiente corrente e il backup precedente più recente sono protetti dall'eliminazione secondo il changelog. Il firmware di riferimento del progetto rimane 23.0.1; il nuovo NRO non è stato testato indipendentemente.",
+    "details": "Profili separati, gestione plugin, copie di sicurezza e controllo di integrità; riconosce il pacchetto ufficiale kaiHEN 1.0.0. Liste scorrevoli, raggruppamento colorato per famiglia HEN e preselezione del profilo attivo nei sorgenti 0.1.6. La release 0.1.7, pubblicata alle 01:19 italiane del 1° gennaio, include un NRO. Su kaiHEN 1.0.0 e fork compatibili il programma può ricaricare l'ambiente e riavviare i plugin senza riavviare la console. Le versioni prive di hot reload, come 20261201.1, restano escluse. È inoltre possibile eliminare copie salvate e scegliere un limite di conservazione di 3, 5 o 10 copie, oppure lasciarlo illimitato (impostazione predefinita). L'ambiente corrente e il backup precedente più recente sono protetti dall'eliminazione secondo il changelog. Il firmware di riferimento del progetto rimane 23.0.1; il nuovo NRO non è stato testato indipendentemente. La 0.1.8 aggiunge il file manager della microSD con protezioni predefinite e applica il limite di backup a ciascuna famiglia HEN. La 0.1.9 rende leggibili i nomi lunghi con scorrimento orizzontale. NRO elencato per entrambe le versioni.",
     "limits": "Prototipo con test hardware incompleti; avvio Civ VII con kaiHEN 1.0.0 non garantito.",
     "repository": "https://github.com/Garnet0115/hen-switcher",
-    "releases": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.7",
+    "releases": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.9",
     "checkedAt": "2027-01-01",
     "history": [
       {
@@ -6592,6 +6592,10 @@
       {
         "date": "2027-01-01",
         "text": "La release 0.1.7, pubblicata alle 01:19 italiane del 1° gennaio, include un NRO. Su kaiHEN 1.0.0 e fork compatibili il programma può ricaricare l'ambiente e riavviare i plugin senza riavviare la console. Le versioni prive di hot reload, come 20261201.1, restano escluse. È inoltre possibile eliminare copie salvate e scegliere un limite di conservazione di 3, 5 o 10 copie, oppure lasciarlo illimitato (impostazione predefinita). L'ambiente corrente e il backup precedente più recente sono protetti dall'eliminazione secondo il changelog. Il firmware di riferimento del progetto rimane 23.0.1; il nuovo NRO non è stato testato indipendentemente."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "0.1.8 e 0.1.9: file manager protetto, conservazione separata delle copie per famiglia HEN e scorrimento orizzontale delle voci lunghe; NRO elencati, nessuna nuova prova indipendente."
       }
     ],
     "cover": "images/covers/projects/hen-switcher.svg",

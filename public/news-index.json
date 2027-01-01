@@ -3811,7 +3811,10 @@
         "https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612",
         "https://github.com/Garnet0115/hen-switcher/commit/bc8d9b27222ca48dfd639650d915d306a336b0c4",
         "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.7",
-        "https://github.com/Garnet0115/hen-switcher/commit/628c673a3090404ccb503413e436dd5315a99a37"
+        "https://github.com/Garnet0115/hen-switcher/commit/628c673a3090404ccb503413e436dd5315a99a37",
+        "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.8",
+        "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.9",
+        "https://github.com/Garnet0115/hen-switcher/blob/v0.1.9/CHANGELOG.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -3859,12 +3862,26 @@
           "type": "commit",
           "identifier": "628c673a3090404ccb503413e436dd5315a99a37",
           "url": "https://github.com/Garnet0115/hen-switcher/commit/628c673a3090404ccb503413e436dd5315a99a37"
+        },
+        {
+          "repository": "https://github.com/garnet0115/hen-switcher",
+          "type": "release",
+          "identifier": "v0.1.8",
+          "url": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.8"
+        },
+        {
+          "repository": "https://github.com/garnet0115/hen-switcher",
+          "type": "release",
+          "identifier": "v0.1.9",
+          "url": "https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.9"
         }
       ],
       "versions": [
         "v0.1.2",
         "v0.1.5",
-        "v0.1.7"
+        "v0.1.7",
+        "v0.1.8",
+        "v0.1.9"
       ]
     },
     {
