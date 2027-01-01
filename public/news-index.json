@@ -11913,7 +11913,10 @@
         "https://github.com/emuforge/nx2emu",
         "https://github.com/emuforge/nx2emu/commit/6daa05af2cd7c9d9dfa1f438febbe1aa72c15ce7",
         "https://github.com/emuforge/nx2emu/blob/main/docs/status.md",
-        "https://github.com/emuforge/nx2emu/releases/tag/b0fc193"
+        "https://github.com/emuforge/nx2emu/releases/tag/b0fc193",
+        "https://github.com/emuforge/nx2emu/releases/tag/0.1.0",
+        "https://github.com/emuforge/nx2emu/releases/tag/ace4265",
+        "https://github.com/emuforge/nx2emu/commit/80a138ec961c0da87985f6be3c99619b121d718e"
       ],
       "eventIds": [],
       "repositories": [
@@ -11931,9 +11934,29 @@
           "type": "release",
           "identifier": "b0fc193",
           "url": "https://github.com/emuforge/nx2emu/releases/tag/b0fc193"
+        },
+        {
+          "repository": "https://github.com/emuforge/nx2emu",
+          "type": "release",
+          "identifier": "0.1.0",
+          "url": "https://github.com/emuforge/nx2emu/releases/tag/0.1.0"
+        },
+        {
+          "repository": "https://github.com/emuforge/nx2emu",
+          "type": "release",
+          "identifier": "ace4265",
+          "url": "https://github.com/emuforge/nx2emu/releases/tag/ace4265"
+        },
+        {
+          "repository": "https://github.com/emuforge/nx2emu",
+          "type": "commit",
+          "identifier": "80a138ec961c0da87985f6be3c99619b121d718e",
+          "url": "https://github.com/emuforge/nx2emu/commit/80a138ec961c0da87985f6be3c99619b121d718e"
         }
       ],
       "versions": [
+        "0.1.0",
+        "ace4265",
         "b0fc193"
       ]
     },
@@ -17934,7 +17957,10 @@
       ],
       "sources": [
         "https://github.com/PiersIdk/Switch2-Linux",
-        "https://github.com/PiersIdk/Switch2-Linux/commit/159dff319c9d6981f8eeb28178547ed930a63ef2"
+        "https://github.com/PiersIdk/Switch2-Linux/commit/159dff319c9d6981f8eeb28178547ed930a63ef2",
+        "https://github.com/PiersIdk/Switch2-Linux/releases/tag/v0.1.4",
+        "https://github.com/PiersIdk/Switch2-Linux/releases/tag/v0.1.5",
+        "https://github.com/PiersIdk/Switch2-Linux/commit/7d84ff77832cea47915eec1e48ebbf05d268bdb2"
       ],
       "eventIds": [],
       "repositories": [
@@ -17946,9 +17972,30 @@
           "type": "commit",
           "identifier": "159dff319c9d6981f8eeb28178547ed930a63ef2",
           "url": "https://github.com/PiersIdk/Switch2-Linux/commit/159dff319c9d6981f8eeb28178547ed930a63ef2"
+        },
+        {
+          "repository": "https://github.com/piersidk/switch2-linux",
+          "type": "release",
+          "identifier": "v0.1.4",
+          "url": "https://github.com/PiersIdk/Switch2-Linux/releases/tag/v0.1.4"
+        },
+        {
+          "repository": "https://github.com/piersidk/switch2-linux",
+          "type": "release",
+          "identifier": "v0.1.5",
+          "url": "https://github.com/PiersIdk/Switch2-Linux/releases/tag/v0.1.5"
+        },
+        {
+          "repository": "https://github.com/piersidk/switch2-linux",
+          "type": "commit",
+          "identifier": "7d84ff77832cea47915eec1e48ebbf05d268bdb2",
+          "url": "https://github.com/PiersIdk/Switch2-Linux/commit/7d84ff77832cea47915eec1e48ebbf05d268bdb2"
         }
       ],
-      "versions": []
+      "versions": [
+        "v0.1.4",
+        "v0.1.5"
+      ]
     },
     {
       "file": "src/content/news/2026-12-10-switch2-npdm-explorer.md",

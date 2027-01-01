@@ -8060,19 +8060,23 @@
     "name": "Switch2-Linux",
     "category": "pc-accessori",
     "author": "PiersIdk",
-    "version": "0.1.3",
+    "version": "0.1.5",
     "status": "In sviluppo",
     "description": "Il programma gestisce i controller su Linux e permette di usare i Joy-Con 2 insieme, singolarmente o come mouse.",
-    "requirements": "Computer Linux con Bluetooth e controller compatibile.",
-    "details": "Il nome può trarre in inganno. Switch2-Linux si esegue sul computer e gestisce i controller senza aggiungere moduli al kernel. I giochi li ricevono come normali periferiche di input.",
-    "limits": "Le prove riportate per il Pro Controller 2 non coprono tutte le combinazioni di periferiche e giochi.",
+    "requirements": "Linux x86-64 con systemd, BlueZ e Bluetooth LE; PipeWire con pactl per audio cuffie.",
+    "details": "Le release 0.1.4 e 0.1.5 aggiungono il tema chiaro/scuro/automatico e la pagina App per tema e controllo aggiornamenti; AppImage x86-64 pubblicato.",
+    "limits": "Test dichiarati su Fedora KDE; movimento e vibrazione dei Joy-Con nei giochi e microfono delle cuffie non completamente verificati.",
     "repository": "https://github.com/PiersIdk/Switch2-Linux",
-    "releases": "https://github.com/PiersIdk/Switch2-Linux",
-    "checkedAt": "2026-12-21",
+    "releases": "https://github.com/PiersIdk/Switch2-Linux/releases/tag/v0.1.5",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-21",
         "text": "Il programma gestisce i controller su Linux e permette di usare i Joy-Con 2 insieme, singolarmente o come mouse."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Release 0.1.4 e 0.1.5: tema configurabile e nuova pagina App; disponibili AppImage."
       }
     ],
     "cover": "images/covers/projects/switch2-linux-controller.svg",
@@ -9697,15 +9701,15 @@
     "name": "nx2emu",
     "category": "pc-accessori",
     "author": "emuforge",
-    "version": "b0fc193 (anteprima)",
+    "version": "0.1.0 (alpha)",
     "status": "In sviluppo",
     "description": "Il gruppo emuforge sta sviluppando nx2emu, un nucleo di emulazione per Switch 2 scritto in Rust. Il progetto distingue lo stato delle parti della console dai risultati ottenuti con i singoli giochi.",
-    "requirements": "È un progetto per computer in fase di sviluppo. Per valutare un gioco occorre consultare i risultati relativi al titolo e alla versione provata.",
-    "details": "La documentazione descrive un interprete per le istruzioni della CPU e i componenti dedicati alla grafica. Il lavoro del 26 dicembre include chiarimenti sulle impostazioni di accuratezza della GPU.",
-    "limits": "Gli sviluppatori considerano il programma instabile. Non abbiamo verificato l’avvio di giochi commerciali e dai progressi del singolo componente non si può dedurre la fluidità di un gioco.",
+    "requirements": "Computer o dispositivo compatibile con i pacchetti ufficiali. Contenitori .nx e .nup; NSP, XCI e NCA non supportati direttamente.",
+    "details": "Prima alpha con renderer Vulkan 1.3, interprete A64 e JIT su piattaforme supportate; pacchetti desktop e mobile e core libretro. Anteprima ace4265 con ulteriori ottimizzazioni del renderer.",
+    "limits": "Windows e iOS ancora su interprete; save state, movimento e HD rumble non implementati. Nessun test indipendente di compatibilità o prestazioni.",
     "repository": "https://github.com/emuforge/nx2emu",
-    "releases": "https://github.com/emuforge/nx2emu/releases/tag/b0fc193",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/emuforge/nx2emu/releases/tag/0.1.0",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-27",
@@ -9714,6 +9718,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato l’anteprima b0fc193. La build sperimentale comprende pacchetti per più piattaforme, fra cui Linux su ARM64. La sigla identifica una revisione del codice, senza garanzie di compatibilità con i giochi."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Prima alpha 0.1.0 del 31 dicembre con pacchetti multipiattaforma; anteprima ace4265 del 1° gennaio con interventi sul renderer."
       }
     ],
     "cover": "images/covers/projects/nx2emu.svg",
