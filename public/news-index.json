@@ -2367,7 +2367,8 @@
         "https://github.com/eonlynx/emerald-nx",
         "https://github.com/ZallaxDev/emerald-3ds",
         "https://github.com/vFxMz/Emerald-NX2/releases/tag/0.6.1-NX2-r1",
-        "https://github.com/vFxMz/Emerald-NX2/commit/535403a97d506c5586647666ce04003af8e8bb85"
+        "https://github.com/vFxMz/Emerald-NX2/commit/535403a97d506c5586647666ce04003af8e8bb85",
+        "https://github.com/vFxMz/Emerald-NX2/commit/43a5ca299736b8b98206b2e6480e40f3932f6772"
       ],
       "eventIds": [],
       "repositories": [
@@ -2393,6 +2394,12 @@
           "type": "commit",
           "identifier": "535403a97d506c5586647666ce04003af8e8bb85",
           "url": "https://github.com/vFxMz/Emerald-NX2/commit/535403a97d506c5586647666ce04003af8e8bb85"
+        },
+        {
+          "repository": "https://github.com/vfxmz/emerald-nx2",
+          "type": "commit",
+          "identifier": "43a5ca299736b8b98206b2e6480e40f3932f6772",
+          "url": "https://github.com/vFxMz/Emerald-NX2/commit/43a5ca299736b8b98206b2e6480e40f3932f6772"
         }
       ],
       "versions": [

@@ -12482,8 +12482,8 @@
     "name": "Emerald NX2",
     "author": "vFxMz",
     "category": "porting",
-    "version": "0.6.1-NX2-r1",
-    "checkedAt": "2026-12-31",
+    "version": "0.6.1-NX2-r1; hotfix nei sorgenti",
+    "checkedAt": "2027-01-01",
     "status": "Release pubblica (nessun asset allegato)",
     "description": "Il porting nativo 0.6.1-NX2-r1 aggiorna l'interfaccia, amplia la memoria del mondo voxel e propone risoluzioni fino al 4K in dock.",
     "requirements": "Switch 2 con kaiHEN, dati ricavati dalla propria cartuccia Pokémon Smeraldo. Firmware esatto non dichiarato.",
@@ -12503,6 +12503,10 @@
       {
         "date": "2026-12-31",
         "text": "Avviso dell'autore: nuova partita bloccata nella 0.6.1-NX2-r1; caricamento salvataggi esistenti dichiarato non affetto. Hotfix in preparazione."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Il 1° gennaio alle 11:06 italiane il progetto ha integrato nei sorgenti un hotfix per il blocco all'inizio di una nuova partita: la selezione del personaggio e la tastiera per il nome tornano a essere mostrate prima dell'ingresso nel mondo di gioco. Le modifiche includono anche il cambio pagina della tastiera con L/R, l'aggiornamento dei personaggi già presenti nella mappa successiva e la visualizzazione della borsa durante il tutorial di cattura di Wally. L'avviso sul problema della nuova partita è stato rimosso dal README. Il codice identifica l'hotfix, ma non abbiamo verificato la distribuzione di un nuovo pacchetto né un test indipendente su console: chi usa la build precedente non deve considerarla automaticamente corretta."
       }
     ],
     "cover": "images/covers/projects/emerald-nx2.svg",
