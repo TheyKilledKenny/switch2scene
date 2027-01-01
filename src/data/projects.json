@@ -10236,15 +10236,15 @@
     "name": "OunceVault",
     "category": "homebrew",
     "author": "CATLANTERN",
-    "version": "2.0.0-b5",
+    "version": "2.0.0-b6",
     "status": "Beta pubblica",
     "description": "La beta per kaiHEN usa MTP via USB-C e include un companion per Mac, senza richiedere Wi-Fi.",
     "requirements": "Switch 2 con kaiHEN; firmware specifico non dichiarato. Companion Mac con Python e libusb.",
-    "details": "Gestisce mod ZIP64, backup e ripristino dei salvataggi, copertine e plugin. L'autore dichiara trasferimenti diretti di NUP superiori a 13 GB su hardware reale senza una copia temporanea completa. La release contiene NRO e companion Mac.",
+    "details": "Gestisce mod ZIP64, backup e ripristino dei salvataggi, copertine e plugin. L'autore dichiara trasferimenti diretti di NUP superiori a 13 GB su hardware reale senza una copia temporanea completa. La release contiene NRO e companion Mac. La beta 2.0.0-b6, pubblicata il 31 dicembre alle 15:21 italiane, introduce un trasferimento USB delle cartelle in un unico flusso OVPK1: l'autore dichiara velocità da 10 a 20 volte superiori per cartelle con centinaia o migliaia di file, senza benchmark indipendenti. Corregge la gestione dei nomi MTP e aggiunge al companion Mac la compatibilità con DBI della prima Switch. La release elenca tre file: NRO Switch 2, companion Mac e NRO Switch 1 sperimentale, ancora in attesa di test hardware. Il firmware specifico non è dichiarato; conservare backup indipendenti.",
     "limits": "Beta con operazioni di scrittura su console e salvataggi: mantenere backup indipendenti. Le protezioni dichiarate non equivalgono a una verifica di sicurezza.",
     "repository": "https://github.com/345688646789-ui/ounce-vault",
-    "releases": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b5",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b6",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-27",
@@ -10257,6 +10257,10 @@
       {
         "date": "2026-12-30",
         "text": "La beta 2.0.0-b5 del 30 dicembre, pubblicata alle 04:25 italiane, elenca un NRO e un archivio per il companion Mac. Il collegamento USB/MTP resta attivo mentre si naviga nelle altre schede, con una barra di avanzamento condivisa. La ricerca offline degli extra raggruppa mod, salvataggi, copertine e contenuti locali per gioco; il companion Mac gestisce anche selezioni di più file o cartelle. Arrivano cinque tracce musicali selezionabili. Non sono stati verificati i binari su console o il firmware minimo; conservare backup indipendenti e usare esclusivamente contenuti legittimi."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La beta 2.0.0-b6, pubblicata il 31 dicembre alle 15:21 italiane, introduce un trasferimento USB delle cartelle in un unico flusso OVPK1: l'autore dichiara velocità da 10 a 20 volte superiori per cartelle con centinaia o migliaia di file, senza benchmark indipendenti. Corregge la gestione dei nomi MTP e aggiunge al companion Mac la compatibilità con DBI della prima Switch. La release elenca tre file: NRO Switch 2, companion Mac e NRO Switch 1 sperimentale, ancora in attesa di test hardware. Il firmware specifico non è dichiarato; conservare backup indipendenti."
       }
     ],
     "cover": "images/covers/projects/ounce-vault.svg",
@@ -12611,5 +12615,51 @@
     ],
     "cover": "images/covers/projects/komono.svg",
     "coverAlt": "Komono — Client homebrew per KonomiTV"
+  },
+  {
+    "slug": "nsmbwnx",
+    "name": "NSMBWnx",
+    "category": "porting",
+    "author": "leleletus",
+    "version": "1.0.8",
+    "status": "Release pubblica",
+    "description": "Il port non ufficiale aggiorna le icone dei comandi e corregge il gesto del pannello prestazioni, con due NRO separati.",
+    "requirements": "Switch 2 con kaiHEN o Switch 1 con homebrew; PC e copia propria USA SMNE01. Firmware specifico non dichiarato.",
+    "details": "NRO separati; icone dei comandi aggiornate e correzione gesto del pannello prestazioni.",
+    "limits": "Test dichiarati dall'autore; ultime due icone non provate su Switch 2. Dati del gioco non inclusi; occorre ricostruirli.",
+    "repository": "https://github.com/leleletus/nsmbw-switch-port",
+    "releases": "https://github.com/leleletus/nsmbw-switch-port/releases/tag/v1.0.8",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Release 1.0.8 del 31 dicembre: aggiornamento icone e correzioni del pannello."
+      }
+    ],
+    "cover": "images/covers/projects/nsmbwnx.svg",
+    "coverAlt": "NSMBWnx — Porting da Wii a Switch"
+  },
+  {
+    "slug": "retroarch-libounce",
+    "name": "RetroArch libounce",
+    "category": "emulatori",
+    "author": "Libretro",
+    "version": "1.22.2 (nightly)",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Le build notturne upstream per Switch 2 sono distinte dal fork RetroArch-S2. Una correzione nei sorgenti riguarda la chiusura dei core dinamici.",
+    "requirements": "Switch 2 con ambiente homebrew e libounce; copie proprie. Firmware specifico non accertato.",
+    "details": "Build notturne upstream; correzione nei sorgenti per la chiusura dei core dinamici.",
+    "limits": "Inclusione della correzione nella nightly e test su console non confermati. Distinto dal fork retroarch-s2.",
+    "repository": "https://github.com/libretro/RetroArch",
+    "releases": "https://buildbot.libretro.com/nightly/nintendo/switch2/libounce/",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Nightly upstream disponibili; commit di pulizia alla chiusura dei core del 1 gennaio."
+      }
+    ],
+    "cover": "images/covers/projects/retroarch-libounce.svg",
+    "coverAlt": "RetroArch libounce — Frontend multi-emulatore"
   }
 ]

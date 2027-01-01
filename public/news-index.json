@@ -3020,7 +3020,8 @@
       "projects": [],
       "sources": [
         "https://github.com/leleletus/Funkin/releases/tag/v1.2.0",
-        "https://github.com/leleletus/Funkin/releases/tag/v1.3.1"
+        "https://github.com/leleletus/Funkin/releases/tag/v1.3.1",
+        "https://github.com/leleletus/Funkin/releases/tag/v1.3.4"
       ],
       "eventIds": [],
       "repositories": [
@@ -3038,11 +3039,18 @@
           "type": "release",
           "identifier": "v1.3.1",
           "url": "https://github.com/leleletus/Funkin/releases/tag/v1.3.1"
+        },
+        {
+          "repository": "https://github.com/leleletus/funkin",
+          "type": "release",
+          "identifier": "v1.3.4",
+          "url": "https://github.com/leleletus/Funkin/releases/tag/v1.3.4"
         }
       ],
       "versions": [
         "v1.2.0",
-        "v1.3.1"
+        "v1.3.1",
+        "v1.3.4"
       ]
     },
     {
@@ -9745,6 +9753,36 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-nsmbwnx.md",
+      "slug": "nsmbwnx",
+      "title": "NSMBWnx 1.0.8: New Super Mario Bros. Wii mostra i tasti di Switch",
+      "description": "Il port non ufficiale aggiorna le icone dei comandi e corregge il gesto del pannello prestazioni, con due NRO separati.",
+      "date": "2027-01-01",
+      "category": "porting",
+      "projects": [
+        "nsmbwnx"
+      ],
+      "sources": [
+        "https://github.com/leleletus/nsmbw-switch-port",
+        "https://github.com/leleletus/nsmbw-switch-port/releases/tag/v1.0.8"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/leleletus/nsmbw-switch-port"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/leleletus/nsmbw-switch-port",
+          "type": "release",
+          "identifier": "v1.0.8",
+          "url": "https://github.com/leleletus/nsmbw-switch-port/releases/tag/v1.0.8"
+        }
+      ],
+      "versions": [
+        "v1.0.8"
+      ]
+    },
+    {
       "file": "src/content/news/2026-11-30-emulatori.md",
       "slug": "nuovi-emulatori-ds-3ds",
       "title": "Nintendo DS e 3DS: melonDS e Toronja",
@@ -12810,7 +12848,9 @@
         "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b1",
         "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b3",
         "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b5",
-        "https://github.com/345688646789-ui/ounce-vault/commit/311d1f40a33c6dded2fe494a6716877ff18baae3"
+        "https://github.com/345688646789-ui/ounce-vault/commit/311d1f40a33c6dded2fe494a6716877ff18baae3",
+        "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b6",
+        "https://github.com/345688646789-ui/ounce-vault/commit/d4a6233317a32fec0078bb592559fa5cde8ffc5f"
       ],
       "eventIds": [],
       "repositories": [
@@ -12840,12 +12880,25 @@
           "type": "commit",
           "identifier": "311d1f40a33c6dded2fe494a6716877ff18baae3",
           "url": "https://github.com/345688646789-ui/ounce-vault/commit/311d1f40a33c6dded2fe494a6716877ff18baae3"
+        },
+        {
+          "repository": "https://github.com/345688646789-ui/ounce-vault",
+          "type": "release",
+          "identifier": "v2.0.0-b6",
+          "url": "https://github.com/345688646789-ui/ounce-vault/releases/tag/v2.0.0-b6"
+        },
+        {
+          "repository": "https://github.com/345688646789-ui/ounce-vault",
+          "type": "commit",
+          "identifier": "d4a6233317a32fec0078bb592559fa5cde8ffc5f",
+          "url": "https://github.com/345688646789-ui/ounce-vault/commit/d4a6233317a32fec0078bb592559fa5cde8ffc5f"
         }
       ],
       "versions": [
         "v2.0.0-b1",
         "v2.0.0-b3",
-        "v2.0.0-b5"
+        "v2.0.0-b5",
+        "v2.0.0-b6"
       ]
     },
     {
@@ -14952,6 +15005,43 @@
           "type": "commit",
           "identifier": "12caf91b928a046de525ae204181b5c5ff9eb0d2",
           "url": "https://github.com/TamaPoms/retro-switch/commit/12caf91b928a046de525ae204181b5c5ff9eb0d2"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2027-01-01-retroarch-libounce.md",
+      "slug": "retroarch-libounce",
+      "title": "RetroArch su Switch 2: nightly upstream e correzioni alla chiusura dei core",
+      "description": "Le build notturne upstream per Switch 2 sono distinte dal fork RetroArch-S2. Una correzione nei sorgenti riguarda la chiusura dei core dinamici.",
+      "date": "2027-01-01",
+      "category": "emulatori",
+      "projects": [
+        "retroarch-libounce"
+      ],
+      "sources": [
+        "https://github.com/libretro/RetroArch",
+        "https://github.com/libretro/RetroArch/commit/375ce491454defa430cc6ae3bf737a186534bd52",
+        "https://buildbot.libretro.com/nightly/nintendo/switch2/libounce/",
+        "https://github.com/fsmirne/ns2-homebrew-store/commit/f1c0222827556069eb6881e603952297979f0f1e"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/fsmirne/ns2-homebrew-store",
+        "https://github.com/libretro/retroarch"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/libretro/retroarch",
+          "type": "commit",
+          "identifier": "375ce491454defa430cc6ae3bf737a186534bd52",
+          "url": "https://github.com/libretro/RetroArch/commit/375ce491454defa430cc6ae3bf737a186534bd52"
+        },
+        {
+          "repository": "https://github.com/fsmirne/ns2-homebrew-store",
+          "type": "commit",
+          "identifier": "f1c0222827556069eb6881e603952297979f0f1e",
+          "url": "https://github.com/fsmirne/ns2-homebrew-store/commit/f1c0222827556069eb6881e603952297979f0f1e"
         }
       ],
       "versions": []
