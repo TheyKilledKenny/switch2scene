@@ -3120,7 +3120,8 @@
         "https://en.gamegpu.com/news/zhelezo/nintendo-switch-2-vydajot-30-fps-v-dark-souls-iii-cherez-neofitsialnyj-klient-steamgrator",
         "https://github.com/ounce86/ounce86.github.io/commit/a743510144ee2c94d6e52d29cb846d59f74e3e99",
         "https://github.com/ounce86/ounce86.github.io/commit/0a092462728d426ec6cd77e96cbc65c4d1663299",
-        "https://github.com/ounce86/ounce86.github.io/commit/8ab6447678bdd6538142eba1afb0aebfdefa3be8"
+        "https://github.com/ounce86/ounce86.github.io/commit/8ab6447678bdd6538142eba1afb0aebfdefa3be8",
+        "https://github.com/ounce86/ounce86.github.io/commit/a5208cf42c38cfa07a232792cc76bf8babe3b943"
       ],
       "eventIds": [],
       "repositories": [
@@ -3157,6 +3158,12 @@
           "type": "commit",
           "identifier": "8ab6447678bdd6538142eba1afb0aebfdefa3be8",
           "url": "https://github.com/ounce86/ounce86.github.io/commit/8ab6447678bdd6538142eba1afb0aebfdefa3be8"
+        },
+        {
+          "repository": "https://github.com/ounce86/ounce86.github.io",
+          "type": "commit",
+          "identifier": "a5208cf42c38cfa07a232792cc76bf8babe3b943",
+          "url": "https://github.com/ounce86/ounce86.github.io/commit/a5208cf42c38cfa07a232792cc76bf8babe3b943"
         }
       ],
       "versions": [
