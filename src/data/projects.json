@@ -4121,12 +4121,12 @@
     "name": "SW2Transfer",
     "author": "Rodpad",
     "category": "homebrew",
-    "version": "2.3.0 (release); 2.4.0 nei sorgenti",
+    "version": "2.3.0 (release); 2.4.1 nei sorgenti",
     "checkedAt": "2027-01-01",
     "status": "Release pubblica",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o 20261201.1; firmware di riferimento 23.0.1, altri firmware non verificati.",
-    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile. La 2.3.0 riduce la memoria del plugin da circa 83 a 15 MB, supporta sleep/resume e avvio immediato su kaiHEN 1.0.0. 2.4.0 nei sorgenti: notifiche di trasferimento in background, stima del tempo residuo, compressione zstd nel client Python e correzioni di memoria.",
+    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile. La 2.3.0 riduce la memoria del plugin da circa 83 a 15 MB, supporta sleep/resume e avvio immediato su kaiHEN 1.0.0. 2.4.0 nei sorgenti: notifiche di trasferimento in background, stima del tempo residuo, compressione zstd nel client Python e correzioni di memoria. 2.4.1 nei sorgenti: compressione upload web e predefinita nel client Python, correzioni di coda e memoria.",
     "limits": "Traffico non cifrato, password disattivata di default; prestazioni dichiarate dall'autore.",
     "repository": "https://github.com/Rodpad/SW2Transfer",
     "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.3.0",
@@ -4158,6 +4158,10 @@
       {
         "date": "2027-01-01",
         "text": "Il commit delle 12:14 italiane del 1° gennaio identifica la versione 2.4.0 nei sorgenti. Il plugin mostra notifiche sopra giochi e HOME con velocità complessiva, avanzamento della coda, tempo residuo ed esito del trasferimento. Anche l'app, la pagina web e il client Python mostrano il tempo stimato. Il client Python supporta la compressione zstd durante upload e download; web e client gestiscono i nomi non leggibili dalla console. Corrette alcune difficoltà di allocazione della memoria dopo un uso prolungato e la rimozione dei file incompleti quando si interrompe il client. Il README conferma il supporto ai due rami kaiHEN già indicati. Non è stato verificato un pacchetto binario 2.4.0, né un nuovo benchmark indipendente o supporto a firmware ulteriori; ultima distribuzione confermata 2.3.0."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La 2.4.1 nei sorgenti comprime con Zstandard anche gli upload dal browser, se supportato dalla console; i download web e FTP restano non compressi. Nel client Python la compressione è attiva per impostazione predefinita quando disponibile. Corrette la coda dopo inattività, la gestione della memoria frammentata e una notifica di fine download. I due commit del 1° gennaio (13:32 e 13:43 UTC) non dimostrano una nuova distribuzione binaria né nuovi benchmark indipendenti; la release verificata resta 2.3.0."
       }
     ],
     "cover": "images/covers/projects/sw2transfer.svg",
@@ -10594,15 +10598,15 @@
     "name": "nx2upload",
     "category": "pc-accessori",
     "author": "nx2upload",
-    "version": "0.1.5",
+    "version": "0.1.6",
     "status": "Release pubblica",
-    "description": "Con nx2upload si possono organizzare sul computer le schermate, le mod e i salvataggi della console. Il programma funziona su Windows, macOS e Linux e comunica via USB o sulla rete di casa.",
-    "requirements": "Serve una console con kaiHEN già funzionante e un computer Windows, macOS o Linux.",
-    "details": "La versione 0.1.3, pubblicata il 29 dicembre alle 23:35 italiane, integra SW2Transfer 2.2.2: il trasferimento Wi-Fi più veloce dichiarato dagli autori usa circa 80 MB di RAM in più e si può disattivare. Si possono gestire file anche da browser, CLI e FTP, con password ma senza cifratura: meglio limitarsi a una rete fidata. Arrivano la gestione dei salvataggi dei giochi avviati da SD, sei lingue, navigazione a colonne e un passaggio più affidabile tra USB e Wi-Fi. Disponibili i pacchetti desktop e il Companion NRO. Non ci sono benchmark indipendenti né nuove compatibilità firmware dichiarate. Release 0.1.4: catalogo e aggiornamenti nel Companion, tema e icone dei giochi; libkaihen dal fork SeanHeuc 1.0.0 e wolfSSH 1.7.0. 0.1.5: aggiornamenti incrementali desktop, filtri e ordinamento Companion, avvio plugin con kaiHEN 1.0.0 e ingresso nel catalogo community hpak.",
+    "description": "Gestione di file, homebrew, salvataggi e catture da computer o smartphone Android.",
+    "requirements": "Switch 2 con kaiHEN già attivo; Windows, macOS, Linux o Android 11+ ARM64 (Wi-Fi soltanto su Android).",
+    "details": "La versione 0.1.3, pubblicata il 29 dicembre alle 23:35 italiane, integra SW2Transfer 2.2.2: il trasferimento Wi-Fi più veloce dichiarato dagli autori usa circa 80 MB di RAM in più e si può disattivare. Si possono gestire file anche da browser, CLI e FTP, con password ma senza cifratura: meglio limitarsi a una rete fidata. Arrivano la gestione dei salvataggi dei giochi avviati da SD, sei lingue, navigazione a colonne e un passaggio più affidabile tra USB e Wi-Fi. Disponibili i pacchetti desktop e il Companion NRO. Non ci sono benchmark indipendenti né nuove compatibilità firmware dichiarate. Release 0.1.4: catalogo e aggiornamenti nel Companion, tema e icone dei giochi; libkaihen dal fork SeanHeuc 1.0.0 e wolfSSH 1.7.0. 0.1.5: aggiornamenti incrementali desktop, filtri e ordinamento Companion, avvio plugin con kaiHEN 1.0.0 e ingresso nel catalogo community hpak. La release 0.1.6 del 1° gennaio introduce il client Android 11 o superiore su dispositivi ARM64: si gestiscono file, homebrew, salvataggi e catture via Wi-Fi; USB resta disponibile sul desktop. Le note ufficiali elencano un APK Android, pacchetti desktop e il Companion NRO, ma non abbiamo scaricato o collaudato i binari. Il Companion aggiunge la vista a griglia, mostra la versione di kaiHEN e segnala gli aggiornamenti; è possibile autorizzare un secondo dispositivo senza scollegare il primo. Serve kaiHEN già attivo, nessuna nuova compatibilità firmware dimostrata. Il backup verso cloud personale o NAS compare soltanto nella roadmap, non nella release.",
     "limits": "Connessioni SW2Transfer protette da password ma non cifrate: rete fidata. Backup preventivo dei salvataggi; rischio ban con homebrew online. Nessun benchmark indipendente.",
     "repository": "https://github.com/nx2upload/nx2upload",
-    "releases": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.5",
-    "checkedAt": "2026-12-31",
+    "releases": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.6",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-29",
@@ -10623,6 +10627,10 @@
       {
         "date": "2026-12-31",
         "text": "0.1.5: aggiornamenti incrementali desktop, filtri e ordinamento Companion, avvio plugin con kaiHEN 1.0.0 e ingresso nel catalogo community hpak."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release 0.1.6 del 1° gennaio introduce il client Android 11 o superiore su dispositivi ARM64: si gestiscono file, homebrew, salvataggi e catture via Wi-Fi; USB resta disponibile sul desktop. Le note ufficiali elencano un APK Android, pacchetti desktop e il Companion NRO, ma non abbiamo scaricato o collaudato i binari. Il Companion aggiunge la vista a griglia, mostra la versione di kaiHEN e segnala gli aggiornamenti; è possibile autorizzare un secondo dispositivo senza scollegare il primo. Serve kaiHEN già attivo, nessuna nuova compatibilità firmware dimostrata. Il backup verso cloud personale o NAS compare soltanto nella roadmap, non nella release."
       }
     ],
     "cover": "images/covers/projects/nx2upload.svg",

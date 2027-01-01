@@ -12395,7 +12395,10 @@
         "https://github.com/nx2upload/nx2upload/commit/47226bcb227713551d2cdbb9991d3a9d2c360157",
         "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.5",
         "https://github.com/nx2upload/nx2upload/blob/v0.1.5/.github/release-notes.md",
-        "https://github.com/ouncebrew/hpak-repo/commit/8040c71e8141f95a6d57d6bab2a188dfe28d05f9"
+        "https://github.com/ouncebrew/hpak-repo/commit/8040c71e8141f95a6d57d6bab2a188dfe28d05f9",
+        "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.6",
+        "https://github.com/nx2upload/nx2upload/commit/66ab9086e1c89ec1e6510e0cb7eba6eaa3f7f0b5",
+        "https://github.com/nx2upload/nx2upload/commit/e66fd08392517eacd3126130ccc5f250c37d5c5d"
       ],
       "eventIds": [],
       "repositories": [
@@ -12451,6 +12454,24 @@
           "type": "commit",
           "identifier": "8040c71e8141f95a6d57d6bab2a188dfe28d05f9",
           "url": "https://github.com/ouncebrew/hpak-repo/commit/8040c71e8141f95a6d57d6bab2a188dfe28d05f9"
+        },
+        {
+          "repository": "https://github.com/nx2upload/nx2upload",
+          "type": "release",
+          "identifier": "v0.1.6",
+          "url": "https://github.com/nx2upload/nx2upload/releases/tag/v0.1.6"
+        },
+        {
+          "repository": "https://github.com/nx2upload/nx2upload",
+          "type": "commit",
+          "identifier": "66ab9086e1c89ec1e6510e0cb7eba6eaa3f7f0b5",
+          "url": "https://github.com/nx2upload/nx2upload/commit/66ab9086e1c89ec1e6510e0cb7eba6eaa3f7f0b5"
+        },
+        {
+          "repository": "https://github.com/nx2upload/nx2upload",
+          "type": "commit",
+          "identifier": "e66fd08392517eacd3126130ccc5f250c37d5c5d",
+          "url": "https://github.com/nx2upload/nx2upload/commit/e66fd08392517eacd3126130ccc5f250c37d5c5d"
         }
       ],
       "versions": [
@@ -12458,7 +12479,8 @@
         "v0.1.2",
         "v0.1.3",
         "v0.1.4",
-        "v0.1.5"
+        "v0.1.5",
+        "v0.1.6"
       ]
     },
     {
@@ -17549,7 +17571,9 @@
         "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.2.2",
         "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.3.0",
         "https://github.com/Rodpad/SW2Transfer/commit/7d8621c3bdcff8ee25fdbdd4079fd46f44422c16",
-        "https://github.com/Rodpad/SW2Transfer/commit/232c3ad32e1abc2eb79f09cc7c5ea0bb82870745"
+        "https://github.com/Rodpad/SW2Transfer/commit/232c3ad32e1abc2eb79f09cc7c5ea0bb82870745",
+        "https://github.com/Rodpad/SW2Transfer/commit/b1371a3d0cd5fdaf5b71772d216cc7d5733ba5d6",
+        "https://github.com/Rodpad/SW2Transfer/commit/a921a1fcf97e3d16ae1c4179058ecf6c7bec8249"
       ],
       "eventIds": [],
       "repositories": [
@@ -17597,6 +17621,18 @@
           "type": "commit",
           "identifier": "232c3ad32e1abc2eb79f09cc7c5ea0bb82870745",
           "url": "https://github.com/Rodpad/SW2Transfer/commit/232c3ad32e1abc2eb79f09cc7c5ea0bb82870745"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "commit",
+          "identifier": "b1371a3d0cd5fdaf5b71772d216cc7d5733ba5d6",
+          "url": "https://github.com/Rodpad/SW2Transfer/commit/b1371a3d0cd5fdaf5b71772d216cc7d5733ba5d6"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "commit",
+          "identifier": "a921a1fcf97e3d16ae1c4179058ecf6c7bec8249",
+          "url": "https://github.com/Rodpad/SW2Transfer/commit/a921a1fcf97e3d16ae1c4179058ecf6c7bec8249"
         }
       ],
       "versions": [
