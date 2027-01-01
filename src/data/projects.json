@@ -145,6 +145,10 @@
       {
         "date": "2027-01-01",
         "text": "La PR #112, aperta il 1° gennaio alle 17:07 italiane, propone di mantenere in cache fino a quattro riferimenti ai file delle immagini RomFS in sola lettura, evitando di riaprirli a ogni lettura. Prevede un percorso alternativo senza cache quando è occupata e la pulizia prima della ricarica o rimozione di LayeredFS. L'autore dichiara 11 eseguibili di test host riusciti e una prova simulata di 500 letture con una sola apertura del file; non sono misure di velocità della microSD su Switch 2. La build target e il collaudo hardware sono ancora pendenti. La PR #111 aggiunge test di regressione per l'attivazione involontaria di GameArm, senza modifiche intenzionali al comportamento. Entrambe sono aperte, non integrate nella 1.0.0. Non dimostrano supporto a nuovi firmware."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Tre nuove proposte aperte il 1° gennaio tra le 17:16 e le 17:29 italiane puntano alla robustezza di HEN e ai test di LayeredFS. La PR #113 corregge una lettura fuori dai limiti del buffer nei messaggi diagnostici molto lunghi; il log resta a miglior sforzo, con perdita delle righe più vecchie quando la coda è piena. Non è stata identificata la causa dei problemi dopo lo standby. La PR #114 propone di accettare i file INI con marcatore UTF-8 BOM e impedire che le impostazioni successive a una sezione malformata alterino quelle della precedente. L'autore riferisce test host con ASan e UBSan riusciti. La PR #115 separa 26 eseguibili di test LayeredFS su PC dal toolchain Switch 2, senza eliminare i controlli della build completa; tutti e 26 risultano riusciti secondo l'autore. Le tre proposte non sono integrate né distribuite in una release; nessuna prova su console o nuova compatibilità firmware è documentata."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
