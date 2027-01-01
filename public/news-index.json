@@ -7316,7 +7316,9 @@
         "https://github.com/zortos293/Lichii/commit/5e8a152b3e3980f60aca1fd4f1f0bc879772b80e",
         "https://github.com/zortos293/Lichii/releases/tag/build-861",
         "https://github.com/zortos293/Lichii/commit/a0bd13e247800d969a588e89d9af37b20318f277",
-        "https://github.com/zortos293/Lichii/commit/09c600628a569a4b503ea9d3f45c9d13bc178353"
+        "https://github.com/zortos293/Lichii/commit/09c600628a569a4b503ea9d3f45c9d13bc178353",
+        "https://github.com/zortos293/Lichii/releases/tag/nightly",
+        "https://github.com/zortos293/Lichii/compare/a0bd13e247800d969a588e89d9af37b20318f277...49e5f66ed77dbe4da8801033689a131426edb552"
       ],
       "eventIds": [],
       "repositories": [
@@ -7460,6 +7462,12 @@
           "type": "commit",
           "identifier": "09c600628a569a4b503ea9d3f45c9d13bc178353",
           "url": "https://github.com/zortos293/Lichii/commit/09c600628a569a4b503ea9d3f45c9d13bc178353"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "release",
+          "identifier": "nightly",
+          "url": "https://github.com/zortos293/Lichii/releases/tag/nightly"
         }
       ],
       "versions": [
@@ -7469,7 +7477,8 @@
         "build-731",
         "build-753",
         "build-797",
-        "build-861"
+        "build-861",
+        "nightly"
       ]
     },
     {

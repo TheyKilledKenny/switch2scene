@@ -3410,7 +3410,7 @@
     "status": "Release pubblica",
     "description": "Emulatore sperimentale Switch e Switch 2 per sistemi esterni.",
     "requirements": "Dalla build 753 servono GPU e driver con Vulkan. Usare contenuti propri.",
-    "details": "Ottimizzazioni CPU/GPU, gestione mod, aggiornamenti e DLC. Nei sorgenti del 1° gennaio: import/export salvataggi JKSV/Checkpoint e gestione texture dopo saturazione VRAM.",
+    "details": "Ottimizzazioni CPU/GPU, gestione mod, aggiornamenti e DLC. Nei sorgenti del 1° gennaio: import/export salvataggi JKSV/Checkpoint e gestione texture dopo saturazione VRAM. La nightly del 1° gennaio (05:10 UTC, commit 49e5f66) include entrambe le modifiche, ma è dichiarata non collaudata; la build stabile resta la 861.",
     "limits": "Compatibilità dipendente da gioco, driver e hardware; dati prestazionali non indipendenti.",
     "repository": "https://github.com/zortos293/Lichii",
     "releases": "https://github.com/zortos293/Lichii/releases/tag/build-861",
@@ -3474,6 +3474,10 @@
       {
         "date": "2027-01-01",
         "text": "Sorgenti: scambio salvataggi nei formati JKSV/Checkpoint e recupero texture in VRAM. Release build 861 invariata; nessun test indipendente su console."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Nightly 05:10 UTC disponibile per Windows, Linux e macOS; confermata inclusione delle modifiche JKSV/Checkpoint e VRAM tramite confronto dei commit. Nessun test indipendente."
       }
     ],
     "checkedAt": "2027-01-01",
