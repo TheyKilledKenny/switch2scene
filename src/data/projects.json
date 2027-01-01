@@ -4615,14 +4615,14 @@
     "name": "Warthog for Switch 2",
     "author": "thedavidweng",
     "category": "porting",
-    "version": "",
-    "status": "Sorgenti / WIP",
+    "version": "0.9.2-beta.1",
+    "status": "Beta pubblica",
     "description": "Il porting di Halo: Combat Evolved per kaiHEN punta a grafica nativa e multiplayer, ma attende test interattivi su console.",
     "requirements": "kaiHEN, hbmenu in modalità applicazione, circa 2 GB su SD e dati del proprio disco Xbox Halo CE.",
-    "details": "Build AArch64 nativa, Drako3D/UAM2, rete Chupathingy, input gyro e GameShare in sviluppo.",
-    "limits": "Test host e deploy FTP dichiarati; campagna, rendering e multiplayer su hardware ancora da verificare. MCC non supportato; release binaria non verificata.",
+    "details": "Build AArch64 nativa, Drako3D/UAM2, rete Chupathingy, input gyro e GameShare in sviluppo. Il 1° gennaio i sorgenti sono stati allineati al porting upstream ChupathingyCE e al nuovo codice del motore. Il commit aggiorna anche la libreria libc e le funzioni di accesso ai file per la build Switch 2. La preview 0.9.2-beta.1 rimane l'ultima release pubblica: gli archivi release e debug sono confermati, ma le nuove modifiche non risultano in un pacchetto successivo. Restano da verificare campagna, rendering e multiplayer su hardware.",
+    "limits": "Anteprima pubblica, test host dichiarati; campagna, rendering e multiplayer su hardware ancora da verificare. MCC non supportato. Nessuna nuova release per i sorgenti del 1° gennaio.",
     "repository": "https://github.com/thedavidweng/warthog-switch2",
-    "releases": "https://github.com/thedavidweng/warthog-switch2",
+    "releases": "https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1",
     "history": [
       {
         "date": "2026-12-18",
@@ -4631,9 +4631,13 @@
       {
         "date": "2026-12-11",
         "text": "Documentazione del porting e stato pre-release verificati."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Il 1° gennaio i sorgenti sono stati allineati al porting upstream ChupathingyCE e al nuovo codice del motore. Il commit aggiorna anche la libreria libc e le funzioni di accesso ai file per la build Switch 2. La preview 0.9.2-beta.1 rimane l'ultima release pubblica: gli archivi release e debug sono confermati, ma le nuove modifiche non risultano in un pacchetto successivo. Restano da verificare campagna, rendering e multiplayer su hardware."
       }
     ],
-    "checkedAt": "2026-12-18",
+    "checkedAt": "2027-01-01",
     "cover": "images/covers/projects/warthog-switch2.svg",
     "coverAlt": "Warthog Switch 2 — Porting nativo di Halo CE"
   },

@@ -6,7 +6,7 @@ date: "2026-12-11"
 category: porting
 featured: false
 projects: ["warthog-switch2"]
-sources: ["https://github.com/thedavidweng/warthog-switch2","https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md","https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1","https://github.com/thedavidweng/warthog-switch2/commit/d179525e436dc67b3138beea423995d24beae009"]
+sources: ["https://github.com/thedavidweng/warthog-switch2","https://github.com/thedavidweng/warthog-switch2/blob/main/docs/status-matrix.md","https://github.com/thedavidweng/warthog-switch2/releases/tag/switch2-v0.9.2-beta.1","https://github.com/thedavidweng/warthog-switch2/commit/d179525e436dc67b3138beea423995d24beae009","https://github.com/thedavidweng/warthog-switch2/commit/38351b9ac85f52ffb444f1d27939d718397f7925"]
 cover: "images/covers/news/warthog-switch2.svg"
 coverAlt: "Warthog Switch 2 — Halo CE: porting nativo in sviluppo"
 ---
@@ -36,3 +36,9 @@ La preview scaricabile 0.9.2-beta.1 conferma il supporto al giroscopio, al mouse
 Il commit corregge l'offset del menu per la build nightly guest e aggiunge un mirror musl in caso di errore di trasporto, senza ignorare la verifica dell'impronta. Non è una nuova release.
 
 [Fonte](https://github.com/thedavidweng/warthog-switch2/commit/d179525e436dc67b3138beea423995d24beae009).
+
+## Aggiornamento del 1° gennaio 2027
+
+Il 1° gennaio i sorgenti sono stati allineati al porting upstream ChupathingyCE e al nuovo codice del motore. Il commit aggiorna anche la libreria libc e le funzioni di accesso ai file per la build Switch 2. La preview 0.9.2-beta.1 rimane l'ultima release pubblica: gli archivi release e debug sono confermati, ma le nuove modifiche non risultano in un pacchetto successivo. Restano da verificare campagna, rendering e multiplayer su hardware.
+
+[Commit originale](https://github.com/thedavidweng/warthog-switch2/commit/38351b9ac85f52ffb444f1d27939d718397f7925).
