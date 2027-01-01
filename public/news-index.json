@@ -4733,6 +4733,45 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2027-01-01-just-cause-2-switch2.md",
+      "slug": "just-cause-2-switch2",
+      "title": "Just Cause 2 su Switch 2: ricompilazione nativa 1.1",
+      "description": "Il progetto di kierandevv traduce il gioco PC GOG in codice nativo: pubblicati strumenti e sorgenti, non il gioco.",
+      "date": "2027-01-01",
+      "category": "porting",
+      "projects": [
+        "just-cause-2-switch2"
+      ],
+      "sources": [
+        "https://github.com/kierandevv/Just-Cause-2-Switch-2",
+        "https://github.com/kierandevv/Just-Cause-2-Switch-2/releases/tag/v1.1",
+        "https://github.com/kierandevv/Just-Cause-2-Switch-2/releases/tag/v1",
+        "https://github.com/kierandevv/Just-Cause-2-Switch-2/blob/v1.1/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/kierandevv/just-cause-2-switch-2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/kierandevv/just-cause-2-switch-2",
+          "type": "release",
+          "identifier": "v1.1",
+          "url": "https://github.com/kierandevv/Just-Cause-2-Switch-2/releases/tag/v1.1"
+        },
+        {
+          "repository": "https://github.com/kierandevv/just-cause-2-switch-2",
+          "type": "release",
+          "identifier": "v1",
+          "url": "https://github.com/kierandevv/Just-Cause-2-Switch-2/releases/tag/v1"
+        }
+      ],
+      "versions": [
+        "v1",
+        "v1.1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-07-kaicheat.md",
       "slug": "kaicheat",
       "title": "KaiCheat 0.6.1: cheat, FPS e CPU boost per i giochi Switch 1 su Switch 2",
@@ -14351,6 +14390,39 @@
       ],
       "events": [],
       "versions": []
+    },
+    {
+      "file": "src/content/news/2027-01-01-pkforge-sh00kapic.md",
+      "slug": "pkforge-sh00kapic",
+      "title": "PKForge di sh00kapic: editor Pokémon con controlli touch",
+      "description": "La release 0.7.5 del 24 novembre introduce navigazione touch e quattro varianti NRO; si tratta di un progetto distinto dal port di silver115.",
+      "date": "2027-01-01",
+      "category": "homebrew",
+      "projects": [
+        "pkforge-sh00kapic"
+      ],
+      "sources": [
+        "https://github.com/sh00kapic/PKForge-Switch2",
+        "https://github.com/sh00kapic/PKForge-Switch2/releases/tag/v0.7.5",
+        "https://github.com/sh00kapic/PKForge-Switch2/blob/v0.7.5/README.md",
+        "https://github.com/sofianeelhor/PKForge"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/sh00kapic/pkforge-switch2",
+        "https://github.com/sofianeelhor/pkforge"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/sh00kapic/pkforge-switch2",
+          "type": "release",
+          "identifier": "v0.7.5",
+          "url": "https://github.com/sh00kapic/PKForge-Switch2/releases/tag/v0.7.5"
+        }
+      ],
+      "versions": [
+        "v0.7.5"
+      ]
     },
     {
       "file": "src/content/news/2026-12-07-pkforge-switch2.md",

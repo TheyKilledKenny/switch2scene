@@ -12911,5 +12911,78 @@
     ],
     "cover": "images/covers/projects/dns-guard.svg",
     "coverAlt": "DNS Guard — Gestione dei profili di rete"
+  },
+  {
+    "slug": "just-cause-2-switch2",
+    "name": "Just Cause 2 — Switch 2",
+    "author": "kierandevv",
+    "category": "porting",
+    "version": "1.1",
+    "status": "Sorgenti e strumenti di compilazione",
+    "description": "Ricompilazione statica della versione PC di Just Cause 2 per Switch 2.",
+    "requirements": "Copia personale GOG Complete Edition, computer Windows o Linux, ambiente di compilazione e console abilitata all’homebrew. Circa 9 GB liberi sul PC e 6 GB sulla microSD.",
+    "details": "Traduzione del codice e di Direct3D 10 verso Vulkan; supporto dichiarato a giroscopio, mouse, audio, salvataggi e cambio dock.",
+    "limits": "Nessun NRO distribuito. Steam non supportato. Prestazioni e compatibilità dichiarate dall'autore, non verificate indipendentemente; firmware esatto non indicato.",
+    "repository": "https://github.com/kierandevv/Just-Cause-2-Switch-2",
+    "releases": "https://github.com/kierandevv/Just-Cause-2-Switch-2/releases/tag/v1.1",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2026-12-27",
+        "text": "Prima release pubblica dei sorgenti e strumenti."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "v1.1: correzioni al cambio dock, salvataggio dei DLC e sincronizzazione dei thread; build Linux."
+      }
+    ],
+    "cover": "images/covers/projects/just-cause-2-switch2.svg",
+    "coverAlt": "Just Cause 2 — Switch 2 — Ricompilazione statica • v1.1"
+  },
+  {
+    "slug": "pkforge-sh00kapic",
+    "name": "PKForge Switch 2 (sh00kapic)",
+    "author": "sh00kapic",
+    "category": "homebrew",
+    "version": "0.7.5",
+    "status": "Release pubblica",
+    "description": "Port di PKForge per modificare e organizzare copie dei salvataggi Pokémon, distinto dal progetto di silver115.",
+    "requirements": "Switch 2 abilitata all’homebrew; copia dei salvataggi compatibili. Firmware esatto non indicato.",
+    "details": "Editor, esportazione con checksum, backup, banca e controlli touch. Quattro edizioni NRO con risorse grafiche e dati differenti.",
+    "limits": "Compatibilità variabile per titolo; alcuni formati sono in sola lettura. Non testato indipendentemente. Conservare il salvataggio originale e non usare dati modificati online.",
+    "repository": "https://github.com/sh00kapic/PKForge-Switch2",
+    "releases": "https://github.com/sh00kapic/PKForge-Switch2/releases/tag/v0.7.5",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2026-11-24",
+        "text": "v0.7.5: controlli touch in modalità portatile, quattro edizioni NRO."
+      }
+    ],
+    "cover": "images/covers/projects/pkforge-sh00kapic.svg",
+    "coverAlt": "PKForge Switch 2 (sh00kapic) — Editor salvataggi • v0.7.5"
+  },
+  {
+    "slug": "ns2-manager",
+    "name": "NS2 Manager",
+    "author": "Gamingwithgoose",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "status": "Sorgenti pubblici",
+    "description": "Interfaccia Windows per gestire separatamente ns2jb, OunceCake e kaiHEN.",
+    "requirements": "Windows 10/11 a 64 bit, SDK .NET 8 per compilare, Node.js 22+, console con bootstrap SmileBASIC/ns2jb compatibile già configurato e rete raggiungibile.",
+    "details": "Gestione dei processi host, consultazione ed esportazione in sola lettura dei file RomFS/ExeFS esposti da OunceCake, manifest SHA-256 e aggiornamenti facoltativi.",
+    "limits": "Nessuna release binaria verificata. Non esporta salvataggi né immagini installabili; modalità kaiHEN e sessione OunceCake separate. Firmware e compatibilità con kaiHEN attuale non verificati.",
+    "repository": "https://github.com/Gamingwithgoose/NS2-Manager",
+    "releases": "https://github.com/Gamingwithgoose/NS2-Manager",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2026-11-15",
+        "text": "Ultimo commit verificato: documentazione della correzione del percorso WSL."
+      }
+    ],
+    "cover": "images/covers/projects/ns2-manager.svg",
+    "coverAlt": "NS2 Manager — Interfaccia Windows • sorgenti"
   }
 ]
