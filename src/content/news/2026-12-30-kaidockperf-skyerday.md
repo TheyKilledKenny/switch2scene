@@ -5,7 +5,7 @@ description: "Il plugin di skyerday mantiene le prestazioni del profilo dock in 
 date: "2026-12-30"
 category: modding
 projects: ["kaidockperf-skyerday"]
-sources: ["https://github.com/skyerday/kaiDockPerf","https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0","https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122","https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b"]
+sources: ["https://github.com/skyerday/kaiDockPerf","https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0","https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122","https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b","https://github.com/skyerday/kaiDockPerf/releases/tag/v0.6.0"]
 cover: "images/covers/news/kaidockperf-skyerday.svg"
 coverAlt: "kaiDockPerf 0.4.0 — Profilo dock in portatile"
 ---
@@ -27,3 +27,9 @@ L'autore dichiara test su una sola console, con Stellar Blade attraverso KaiVesp
 Il commit del 31 dicembre introduce nei sorgenti della versione 0.6.0 un overlay basato su libultrahand 2.7.0 per visualizzare e commutare la modalità dock o portatile attribuita al gioco. Il codice aggiorna anche la gestione delle sessioni tra overlay e backend. Non è stato possibile confermare una release scaricabile della 0.6.0; i risultati prestazionali e la compatibilità con specifici firmware restano da verificare. Le cautele termiche della versione precedente rimangono valide.
 
 [Fonte originale 1](https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b)
+
+## Aggiornamento del 1 gennaio 2027 — Confermata la release 0.6.0
+
+La release ufficiale 0.6.0 è stata pubblicata il 31 dicembre alle 15:32 italiane e contiene kaiDockPerf-0.6.0.zip. Richiede kaiHEN 1.0.0 o successivo; l'overlay è facoltativo e richiede Ultrahand 2.7.1 o successivo. Le note prevedono procedure di migrazione differenti da 0.5.0 e dalle versioni precedenti. Consultare la documentazione originale prima di aggiornare. Non sono disponibili prove indipendenti né misure di prestazioni della nuova build; restano i rischi termici e di instabilità.
+
+[Release ufficiale](https://github.com/skyerday/kaiDockPerf/releases/tag/v0.6.0)

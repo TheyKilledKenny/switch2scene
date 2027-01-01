@@ -4781,7 +4781,8 @@
         "https://github.com/skyerday/kaiDockPerf",
         "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0",
         "https://github.com/skyerday/kaiDockPerf/commit/6b8b10bf9a066b708bf99bdc21d6ece446e99122",
-        "https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b"
+        "https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b",
+        "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.6.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -4805,10 +4806,17 @@
           "type": "commit",
           "identifier": "3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b",
           "url": "https://github.com/skyerday/kaiDockPerf/commit/3f8d4bc6e62ab77a349a5a7a949738cd2e69f11b"
+        },
+        {
+          "repository": "https://github.com/skyerday/kaidockperf",
+          "type": "release",
+          "identifier": "v0.6.0",
+          "url": "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.6.0"
         }
       ],
       "versions": [
-        "v0.4.0"
+        "v0.4.0",
+        "v0.6.0"
       ]
     },
     {

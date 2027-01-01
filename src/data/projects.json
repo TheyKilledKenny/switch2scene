@@ -11940,15 +11940,15 @@
     "name": "kaiDockPerf (skyerday)",
     "author": "skyerday",
     "category": "modding",
-    "version": "0.4.0",
-    "checkedAt": "2026-12-31",
+    "version": "0.6.0",
+    "checkedAt": "2027-01-01",
     "status": "Release sperimentale",
     "description": "Il plugin di skyerday mantiene le prestazioni del profilo dock in portatile quando la console è alimentata. La nuova release è distinta dai fork.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo e hbmenu; alimentazione esterna. Firmware numerico non dichiarato.",
-    "details": "Plugin originale per mantenere profilo dock in portatile quando alimentata, con ripristino quando scollegata. 0.4.0 aggiorna la compatibilità con kaiHEN 1.0.0. 0.6.0 nei sorgenti: overlay Ultrahand 2.7.0; release non verificata.",
+    "details": "Plugin originale per mantenere profilo dock in portatile quando alimentata, con ripristino quando scollegata. Release 0.6.0 con overlay facoltativo; richiede Ultrahand 2.7.1 o successivo per l'overlay.",
     "limits": "Test dichiarati su una sola console e un solo gioco, Stellar Blade; sessioni prolungate non testate. Rischi termici, crash, dati e account. Nessuna prova indipendente.",
     "repository": "https://github.com/skyerday/kaiDockPerf",
-    "releases": "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.4.0",
+    "releases": "https://github.com/skyerday/kaiDockPerf/releases/tag/v0.6.0",
     "history": [
       {
         "date": "2026-12-30",
@@ -11957,6 +11957,10 @@
       {
         "date": "2026-12-31",
         "text": "0.6.0 nei sorgenti: overlay Ultrahand 2.7.0 e gestione delle sessioni; release non verificata."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release ufficiale 0.6.0 è stata pubblicata il 31 dicembre alle 15:32 italiane e contiene kaiDockPerf-0.6.0.zip. Richiede kaiHEN 1.0.0 o successivo; l'overlay è facoltativo e richiede Ultrahand 2.7.1 o successivo. Le note prevedono procedure di migrazione differenti da 0.5.0 e dalle versioni precedenti. Consultare la documentazione originale prima di aggiornare. Non sono disponibili prove indipendenti né misure di prestazioni della nuova build; restano i rischi termici e di instabilità."
       }
     ],
     "cover": "images/covers/projects/kaidockperf-skyerday.svg",
