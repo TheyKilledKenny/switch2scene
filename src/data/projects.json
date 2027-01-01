@@ -13008,5 +13008,28 @@
     ],
     "cover": "images/covers/projects/ns2-manager.svg",
     "coverAlt": "NS2 Manager — Interfaccia Windows • sorgenti"
+  },
+  {
+    "slug": "ounce86",
+    "name": "Ounce86",
+    "author": "PLK",
+    "category": "homebrew",
+    "version": "Anteprima, non distribuito",
+    "status": "In sviluppo",
+    "description": "Runtime sperimentale per eseguire giochi e programmi x86 Windows e Linux su Switch 2.",
+    "requirements": "Switch 2 con kaiHEN, microSD e copie originali dei giochi; firmware preciso non indicato.",
+    "details": "FEXCore, Wine, DXVK, vkd3d-proton e OunceVK; cache sulla microSD; supporto dichiarato a librerie Steam, Epic, Rockstar e Ubisoft. Al 1 gennaio 139 titoli dichiarati funzionanti su 148 provati.",
+    "limits": "Nessuna release del runtime. Test in gran parte automatizzati e limitati alle scene iniziali, non indipendenti; spesso CPU a 1702 MHz. Installazione su microSD vuota non verificata. Il repository riguarda il sito dei risultati, non il codice del runtime.",
+    "repository": "https://github.com/ounce86/ounce86.github.io",
+    "releases": "https://ounce86.github.io/",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Sito ufficiale: 139 giochi dichiarati funzionanti su 148 provati; 136 con FPS misurati. Nessun download del runtime o test indipendente."
+      }
+    ],
+    "cover": "images/covers/projects/ounce86.svg",
+    "coverAlt": "Ounce86 — Runtime x86 per Switch 2"
   }
 ]

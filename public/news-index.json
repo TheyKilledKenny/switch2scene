@@ -13610,6 +13610,29 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-ounce86.md",
+      "slug": "ounce86",
+      "title": "Ounce86: 139 giochi PC dichiarati funzionanti su Switch 2, ma il runtime non è ancora pubblico",
+      "description": "Il sito del progetto documenta 148 giochi provati, traduzione x86 e compatibilità Windows/Linux. Risultati preliminari, molti test automatizzati e nessun download.",
+      "date": "2027-01-01",
+      "category": "homebrew",
+      "projects": [
+        "ounce86"
+      ],
+      "sources": [
+        "https://ounce86.github.io/",
+        "https://ounce86.github.io/launchers/",
+        "https://github.com/ounce86/ounce86.github.io",
+        "https://bettergamingyt.com/news/2026-12-31-pc-games-on-switch-2-ounce86"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ounce86/ounce86.github.io"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-26-ouncecontrol.md",
       "slug": "ouncecontrol",
       "title": "OunceControl porta i controller PlayStation e Xbox su Switch 2",
