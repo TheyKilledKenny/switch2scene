@@ -13228,11 +13228,11 @@
     "name": "Plaza-NX2",
     "author": "JULEKYO",
     "category": "homebrew",
-    "version": "R15 (sorgenti)",
+    "version": "R26 (sorgenti)",
     "status": "In sviluppo",
     "description": "Sei layout, preferiti, cartelle virtuali e strumenti contestuali: il nuovo ramo è ancora un prototipo verificato su PC.",
     "requirements": "Toolchain ounce-devkit e libounce per le build diagnostiche Switch 2. Firmware e ambiente di avvio non verificati su hardware.",
-    "details": "Riscrittura in C del launcher con sei layout, preferiti, cartelle virtuali e categorie. R15 aggiunge gestione delle cartelle da controller e strumenti contestuali. Test host dichiarati; nessuna build del nuovo ramo verificata su console.",
+    "details": "Riscrittura in C del launcher con sei layout, preferiti, cartelle virtuali e categorie. R15 aggiunge gestione delle cartelle da controller e strumenti contestuali. Test host dichiarati; nessuna build del nuovo ramo verificata su console. R25/R26 introducono sfondi locali PNG/JPEG ricaricabili, alias persistenti e preset colore delle cartelle virtuali, testati su host.",
     "limits": "Inventario archivi in sola lettura; non installa giochi né migra salvataggi. Avvio NRO, audio, aggiornamento HTTPS e integrazione reale ancora da validare. Non sostituire hbmenu con build diagnostiche.",
     "repository": "https://github.com/JULEKYO/PlazaNX2",
     "releases": "https://github.com/JULEKYO/PlazaNX2",
@@ -13241,6 +13241,10 @@
       {
         "date": "2027-01-01",
         "text": "Riscrittura in C del launcher con sei layout, preferiti, cartelle virtuali e categorie. R15 aggiunge gestione delle cartelle da controller e strumenti contestuali. Test host dichiarati; nessuna build del nuovo ramo verificata su console."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "R25/R26: sfondi locali PNG/JPEG, alias persistenti e dieci preset colore; test host, nessuna release nativa verificata."
       }
     ],
     "cover": "images/covers/projects/plaza-nx2.svg",
