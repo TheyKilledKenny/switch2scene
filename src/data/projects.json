@@ -6081,15 +6081,15 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.2.0 (sorgenti)",
-    "status": "Sorgenti / sperimentale",
+    "version": "1.2.0",
+    "status": "Release pubblica",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
     "details": "Libreria giochi, gestione file e conversione durante il trasferimento. Nei sorgenti della 1.2.0 il Cheat Engine viene rimosso e sviluppato separatamente in NX2-Cheat. Correzioni per conservare le copie in libreria e le icone ed evitare conversioni duplicate. Il README cita una build dedicata kaiHEN 1.0.0 USB.",
-    "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware.",
+    "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware. Due ZIP elencati nella release 1.2.0, contenuto e prove indipendenti non verificati.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
-    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5",
-    "checkedAt": "2026-12-31",
+    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-18",
@@ -6126,6 +6126,10 @@
       {
         "date": "2026-12-31",
         "text": "Il commit della 1.2.0, pubblicato il 31 dicembre alle 07:21 CET, conferma la rimozione del Cheat Engine, del pannello cheat e delle relative funzioni: sono ora sviluppati separatamente in NX2-Cheat. Resta una procedura di pulizia dei residui dei moduli precedenti per evitare crash dopo l’aggiornamento. Il progetto conserva inoltre le correzioni che evitano conversioni duplicate quando una versione del gioco è già in libreria e la scomparsa della copia in libreria e dell’icona durante l’aggiunta al menu HOME. Il README cita una build dedicata di kaiHEN 1.0.0 con supporto USB; non abbiamo verificato direttamente gli asset della release né effettuato prove su console. Non è un'estensione del supporto firmware."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Confermata la distribuzione della 1.2.0 del 31 dicembre: ZIP SeedFusion e variante USB kaiHEN separata; nessun nuovo test indipendente."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -13078,5 +13082,32 @@
     ],
     "cover": "images/covers/projects/infam2-ounce.svg",
     "coverAlt": "Infam2-Ounce — Ricompilazione nativa PS3"
+  },
+  {
+    "slug": "ounce-hbmenu-herxayah",
+    "name": "ounce-hbmenu (HerXayah)",
+    "category": "homebrew",
+    "author": "HerXayah",
+    "version": "build-5479d73 (1 gennaio)",
+    "checkedAt": "2027-01-01",
+    "status": "Build pubblica",
+    "description": "Fork del menu homebrew con interfaccia HOME e controllo dei plugin.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0 per i controlli del ciclo di vita; alcune funzioni specifiche dipendono da okaihen. Firmware numerico non dichiarato.",
+    "details": "Avvio, arresto, riavvio e avvio automatico dei plugin; interfaccia HOME derivata da ImDella, con impostazioni grafiche alternative. Build del 1 gennaio aggiorna etichette e gestione file.",
+    "limits": "NRO, ZIP e checksum elencati, non scaricati o testati indipendentemente. Fork distinto dall'upstream.",
+    "repository": "https://github.com/HerXayah/ounce-hbmenu",
+    "releases": "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-5479d73ca5596be0778b3ec998ce5aff51758b19",
+    "history": [
+      {
+        "date": "2026-12-30",
+        "text": "Build con controlli del ciclo di vita dei plugin kaiHEN 1.0.0 e avvio automatico."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Build 5479d73 con correzioni a etichette e gestione file; tre asset elencati."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-hbmenu-herxayah.svg",
+    "coverAlt": "ounce-hbmenu — Fork HerXayah · Menu e plugin"
   }
 ]

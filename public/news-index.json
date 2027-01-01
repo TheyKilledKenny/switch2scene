@@ -3956,7 +3956,8 @@
         "brewstore",
         "iz2s-cheese",
         "hpak",
-        "screentester-ounce"
+        "screentester-ounce",
+        "ounce-hbmenu-herxayah"
       ],
       "sources": [
         "https://github.com/NoelleTGS/Switch2-HBmenu-Home",
@@ -3979,7 +3980,12 @@
         "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7",
         "https://github.com/NaGaa95/sphaira/commit/b2a7e3c19265eea1ff7dcf73d6c8350db36046fc",
         "https://github.com/NaGaa95/sphaira/commit/08f210774fd25e98af8cda7926b0373f7e6710d1",
-        "https://github.com/NaGaa95/sphaira/releases/tag/1.1.8"
+        "https://github.com/NaGaa95/sphaira/releases/tag/1.1.8",
+        "https://github.com/HerXayah/ounce-hbmenu",
+        "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-279b98550829cb7dc9fdb300499d47c667154722",
+        "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-5479d73ca5596be0778b3ec998ce5aff51758b19",
+        "https://github.com/HerXayah/ounce-hbmenu/commit/279b98550829cb7dc9fdb300499d47c667154722",
+        "https://github.com/HerXayah/ounce-hbmenu/commit/5479d73ca5596be0778b3ec998ce5aff51758b19"
       ],
       "eventIds": [],
       "repositories": [
@@ -3988,6 +3994,7 @@
         "https://github.com/dadadush/switch2-homebrew-catalog",
         "https://github.com/fsmirne/ns2-homebrew-store",
         "https://github.com/herxayah/brewstore",
+        "https://github.com/herxayah/ounce-hbmenu",
         "https://github.com/imdella/switch2-hbmenu-home",
         "https://github.com/mariomasta64/switch2-homebrew-catalog",
         "https://github.com/nagaa95/sphaira",
@@ -4092,6 +4099,30 @@
           "type": "release",
           "identifier": "1.1.8",
           "url": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.8"
+        },
+        {
+          "repository": "https://github.com/herxayah/ounce-hbmenu",
+          "type": "release",
+          "identifier": "build-279b98550829cb7dc9fdb300499d47c667154722",
+          "url": "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-279b98550829cb7dc9fdb300499d47c667154722"
+        },
+        {
+          "repository": "https://github.com/herxayah/ounce-hbmenu",
+          "type": "release",
+          "identifier": "build-5479d73ca5596be0778b3ec998ce5aff51758b19",
+          "url": "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-5479d73ca5596be0778b3ec998ce5aff51758b19"
+        },
+        {
+          "repository": "https://github.com/herxayah/ounce-hbmenu",
+          "type": "commit",
+          "identifier": "279b98550829cb7dc9fdb300499d47c667154722",
+          "url": "https://github.com/HerXayah/ounce-hbmenu/commit/279b98550829cb7dc9fdb300499d47c667154722"
+        },
+        {
+          "repository": "https://github.com/herxayah/ounce-hbmenu",
+          "type": "commit",
+          "identifier": "5479d73ca5596be0778b3ec998ce5aff51758b19",
+          "url": "https://github.com/HerXayah/ounce-hbmenu/commit/5479d73ca5596be0778b3ec998ce5aff51758b19"
         }
       ],
       "versions": [
@@ -4101,6 +4132,8 @@
         "1.1.7",
         "1.1.8",
         "1.4.0",
+        "build-279b98550829cb7dc9fdb300499d47c667154722",
+        "build-5479d73ca5596be0778b3ec998ce5aff51758b19",
         "v0.9.0",
         "v1.0",
         "v2.1.0"
@@ -16103,7 +16136,8 @@
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2",
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5",
         "https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69",
-        "https://github.com/yunwo-newbee/NX2-Cheat"
+        "https://github.com/yunwo-newbee/NX2-Cheat",
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -16165,13 +16199,20 @@
           "type": "commit",
           "identifier": "3375253bf77f4daf801bc676fd0581bce3c68c69",
           "url": "https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "release",
+          "identifier": "v1.2.0",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0"
         }
       ],
       "versions": [
         "v1.0.10",
         "v1.1.1",
         "v1.1.2",
-        "v1.1.5"
+        "v1.1.5",
+        "v1.2.0"
       ]
     },
     {

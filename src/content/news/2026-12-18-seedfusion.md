@@ -6,7 +6,7 @@ date: "2026-12-18"
 category: loaders
 featured: false
 projects: ["seedfusion"]
-sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5","https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69","https://github.com/yunwo-newbee/NX2-Cheat"]
+sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5","https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69","https://github.com/yunwo-newbee/NX2-Cheat","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0"]
 cover: "images/covers/news/seedfusion.svg"
 coverAlt: "SeedFusion — Gestione libreria e USB"
 ---
@@ -70,3 +70,9 @@ La release del 28 dicembre interviene anche su un arresto all’avvio con alcune
 Il commit della 1.2.0, pubblicato il 31 dicembre alle 07:21 CET, conferma la rimozione del Cheat Engine, del pannello cheat e delle relative funzioni: sono ora sviluppati separatamente in NX2-Cheat. Resta una procedura di pulizia dei residui dei moduli precedenti per evitare crash dopo l’aggiornamento. Il progetto conserva inoltre le correzioni che evitano conversioni duplicate quando una versione del gioco è già in libreria e la scomparsa della copia in libreria e dell’icona durante l’aggiunta al menu HOME. Il README cita una build dedicata di kaiHEN 1.0.0 con supporto USB; non abbiamo verificato direttamente gli asset della release né effettuato prove su console. Non è un'estensione del supporto firmware.
 
 [Modifiche ai sorgenti](https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69) · [NX2-Cheat — repository e sorgenti](https://github.com/yunwo-newbee/NX2-Cheat)
+
+## Aggiornamento del 1 gennaio 2027 — Confermati i pacchetti SeedFusion 1.2.0
+
+La release del 31 dicembre alle 07:21 italiane elenca SeedFusion-v1.2.0.zip e un archivio separato per la variante USB di kaiHEN 1.0.0. È quindi confermata la distribuzione della versione descritta sopra; non sono stati verificati direttamente il contenuto dei file o il funzionamento su console. Il pacchetto USB non è la build ufficiale di kaiHEN e non dimostra supporto a firmware aggiuntivi.
+
+[Release 1.2.0](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0)
