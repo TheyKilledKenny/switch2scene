@@ -5,11 +5,11 @@
     "category": "jailbreak",
     "author": "ouncebrew",
     "version": "1.0.0 (release); runtime v3 nei sorgenti",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
-    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate. PR #109 aperta per reload asincrono da plugin e overlay; KaiHEN Reload 0.2.0 è un progetto indipendente che richiede 1.0.0 modificato.",
+    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate. PR #109 aperta per reload asincrono da plugin e overlay; KaiHEN Reload 0.2.0 è un progetto indipendente che richiede 1.0.0 modificato. PR #110 propone di evitare il riavvio automatico dei plugin con inizializzazione interrotta; #108 resta aperta e riguarda la compatibilità del ramo di sviluppo, non una regressione confermata della 1.0.0.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Non è confermato un bypass per firmware 23.5.0 o 23.6.0; verificare la compatibilità dei loader e dei plugin prima di aggiornare. Nessuna prova indipendente della nuova release.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
@@ -137,6 +137,10 @@
       {
         "date": "2026-12-31",
         "text": "PR #109 aperta: reload asincrono richiesto da overlay/plugin, attende la chiusura del gioco; variante 1.0.0 provata dall'autore, ramo PR solo build e test automatici. Overlay indipendente KaiHEN Reload 0.2.0 pubblicato con OVL e ZIP, richiede kaiHEN 1.0.0 modificato e Ultrahand; aggiornare kaiHEN rimuove la modifica. Riferimento 23.0.1, nessun nuovo exploit."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "PR #110 aperta: marcatori persistenti per evitare cicli di crash all'inizializzazione dei plugin; cinque test host e ulteriori test simulati dichiarati, build target e prove hardware pendenti. PR #108 ancora aperta, riscontro favorevole di un contributore; test ABI simulati, non hardware."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -12820,7 +12824,7 @@
     "status": "Release pubblica (sperimentale)",
     "description": "Plugin derivato da sys-clk con overlay Ultrahand per frequenze e ventola.",
     "requirements": "kaiHEN 1.0.0+, Ultrahand 2.7.0+. Firmware specifico non dichiarato.",
-    "details": "Profili per gioco e per modalità portatile, dock e ricarica; governor CPU/GPU, boost CPU, curve ventola e telemetria. Aggiornamento integrato. Primo ZIP pubblicato il 1 gennaio 2027 alle 02:51 italiane.",
+    "details": "Profili per gioco e per modalità portatile, dock e ricarica; governor CPU/GPU, boost CPU, curve ventola e telemetria. Aggiornamento integrato. Primo ZIP pubblicato il 1 gennaio 2027 alle 02:51 italiane. Primi test dell'autore ripresi dalla stampa il 1 gennaio, risultati specifici delle scene mostrate.",
     "limits": "Nessun test indipendente; modificare frequenze e raffreddamento può causare instabilità, surriscaldamento o maggiore consumo. L'autore sconsiglia altri plugin di controllo frequenze in contemporanea. Non è un nuovo exploit.",
     "repository": "https://github.com/NaGaa95/Ounce-clk",
     "releases": "https://github.com/NaGaa95/Ounce-clk/releases/tag/1.0.0",
@@ -12828,6 +12832,10 @@
       {
         "date": "2027-01-01",
         "text": "Prima release 1.0.0, ZIP elencato nella pagina ufficiale."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Wccftech riporta test dell'autore su GTA IV tramite livello di compatibilità, circa 60 FPS a 1440p con cali; nessun benchmark indipendente o stabilità universale dimostrati."
       }
     ],
     "cover": "images/covers/projects/ounce-clk.svg",
@@ -12861,23 +12869,27 @@
     "name": "KaiHEN Game Installer",
     "author": "artjsalina5",
     "category": "loaders",
-    "version": "1.1.0",
-    "status": "Sorgenti e tag pubblici",
-    "description": "Il progetto aggiunge il formato NSD alla gestione delle copie personali; pubblicato il tag 1.1.0, senza NRO allegato verificato.",
+    "version": "1.1.5",
+    "status": "Release pubblica",
+    "description": "Gestione di copie personali e collegamenti homebrew; riconoscimento NSD migliorato nella 1.1.5, NRO elencato.",
     "requirements": "Firmware 23.0.1 e kaiHEN 1.0.0 secondo l'autore; contenuti propri.",
-    "details": "Gestione di copie personali e collegamenti homebrew nella HOME; supporto NSD dichiarato nella 1.1.0.",
-    "limits": "Nessun asset NRO elencato nella release; NSD via USB e DLC integrati negli NSD non supportati; screenshot da PC, nessun test indipendente. Rischi per console e account.",
+    "details": "La 1.1.5 riconosce identificativi e formati NSD, cerca le copie in più cartelle e riconosce configurazioni SeedSwap. Interfaccia aggiornata; lettore NSD integrato come submodule.",
+    "limits": "NRO elencato, non collaudato indipendentemente. Le cartelle già estratte non sono installabili nella HOME; limiti NSD via USB e DLC integrati della 1.1.0 non riconfermati. Rischi per console e account.",
     "repository": "https://github.com/artjsalina5/kaihen-game-installer",
     "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2027-01-01",
         "text": "Pubblicata la versione 1.1.0 alle 03:28 CET, senza asset binari allegati; supporto NSD dichiarato."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Release 1.1.5 pubblicata alle 15:57 CET con kgi.nro elencato, riconoscimento NSD e configurazioni SeedSwap; test indipendenti non confermati."
       }
     ],
     "cover": "images/covers/projects/kaihen-game-installer.svg",
     "coverAlt": "KaiHEN Game Installer — Gestione backup e homebrew",
-    "releases": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0"
+    "releases": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.5"
   },
   {
     "slug": "jksv-bacan",

@@ -5266,7 +5266,7 @@
       "file": "src/content/news/2027-01-01-kaihen-game-installer.md",
       "slug": "kaihen-game-installer",
       "title": "KaiHEN Game Installer 1.1.0: un nuovo progetto per backup e homebrew",
-      "description": "Il progetto aggiunge il formato NSD alla gestione delle copie personali; pubblicato il tag 1.1.0, senza NRO allegato verificato.",
+      "description": "La 1.1.5 migliora il riconoscimento delle copie personali in formato NSD e la gestione delle configurazioni; NRO ora disponibile.",
       "date": "2027-01-01",
       "category": "loaders",
       "projects": [
@@ -5274,7 +5274,9 @@
       ],
       "sources": [
         "https://github.com/artjsalina5/kaihen-game-installer",
-        "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0"
+        "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0",
+        "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.5",
+        "https://github.com/artjsalina5/kaihen-game-installer/commit/931ead4a139471a394cbe97baa779197834e5d7f395134e4487696361a2121b2"
       ],
       "eventIds": [],
       "repositories": [
@@ -5286,10 +5288,23 @@
           "type": "release",
           "identifier": "v1.1.0",
           "url": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/artjsalina5/kaihen-game-installer",
+          "type": "release",
+          "identifier": "v1.1.5",
+          "url": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.5"
+        },
+        {
+          "repository": "https://github.com/artjsalina5/kaihen-game-installer",
+          "type": "commit",
+          "identifier": "931ead4a139471a394cbe97baa779197834e5d7f395134e4487696361a2121b2",
+          "url": "https://github.com/artjsalina5/kaihen-game-installer/commit/931ead4a139471a394cbe97baa779197834e5d7f395134e4487696361a2121b2"
         }
       ],
       "versions": [
-        "v1.1.0"
+        "v1.1.0",
+        "v1.1.5"
       ]
     },
     {
@@ -5817,7 +5832,10 @@
         "https://github.com/ouncebrew/kaihen/pull/100",
         "https://github.com/ouncebrew/kaihen/pull/101",
         "https://github.com/ouncebrew/kaihen/pull/105",
-        "https://github.com/ouncebrew/kaihen/pull/106"
+        "https://github.com/ouncebrew/kaihen/pull/106",
+        "https://github.com/ouncebrew/kaihen/pull/110",
+        "https://github.com/ouncebrew/kaihen/pull/108",
+        "https://github.com/ouncebrew/kaihen/pull/108#issuecomment-8283891441"
       ],
       "eventIds": [],
       "repositories": [
@@ -6183,6 +6201,24 @@
           "type": "pull",
           "identifier": "106",
           "url": "https://github.com/ouncebrew/kaihen/pull/106"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "110",
+          "url": "https://github.com/ouncebrew/kaihen/pull/110"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "108",
+          "url": "https://github.com/ouncebrew/kaihen/pull/108"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "108",
+          "url": "https://github.com/ouncebrew/kaihen/pull/108#issuecomment-8283891441"
         }
       ],
       "versions": [
@@ -13127,7 +13163,8 @@
         "https://github.com/NaGaa95/Ounce-Monitor/commit/0f1348186eee9ab863abcebd1d911522ad341d76",
         "https://github.com/retronx-team/sys-clk",
         "https://github.com/masagrator/Status-Monitor-Overlay",
-        "https://github.com/ppkantorski/Lite-Salt"
+        "https://github.com/ppkantorski/Lite-Salt",
+        "https://wccftech.com/nintendo-switch-2-overclocking-cpu-gpu-grand-theft-auto-1440p-demon-s-souls-1080p-60-fps/"
       ],
       "eventIds": [],
       "repositories": [

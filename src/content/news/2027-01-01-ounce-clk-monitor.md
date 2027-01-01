@@ -6,7 +6,7 @@ date: "2027-01-01"
 category: modding
 featured: false
 projects: ["ounce-clk","ounce-monitor"]
-sources: ["https://github.com/NaGaa95/Ounce-clk","https://github.com/NaGaa95/Ounce-clk/releases/tag/1.0.0","https://github.com/NaGaa95/Ounce-clk/commit/97fb25f386d485eef98a0fc26f99b88976cf1ec0","https://github.com/NaGaa95/Ounce-Monitor","https://github.com/NaGaa95/Ounce-Monitor/releases/tag/1.0.0","https://github.com/NaGaa95/Ounce-Monitor/commit/0f1348186eee9ab863abcebd1d911522ad341d76","https://github.com/retronx-team/sys-clk","https://github.com/masagrator/Status-Monitor-Overlay","https://github.com/ppkantorski/Lite-Salt"]
+sources: ["https://github.com/NaGaa95/Ounce-clk","https://github.com/NaGaa95/Ounce-clk/releases/tag/1.0.0","https://github.com/NaGaa95/Ounce-clk/commit/97fb25f386d485eef98a0fc26f99b88976cf1ec0","https://github.com/NaGaa95/Ounce-Monitor","https://github.com/NaGaa95/Ounce-Monitor/releases/tag/1.0.0","https://github.com/NaGaa95/Ounce-Monitor/commit/0f1348186eee9ab863abcebd1d911522ad341d76","https://github.com/retronx-team/sys-clk","https://github.com/masagrator/Status-Monitor-Overlay","https://github.com/ppkantorski/Lite-Salt","https://wccftech.com/nintendo-switch-2-overclocking-cpu-gpu-grand-theft-auto-1440p-demon-s-souls-1080p-60-fps/"]
 cover: "images/covers/news/ounce-clk-monitor.svg"
 coverAlt: "Ounce-clk e Ounce-Monitor — Frequenze e telemetria su Switch 2"
 ---
@@ -28,3 +28,9 @@ Il secondo progetto deriva da Status Monitor Overlay. Si può scegliere tra una 
 Entrambi richiedono kaiHEN 1.0.0 o successivo e Ultrahand 2.7.0 o successivo. Ounce-Monitor richiede inoltre Lite Salt per FPS e risoluzioni. Il firmware esatto non è specificato nelle note dei due progetti: non si tratta di un nuovo metodo per attivare kaiHEN. I due ZIP sono elencati nelle release ufficiali, ma non sono stati scaricati né collaudati indipendentemente.
 
 [Release Ounce-clk 1.0.0](https://github.com/NaGaa95/Ounce-clk/releases/tag/1.0.0) · [Release Ounce-Monitor 1.0.0](https://github.com/NaGaa95/Ounce-Monitor/releases/tag/1.0.0)
+
+## Aggiornamento del 1 gennaio 2027 — Primi test riportati dalla stampa
+
+Wccftech ha riportato alcune prove pubblicate da naga3030: GTA IV, eseguito tramite un livello di compatibilità, raggiunge circa 60 FPS a 1440p nelle scene mostrate, con cali nella fascia dei 50 FPS. La prova di Far Cry 3 mostra una sequenza filmata e non consente di estendere il risultato all'intera partita. Sono misure attribuite all'autore, non benchmark indipendenti né una garanzia per altri giochi. Il README conferma che i limiti a batteria sono più restrittivi: aumentare le frequenze comporta maggiori consumi e temperature, e non consigliamo impostazioni estreme.
+
+[Fonte secondaria, 1 gennaio](https://wccftech.com/nintendo-switch-2-overclocking-cpu-gpu-grand-theft-auto-1440p-demon-s-souls-1080p-60-fps/) · [Documentazione originale](https://github.com/NaGaa95/Ounce-clk)
