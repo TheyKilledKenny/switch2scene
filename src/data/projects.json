@@ -13396,5 +13396,32 @@
     ],
     "cover": "images/covers/projects/sw2xbox.svg",
     "coverAlt": "SW2XBOX — Emulatore Xbox originale"
+  },
+  {
+    "slug": "ounce-devkit",
+    "name": "ounce-devkit",
+    "category": "homebrew",
+    "author": "ouncebrew",
+    "version": "Pacchetti individuali",
+    "checkedAt": "2027-01-01",
+    "status": "Disponibile",
+    "description": "Ambiente di sviluppo per homebrew Switch 2, basato su devkitPro con libounce, OunceVK e libkaihen.",
+    "requirements": "devkitPro con pacman o Docker; compilatore e strumenti devkitA64; ambiente compatibile kaiHEN per il collaudo delle applicazioni sulla console.",
+    "details": "Il README ufficiale descrive la distribuzione separata delle tre librerie tramite il repository pacman di ouncebrew; comprende integrazione CMake, Meson e autotools ed esempi grafici e plugin. Gli archivi storici 20261115b e 20261117 restano disponibili. Il primo corregge il riutilizzo prematuro delle risorse GPU, il secondo allinea le API del filesystem del loader alle librerie di kaiHEN. I pacchetti correnti sono versionati nei rispettivi repository; non confondere l'ultimo archivio monolitico con le versioni attuali delle librerie.",
+    "limits": "Non è un exploit né un'applicazione per la console. Compatibilità e requisiti dipendono dalle librerie utilizzate; nessuna prova indipendente di compilazione o collaudo effettuata in questa verifica.",
+    "repository": "https://github.com/ouncebrew/ounce-devkit",
+    "releases": "https://github.com/ouncebrew/ounce-devkit/releases",
+    "history": [
+      {
+        "date": "2026-11-15",
+        "text": "devkit-20261115b: correzioni OunceVK nella gestione della memoria GPU, archivio e checksum elencati."
+      },
+      {
+        "date": "2026-11-17",
+        "text": "devkit-20261117: allineamento fsldr e API del loader di kaiHEN, archivio e checksum elencati."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-devkit.svg",
+    "coverAlt": "ounce-devkit — Toolchain per Switch 2"
   }
 ]
