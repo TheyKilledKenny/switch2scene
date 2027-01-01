@@ -3225,7 +3225,9 @@
         "gh-updater"
       ],
       "sources": [
-        "https://github.com/Garnet0115/gh-updater/commit/7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9"
+        "https://github.com/Garnet0115/gh-updater/commit/7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9",
+        "https://github.com/Garnet0115/gh-updater/releases/tag/v1.0.5",
+        "https://github.com/Garnet0115/gh-updater/commit/6c5aa84cfbdd114c3f0abd0edaa1dd7f8bdb09aa"
       ],
       "eventIds": [],
       "repositories": [
@@ -3237,9 +3239,23 @@
           "type": "commit",
           "identifier": "7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9",
           "url": "https://github.com/Garnet0115/gh-updater/commit/7fc3c2ea64c762a03ca6f41fdb124324bed0bfb9"
+        },
+        {
+          "repository": "https://github.com/garnet0115/gh-updater",
+          "type": "release",
+          "identifier": "v1.0.5",
+          "url": "https://github.com/Garnet0115/gh-updater/releases/tag/v1.0.5"
+        },
+        {
+          "repository": "https://github.com/garnet0115/gh-updater",
+          "type": "commit",
+          "identifier": "6c5aa84cfbdd114c3f0abd0edaa1dd7f8bdb09aa",
+          "url": "https://github.com/Garnet0115/gh-updater/commit/6c5aa84cfbdd114c3f0abd0edaa1dd7f8bdb09aa"
         }
       ],
-      "versions": []
+      "versions": [
+        "v1.0.5"
+      ]
     },
     {
       "file": "src/content/news/2026-12-25-ghostship-switch2.md",
@@ -9962,7 +9978,9 @@
         "https://github.com/Ben216k/NSD",
         "https://github.com/Ben216k/NSD/blob/cc96893f4dc01670b5d5fec18bc4a694f1a48c75/SPEC.md",
         "https://github.com/Ben216k/NSD/commit/cc96893f4dc01670b5d5fec18bc4a694f1a48c75",
-        "https://github.com/Ben216k/NSD/releases/tag/v1.0.0"
+        "https://github.com/Ben216k/NSD/releases/tag/v1.0.0",
+        "https://github.com/Ben216k/NSD/releases/tag/v1.1.0",
+        "https://github.com/Ben216k/NSD/commit/ac6743107df2f79383c9d971ffc693e1a2f28e9c"
       ],
       "eventIds": [],
       "repositories": [
@@ -9980,10 +9998,23 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/Ben216k/NSD/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/ben216k/nsd",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/Ben216k/NSD/releases/tag/v1.1.0"
+        },
+        {
+          "repository": "https://github.com/ben216k/nsd",
+          "type": "commit",
+          "identifier": "ac6743107df2f79383c9d971ffc693e1a2f28e9c",
+          "url": "https://github.com/Ben216k/NSD/commit/ac6743107df2f79383c9d971ffc693e1a2f28e9c"
         }
       ],
       "versions": [
-        "v1.0.0"
+        "v1.0.0",
+        "v1.1.0"
       ]
     },
     {

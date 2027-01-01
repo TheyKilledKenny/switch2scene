@@ -6490,19 +6490,23 @@
     "name": "gh-updater",
     "author": "Garnet0115",
     "category": "homebrew",
-    "version": "1.0.3",
-    "status": "Sorgenti",
+    "version": "1.0.5",
+    "status": "Release pubblica",
     "description": "Aggiornamenti GitHub direttamente su Switch 2",
-    "requirements": "Richiede kaiHEN e rete. Binario non verificato; aggiornamenti e modifiche alla console comportano rischi.",
-    "details": "Il codice 1.0.3 del 16 dicembre aggiunge il preset HEN Switcher. L'app gestisce aggiornamenti da GitHub, backup e rollback, canali stabili e prerelease.",
-    "limits": "Richiede kaiHEN e rete. Binario non verificato; aggiornamenti e modifiche alla console comportano rischi.",
+    "requirements": "Switch 2 con kaiHEN e rete; firmware numerico non dichiarato.",
+    "details": "Gestore aggiornamenti GitHub con backup e rollback. La 1.0.5 introduce gestione centralizzata dei backup, limite configurabile di conservazione, file manager microSD con protezioni predefinite e liste scorrevoli.",
+    "limits": "Richiede kaiHEN e rete. NRO elencato nella release; nessun test indipendente su console. La cancellazione dei backup o dei file può causare perdita di dati.",
     "repository": "https://github.com/Garnet0115/gh-updater",
-    "releases": "https://github.com/Garnet0115/gh-updater/releases",
-    "checkedAt": "2026-12-18",
+    "releases": "https://github.com/Garnet0115/gh-updater/releases/tag/v1.0.5",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Il codice 1.0.3 del 16 dicembre aggiunge il preset HEN Switcher. L'app gestisce aggiornamenti da GitHub, backup e rollback, canali stabili e prerelease."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "1 gennaio: release 1.0.5 con NRO, gestione backup, file manager protetto e scorrimento liste."
       }
     ],
     "cover": "images/covers/projects/gh-updater.svg",
@@ -11092,19 +11096,23 @@
     "name": "NSD",
     "author": "Ben216k",
     "category": "homebrew",
-    "version": "1.0.0",
+    "version": "1.1.0 (release)",
     "status": "Release pubblica (sperimentale)",
     "description": "Formato di archivio per copie personali di giochi Switch e Switch 2, con compressione a blocchi, aggiornamenti delta e metadati.",
     "requirements": "Ambiente homebrew compatibile per nsd-dump; firmware numerico non indicato. Strumenti PC per macOS, Linux e Windows; copie personali dei giochi.",
-    "details": "Specifica v1 in evoluzione; accesso casuale a blocchi di 256 KiB, conservazione della RomFS e supporto a titoli multiprogramma. Prima release NRO e nsdtool per PC.",
-    "limits": "Nessun test indipendente; cartucce Switch 2 non provate dall'autore, compatibilità dei loader non garantita. Non ricostruisce il contenuto cifrato originale.",
+    "details": "Specifica v1 in evoluzione; accesso casuale a blocchi di 256 KiB, conservazione della RomFS e supporto a titoli multiprogramma. Release 1.1.0 con esportazione su unità exFAT esterne e aggiornamento dei metadati degli archivi. Nei sorgenti del 1 gennaio corretta la ricostruzione dell'ordine delle cartelle RomFS.",
+    "limits": "Nessun test indipendente della nuova release, compatibilità dei loader non garantita. Non ricostruisce il contenuto cifrato originale. La correzione RomFS del 1 gennaio non risulta in una nuova release verificata.",
     "repository": "https://github.com/Ben216k/NSD",
-    "releases": "https://github.com/Ben216k/NSD/releases/tag/v1.0.0",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/Ben216k/NSD/releases/tag/v1.1.0",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-29",
         "text": "Prima release nsd-dump 1.0.0 e strumenti desktop. Specifica ancora WIP."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "31 dicembre: release 1.1.0 con esportazione exFAT esterna e metadati aggiuntivi. 1 gennaio: correzione dell'ordinamento RomFS nei sorgenti."
       }
     ],
     "cover": "images/covers/projects/nsd.svg",
