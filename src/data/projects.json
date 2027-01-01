@@ -9,7 +9,7 @@
     "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
-    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate. PR #109 aperta per reload asincrono da plugin e overlay; KaiHEN Reload 0.2.0 è un progetto indipendente che richiede 1.0.0 modificato. PR #110 propone di evitare il riavvio automatico dei plugin con inizializzazione interrotta; #108 resta aperta e riguarda la compatibilità del ramo di sviluppo, non una regressione confermata della 1.0.0. PR #112 propone una cache dei riferimenti a immagini RomFS; #111 aggiunge test di regressione GameArm. Entrambe aperte, senza prove hardware.",
+    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Le PR #107 e #108 sono integrate nei sorgenti dal 1° gennaio: correggono il processo di packaging e la retrocompatibilità dei plugin; nuova release non ancora distribuita. PR #109 aperta per reload asincrono da plugin e overlay; KaiHEN Reload 0.2.0 è un progetto indipendente che richiede 1.0.0 modificato. PR #110 propone di evitare il riavvio automatico dei plugin con inizializzazione interrotta; #108 è integrata e riguarda la compatibilità del ramo di sviluppo, non una regressione confermata della 1.0.0. PR #112 propone una cache dei riferimenti a immagini RomFS; #111 aggiunge test di regressione GameArm. Entrambe aperte, senza prove hardware.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Non è confermato un bypass per firmware 23.5.0 o 23.6.0; verificare la compatibilità dei loader e dei plugin prima di aggiornare. Nessuna prova indipendente della nuova release.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
@@ -149,6 +149,10 @@
       {
         "date": "2027-01-01",
         "text": "Tre nuove proposte aperte il 1° gennaio tra le 17:16 e le 17:29 italiane puntano alla robustezza di HEN e ai test di LayeredFS. La PR #113 corregge una lettura fuori dai limiti del buffer nei messaggi diagnostici molto lunghi; il log resta a miglior sforzo, con perdita delle righe più vecchie quando la coda è piena. Non è stata identificata la causa dei problemi dopo lo standby. La PR #114 propone di accettare i file INI con marcatore UTF-8 BOM e impedire che le impostazioni successive a una sezione malformata alterino quelle della precedente. L'autore riferisce test host con ASan e UBSan riusciti. La PR #115 separa 26 eseguibili di test LayeredFS su PC dal toolchain Switch 2, senza eliminare i controlli della build completa; tutti e 26 risultano riusciti secondo l'autore. Le tre proposte non sono integrate né distribuite in una release; nessuna prova su console o nuova compatibilità firmware è documentata."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Alle 20:40 italiane del 1° gennaio è stata integrata la PR #108: il ramo di sviluppo torna compatibile con i plugin precedenti alla modifica del runtime, compreso Ultrahand. I plugin compilati nella finestra intermedia dovranno essere ricompilati. Le prove incrociate sono state eseguite su PC con chiamate di sistema simulate, non su console. Alle 20:41 è entrata anche la PR #107, che automatizza la preparazione delle release e affronta tre problemi del pacchetto 1.0.0: hbloader obsoleto (telemetria FPS e risoluzione), nome ZIP non riconosciuto dal download automatico di ns2jb e assenza del pacchetto libkaihen aggiornato. Il pacchetto 1.0.0 pubblicato rimane invariato; la 1.0.1 è proposta, non ancora distribuita al momento della verifica. La PR #101 sulle cartelle delle mod è stata chiusa senza integrazione. Nessun nuovo firmware supportato dimostrato."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -13232,11 +13236,11 @@
     "name": "Plaza-NX2",
     "author": "JULEKYO",
     "category": "homebrew",
-    "version": "R26 (sorgenti)",
+    "version": "R33 (sorgenti)",
     "status": "In sviluppo",
     "description": "Sei layout, preferiti, cartelle virtuali e strumenti contestuali: il nuovo ramo è ancora un prototipo verificato su PC.",
     "requirements": "Toolchain ounce-devkit e libounce per le build diagnostiche Switch 2. Firmware e ambiente di avvio non verificati su hardware.",
-    "details": "Riscrittura in C del launcher con sei layout, preferiti, cartelle virtuali e categorie. R15 aggiunge gestione delle cartelle da controller e strumenti contestuali. Test host dichiarati; nessuna build del nuovo ramo verificata su console. R25/R26 introducono sfondi locali PNG/JPEG ricaricabili, alias persistenti e preset colore delle cartelle virtuali, testati su host.",
+    "details": "Riscrittura in C del launcher con sei layout, preferiti, cartelle virtuali e categorie. R15 aggiunge gestione delle cartelle da controller e strumenti contestuali. Test host dichiarati; nessuna build del nuovo ramo verificata su console. R25/R26 introducono sfondi locali PNG/JPEG ricaricabili, alias persistenti e preset colore delle cartelle virtuali, testati su host. Le revisioni R27–R33 aggiungono ordinamento persistente, icone locali personalizzate, recupero in sola lettura, importazione dei preferiti HBMenu senza alterare i marcatori originali, otto simboli per le cartelle e pannelli configurabili. R32 integra l'interfaccia ufficiale Hot Reload di kaiHEN 1.0.0 e R33 fissa gli header per la compatibilità con il vecchio SDK. Il README documenta test host e una compilazione diagnostica nativa riuscita; non una prova positiva su console né una release pronta. Restano da verificare l'avvio effettivo, HTTPS e installazione degli aggiornamenti. Non sostituire il menu funzionante con una build diagnostica.",
     "limits": "Inventario archivi in sola lettura; non installa giochi né migra salvataggi. Avvio NRO, audio, aggiornamento HTTPS e integrazione reale ancora da validare. Non sostituire hbmenu con build diagnostiche.",
     "repository": "https://github.com/JULEKYO/PlazaNX2",
     "releases": "https://github.com/JULEKYO/PlazaNX2",
@@ -13249,6 +13253,10 @@
       {
         "date": "2027-01-01",
         "text": "R25/R26: sfondi locali PNG/JPEG, alias persistenti e dieci preset colore; test host, nessuna release nativa verificata."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Le revisioni R27–R33 aggiungono ordinamento persistente, icone locali personalizzate, recupero in sola lettura, importazione dei preferiti HBMenu senza alterare i marcatori originali, otto simboli per le cartelle e pannelli configurabili. R32 integra l'interfaccia ufficiale Hot Reload di kaiHEN 1.0.0 e R33 fissa gli header per la compatibilità con il vecchio SDK. Il README documenta test host e una compilazione diagnostica nativa riuscita; non una prova positiva su console né una release pronta. Restano da verificare l'avvio effettivo, HTTPS e installazione degli aggiornamenti. Non sostituire il menu funzionante con una build diagnostica."
       }
     ],
     "cover": "images/covers/projects/plaza-nx2.svg",
