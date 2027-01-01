@@ -5068,6 +5068,36 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-kaihen-game-installer.md",
+      "slug": "kaihen-game-installer",
+      "title": "KaiHEN Game Installer 1.1.0: un nuovo progetto per backup e homebrew",
+      "description": "Il progetto aggiunge il formato NSD alla gestione delle copie personali; pubblicato il tag 1.1.0, senza NRO allegato verificato.",
+      "date": "2027-01-01",
+      "category": "loaders",
+      "projects": [
+        "kaihen-game-installer"
+      ],
+      "sources": [
+        "https://github.com/artjsalina5/kaihen-game-installer",
+        "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/artjsalina5/kaihen-game-installer"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/artjsalina5/kaihen-game-installer",
+          "type": "release",
+          "identifier": "v1.1.0",
+          "url": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0"
+        }
+      ],
+      "versions": [
+        "v1.1.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-08-kaihen-installer-46-app.md",
       "slug": "kaihen-installer-46-app",
       "title": "kaiHEN Installer: il catalogo sale a 46 app",
@@ -11036,7 +11066,9 @@
         "https://github.com/capibawa/nx2-imgui/commit/0b206477b947cc4197e2037c977ba25ea5a616f3",
         "https://github.com/capibawa/nx2-imgui/commit/ce5163de1e2685c4cae5a4192c917469389441d3",
         "https://github.com/capibawa/nx2-imgui/commit/0e94cdc3ea4ede5bc69e79f79d1d683ebbef931b",
-        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.12.0"
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.12.0",
+        "https://github.com/capibawa/nx2-imgui/releases/tag/v0.13.0",
+        "https://github.com/capibawa/nx2-imgui/commit/e30989b63642ffb4eff34ef38676e625581a30b0"
       ],
       "eventIds": [],
       "repositories": [
@@ -11182,12 +11214,25 @@
           "type": "release",
           "identifier": "v0.12.0",
           "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.12.0"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "release",
+          "identifier": "v0.13.0",
+          "url": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.13.0"
+        },
+        {
+          "repository": "https://github.com/capibawa/nx2-imgui",
+          "type": "commit",
+          "identifier": "e30989b63642ffb4eff34ef38676e625581a30b0",
+          "url": "https://github.com/capibawa/nx2-imgui/commit/e30989b63642ffb4eff34ef38676e625581a30b0"
         }
       ],
       "versions": [
         "v0.10.0",
         "v0.11.1",
         "v0.12.0",
+        "v0.13.0",
         "v0.9.1"
       ]
     },

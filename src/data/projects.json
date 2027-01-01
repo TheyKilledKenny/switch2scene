@@ -8498,15 +8498,15 @@
     "name": "nx2-imgui",
     "category": "homebrew",
     "author": "capibawa",
-    "version": "0.12.0",
-    "status": "In sviluppo",
+    "version": "0.13.0",
+    "status": "Release pubblica",
     "description": "Gli sviluppatori possono creare pannelli interattivi per gli homebrew e finestre che restano visibili durante il gioco. I comandi disponibili cambiano a seconda del tipo di programma.",
     "requirements": "kaiHEN 1.0.0 o successivo; overlay incompatibile con Ultrahand.",
-    "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller. I sorgenti della 0.12.0 introducono rendering su due core e modifiche FTP; le nuove note descrivono Game Speed e telemetria senza Lite Salt.",
+    "details": "In un’app autonoma si possono usare touchscreen, controller, mouse dei Joy-Con 2 e tastiera a schermo. La libreria utilizza anche i font di sistema. Per i plugin la documentazione indica il supporto al tocco e ai controller. I sorgenti della 0.12.0 introducono rendering su due core e modifiche FTP; le nuove note descrivono Game Speed e telemetria senza Lite Salt. La release 0.13.0 del 31 dicembre, pubblicata alle 23:05 italiane con un archivio ZIP, introduce il plugin Save Backups: crea una copia dei salvataggi alla chiusura del gioco, conserva le ultime 20 copie per salvataggio e permette di mantenere copie selezionate. Game Speed diventa Game Tuner, con regolazione anche del frame rate e un nuovo menu delle opzioni. I due nuovi plugin non vengono aggiunti automaticamente dall'aggiornamento dei plugin già presenti; Game Tuner non eredita le impostazioni del vecchio Game Speed. L'autore precisa che la resa del cambio di frame rate dipende dal gioco. Resta il requisito kaiHEN 1.0.0 o successivo e l'incompatibilità dell'overlay con Ultrahand. Nessuna prova indipendente del nuovo pacchetto.",
     "limits": "La disponibilità della libreria non aggiunge automaticamente nuovi menu alle app già installate. La compatibilità dipende dal programma che la integra.",
     "repository": "https://github.com/capibawa/nx2-imgui",
-    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.12.0",
-    "checkedAt": "2026-12-30",
+    "releases": "https://github.com/capibawa/nx2-imgui/releases/tag/v0.13.0",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-24",
@@ -8559,6 +8559,10 @@
       {
         "date": "2026-12-30",
         "text": "La release ufficiale 0.12.0 è stata pubblicata il 30 dicembre alle 09:23 UTC con un pacchetto ZIP. Game Speed consente di variare la velocità dal 10% al 400%, mettere in pausa e avanzare un fotogramma alla volta. L'autore raccomanda di disattivarlo prima di giocare online. Gli FPS per i giochi a 64 bit, inclusi quelli della prima Switch, non richiedono più Lite Salt nella maggior parte dei casi; il carico CPU torna visibile per core. Game Speed non è compatibile con Lite Salt. I giochi a 32 bit non supportano né il contatore né il cambio di velocità, e non tutti i titoli a 64 bit sono compatibili. La release richiede kaiHEN 1.0.0 o successivo; l'overlay resta incompatibile con Ultrahand. Corrette anche interferenze con volume e notifiche e alcuni crash legati al cheat helper e alla mod demo. Nessun test indipendente del pacchetto."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release 0.13.0 del 31 dicembre, pubblicata alle 23:05 italiane con un archivio ZIP, introduce il plugin Save Backups: crea una copia dei salvataggi alla chiusura del gioco, conserva le ultime 20 copie per salvataggio e permette di mantenere copie selezionate. Game Speed diventa Game Tuner, con regolazione anche del frame rate e un nuovo menu delle opzioni. I due nuovi plugin non vengono aggiunti automaticamente dall'aggiornamento dei plugin già presenti; Game Tuner non eredita le impostazioni del vecchio Game Speed. L'autore precisa che la resa del cambio di frame rate dipende dal gioco. Resta il requisito kaiHEN 1.0.0 o successivo e l'incompatibilità dell'overlay con Ultrahand. Nessuna prova indipendente del nuovo pacchetto."
       }
     ],
     "cover": "images/covers/projects/nx2-imgui.svg",
@@ -12759,5 +12763,27 @@
     ],
     "cover": "images/covers/projects/ounce-monitor.svg",
     "coverAlt": "Ounce-Monitor — Telemetria durante il gioco"
+  },
+  {
+    "slug": "kaihen-game-installer",
+    "name": "KaiHEN Game Installer",
+    "author": "artjsalina5",
+    "category": "loaders",
+    "version": "1.1.0",
+    "status": "Sorgenti e tag pubblici",
+    "description": "Il progetto aggiunge il formato NSD alla gestione delle copie personali; pubblicato il tag 1.1.0, senza NRO allegato verificato.",
+    "requirements": "Firmware 23.0.1 e kaiHEN 1.0.0 secondo l'autore; contenuti propri.",
+    "details": "Gestione di copie personali e collegamenti homebrew nella HOME; supporto NSD dichiarato nella 1.1.0.",
+    "limits": "Nessun asset NRO elencato nella release; NSD via USB e DLC integrati negli NSD non supportati; screenshot da PC, nessun test indipendente. Rischi per console e account.",
+    "repository": "https://github.com/artjsalina5/kaihen-game-installer",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Pubblicata la versione 1.1.0 alle 03:28 CET, senza asset binari allegati; supporto NSD dichiarato."
+      }
+    ],
+    "cover": "images/covers/projects/kaihen-game-installer.svg",
+    "coverAlt": "KaiHEN Game Installer — Gestione backup e homebrew"
   }
 ]
