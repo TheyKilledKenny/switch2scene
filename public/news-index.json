@@ -838,7 +838,8 @@
         "https://github.com/Olmectron/cachalote/commit/161a3d5f2a74f4d3fd60f992941aec2c2386da4a",
         "https://github.com/Olmectron/cachalote/commit/dd592eff8fde18f7fea35b6718165f608d8dfa55",
         "https://github.com/Olmectron/cachalote/commit/3e547164559cfb42544b8dcf16610b096b31bcc8",
-        "https://github.com/Olmectron/cachalote/releases"
+        "https://github.com/Olmectron/cachalote/releases",
+        "https://github.com/Olmectron/cachalote/releases/tag/v0.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -874,11 +875,18 @@
           "type": "commit",
           "identifier": "3e547164559cfb42544b8dcf16610b096b31bcc8",
           "url": "https://github.com/Olmectron/cachalote/commit/3e547164559cfb42544b8dcf16610b096b31bcc8"
+        },
+        {
+          "repository": "https://github.com/olmectron/cachalote",
+          "type": "release",
+          "identifier": "v0.2.0",
+          "url": "https://github.com/Olmectron/cachalote/releases/tag/v0.2.0"
         }
       ],
       "versions": [
         "v0.1.2",
-        "v0.1.4"
+        "v0.1.4",
+        "v0.2.0"
       ]
     },
     {
