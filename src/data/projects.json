@@ -2547,9 +2547,9 @@
     "category": "jailbreak",
     "version": "",
     "status": "Sorgenti (sperimentale)",
-    "description": "Fork sperimentale di kaiHEN con architettura per ricaricare il payload di un plugin.",
+    "description": "Fork sperimentale di kaiHEN; il plugin-host per payload sostituibili è stato rimosso dai sorgenti il 1 gennaio 2027.",
     "requirements": "Ambiente Switch 2 compatibile con kaiHEN e devkit per compilazione; firmware aggiuntivi non verificati.",
-    "details": "Host permanente e payload sostituibile; impostazioni HEN e notifiche di sistema; correzioni al loader e all'avvio. Commit dell'8 dicembre: overlay e notifiche in-game, impostazioni persistenti.",
+    "details": "Host permanente e payload sostituibile; impostazioni HEN e notifiche di sistema; correzioni al loader e all'avvio. Commit dell'8 dicembre: overlay e notifiche in-game, impostazioni persistenti.\n\nIl 1 gennaio 2027 vengono rimossi plugin-host, echo-plugin, documentazione, test e routing dedicato ai moduli ospitati. Non è dimostrato l'impatto su tutte le altre modalità di reload.",
     "limits": "Nessuna release pubblica taggata o prova indipendente delle nuove funzioni; non è il kaiHEN ufficiale. Funzioni overlay disattivate per default per rischio crash.",
     "repository": "https://github.com/HerXayah/okaihen",
     "history": [
@@ -2568,9 +2568,13 @@
       {
         "date": "2026-12-30",
         "text": "Il commit del 30 dicembre integra nel fork alcune modifiche upstream della serie 1.0.0: aumenta le sessioni disponibili per il loader, corregge la gestione delle risorse e di LayeredFS durante la ricarica e passa al protocollo plugin v15. Sono modifiche ai sorgenti, non una conferma di compatibilità con tutti i plugin o con firmware più recenti. Il firmware di riferimento della scena kaiHEN resta 23.0.1; nessuna nuova vulnerabilità né release binaria del fork verificata."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Rimosso dai sorgenti il plugin-host sperimentale insieme al plugin dimostrativo e al routing dedicato. L'impatto sui plugin esistenti resta da verificare; nessuna nuova release o prova su console confermata."
       }
     ],
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2027-01-01",
     "cover": "images/covers/projects/okaihen.svg",
     "coverAlt": "okaihen — Fork sperimentale",
     "releases": "https://github.com/HerXayah/okaihen"

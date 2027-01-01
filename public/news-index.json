@@ -12375,7 +12375,7 @@
       "file": "src/content/news/2026-12-06-okaihen-plugin-hot-reload.md",
       "slug": "okaihen-plugin-hot-reload",
       "title": "okaihen: il fork che sperimenta plugin aggiornabili senza riavvio",
-      "description": "HerXayah sviluppa un host permanente con payload sostituibili, oltre a impostazioni e notifiche di sistema sperimentali.",
+      "description": "Il fork sperimenta il reload dei plugin, ma il 1 gennaio 2027 rimuove il plugin-host dai sorgenti; compatibilità e distribuzione ancora da verificare.",
       "date": "2026-12-06",
       "category": "jailbreak",
       "projects": [
@@ -12389,7 +12389,8 @@
         "https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842",
         "https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938",
         "https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4",
-        "https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc"
+        "https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc",
+        "https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e"
       ],
       "eventIds": [],
       "repositories": [
@@ -12431,6 +12432,12 @@
           "type": "commit",
           "identifier": "4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc",
           "url": "https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc"
+        },
+        {
+          "repository": "https://github.com/herxayah/okaihen",
+          "type": "commit",
+          "identifier": "5d78cebf182ec1be43acb9c470b5f2377282173e",
+          "url": "https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e"
         }
       ],
       "versions": []

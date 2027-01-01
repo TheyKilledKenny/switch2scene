@@ -1,12 +1,12 @@
 ---
 slug: "okaihen-plugin-hot-reload"
 title: "okaihen: il fork che sperimenta plugin aggiornabili senza riavvio"
-description: "HerXayah sviluppa un host permanente con payload sostituibili, oltre a impostazioni e notifiche di sistema sperimentali."
+description: "Il fork sperimenta il reload dei plugin, ma il 1 gennaio 2027 rimuove il plugin-host dai sorgenti; compatibilità e distribuzione ancora da verificare."
 date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["okaihen"]
-sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938","https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4","https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc"]
+sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938","https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4","https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc","https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e"]
 cover: "images/covers/news/okaihen-plugin-hot-reload.svg"
 coverAlt: "okaihen — Plugin senza riavvio"
 ---
@@ -44,3 +44,9 @@ Il fork aggiunge nel codice CodeFS compatibilità con patch IPS per contenuti ZB
 Il commit del 30 dicembre integra nel fork alcune modifiche upstream della serie 1.0.0: aumenta le sessioni disponibili per il loader, corregge la gestione delle risorse e di LayeredFS durante la ricarica e passa al protocollo plugin v15. Sono modifiche ai sorgenti, non una conferma di compatibilità con tutti i plugin o con firmware più recenti. Il firmware di riferimento della scena kaiHEN resta 23.0.1; nessuna nuova vulnerabilità né release binaria del fork verificata.
 
 [Fonte originale](https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc)
+
+## Aggiornamento del 1 gennaio 2027 — rimosso il plugin-host sperimentale
+
+Alle 05:50 UTC del 1 gennaio HerXayah ha rimosso dai sorgenti di okaihen il componente `plugin-host`, il plugin dimostrativo `echo-plugin`, i relativi test e la documentazione di migrazione. Il diff elimina anche il routing dedicato ai moduli NRO ospitati. L'architettura descritta all'inizio dell'articolo va quindi considerata un esperimento precedente, non una funzionalità presente nel ramo aggiornato. Non è dimostrato che ogni altra modalità di reload sia stata rimossa: l'impatto sui plugin esistenti richiede verifiche.
+
+La modifica riguarda il fork, non kaiHEN ufficiale. Nessuna nuova release binaria, prova indipendente su console o estensione della compatibilità firmware è stata accertata. [Commit originale](https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e).
