@@ -3945,7 +3945,8 @@
         "https://github.com/ouncebrew/hpak/commit/ba263f66410c540263de65b866b274dab192c2f1",
         "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7",
         "https://github.com/NaGaa95/sphaira/commit/b2a7e3c19265eea1ff7dcf73d6c8350db36046fc",
-        "https://github.com/NaGaa95/sphaira/commit/08f210774fd25e98af8cda7926b0373f7e6710d1"
+        "https://github.com/NaGaa95/sphaira/commit/08f210774fd25e98af8cda7926b0373f7e6710d1",
+        "https://github.com/NaGaa95/sphaira/releases/tag/1.1.8"
       ],
       "eventIds": [],
       "repositories": [
@@ -4052,6 +4053,12 @@
           "type": "commit",
           "identifier": "08f210774fd25e98af8cda7926b0373f7e6710d1",
           "url": "https://github.com/NaGaa95/sphaira/commit/08f210774fd25e98af8cda7926b0373f7e6710d1"
+        },
+        {
+          "repository": "https://github.com/nagaa95/sphaira",
+          "type": "release",
+          "identifier": "1.1.8",
+          "url": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.8"
         }
       ],
       "versions": [
@@ -4059,6 +4066,7 @@
         "1.0.1",
         "1.1.2",
         "1.1.7",
+        "1.1.8",
         "1.4.0",
         "v0.9.0",
         "v1.0",

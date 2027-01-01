@@ -1748,15 +1748,15 @@
     "name": "Sphaira",
     "author": "NaGaa95",
     "category": "homebrew",
-    "version": "1.1.7",
-    "checkedAt": "2026-12-31",
+    "version": "1.1.8",
+    "checkedAt": "2027-01-01",
     "status": "Release pubblica",
     "description": "Homebrew menu con gestione titoli e file.",
-    "requirements": "Switch 2 con kaiHEN; video richiede kaiHEN 20261201 o successivo, reload una versione successiva a 20261201.1. Firmware numerico non dichiarato.",
-    "details": "Homebrew menu, gestione file e salvataggi; 1.1.7 aggiunge su Switch 2 USB FAT32/exFAT/NTFS, sezione Media con decodifica hardware H.264/VP8/VP9/AV1 e reload kaiHEN. Backup partizioni in sola lettura via MTP. Nei sorgenti del 31 dicembre: gestione kaiHEN e aggiornamento con backup, non ancora in release.",
-    "limits": "Titoli con ticket personalizzato non esportabili; accesso partizioni delicato.",
+    "requirements": "Switch 2 con kaiHEN; video richiede kaiHEN 20261201 o successivo, reload una versione successiva a 20261201.1. Firmware numerico non dichiarato. Gestione plugin e impostazioni: kaiHEN 1.0.0 o successivo.",
+    "details": "Homebrew menu, gestione file e salvataggi; 1.1.7 aggiunge su Switch 2 USB FAT32/exFAT/NTFS, sezione Media con decodifica hardware H.264/VP8/VP9/AV1 e reload kaiHEN. Backup partizioni in sola lettura via MTP. La 1.1.8 introduce il pannello kaiHEN per plugin, mod, log, aggiornamento e reload, oltre alla consultazione dei file dei giochi. Nei sorgenti dell'updater sono previsti backup e ripristino.",
+    "limits": "Titoli con ticket personalizzato non esportabili; accesso partizioni delicato. Nessuna prova indipendente della 1.1.8; elenco dei tre asset non verificato.",
     "repository": "https://github.com/NaGaa95/sphaira",
-    "releases": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.7",
+    "releases": "https://github.com/NaGaa95/sphaira/releases/tag/1.1.8",
     "history": [
       {
         "date": "2026-12-03",
@@ -1773,6 +1773,10 @@
       {
         "date": "2026-12-31",
         "text": "31 dicembre: menu di gestione kaiHEN e aggiornamento con backup/ripristino nei sorgenti, non ancora in release."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Release 1.1.8: pannello kaiHEN, controllo plugin, aggiornamento/reload e consultazione RomFS/ExeFS; tre asset indicati, elenco non accessibile."
       }
     ],
     "cover": "images/covers/projects/sphaira.svg",
