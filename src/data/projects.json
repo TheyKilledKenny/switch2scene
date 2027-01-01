@@ -2054,15 +2054,15 @@
     "name": "Eglantine",
     "author": "Eglantine-Community",
     "category": "pc-accessori",
-    "version": "1.2.1",
-    "checkedAt": "2026-12-29",
+    "version": "1.3.0",
+    "checkedAt": "2027-01-01",
     "status": "Release pubblica",
     "description": "Emulatore sperimentale su PC e Android.",
     "requirements": "Dispositivo compatibile; dump propri.",
-    "details": "Percorso NVN selezionabile, frontend Ampere; daily-20261213 introduce ScarletNX opzionale accanto a Dynarmic.",
-    "limits": "Nessuna compatibilità universale o prestazione Android garantita.",
+    "details": "Salvataggi cloud sperimentali, interfaccia desktop Qt Quick, Vulkan come unico renderer, emulazione multicore obbligatoria, ottimizzazioni NVN/VTX-HLE e ScarletNX.",
+    "limits": "Nessuna compatibilità universale o prestazione Android garantita. Gli stati salvati in single-core non sono accettati; cloud in sviluppo, mantenere backup separati.",
     "repository": "https://github.com/Eglantine-Community/Eglantine",
-    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.1",
+    "releases": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.3.0",
     "history": [
       {
         "date": "2026-12-20",
@@ -2131,6 +2131,10 @@
       {
         "date": "2026-12-29",
         "text": "La modalità a 120 Hz per i titoli Switch 2 riguarda il segnale inviato allo schermo. La frequenza effettiva dei fotogrammi dipende dal gioco e dal computer. Arrivano anche correzioni grafiche per Lies of P e Xenoblade Chronicles 2. Con meno di 16 GB di RAM o 8 GB di memoria video compare un avviso. Il programma permette comunque di proseguire. Le note segnalano interventi anche sull’audio sotto carico e sul mouse."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La 1.3.0, pubblicata il 31 dicembre alle 23:38 italiane, introduce sincronizzazione dei salvataggi su cartella condivisa, rclone, SFTP o WebDAV, un nuovo frontend desktop Qt Quick, ottimizzazioni NVN e Vulkan come unico renderer. Emulazione multicore obbligatoria; gli stati istantanei creati in single-core non sono compatibili. Pacchetti per Windows, Linux x86-64/ARM64, macOS Apple Silicon e Android ARM64 elencati; nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/eglantine.svg",

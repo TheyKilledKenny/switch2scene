@@ -2067,7 +2067,8 @@
         "https://github.com/Eglantine-Community/Eglantine/releases",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/daily-20261227",
         "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.0",
-        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.1"
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.1",
+        "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.3.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -2151,6 +2152,12 @@
           "type": "release",
           "identifier": "v1.2.1",
           "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.2.1"
+        },
+        {
+          "repository": "https://github.com/eglantine-community/eglantine",
+          "type": "release",
+          "identifier": "v1.3.0",
+          "url": "https://github.com/Eglantine-Community/Eglantine/releases/tag/v1.3.0"
         }
       ],
       "versions": [
@@ -2165,7 +2172,8 @@
         "v1.0.1",
         "v1.1.0",
         "v1.2.0",
-        "v1.2.1"
+        "v1.2.1",
+        "v1.3.0"
       ]
     },
     {
