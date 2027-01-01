@@ -5868,7 +5868,9 @@
         "https://github.com/ouncebrew/kaihen/pull/106",
         "https://github.com/ouncebrew/kaihen/pull/110",
         "https://github.com/ouncebrew/kaihen/pull/108",
-        "https://github.com/ouncebrew/kaihen/pull/108#issuecomment-8283891441"
+        "https://github.com/ouncebrew/kaihen/pull/108#issuecomment-8283891441",
+        "https://github.com/ouncebrew/kaihen/pull/112",
+        "https://github.com/ouncebrew/kaihen/pull/111"
       ],
       "eventIds": [],
       "repositories": [
@@ -6252,6 +6254,18 @@
           "type": "pull",
           "identifier": "108",
           "url": "https://github.com/ouncebrew/kaihen/pull/108#issuecomment-8283891441"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "112",
+          "url": "https://github.com/ouncebrew/kaihen/pull/112"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "111",
+          "url": "https://github.com/ouncebrew/kaihen/pull/111"
         }
       ],
       "versions": [
@@ -20504,6 +20518,38 @@
       ],
       "versions": [
         "v0.1"
+      ]
+    },
+    {
+      "file": "src/content/news/2027-01-01-yataidon.md",
+      "slug": "yataidon",
+      "title": "YataiDON: il simulatore ritmico ha un pacchetto per Switch 2",
+      "description": "Il progetto open source offre un build separato con Vulkan e modalità display a 60 e 120 FPS; le prestazioni effettive non sono confermate.",
+      "date": "2027-01-01",
+      "category": "porting",
+      "projects": [
+        "yataidon"
+      ],
+      "sources": [
+        "https://github.com/Yonokid/YataiDON",
+        "https://github.com/Yonokid/YataiDON/releases/tag/latest",
+        "https://github.com/Yonokid/YataiDON/blob/main/platform/switch2/README.md",
+        "https://github.com/Yonokid/YataiDON/blob/main/.github/workflows/build-console.yml"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/yonokid/yataidon"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/yonokid/yataidon",
+          "type": "release",
+          "identifier": "latest",
+          "url": "https://github.com/Yonokid/YataiDON/releases/tag/latest"
+        }
+      ],
+      "versions": [
+        "latest"
       ]
     },
     {

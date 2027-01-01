@@ -9,7 +9,7 @@
     "status": "Release pubblica (sperimentale)",
     "description": "Ambiente homebrew con LayeredFS, librerie dinamiche e API per plugin.",
     "requirements": "Switch 2 con firmware di riferimento 23.0.1 e percorso di attivazione compatibile. Per 1.0.0 l'unico metodo ufficialmente supportato è SmileBASIC 4; gli altri autoloader possono richiedere modifiche.",
-    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate. PR #109 aperta per reload asincrono da plugin e overlay; KaiHEN Reload 0.2.0 è un progetto indipendente che richiede 1.0.0 modificato. PR #110 propone di evitare il riavvio automatico dei plugin con inizializzazione interrotta; #108 resta aperta e riguarda la compatibilità del ramo di sviluppo, non una regressione confermata della 1.0.0.",
+    "details": "La 1.0.0 introduce ricarica a caldo di HEN e plugin, organizzazione dei plugin in cartelle con toolbox.json e NSO, accesso agli otto core per l'opzione multicore, memoria condivisa, crash report, hbmenu rinnovato e gestore pacchetti hpak incluso. Mantiene LayeredFS e le API homebrew. Due PR aperte propongono di correggere il packaging 1.0.0 e recuperare la compatibilità dei plugin già pubblicati; non ancora integrate. PR #109 aperta per reload asincrono da plugin e overlay; KaiHEN Reload 0.2.0 è un progetto indipendente che richiede 1.0.0 modificato. PR #110 propone di evitare il riavvio automatico dei plugin con inizializzazione interrotta; #108 resta aperta e riguarda la compatibilità del ramo di sviluppo, non una regressione confermata della 1.0.0. PR #112 propone una cache dei riferimenti a immagini RomFS; #111 aggiunge test di regressione GameArm. Entrambe aperte, senza prove hardware.",
     "limits": "Non è un CFW permanente. Accesso alla NAND con rischio brick. Non è confermato un bypass per firmware 23.5.0 o 23.6.0; verificare la compatibilità dei loader e dei plugin prima di aggiornare. Nessuna prova indipendente della nuova release.",
     "repository": "https://github.com/ouncebrew/kaihen",
     "releases": "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
@@ -141,6 +141,10 @@
       {
         "date": "2027-01-01",
         "text": "PR #110 aperta: marcatori persistenti per evitare cicli di crash all'inizializzazione dei plugin; cinque test host e ulteriori test simulati dichiarati, build target e prove hardware pendenti. PR #108 ancora aperta, riscontro favorevole di un contributore; test ABI simulati, non hardware."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La PR #112, aperta il 1° gennaio alle 17:07 italiane, propone di mantenere in cache fino a quattro riferimenti ai file delle immagini RomFS in sola lettura, evitando di riaprirli a ogni lettura. Prevede un percorso alternativo senza cache quando è occupata e la pulizia prima della ricarica o rimozione di LayeredFS. L'autore dichiara 11 eseguibili di test host riusciti e una prova simulata di 500 letture con una sola apertura del file; non sono misure di velocità della microSD su Switch 2. La build target e il collaudo hardware sono ancora pendenti. La PR #111 aggiunge test di regressione per l'attivazione involontaria di GameArm, senza modifiche intenzionali al comportamento. Entrambe sono aperte, non integrate nella 1.0.0. Non dimostrano supporto a nuovi firmware."
       }
     ],
     "cover": "images/covers/projects/kaihen.svg",
@@ -13117,5 +13121,51 @@
     ],
     "cover": "images/covers/projects/ounce-hbmenu-herxayah.svg",
     "coverAlt": "ounce-hbmenu — Fork HerXayah · Menu e plugin"
+  },
+  {
+    "slug": "yataidon",
+    "name": "YataiDON",
+    "category": "porting",
+    "author": "Yonokid",
+    "version": "latest (asset aggiornato 1 gennaio 2027)",
+    "status": "Build pubblica sperimentale",
+    "description": "Il progetto open source offre un build separato con Vulkan e modalità display a 60 e 120 FPS; le prestazioni effettive non sono confermate.",
+    "requirements": "Ambiente homebrew compatibile Switch 2; firmware e versione kaiHEN non specificati; brani e skin di provenienza legittima.",
+    "details": "Target dedicato con libounce, OunceVK e Vulkan. Modalità display 60/120 FPS, 1080p portatile e 4K/60 o 1440p/120 in dock dichiarate.",
+    "limits": "Pacchetto elencato, non scaricato né testato; frame rate reale, firmware e changelog specifico non verificati.",
+    "repository": "https://github.com/Yonokid/YataiDON",
+    "releases": "https://github.com/Yonokid/YataiDON/releases/tag/latest",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Asset Switch 2 aggiornato alle 05:06 UTC nella release continua latest. La data originale del tag è 30 maggio 2026; non è una nuova release numerata."
+      }
+    ],
+    "cover": "images/covers/projects/yataidon.svg",
+    "coverAlt": "YataiDON — Simulatore ritmico"
+  },
+  {
+    "slug": "versionedit",
+    "name": "VersionEdit",
+    "category": "homebrew",
+    "author": "souldbminerr",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Editor sperimentale delle versioni minime richieste dalle app, con funzioni di backup e ripristino.",
+    "requirements": "Switch 2 con ambiente homebrew compatibile e compilazione locale tramite libounce; firmware esatto non documentato.",
+    "details": "Il README descrive l'uso del servizio AVM per modificare l'elenco delle versioni richieste dalle app e conservare copie di backup originali e successive. Il Makefile conferma il target Switch 2.",
+    "limits": "Nessuna release pubblica verificata, nessun test hardware confermato. Modifica dati di sistema: rischio di malfunzionamento; non garantisce compatibilità o bypass dei requisiti firmware.",
+    "repository": "https://github.com/souldbminerr/VersionEdit",
+    "releases": "https://github.com/souldbminerr/VersionEdit",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2026-12-03",
+        "text": "Sorgenti VersionListEditor e README pubblicati, con backup e ripristino dichiarati."
+      }
+    ],
+    "cover": "images/covers/projects/versionedit.svg",
+    "coverAlt": "VersionEdit — Editor delle versioni richieste"
   }
 ]
