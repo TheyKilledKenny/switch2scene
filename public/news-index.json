@@ -11249,7 +11249,10 @@
         "https://github.com/wouhliss/nx2-flow/commit/cd2d18d9ea6a1700a9328498ad968d16ab49a7e0",
         "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.5",
         "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.16",
-        "https://github.com/wouhliss/nx2-flow/commit/451f91976049d83b8a5da89cb99b4c0508b7e1cb"
+        "https://github.com/wouhliss/nx2-flow/commit/451f91976049d83b8a5da89cb99b4c0508b7e1cb",
+        "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.17",
+        "https://github.com/wouhliss/nx2-flow/commit/be301e812b5fe2fbf470087afcc307d773691a3f",
+        "https://github.com/wouhliss/nx2-flow/commit/c5db22dda0820034378a446f11f1e3c5bdfa6441"
       ],
       "eventIds": [],
       "repositories": [
@@ -11316,11 +11319,30 @@
           "type": "commit",
           "identifier": "451f91976049d83b8a5da89cb99b4c0508b7e1cb",
           "url": "https://github.com/wouhliss/nx2-flow/commit/451f91976049d83b8a5da89cb99b4c0508b7e1cb"
+        },
+        {
+          "repository": "https://github.com/wouhliss/nx2-flow",
+          "type": "release",
+          "identifier": "v0.9.3-beta.17",
+          "url": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.17"
+        },
+        {
+          "repository": "https://github.com/wouhliss/nx2-flow",
+          "type": "commit",
+          "identifier": "be301e812b5fe2fbf470087afcc307d773691a3f",
+          "url": "https://github.com/wouhliss/nx2-flow/commit/be301e812b5fe2fbf470087afcc307d773691a3f"
+        },
+        {
+          "repository": "https://github.com/wouhliss/nx2-flow",
+          "type": "commit",
+          "identifier": "c5db22dda0820034378a446f11f1e3c5bdfa6441",
+          "url": "https://github.com/wouhliss/nx2-flow/commit/c5db22dda0820034378a446f11f1e3c5bdfa6441"
         }
       ],
       "versions": [
         "v0.9.2",
         "v0.9.3-beta.16",
+        "v0.9.3-beta.17",
         "v0.9.3-beta.2",
         "v0.9.3-beta.3",
         "v0.9.3-beta.4",
@@ -12335,7 +12357,8 @@
         "https://github.com/Eidosper/NX2Maleoon/commit/a9ad95bb26b7c4c575e83ca0e5b22ad3da664ae8",
         "https://github.com/Eidosper/NX2Harmony",
         "https://github.com/Eidosper/NX2Maleoon/commit/54e9d9377517e54b3bb92cefe41ef1781f2573d3",
-        "https://github.com/Eidosper/NX2Maleoon/commit/7bcb356cb603011a20c7cc621b885c2392895957"
+        "https://github.com/Eidosper/NX2Maleoon/commit/7bcb356cb603011a20c7cc621b885c2392895957",
+        "https://github.com/Eidosper/NX2Maleoon/commit/198409bd5bce7cedf9b972b8cf99e7725b020d43"
       ],
       "eventIds": [],
       "repositories": [
@@ -12366,6 +12389,12 @@
           "type": "commit",
           "identifier": "7bcb356cb603011a20c7cc621b885c2392895957",
           "url": "https://github.com/Eidosper/NX2Maleoon/commit/7bcb356cb603011a20c7cc621b885c2392895957"
+        },
+        {
+          "repository": "https://github.com/eidosper/nx2maleoon",
+          "type": "commit",
+          "identifier": "198409bd5bce7cedf9b972b8cf99e7725b020d43",
+          "url": "https://github.com/Eidosper/NX2Maleoon/commit/198409bd5bce7cedf9b972b8cf99e7725b020d43"
         }
       ],
       "versions": []

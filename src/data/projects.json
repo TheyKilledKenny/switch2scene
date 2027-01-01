@@ -11606,15 +11606,15 @@
     "name": "NX2Maleoon",
     "category": "pc-accessori",
     "author": "Eidosper",
-    "version": "b513 sperimentale; b442 Vulkan",
+    "version": "b659 sperimentale; b442 Vulkan",
     "status": "In sviluppo",
     "description": "Ricompilazione nativa di Breath of the Wild per HarmonyOS con backend grafico sperimentale MLN su Vulkan/Maleoon.",
     "requirements": "Dispositivo Huawei HarmonyOS compatibile, ambiente di sviluppo e dati della propria copia; compilazione locale del pacchetto HAP.",
-    "details": "Percorso Mln diretto con composizione offscreen del menu salvataggi, ancora sperimentale. Vulkan rimane predefinito; b442 dichiara 29,58 FPS a 1080p.",
-    "limits": "Il nuovo percorso non ha ancora presentazione a schermo completa, gameplay o benchmark rappresentativi; nessun pacchetto pronto. Non è un port per Switch 2.",
+    "details": "Tre percorsi grafici, NVN predefinito, MLN→Vulkan preview e MLN→Maleoon sperimentale. Il README aggiornato il 1° gennaio alle 15:56 italiane descrive tre percorsi grafici: NVN tradotto in Vulkan (predefinito), MLN tradotto in Vulkan (preview giocabile) e MLN verso l'API nativa Maleoon. Nella build b659 quest'ultimo percorso raggiunge, secondo l'autore, titolo, caricamento, gioco e pausa con immagini a schermo; presentazione e HDR continuano a usare la swapchain Vulkan. Restano difetti di composizione dei livelli e delle ombre. La misura dichiarata per la precedente b644 è soltanto 3,77 FPS a 1080p e 4,51 FPS a 720p in portatile: non confonderla con i 29,58 FPS a 1080p della b442 Vulkan. Non sono disponibili prove indipendenti né un nuovo pacchetto verificato. Il progetto riguarda HarmonyOS, non un port eseguito sulla Switch 2.",
+    "limits": "Backend nativo ancora lento e con difetti grafici; presentazione/HDR tramite Vulkan. Nessun nuovo pacchetto verificato o benchmark indipendente. Non è un port per Switch 2.",
     "repository": "https://github.com/Eidosper/NX2Maleoon",
     "releases": "https://github.com/Eidosper/NX2Maleoon",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-30",
@@ -11627,6 +11627,10 @@
       {
         "date": "2026-12-31",
         "text": "La documentazione aggiornata fra 30 e 31 dicembre descrive la linea sperimentale Mln diretta fino alla build b513: usa risorse reali del gioco per comporre fuori schermo il menu dei salvataggi (sfondo sfocato, cinque slot, miniature e testi). Da b509 a b513 sono in prova il rendering persistente e il raggruppamento dei comandi. Non è ancora una sostituzione del backend Vulkan predefinito: mancano presentazione a schermo WSI/HDR, gameplay completo e benchmark reali di questa linea. I 29,58 FPS a 1080p si riferiscono sempre alla precedente build Vulkan b442. Nessun pacchetto pronto."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Il README aggiornato il 1° gennaio alle 15:56 italiane descrive tre percorsi grafici: NVN tradotto in Vulkan (predefinito), MLN tradotto in Vulkan (preview giocabile) e MLN verso l'API nativa Maleoon. Nella build b659 quest'ultimo percorso raggiunge, secondo l'autore, titolo, caricamento, gioco e pausa con immagini a schermo; presentazione e HDR continuano a usare la swapchain Vulkan. Restano difetti di composizione dei livelli e delle ombre. La misura dichiarata per la precedente b644 è soltanto 3,77 FPS a 1080p e 4,51 FPS a 720p in portatile: non confonderla con i 29,58 FPS a 1080p della b442 Vulkan. Non sono disponibili prove indipendenti né un nuovo pacchetto verificato. Il progetto riguarda HarmonyOS, non un port eseguito sulla Switch 2."
       }
     ],
     "cover": "images/covers/projects/nx2maleoon.svg",
@@ -12010,14 +12014,14 @@
     "name": "nx2-flow (fork wouhliss)",
     "category": "loaders",
     "author": "wouhliss",
-    "version": "0.9.3-beta.16",
+    "version": "0.9.3-beta.17",
     "status": "Prerelease sperimentale",
     "description": "Le beta 0.9.3 di wouhliss riorganizzano la lettura dei dati e tentano di risolvere arresti del loader. Non sono release ufficiali di Olmectron.",
-    "requirements": "kaiHEN 20261201 o successivo secondo README. Solo copie legittime; backup dei salvataggi.",
-    "details": "Beta.5 con ZIP per Switch 2 e Switch 1 e checksum. Recupero di titolo, editore, versione e icona dai dati di controllo; fallback all'icona quando manca la copertina. Correzioni precedenti per moduli, aggiornamenti, memoria e ripristino LayeredFS. Il fork di wouhliss ha pubblicato la prerelease 0.9.3-beta.16 il 31 dicembre alle 19:24 italiane, con un pacchetto ZIP. Le modifiche affrontano un crash durante la selezione di un gioco in Super Mario 3D All-Stars. Mario 64 resta escluso dal supporto a causa della necessità del servizio JIT. La correzione riguarda questo fork, non l'upstream di Olmectron. Compatibilità effettiva, firmware preciso e test indipendenti non confermati.",
-    "limits": "Le correzioni derivate dai log non sono tutte provate su console. Super Mario Bros. Wonder in NUP era segnalato come problematico; nessuna conferma di risoluzione. Upstream separato.",
+    "requirements": "kaiHEN 20261201 o successivo secondo README. Solo copie legittime; backup dei salvataggi. La beta.17 richiede kaiHEN con JIT per la nuova funzione su Switch 2; versione minima esatta non confermata.",
+    "details": "Beta.5 con ZIP per Switch 2 e Switch 1 e checksum. Recupero di titolo, editore, versione e icona dai dati di controllo; fallback all'icona quando manca la copertina. Correzioni precedenti per moduli, aggiornamenti, memoria e ripristino LayeredFS. Il fork di wouhliss ha pubblicato la prerelease 0.9.3-beta.16 il 31 dicembre alle 19:24 italiane, con un pacchetto ZIP. Le modifiche affrontano un crash durante la selezione di un gioco in Super Mario 3D All-Stars. Mario 64 resta escluso dal supporto a causa della necessità del servizio JIT. La correzione riguarda questo fork, non l'upstream di Olmectron. Compatibilità effettiva, firmware preciso e test indipendenti non confermati. Il 1° gennaio alle 14:48 italiane è stata pubblicata la prerelease 0.9.3-beta.17 del fork di wouhliss. Il loader introduce il supporto sperimentale alla generazione dinamica di codice (JIT) necessaria a Super Mario 64 nella raccolta Super Mario 3D All-Stars. Il gioco torna selezionabile dal menu, ma le note della release precisano che la modifica non è ancora stata provata sulla console. È presente un nuovo test sintetico per PC, non equivalente a una prova in gioco. L'elenco degli asset conferma due ZIP (Switch 2 e Switch 1) e SHA256SUMS; il contenuto non è stato scaricato né collaudato. Per la novità JIT su Switch 2 serve un kaiHEN compatibile; versione minima e firmware esatto non confermati per questa beta. Non è un aggiornamento ufficiale di Olmectron.",
+    "limits": "Le correzioni derivate dai log non sono tutte provate su console. Super Mario Bros. Wonder in NUP era segnalato come problematico; nessuna conferma di risoluzione. Upstream separato. Beta.17 JIT non ancora provata su console.",
     "repository": "https://github.com/wouhliss/nx2-flow",
-    "releases": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.16",
+    "releases": "https://github.com/wouhliss/nx2-flow/releases/tag/v0.9.3-beta.17",
     "checkedAt": "2027-01-01",
     "history": [
       {
@@ -12039,6 +12043,10 @@
       {
         "date": "2027-01-01",
         "text": "Il fork di wouhliss ha pubblicato la prerelease 0.9.3-beta.16 il 31 dicembre alle 19:24 italiane, con un pacchetto ZIP. Le modifiche affrontano un crash durante la selezione di un gioco in Super Mario 3D All-Stars. Mario 64 resta escluso dal supporto a causa della necessità del servizio JIT. La correzione riguarda questo fork, non l'upstream di Olmectron. Compatibilità effettiva, firmware preciso e test indipendenti non confermati."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Il 1° gennaio alle 14:48 italiane è stata pubblicata la prerelease 0.9.3-beta.17 del fork di wouhliss. Il loader introduce il supporto sperimentale alla generazione dinamica di codice (JIT) necessaria a Super Mario 64 nella raccolta Super Mario 3D All-Stars. Il gioco torna selezionabile dal menu, ma le note della release precisano che la modifica non è ancora stata provata sulla console. È presente un nuovo test sintetico per PC, non equivalente a una prova in gioco. L'elenco degli asset conferma due ZIP (Switch 2 e Switch 1) e SHA256SUMS; il contenuto non è stato scaricato né collaudato. Per la novità JIT su Switch 2 serve un kaiHEN compatibile; versione minima e firmware esatto non confermati per questa beta. Non è un aggiornamento ufficiale di Olmectron."
       }
     ],
     "cover": "images/covers/projects/nx2-flow-wouhliss.svg",
