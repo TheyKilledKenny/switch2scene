@@ -4117,12 +4117,12 @@
     "name": "SW2Transfer",
     "author": "Rodpad",
     "category": "homebrew",
-    "version": "2.3.0",
-    "checkedAt": "2026-12-31",
+    "version": "2.3.0 (release); 2.4.0 nei sorgenti",
+    "checkedAt": "2027-01-01",
     "status": "Release pubblica",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o 20261201.1; firmware di riferimento 23.0.1, altri firmware non verificati.",
-    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile. La 2.3.0 riduce la memoria del plugin da circa 83 a 15 MB, supporta sleep/resume e avvio immediato su kaiHEN 1.0.0.",
+    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile. La 2.3.0 riduce la memoria del plugin da circa 83 a 15 MB, supporta sleep/resume e avvio immediato su kaiHEN 1.0.0. 2.4.0 nei sorgenti: notifiche di trasferimento in background, stima del tempo residuo, compressione zstd nel client Python e correzioni di memoria.",
     "limits": "Traffico non cifrato, password disattivata di default; prestazioni dichiarate dall'autore.",
     "repository": "https://github.com/Rodpad/SW2Transfer",
     "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.3.0",
@@ -4150,6 +4150,10 @@
       {
         "date": "2026-12-31",
         "text": "Release 2.3.0 del 31/12 14:33 UTC: NRO, client Python e SHA256SUMS elencati. Plugin da circa 83 a 15 MB dichiarati, sleep/resume, avvio senza riavvio su kaiHEN 1.0.0, supporto 20261201.1, correzione checksum; un riavvio dopo l'aggiornamento per il pieno risparmio. Nessun benchmark indipendente."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Il commit delle 12:14 italiane del 1° gennaio identifica la versione 2.4.0 nei sorgenti. Il plugin mostra notifiche sopra giochi e HOME con velocità complessiva, avanzamento della coda, tempo residuo ed esito del trasferimento. Anche l'app, la pagina web e il client Python mostrano il tempo stimato. Il client Python supporta la compressione zstd durante upload e download; web e client gestiscono i nomi non leggibili dalla console. Corrette alcune difficoltà di allocazione della memoria dopo un uso prolungato e la rimozione dei file incompleti quando si interrompe il client. Il README conferma il supporto ai due rami kaiHEN già indicati. Non è stato verificato un pacchetto binario 2.4.0, né un nuovo benchmark indipendente o supporto a firmware ulteriori; ultima distribuzione confermata 2.3.0."
       }
     ],
     "cover": "images/covers/projects/sw2transfer.svg",
