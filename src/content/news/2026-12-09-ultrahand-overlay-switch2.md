@@ -6,7 +6,7 @@ date: "2026-12-09"
 category: modding
 featured: true
 projects: ["ultrahand-overlay-switch2"]
-sources: ["https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/","https://github.com/ppkantorski/Ultrahand-Overlay","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0","https://github.com/ouncebrew/kaihen/releases","https://github.com/ouncebrew/kaihen/releases/tag/1.0.0","https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1"]
+sources: ["https://www.reddit.com/r/switch2hacks/comments/1ygsoe2/ultrahand_overlay_soon/","https://github.com/ppkantorski/Ultrahand-Overlay","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.6.5","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.0","https://github.com/ouncebrew/kaihen/releases","https://github.com/ouncebrew/kaihen/releases/tag/1.0.0","https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0","https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1","https://github.com/ppkantorski/Ultrahand-Overlay/commit/73a21ca1cff1d20276c24b2b34388e9778cea6c1","https://github.com/ppkantorski/Ultrahand-Overlay/commit/d855b63f0a8e35c3f7834fe45c0d2332cae03c68"]
 cover: "images/covers/news/ultrahand-overlay-switch2.svg"
 coverAlt: "Ultrahand su Switch 2 — Anteprima kaiHEN"
 ---
@@ -50,3 +50,9 @@ I metadati GitHub di entrambe le versioni ora indicano release pubbliche, non pr
 La release 2.7.1 corregge un problema presente su entrambe le console: la pagina dei controlli predefiniti poteva non apparire dopo un'installazione pulita o un aggiornamento dalla 2.6.5 o precedente. Su Switch 2 resta necessario kaiHEN 1.0.0 o successivo. Non è un'estensione del supporto firmware; non abbiamo provato il pacchetto su console.
 
 [Fonte 1](https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1)
+
+## Aggiornamento del 1° gennaio 2027 — Automazioni all'uscita e allo spegnimento nei sorgenti 2.7.2
+
+Il 1° gennaio alle 09:45 italiane sono state integrate nei sorgenti della 2.7.2 correzioni alle azioni dei pacchetti eseguite quando si lascia Ultrahand: nascondere semplicemente il pannello non equivale a uscirne. Sono previste anche due nuove sezioni per eseguire azioni prima di riavvio e spegnimento richiesti dall'overlay. Alle 10:17 è stato aggiornato il riferimento alla versione. La pagina delle release ufficiali consultata mostra ancora la 2.7.1, che richiede kaiHEN 1.0.0 o successivo su Switch 2. Non sono stati verificati binari, firmware specifico o test hardware della 2.7.2.
+
+[Fonte originale 1](https://github.com/ppkantorski/Ultrahand-Overlay/commit/73a21ca1cff1d20276c24b2b34388e9778cea6c1) · [Fonte originale 2](https://github.com/ppkantorski/Ultrahand-Overlay/commit/d855b63f0a8e35c3f7834fe45c0d2332cae03c68)

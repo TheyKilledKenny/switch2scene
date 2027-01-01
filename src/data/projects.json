@@ -1784,7 +1784,7 @@
     "author": "HerXayah",
     "category": "homebrew",
     "version": "1.6.2",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "status": "Release pubblica",
     "description": "Catalogo e gestore software homebrew.",
     "requirements": "kaiHEN, connessione Internet.",
@@ -1808,6 +1808,10 @@
       {
         "date": "2026-12-31",
         "text": "Le versioni 1.6.1 e 1.6.2 sono state pubblicate il 15 dicembre 2026 con NRO e checksum. Il confronto con 1.6.0 mostra una correzione nel riconoscimento temporale delle release e l'estensione delle destinazioni consentite ai pacchetti del catalogo, includendo le cartelle LayeredFS associate a un program ID. Non risultano prove indipendenti. Installare soltanto pacchetti di provenienza affidabile."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Il 1° gennaio alle 01:09 italiane è stata integrata una modifica che rende più comprensibili gli errori TLS durante il download dei cataloghi. L'app distingue gli errori di certificato e segnala possibili problemi di data e ora della console; in caso di catalogo vuoto conserva il messaggio specifico invece di mostrare soltanto un avviso generico. La verifica dei certificati non viene disattivata. Il codice include nuovi test, ma non abbiamo verificato una nuova release o il funzionamento su console. La versione 1.6.3 indicata da un catalogo esterno non è ancora confermata dalle fonti originali."
       }
     ],
     "cover": "images/covers/projects/brewstore.svg",
@@ -3736,7 +3740,7 @@
     "name": "Ultrahand Overlay",
     "author": "ppkantorski",
     "category": "modding",
-    "version": "2.7.1",
+    "version": "2.7.1 (release); 2.7.2 nei sorgenti",
     "status": "Release pubblica",
     "description": "Il primo pacchetto ufficiale per Switch 2 include il pannello a 672 × 1080 e richiede kaiHEN 1.0.0. Le release 2.7.0 e nx-ovlloader 2.1.0 non sono più contrassegnate come prerelease.",
     "requirements": "kaiHEN 1.0.0 o successivo (la release 1.0.0 è disponibile dal 29 dicembre). Overlay compilati per Switch 2.",
@@ -3764,9 +3768,13 @@
       {
         "date": "2026-12-31",
         "text": "2.7.1: ripristino della pagina dei controlli predefiniti dopo installazione pulita o aggiornamento; kaiHEN 1.0.0+ invariato."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Il 1° gennaio alle 09:45 italiane sono state integrate nei sorgenti della 2.7.2 correzioni alle azioni dei pacchetti eseguite quando si lascia Ultrahand: nascondere semplicemente il pannello non equivale a uscirne. Sono previste anche due nuove sezioni per eseguire azioni prima di riavvio e spegnimento richiesti dall'overlay. Alle 10:17 è stato aggiornato il riferimento alla versione. La pagina delle release ufficiali consultata mostra ancora la 2.7.1, che richiede kaiHEN 1.0.0 o successivo su Switch 2. Non sono stati verificati binari, firmware specifico o test hardware della 2.7.2."
       }
     ],
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-01",
     "cover": "images/covers/projects/ultrahand-overlay-switch2.svg",
     "coverAlt": "Ultrahand Overlay — Ambiente overlay"
   },
@@ -12522,6 +12530,10 @@
       {
         "date": "2027-01-01",
         "text": "La PR 1, integrata il 31 dicembre alle 13:57 italiane, estende l'idea all'iPhone come host: un secondo giocatore può collegarsi da Safari, con inviti AirDrop e menu localizzato. Il trasporto è condiviso con Vision Pro. L'autore riferisce una build iOS non firmata, controlli del menu in simulatore e test di loopback WebKit con input simulato. Non è stato provato il multiplayer fisico né l'installazione firmata di questa revisione. Restano sorgenti sperimentali, non un'app pronta da scaricare."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La documentazione aggiornata il 1° gennaio alle 09:07 italiane distingue il mirroring di iPhone e iPad dal flusso video fisso che Vision Pro invia a Safari. Descrive fino a otto posti condivisi, nei giochi che li supportano, e propone il passaggio del video attraverso un iPad verso una TV. Quest'ultimo percorso non è ancora verificato da un test end-to-end e potrebbe aggiungere latenza. Le immagini dell'interfaccia usano connessioni simulate: non dimostrano una partita a otto su hardware. La documentazione non costituisce conferma di una nuova build distribuita."
       }
     ],
     "cover": "images/covers/projects/nx2vision.svg",

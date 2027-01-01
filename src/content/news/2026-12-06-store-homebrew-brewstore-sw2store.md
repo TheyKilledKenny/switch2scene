@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["brewstore","sw2store"]
-sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15","https://github.com/theeteempire/sw2store-backups","https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive","https://github.com/HerXayah/brewstore/releases/tag/1.6.0","https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0","https://github.com/HerXayah/brewstore/releases/tag/1.6.2","https://github.com/HerXayah/brewstore/releases/tag/1.6.1","https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2"]
+sources: ["https://github.com/HerXayah/brewstore/releases/tag/1.4.1","https://github.com/HerXayah/brewstore/compare/1.4.0...1.4.1","https://github.com/theeteempire/sw2store/releases/tag/v2.9","https://github.com/theeteempire/sw2store/releases/tag/v2.13","https://github.com/theeteempire/sw2store/releases/tag/v2.15","https://github.com/theeteempire/sw2store-backups","https://github.com/theeteempire/sw2store-backups/releases/tag/nro-archive","https://github.com/HerXayah/brewstore/releases/tag/1.6.0","https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0","https://github.com/HerXayah/brewstore/releases/tag/1.6.2","https://github.com/HerXayah/brewstore/releases/tag/1.6.1","https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2","https://github.com/HerXayah/brewstore/commit/32b717c10dfde479404e27e8c9f6e641a12370b8"]
 cover: "images/covers/news/store-homebrew-brewstore-sw2store.svg"
 coverAlt: "Homebrew store — Download e aggiornamenti"
 ---
@@ -40,3 +40,9 @@ La nuova release introduce filtri per categoria e modifiche al sistema di ricari
 Le versioni 1.6.1 e 1.6.2 sono state pubblicate il 15 dicembre 2026 con NRO e checksum. Il confronto con 1.6.0 mostra una correzione nel riconoscimento temporale delle release e l'estensione delle destinazioni consentite ai pacchetti del catalogo, includendo le cartelle LayeredFS associate a un program ID. Non risultano prove indipendenti. Installare soltanto pacchetti di provenienza affidabile.
 
 [Release e download](https://github.com/HerXayah/brewstore/releases/tag/1.6.2) · [Confronto delle modifiche](https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2).
+
+## Aggiornamento del 1° gennaio 2027 — Diagnostica delle connessioni nei sorgenti di Brewstore
+
+Il 1° gennaio alle 01:09 italiane è stata integrata una modifica che rende più comprensibili gli errori TLS durante il download dei cataloghi. L'app distingue gli errori di certificato e segnala possibili problemi di data e ora della console; in caso di catalogo vuoto conserva il messaggio specifico invece di mostrare soltanto un avviso generico. La verifica dei certificati non viene disattivata. Il codice include nuovi test, ma non abbiamo verificato una nuova release o il funzionamento su console. La versione 1.6.3 indicata da un catalogo esterno non è ancora confermata dalle fonti originali.
+
+[Fonte originale](https://github.com/HerXayah/brewstore/commit/32b717c10dfde479404e27e8c9f6e641a12370b8)

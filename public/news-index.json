@@ -12338,7 +12338,8 @@
         "https://github.com/gydisme/NX2Vision/commit/7911ef04d19295508b35ce969523e54f8d9045de",
         "https://github.com/gydisme/NX2Vision/blob/visionos/README.md",
         "https://github.com/LNPANDY/NX2Apple/commit/8d13f1071af87a2a6fd60fc5b91427953b451b43",
-        "https://github.com/gydisme/NX2Vision/pull/1"
+        "https://github.com/gydisme/NX2Vision/pull/1",
+        "https://github.com/gydisme/NX2Vision/commit/66b02d5b7d294f9e312e9954faf8cc6839b4cca3"
       ],
       "eventIds": [],
       "repositories": [
@@ -12363,6 +12364,12 @@
           "type": "pull",
           "identifier": "1",
           "url": "https://github.com/gydisme/NX2Vision/pull/1"
+        },
+        {
+          "repository": "https://github.com/gydisme/nx2vision",
+          "type": "commit",
+          "identifier": "66b02d5b7d294f9e312e9954faf8cc6839b4cca3",
+          "url": "https://github.com/gydisme/NX2Vision/commit/66b02d5b7d294f9e312e9954faf8cc6839b4cca3"
         }
       ],
       "versions": []
@@ -16840,7 +16847,8 @@
         "https://github.com/HerXayah/brewstore/compare/1.4.1...1.6.0",
         "https://github.com/HerXayah/brewstore/releases/tag/1.6.2",
         "https://github.com/HerXayah/brewstore/releases/tag/1.6.1",
-        "https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2"
+        "https://github.com/HerXayah/brewstore/compare/1.6.0...1.6.2",
+        "https://github.com/HerXayah/brewstore/commit/32b717c10dfde479404e27e8c9f6e641a12370b8"
       ],
       "eventIds": [],
       "repositories": [
@@ -16896,6 +16904,12 @@
           "type": "release",
           "identifier": "1.6.1",
           "url": "https://github.com/HerXayah/brewstore/releases/tag/1.6.1"
+        },
+        {
+          "repository": "https://github.com/herxayah/brewstore",
+          "type": "commit",
+          "identifier": "32b717c10dfde479404e27e8c9f6e641a12370b8",
+          "url": "https://github.com/HerXayah/brewstore/commit/32b717c10dfde479404e27e8c9f6e641a12370b8"
         }
       ],
       "versions": [
@@ -19166,7 +19180,9 @@
         "https://github.com/ouncebrew/kaihen/releases",
         "https://github.com/ouncebrew/kaihen/releases/tag/1.0.0",
         "https://github.com/ppkantorski/nx-ovlloader/releases/tag/v2.1.0",
-        "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1"
+        "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1",
+        "https://github.com/ppkantorski/Ultrahand-Overlay/commit/73a21ca1cff1d20276c24b2b34388e9778cea6c1",
+        "https://github.com/ppkantorski/Ultrahand-Overlay/commit/d855b63f0a8e35c3f7834fe45c0d2332cae03c68"
       ],
       "eventIds": [],
       "repositories": [
@@ -19204,6 +19220,18 @@
           "type": "release",
           "identifier": "v2.7.1",
           "url": "https://github.com/ppkantorski/Ultrahand-Overlay/releases/tag/v2.7.1"
+        },
+        {
+          "repository": "https://github.com/ppkantorski/ultrahand-overlay",
+          "type": "commit",
+          "identifier": "73a21ca1cff1d20276c24b2b34388e9778cea6c1",
+          "url": "https://github.com/ppkantorski/Ultrahand-Overlay/commit/73a21ca1cff1d20276c24b2b34388e9778cea6c1"
+        },
+        {
+          "repository": "https://github.com/ppkantorski/ultrahand-overlay",
+          "type": "commit",
+          "identifier": "d855b63f0a8e35c3f7834fe45c0d2332cae03c68",
+          "url": "https://github.com/ppkantorski/Ultrahand-Overlay/commit/d855b63f0a8e35c3f7834fe45c0d2332cae03c68"
         }
       ],
       "versions": [
