@@ -14895,7 +14895,9 @@
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.6",
         "https://github.com/Dittobyte/Recompia/commit/a4cc2203a1b3ef3100e58c79a8076a3a6055ede1",
         "https://github.com/Dittobyte/Recompia/releases/tag/v0.25.9",
-        "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10"
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10",
+        "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.11",
+        "https://github.com/Dittobyte/Recompia/commit/b63c326d59b32d750d1cd2174bb71d721d433b38"
       ],
       "eventIds": [],
       "repositories": [
@@ -14937,6 +14939,18 @@
           "type": "release",
           "identifier": "v0.28.10",
           "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10"
+        },
+        {
+          "repository": "https://github.com/dittobyte/recompia",
+          "type": "release",
+          "identifier": "v0.28.11",
+          "url": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.11"
+        },
+        {
+          "repository": "https://github.com/dittobyte/recompia",
+          "type": "commit",
+          "identifier": "b63c326d59b32d750d1cd2174bb71d721d433b38",
+          "url": "https://github.com/Dittobyte/Recompia/commit/b63c326d59b32d750d1cd2174bb71d721d433b38"
         }
       ],
       "versions": [
@@ -14944,7 +14958,8 @@
         "v0.25.5",
         "v0.25.6",
         "v0.25.9",
-        "v0.28.10"
+        "v0.28.10",
+        "v0.28.11"
       ]
     },
     {

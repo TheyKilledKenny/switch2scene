@@ -7364,15 +7364,15 @@
     "name": "Recompia",
     "category": "porting",
     "author": "Dittobyte",
-    "version": "0.28.10",
+    "version": "0.28.11",
     "status": "In sviluppo",
     "description": "Ricompilazione di Pokémon Pokopia per PC e Android.",
-    "requirements": "Dati della propria copia di Pokopia per Switch 2.",
-    "details": "0.28.10: correzioni co-op, input Android e diagnostica.",
-    "limits": "Server e client co-op vanno aggiornati insieme; nessun test indipendente.",
+    "requirements": "Dati della propria copia di Pokopia 3.0.0 per Switch 2; 0.28.10 è l'ultima versione per il gioco 2.0.1a.",
+    "details": "0.28.11: VR nativa su Meta Quest 3, correzioni co-op e sistemi Linux con pagine da 16 KB. 0.28.12 solo changelog al momento della verifica.",
+    "limits": "Solo Meta Quest 3 collaudato dagli autori; 20–37 FPS dichiarati in VR. Server e client co-op da aggiornare insieme; nessun test indipendente.",
     "repository": "https://github.com/Dittobyte/Recompia",
-    "releases": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.10",
-    "checkedAt": "2026-12-29",
+    "releases": "https://github.com/Dittobyte/Recompia/releases/tag/v0.28.11",
+    "checkedAt": "2027-01-01",
     "history": [
       {
         "date": "2026-12-20",
@@ -7385,6 +7385,10 @@
       {
         "date": "2026-12-29",
         "text": "Il 29 dicembre il progetto ha pubblicato una release che corregge diversi problemi della modalità cooperativa: dialoghi con i commercianti, associazione delle amicizie nel Pokédex, completamento della missione di Eevee e interazioni con i Pokémon. Le note chiedono di aggiornare insieme server e giocatori. Su Android sono stati corretti i trigger ZL/ZR dei controller che li espongono come pulsanti digitali; migliorano anche i log di uscita e la gestione delle texture su alcune GPU Mali."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Release 0.28.11 del 31 dicembre: VR su Meta Quest 3 senza PC, Pokopia 3.0.0 obbligatorio, correzioni cooperative. Pacchetti pubblici elencati; 0.28.12 presente nel changelog ma release non confermata."
       }
     ],
     "cover": "images/covers/projects/recompia.svg",
