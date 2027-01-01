@@ -12810,5 +12810,51 @@
     "cover": "images/covers/projects/kaihen-game-installer.svg",
     "coverAlt": "KaiHEN Game Installer — Gestione backup e homebrew",
     "releases": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.0"
+  },
+  {
+    "slug": "jksv-bacan",
+    "name": "JKSV BACÁN",
+    "author": "ohquebacan",
+    "category": "homebrew",
+    "version": "",
+    "status": "Release pubblica",
+    "description": "Fork non ufficiale di JKSV: backup locali e cloud e trasferimento dei salvataggi tra launcher dichiarati.",
+    "requirements": "Switch 2 con kaiHEN; test dichiarato con 1.0.0, firmware minimo non specificato.",
+    "details": "Annuncio del 1° gennaio italiano; NRO aggiunto al contenitore Aplicaciones il 1° gennaio alle 00:36 italiane, 22.762.784 byte. Supporto dichiarato a OQB Updater, nx2-flow, N Launcher, FluFiNX2 e NX2 BreRun; SD, Google Drive, WebDAV e copie preventive.",
+    "limits": "Versione del binario e compatibilità specifica non confermate; segnalato ritorno al menu. Nessun test indipendente del pacchetto. Conservare backup separati.",
+    "repository": "https://github.com/ohquebacan/JKSV-BACAN",
+    "releases": "https://github.com/ohquebacan/Aplicaciones/releases/tag/1.0",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Annuncio pubblico del supporto ai salvataggi tra launcher; NRO presente negli asset del contenitore Aplicaciones, senza versione specifica accertata."
+      }
+    ],
+    "cover": "images/covers/projects/jksv-bacan.svg",
+    "coverAlt": "JKSV BACÁN — Backup e sincronizzazione"
+  },
+  {
+    "slug": "jksv-ns2",
+    "name": "JKSV-NS2",
+    "author": "Aster145",
+    "category": "homebrew",
+    "version": "1.0.2",
+    "status": "Release pubblica",
+    "description": "Porting di JKSV per kaiHEN con backup su SD, ripristino e trasferimenti FTP.",
+    "requirements": "Switch 2 con kaiHEN; firmware minimo non dichiarato.",
+    "details": "Release 1.0.2 del 1° dicembre 2026: lingua di sistema predefinita e 16 pacchetti linguistici. NRO e ZIP pubblicati insieme ai sorgenti.",
+    "limits": "Distinto da JKSV BACÁN; nessuna verifica indipendente della compatibilità o delle operazioni di ripristino. Conservare copie separate.",
+    "repository": "https://github.com/Aster145/JKSV-NS2",
+    "releases": "https://github.com/Aster145/JKSV-NS2/releases/tag/v1.0.2",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2026-12-01",
+        "text": "Release 1.0.2: lingua di sistema e selezione delle lingue integrate."
+      }
+    ],
+    "cover": "images/covers/projects/jksv-ns2.svg",
+    "coverAlt": "JKSV-NS2 — Backup e ripristino"
   }
 ]

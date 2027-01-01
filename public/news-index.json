@@ -4596,6 +4596,50 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2027-01-01-jksv-bacan.md",
+      "slug": "jksv-bacan",
+      "title": "JKSV BACÁN porta i salvataggi da un launcher all’altro su Switch 2",
+      "description": "Il fork non ufficiale di JKSV promette di riunire le partite della console e dei launcher, con backup locali e cloud. Il file NRO è disponibile, ma i primi riscontri sono contrastanti.",
+      "date": "2027-01-01",
+      "category": "homebrew",
+      "projects": [
+        "jksv-bacan",
+        "jksv-ns2"
+      ],
+      "sources": [
+        "https://www.reddit.com/r/switch2hacks/comments/1yyhail/jksv_bacan_for_switch_2_back_up_and_move_your/",
+        "https://github.com/ohquebacan/JKSV-BACAN",
+        "https://github.com/ohquebacan/JKSV-BACAN/blob/f02a90740b9e380e126c961c50c97b04bf84eaf8/README.MD",
+        "https://github.com/ohquebacan/Aplicaciones/releases/tag/1.0",
+        "https://github.com/Aster145/JKSV-NS2",
+        "https://github.com/Aster145/JKSV-NS2/releases/tag/v1.0.2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/aster145/jksv-ns2",
+        "https://github.com/ohquebacan/aplicaciones",
+        "https://github.com/ohquebacan/jksv-bacan"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ohquebacan/aplicaciones",
+          "type": "release",
+          "identifier": "1.0",
+          "url": "https://github.com/ohquebacan/Aplicaciones/releases/tag/1.0"
+        },
+        {
+          "repository": "https://github.com/aster145/jksv-ns2",
+          "type": "release",
+          "identifier": "v1.0.2",
+          "url": "https://github.com/Aster145/JKSV-NS2/releases/tag/v1.0.2"
+        }
+      ],
+      "versions": [
+        "1.0",
+        "v1.0.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-18-joycon2android.md",
       "slug": "joycon2android",
       "title": "Joycon2Android: controller Switch 2 su Android",
