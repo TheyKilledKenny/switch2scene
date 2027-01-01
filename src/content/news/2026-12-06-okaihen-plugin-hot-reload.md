@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: jailbreak
 featured: true
 projects: ["okaihen"]
-sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938","https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4","https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc","https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e"]
+sources: ["https://github.com/HerXayah/okaihen","https://github.com/HerXayah/okaihen/commit/4d062cf938bda62f8dbb6312d8f6a5a122a78c08","https://github.com/HerXayah/okaihen/commit/da4e3b0ae3b5144873f79804c78bb2d25551cec5","https://github.com/HerXayah/okaihen/blob/main/docs/REPORT-plugin-hot-reload-feasibility.md","https://github.com/HerXayah/okaihen/commit/c2d1788e8e7a9e0a66813276e12606027030f842","https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938","https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4","https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc","https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e","https://github.com/HerXayah/okaihen/commit/a8c05d6a30841e8eb9d2ea94c37856bd265c5a70"]
 cover: "images/covers/news/okaihen-plugin-hot-reload.svg"
 coverAlt: "okaihen — Plugin senza riavvio"
 ---
@@ -50,3 +50,9 @@ Il commit del 30 dicembre integra nel fork alcune modifiche upstream della serie
 Alle 05:50 UTC del 1 gennaio HerXayah ha rimosso dai sorgenti di okaihen il componente `plugin-host`, il plugin dimostrativo `echo-plugin`, i relativi test e la documentazione di migrazione. Il diff elimina anche il routing dedicato ai moduli NRO ospitati. L'architettura descritta all'inizio dell'articolo va quindi considerata un esperimento precedente, non una funzionalità presente nel ramo aggiornato. Non è dimostrato che ogni altra modalità di reload sia stata rimossa: l'impatto sui plugin esistenti richiede verifiche.
 
 La modifica riguarda il fork, non kaiHEN ufficiale. Nessuna nuova release binaria, prova indipendente su console o estensione della compatibilità firmware è stata accertata. [Commit originale](https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e).
+
+## Aggiornamento del 1° gennaio 2027 — Letture RomFS dirette in sviluppo
+
+Il fork sperimenta dal 1° gennaio una lettura diretta dalla microSD delle risorse RomFS contenute senza compressione in un archivio NSD compatibile, evitando alcuni passaggi intermedi. Se la lettura diretta non è applicabile, resta il percorso precedente. Il codice aggiunge contatori diagnostici per tempi e quantità di dati letti; non sono stati pubblicati benchmark che dimostrino un aumento delle prestazioni su console. È una modifica sperimentale dei sorgenti del fork, non una release di kaiHEN ufficiale né supporto a nuovi firmware.
+
+[Fonte 1](https://github.com/HerXayah/okaihen/commit/a8c05d6a30841e8eb9d2ea94c37856bd265c5a70)

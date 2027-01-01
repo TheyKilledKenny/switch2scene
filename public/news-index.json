@@ -5891,7 +5891,9 @@
         "https://github.com/ouncebrew/kaihen/pull/115",
         "https://github.com/ouncebrew/kaihen/pull/107",
         "https://github.com/ouncebrew/kaihen/commit/f1474e26db8faa0ac71b4f42f2f80d455bcb7b0e",
-        "https://github.com/ouncebrew/kaihen/commit/010e59042bc9a537a485d1068060a87de83b6e64"
+        "https://github.com/ouncebrew/kaihen/commit/010e59042bc9a537a485d1068060a87de83b6e64",
+        "https://github.com/ouncebrew/kaihen/pull/116",
+        "https://github.com/ouncebrew/kaihen/commit/aef2ff4f37c0820db26a12b0d613ec50459e3491"
       ],
       "eventIds": [],
       "repositories": [
@@ -6323,6 +6325,18 @@
           "type": "commit",
           "identifier": "010e59042bc9a537a485d1068060a87de83b6e64",
           "url": "https://github.com/ouncebrew/kaihen/commit/010e59042bc9a537a485d1068060a87de83b6e64"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "116",
+          "url": "https://github.com/ouncebrew/kaihen/pull/116"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "commit",
+          "identifier": "aef2ff4f37c0820db26a12b0d613ec50459e3491",
+          "url": "https://github.com/ouncebrew/kaihen/commit/aef2ff4f37c0820db26a12b0d613ec50459e3491"
         }
       ],
       "versions": [
@@ -12912,7 +12926,8 @@
         "https://github.com/HerXayah/okaihen/commit/d9a93e3fbf1db9566ee5f9e7a1b12def1f391938",
         "https://github.com/HerXayah/okaihen/commit/3ffd000e2def423a9f20146547536d8664e0cbc4",
         "https://github.com/HerXayah/okaihen/commit/4ff67b429fdc04f93216bf7f6d8a32a54ba7b6dc",
-        "https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e"
+        "https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e",
+        "https://github.com/HerXayah/okaihen/commit/a8c05d6a30841e8eb9d2ea94c37856bd265c5a70"
       ],
       "eventIds": [],
       "repositories": [
@@ -12960,6 +12975,12 @@
           "type": "commit",
           "identifier": "5d78cebf182ec1be43acb9c470b5f2377282173e",
           "url": "https://github.com/HerXayah/okaihen/commit/5d78cebf182ec1be43acb9c470b5f2377282173e"
+        },
+        {
+          "repository": "https://github.com/herxayah/okaihen",
+          "type": "commit",
+          "identifier": "a8c05d6a30841e8eb9d2ea94c37856bd265c5a70",
+          "url": "https://github.com/HerXayah/okaihen/commit/a8c05d6a30841e8eb9d2ea94c37856bd265c5a70"
         }
       ],
       "versions": []
@@ -14876,7 +14897,9 @@
         "https://github.com/JULEKYO/PlazaNX2/commit/fe9761993b3cba39540b4856719f8d4d0d4b0cb3",
         "https://github.com/JULEKYO/PlazaNX2/commit/e5a9ea7e58d76075fbddd07054f934109de14002",
         "https://github.com/JULEKYO/PlazaNX2/commit/50fb6fa5453a52776844f8a5f370e75cf2890796",
-        "https://github.com/JULEKYO/PlazaNX2/actions/runs/53180808570"
+        "https://github.com/JULEKYO/PlazaNX2/actions/runs/53180808570",
+        "https://github.com/JULEKYO/PlazaNX2/commit/2c5234acc36d7158b6aead40c9cd4e0d1cbdb5dc",
+        "https://github.com/JULEKYO/PlazaNX2/commit/706ab4ec07a7c67464fb220ab5b9c04c1f673ba2"
       ],
       "eventIds": [],
       "repositories": [
@@ -14942,6 +14965,18 @@
           "type": "commit",
           "identifier": "50fb6fa5453a52776844f8a5f370e75cf2890796",
           "url": "https://github.com/JULEKYO/PlazaNX2/commit/50fb6fa5453a52776844f8a5f370e75cf2890796"
+        },
+        {
+          "repository": "https://github.com/julekyo/plazanx2",
+          "type": "commit",
+          "identifier": "2c5234acc36d7158b6aead40c9cd4e0d1cbdb5dc",
+          "url": "https://github.com/JULEKYO/PlazaNX2/commit/2c5234acc36d7158b6aead40c9cd4e0d1cbdb5dc"
+        },
+        {
+          "repository": "https://github.com/julekyo/plazanx2",
+          "type": "commit",
+          "identifier": "706ab4ec07a7c67464fb220ab5b9c04c1f673ba2",
+          "url": "https://github.com/JULEKYO/PlazaNX2/commit/706ab4ec07a7c67464fb220ab5b9c04c1f673ba2"
         }
       ],
       "versions": []
@@ -18151,6 +18186,43 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-sw2xbox.md",
+      "slug": "sw2xbox",
+      "title": "SW2XBOX 0.1.2: il primo Xbox arriva su Switch 2",
+      "description": "L'alpha di Rodpad è disponibile come NRO: sette giochi dichiarati giocabili a pieno frame rate, con limiti e test ancora da confermare.",
+      "date": "2027-01-01",
+      "category": "emulatori",
+      "projects": [
+        "sw2xbox"
+      ],
+      "sources": [
+        "https://github.com/Rodpad/SW2XBOX/blob/0590a1786f179b0f965388eb3fe5574a38fb03c2/README.md",
+        "https://github.com/Rodpad/SW2XBOX/releases/tag/v0.1.2",
+        "https://github.com/Rodpad/SW2XBOX/commit/0590a1786f179b0f965388eb3fe5574a38fb03c2"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/rodpad/sw2xbox"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/rodpad/sw2xbox",
+          "type": "release",
+          "identifier": "v0.1.2",
+          "url": "https://github.com/Rodpad/SW2XBOX/releases/tag/v0.1.2"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2xbox",
+          "type": "commit",
+          "identifier": "0590a1786f179b0f965388eb3fe5574a38fb03c2",
+          "url": "https://github.com/Rodpad/SW2XBOX/commit/0590a1786f179b0f965388eb3fe5574a38fb03c2"
+        }
+      ],
+      "versions": [
+        "v0.1.2"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-18-swap2-native.md",
       "slug": "swap2-native",
       "title": "Swap2-Native: Giochi Switch 2 nativi su Android",
@@ -18797,13 +18869,21 @@
         "switch2-nanokvm"
       ],
       "sources": [
-        "https://github.com/Dviros/switch2-nanokvm"
+        "https://github.com/Dviros/switch2-nanokvm",
+        "https://github.com/Dviros/switch2-nanokvm/commit/8627b35578a6e28e89c4ef180142bd4d6a940bd4"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/dviros/switch2-nanokvm"
       ],
-      "events": [],
+      "events": [
+        {
+          "repository": "https://github.com/dviros/switch2-nanokvm",
+          "type": "commit",
+          "identifier": "8627b35578a6e28e89c4ef180142bd4d6a940bd4",
+          "url": "https://github.com/Dviros/switch2-nanokvm/commit/8627b35578a6e28e89c4ef180142bd4d6a940bd4"
+        }
+      ],
       "versions": []
     },
     {
