@@ -18,3 +18,9 @@ Il progetto Libretro mantiene build notturne di RetroArch per Switch 2 basate su
 Il commit integrato alle 00:23 italiane del 1 gennaio modifica la chiusura delle librerie dei core: su Switch 2 viene ripulito lo stato conservato da libstdc++ prima che il core venga rimosso dalla memoria, anche per il run-ahead, il preload e le sessioni secondarie. È un intervento di affidabilità, non una nuova misura di prestazioni. Non è confermata la presenza della correzione nell'ultima nightly disponibile né sono stati eseguiti test su console. Serve un ambiente homebrew funzionante; firmware specifico non accertato.
 
 [Sorgenti](https://github.com/libretro/RetroArch/commit/375ce491454defa430cc6ae3bf737a186534bd52) · [Buildbot upstream](https://buildbot.libretro.com/nightly/nintendo/switch2/libounce/)
+
+## Aggiornamento del 1° gennaio 2027 — Confermata la nightly del 31 dicembre
+
+L'indice ufficiale del buildbot ora mostra l'archivio datato 31 dicembre 2026, di circa 337.000 KB, con ultima modifica alle 01:04 secondo l'orario visualizzato dal server (fuso non indicato). È quindi confermata la presenza del pacchetto del 31 dicembre. Non è confermata l'inclusione della correzione ai core integrata successivamente nei sorgenti, né sono stati scaricati o provati i binari.
+
+[Indice ufficiale del buildbot](https://buildbot.libretro.com/nightly/nintendo/switch2/libounce/)
