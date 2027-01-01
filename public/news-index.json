@@ -9443,7 +9443,8 @@
         "https://github.com/gqqcsu/nora2-semi-untethered/commit/a2ce0193a5918859338e34949184a7b9572f8a0c",
         "https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/TESTING.md",
         "https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/INSTALL.md",
-        "https://github.com/gqqcsu/nora2-semi-untethered/commit/1599590e14aa988e97ee99d23dee91da5865d52a"
+        "https://github.com/gqqcsu/nora2-semi-untethered/commit/1599590e14aa988e97ee99d23dee91da5865d52a",
+        "https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.4.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -9467,10 +9468,17 @@
           "type": "commit",
           "identifier": "1599590e14aa988e97ee99d23dee91da5865d52a",
           "url": "https://github.com/gqqcsu/nora2-semi-untethered/commit/1599590e14aa988e97ee99d23dee91da5865d52a"
+        },
+        {
+          "repository": "https://github.com/gqqcsu/nora2-semi-untethered",
+          "type": "release",
+          "identifier": "v1.4.0",
+          "url": "https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.4.0"
         }
       ],
       "versions": [
-        "v1.3.8"
+        "v1.3.8",
+        "v1.4.0"
       ]
     },
     {

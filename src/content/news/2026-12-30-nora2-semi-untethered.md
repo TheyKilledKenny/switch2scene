@@ -5,7 +5,7 @@ description: "Pubblicato su GitHub un port semi-untethered per Nora 2 Demo, basa
 date: "2026-12-30"
 category: jailbreak
 projects: ["nora2-semi-untethered"]
-sources: ["https://github.com/gqqcsu/nora2-semi-untethered","https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.3.8","https://github.com/gqqcsu/nora2-semi-untethered/commit/a2ce0193a5918859338e34949184a7b9572f8a0c","https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/TESTING.md","https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/INSTALL.md","https://github.com/gqqcsu/nora2-semi-untethered/commit/1599590e14aa988e97ee99d23dee91da5865d52a"]
+sources: ["https://github.com/gqqcsu/nora2-semi-untethered","https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.3.8","https://github.com/gqqcsu/nora2-semi-untethered/commit/a2ce0193a5918859338e34949184a7b9572f8a0c","https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/TESTING.md","https://github.com/gqqcsu/nora2-semi-untethered/blob/main/docs/INSTALL.md","https://github.com/gqqcsu/nora2-semi-untethered/commit/1599590e14aa988e97ee99d23dee91da5865d52a","https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.4.0"]
 cover: "images/covers/news/nora2-semi-untethered.svg"
 coverAlt: "Nora 2 Demo — Port semi-untethered"
 ---
@@ -29,3 +29,9 @@ La combinazione documentata comprende Nora 2 Demo e kaiHEN 20261219.1 del fork S
 Il 1° gennaio alle 03:09 italiane sono stati pubblicati i sorgenti della 1.4.0, con adattamento a kaiHEN 1.0.0, ritorno automatico alla HOME dopo un avvio riuscito e miglioramenti di affidabilità derivati da Civ-Autoloader 1.7.8 beta. L'autore riferisce di aver verificato l'intero percorso fino a hbmenu dopo uno spegnimento completo. Un test separato ha raggiunto lo stato READY in 23,362 secondi al primo tentativo, ma utilizzava un componente HEN successivo al tag ufficiale: non è un benchmark del pacchetto ufficiale intatto. Il commit include uno ZIP; la documentazione riporta dati di integrità discordanti, quindi il pacchetto non è verificato. Il firmware esatto del nuovo test non è riconfermato e non ci sono prove indipendenti né un nuovo exploit kernel.
 
 [Fonte 1](https://github.com/gqqcsu/nora2-semi-untethered/commit/1599590e14aa988e97ee99d23dee91da5865d52a)
+
+## Aggiornamento del 1° gennaio 2027 — Confermata la distribuzione 1.4.0
+
+La release ufficiale del progetto è ora verificabile: pubblicata alle 03:19 italiane del 1° gennaio, elenca lo ZIP v1.4.0 da 190.005 byte. Il digest SHA-256 restituito dall'API coincide con quello dichiarato nelle note di rilascio. Questo chiarisce la disponibilità e la coerenza dei metadati della release, non equivale a una verifica del contenuto scaricato. Restano le limitazioni dei test descritte sopra: nessuna prova indipendente, firmware preciso non riconfermato e componente HEN successivo al tag nel test cronometrato.
+
+[Release originale](https://github.com/gqqcsu/nora2-semi-untethered/releases/tag/v1.4.0).
