@@ -5,7 +5,7 @@ description: "Due sessioni a 720p mostrano meno scatti con la cache Vulkan. Puls
 date: "2026-12-31"
 category: porting
 projects: ["pulse-forza-horizon-nx2"]
-sources: ["https://github.com/mideco-tech/pulse","https://github.com/mideco-tech/pulse/commit/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb","https://github.com/mideco-tech/pulse/blob/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb/docs/testing.md"]
+sources: ["https://github.com/mideco-tech/pulse","https://github.com/mideco-tech/pulse/commit/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb","https://github.com/mideco-tech/pulse/blob/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb/docs/testing.md","https://github.com/mideco-tech/pulse/releases/tag/t110-rc2a","https://github.com/mideco-tech/pulse/commit/0d44753dd846c0e295a553fecd3cc325a6832615","https://github.com/mideco-tech/pulse/blob/main/docs/testing.md"]
 cover: "images/covers/news/pulse-forza-horizon-nx2.svg"
 coverAlt: "Pulse: Forza Horizon — Test interni a 720p"
 ---
@@ -25,3 +25,9 @@ Il team sta provando T110 RC1 su Windows, macOS e Linux. La sola cartella del gi
 Pulse va distinto dagli altri progetti per Forza Horizon: le misure pubblicate da MiDeCo non dimostrano prestazioni del fork FH1-nx2. Nessun test indipendente è stato effettuato.
 
 [Repository e sorgenti](https://github.com/mideco-tech/pulse) · [Documentazione dei test](https://github.com/mideco-tech/pulse/blob/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb/docs/testing.md) · [Aggiornamento T110 RC1](https://github.com/mideco-tech/pulse/commit/fb94349de49ee59a27fd1d66b145c3c9dd5d5ddb)
+
+## Aggiornamento del 1° gennaio 2027 — Il builder entra in test pubblico
+
+La prerelease T110 RC2a è stata pubblicata il 31 dicembre alle 15:02 italiane con un archivio ZIP del builder, non un gioco pronto. Corregge un errore che poteva lasciare lo schermo nero dopo il caricamento. Nel test dichiarato dall'autore su Switch 2 a batteria, 720p, Boost Max, cache già presente e frame generation disattivata, la guida ha raggiunto 29,91 FPS medi (1.080 frame in 36,11 secondi). È una prova breve, non indipendente, che non copre la mappa a 1080p o sessioni lunghe. La compilazione è stata provata su Windows; macOS e Linux restano da confermare. Occorrono i propri file di gioco e sorgenti C++ compatibili; nessun NRO del gioco viene distribuito.
+
+[Fonte 1](https://github.com/mideco-tech/pulse/releases/tag/t110-rc2a) · [Fonte 2](https://github.com/mideco-tech/pulse/commit/0d44753dd846c0e295a553fecd3cc325a6832615) · [Fonte 3](https://github.com/mideco-tech/pulse/blob/main/docs/testing.md)

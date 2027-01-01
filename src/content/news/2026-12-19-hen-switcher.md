@@ -5,7 +5,7 @@ description: "Il prototipo conserva una copia della configurazione precedente e 
 date: "2026-12-19"
 category: modding
 projects: ["hen-switcher"]
-sources: ["https://github.com/Garnet0115/hen-switcher","https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2","https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7","https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5","https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612","https://github.com/Garnet0115/hen-switcher/commit/bc8d9b27222ca48dfd639650d915d306a336b0c4"]
+sources: ["https://github.com/Garnet0115/hen-switcher","https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.2","https://github.com/Garnet0115/hen-switcher/commit/043e85fed3e2734740c2e8581de49a8c274d3af7","https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.5","https://github.com/Garnet0115/hen-switcher/commit/964bdd0c3f958494eb18ae39292fd7369a1e6612","https://github.com/Garnet0115/hen-switcher/commit/bc8d9b27222ca48dfd639650d915d306a336b0c4","https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.7","https://github.com/Garnet0115/hen-switcher/commit/628c673a3090404ccb503413e436dd5315a99a37"]
 cover: "images/covers/news/hen-switcher.svg"
 coverAlt: "HEN Switcher — Profili e plugin su Switch 2"
 ---
@@ -35,3 +35,9 @@ La 0.1.5 riconosce il nuovo nome del pacchetto ufficiale di kaiHEN 1.0.0 e lo sa
 I sorgenti della 0.1.6, aggiornati il 31 dicembre alle 06:20 CET, correggono la navigazione quando i profili non entrano tutti sullo schermo: liste scorrevoli anche per plugin e backup, indicatore della posizione e gruppi colorati per famiglia HEN. Il profilo corrispondente alla configurazione in uso viene preselezionato. I colori sono solo un aiuto visivo, non una verifica di compatibilità; le regole di sicurezza del cambio profilo restano invariate. Il progetto rimane un prototipo per firmware 23.0.1 con autoloader Civ VII; non è stata verificata la disponibilità del pacchetto compilato.
 
 [Modifiche ai sorgenti](https://github.com/Garnet0115/hen-switcher/commit/bc8d9b27222ca48dfd639650d915d306a336b0c4)
+
+## Aggiornamento del 1° gennaio 2027 — Ricarica di kaiHEN senza riavvio e gestione delle copie
+
+La release 0.1.7, pubblicata alle 01:19 italiane del 1° gennaio, include un NRO. Su kaiHEN 1.0.0 e fork compatibili il programma può ricaricare l'ambiente e riavviare i plugin senza riavviare la console. Le versioni prive di hot reload, come 20261201.1, restano escluse. È inoltre possibile eliminare copie salvate e scegliere un limite di conservazione di 3, 5 o 10 copie, oppure lasciarlo illimitato (impostazione predefinita). L'ambiente corrente e il backup precedente più recente sono protetti dall'eliminazione secondo il changelog. Il firmware di riferimento del progetto rimane 23.0.1; il nuovo NRO non è stato testato indipendentemente.
+
+[Fonte 1](https://github.com/Garnet0115/hen-switcher/releases/tag/v0.1.7) · [Fonte 2](https://github.com/Garnet0115/hen-switcher/commit/628c673a3090404ccb503413e436dd5315a99a37)
