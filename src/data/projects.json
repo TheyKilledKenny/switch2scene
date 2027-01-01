@@ -12677,5 +12677,51 @@
     ],
     "cover": "images/covers/projects/retroarch-libounce.svg",
     "coverAlt": "RetroArch libounce — Frontend multi-emulatore"
+  },
+  {
+    "slug": "ounce-clk",
+    "name": "Ounce-clk",
+    "category": "modding",
+    "author": "NaGaa95",
+    "version": "1.0.0",
+    "checkedAt": "2027-01-01",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Plugin derivato da sys-clk con overlay Ultrahand per frequenze e ventola.",
+    "requirements": "kaiHEN 1.0.0+, Ultrahand 2.7.0+. Firmware specifico non dichiarato.",
+    "details": "Profili per gioco e per modalità portatile, dock e ricarica; governor CPU/GPU, boost CPU, curve ventola e telemetria. Aggiornamento integrato. Primo ZIP pubblicato il 1 gennaio 2027 alle 02:51 italiane.",
+    "limits": "Nessun test indipendente; modificare frequenze e raffreddamento può causare instabilità, surriscaldamento o maggiore consumo. L'autore sconsiglia altri plugin di controllo frequenze in contemporanea. Non è un nuovo exploit.",
+    "repository": "https://github.com/NaGaa95/Ounce-clk",
+    "releases": "https://github.com/NaGaa95/Ounce-clk/releases/tag/1.0.0",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Prima release 1.0.0, ZIP elencato nella pagina ufficiale."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-clk.svg",
+    "coverAlt": "Ounce-clk — Profili frequenze e ventola"
+  },
+  {
+    "slug": "ounce-monitor",
+    "name": "Ounce-Monitor",
+    "category": "modding",
+    "author": "NaGaa95",
+    "version": "1.0.0",
+    "checkedAt": "2027-01-01",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Overlay derivato da Status Monitor Overlay per la telemetria in gioco.",
+    "requirements": "kaiHEN 1.0.0+, Ultrahand 2.7.0+; Lite Salt per FPS e risoluzioni. Firmware specifico non dichiarato.",
+    "details": "Modalità Full, Mini e Micro, grafico e contatore FPS, risoluzioni interne, temperature, carichi, tensioni, batteria, caricatore, motori video e rete. Interfaccia configurabile e updater integrato.",
+    "limits": "Nessun test indipendente su console o misura di impatto prestazionale; FPS e risoluzioni dipendono da Lite Salt.",
+    "repository": "https://github.com/NaGaa95/Ounce-Monitor",
+    "releases": "https://github.com/NaGaa95/Ounce-Monitor/releases/tag/1.0.0",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Prima release 1.0.0, ZIP elencato nella pagina ufficiale alle 02:51 italiane."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-monitor.svg",
+    "coverAlt": "Ounce-Monitor — Telemetria durante il gioco"
   }
 ]

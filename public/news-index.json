@@ -12702,6 +12702,66 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-01-ounce-clk-monitor.md",
+      "slug": "ounce-clk-monitor",
+      "title": "Ounce-clk e Ounce-Monitor 1.0.0: frequenze, ventola e FPS su Switch 2",
+      "description": "Due nuovi strumenti di NaGaa95 per kaiHEN: profili di frequenza per gioco e telemetria in tempo reale. Entrambi disponibili in una prima release pubblica.",
+      "date": "2027-01-01",
+      "category": "modding",
+      "projects": [
+        "ounce-clk",
+        "ounce-monitor"
+      ],
+      "sources": [
+        "https://github.com/NaGaa95/Ounce-clk",
+        "https://github.com/NaGaa95/Ounce-clk/releases/tag/1.0.0",
+        "https://github.com/NaGaa95/Ounce-clk/commit/97fb25f386d485eef98a0fc26f99b88976cf1ec0",
+        "https://github.com/NaGaa95/Ounce-Monitor",
+        "https://github.com/NaGaa95/Ounce-Monitor/releases/tag/1.0.0",
+        "https://github.com/NaGaa95/Ounce-Monitor/commit/0f1348186eee9ab863abcebd1d911522ad341d76",
+        "https://github.com/retronx-team/sys-clk",
+        "https://github.com/masagrator/Status-Monitor-Overlay",
+        "https://github.com/ppkantorski/Lite-Salt"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/masagrator/status-monitor-overlay",
+        "https://github.com/nagaa95/ounce-clk",
+        "https://github.com/nagaa95/ounce-monitor",
+        "https://github.com/ppkantorski/lite-salt",
+        "https://github.com/retronx-team/sys-clk"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nagaa95/ounce-clk",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/NaGaa95/Ounce-clk/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/nagaa95/ounce-clk",
+          "type": "commit",
+          "identifier": "97fb25f386d485eef98a0fc26f99b88976cf1ec0",
+          "url": "https://github.com/NaGaa95/Ounce-clk/commit/97fb25f386d485eef98a0fc26f99b88976cf1ec0"
+        },
+        {
+          "repository": "https://github.com/nagaa95/ounce-monitor",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/NaGaa95/Ounce-Monitor/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/nagaa95/ounce-monitor",
+          "type": "commit",
+          "identifier": "0f1348186eee9ab863abcebd1d911522ad341d76",
+          "url": "https://github.com/NaGaa95/Ounce-Monitor/commit/0f1348186eee9ab863abcebd1d911522ad341d76"
+        }
+      ],
+      "versions": [
+        "1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-31-ounce-controllers.md",
       "slug": "ounce-controllers",
       "title": "Ounce Controllers 1.3.0: backup via USB e colori personalizzati",
