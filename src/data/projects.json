@@ -4121,15 +4121,15 @@
     "name": "SW2Transfer",
     "author": "Rodpad",
     "category": "homebrew",
-    "version": "2.3.0 (release); 2.4.1 nei sorgenti",
+    "version": "2.4.1",
     "checkedAt": "2027-01-01",
     "status": "Release pubblica",
     "description": "Server di trasferimento e gestione file via browser, Python e FTP.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o 20261201.1; firmware di riferimento 23.0.1, altri firmware non verificati.",
-    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile. La 2.3.0 riduce la memoria del plugin da circa 83 a 15 MB, supporta sleep/resume e avvio immediato su kaiHEN 1.0.0. 2.4.0 nei sorgenti: notifiche di trasferimento in background, stima del tempo residuo, compressione zstd nel client Python e correzioni di memoria. 2.4.1 nei sorgenti: compressione upload web e predefinita nel client Python, correzioni di coda e memoria.",
+    "details": "Trasferimenti multiconnessione, plugin in background, aggiornamento automatico con checksum.; sviluppo 2.2.1: checksum SHA-256 calcolato sulla console e interfaccia mobile. La 2.3.0 riduce la memoria del plugin da circa 83 a 15 MB, supporta sleep/resume e avvio immediato su kaiHEN 1.0.0. 2.4.0 nei sorgenti: notifiche di trasferimento in background, stima del tempo residuo, compressione zstd nel client Python e correzioni di memoria. 2.4.1 nei sorgenti: compressione upload web e predefinita nel client Python, correzioni di coda e memoria. La release 2.4.1 è stata pubblicata il 1° gennaio alle 14:44 italiane: sono elencati sw2transfer.nro, il client Python e SHA256SUMS. Rodpad riporta, in un test via cavo con un archivio TAR da 5 GB, 125 MB/s con Zstandard invece di 88 MB/s (circa il 42% in più). Il guadagno riguarda dati comprimibili; i file già compressi, come molti giochi, non beneficiano necessariamente della compressione. La release conferma notifiche, stime del tempo residuo, gestione dei nomi non leggibili dalla console e correzioni di memoria. Le misure e i test sono dell'autore; non abbiamo provato i binari né verificato nuove compatibilità firmware.",
     "limits": "Traffico non cifrato, password disattivata di default; prestazioni dichiarate dall'autore.",
     "repository": "https://github.com/Rodpad/SW2Transfer",
-    "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.3.0",
+    "releases": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.4.1",
     "history": [
       {
         "date": "2026-12-19",
@@ -4162,6 +4162,10 @@
       {
         "date": "2027-01-01",
         "text": "La 2.4.1 nei sorgenti comprime con Zstandard anche gli upload dal browser, se supportato dalla console; i download web e FTP restano non compressi. Nel client Python la compressione è attiva per impostazione predefinita quando disponibile. Corrette la coda dopo inattività, la gestione della memoria frammentata e una notifica di fine download. I due commit del 1° gennaio (13:32 e 13:43 UTC) non dimostrano una nuova distribuzione binaria né nuovi benchmark indipendenti; la release verificata resta 2.3.0."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "La release 2.4.1 è stata pubblicata il 1° gennaio alle 14:44 italiane: sono elencati sw2transfer.nro, il client Python e SHA256SUMS. Rodpad riporta, in un test via cavo con un archivio TAR da 5 GB, 125 MB/s con Zstandard invece di 88 MB/s (circa il 42% in più). Il guadagno riguarda dati comprimibili; i file già compressi, come molti giochi, non beneficiano necessariamente della compressione. La release conferma notifiche, stime del tempo residuo, gestione dei nomi non leggibili dalla console e correzioni di memoria. Le misure e i test sono dell'autore; non abbiamo provato i binari né verificato nuove compatibilità firmware."
       }
     ],
     "cover": "images/covers/projects/sw2transfer.svg",
@@ -13031,5 +13035,28 @@
     ],
     "cover": "images/covers/projects/ounce86.svg",
     "coverAlt": "Ounce86 — Runtime x86 per Switch 2"
+  },
+  {
+    "slug": "infam2-ounce",
+    "name": "Infam2-Ounce",
+    "author": "GabrielDZN",
+    "category": "porting",
+    "version": "0.2.4 beta",
+    "checkedAt": "2027-01-01",
+    "status": "Beta pubblica",
+    "description": "Fork del port nativo di inFAMOUS 2 con ottimizzazioni CPU e grafiche e preparatore Windows.",
+    "requirements": "kaiHEN già attivo; propria copia PS3, disco USA BCUS98125 testato; PC Windows 10/11 a 64 bit, 65 GB liberi, microSD circa 16 GB. Firmware esatto non dichiarato.",
+    "details": "Ricompilazione statica, Vulkan/OunceVK, menu, VRR, backup dei salvataggi. Circa 50 FPS a 720p con alimentatore, 40 a 540p a batteria e 34 medi a 1080p sperimentale, dichiarati su una sola console e build ottimizzata.",
+    "limits": "Nessun NRO pronto, dock TV e installazione completa da zero su Windows non collaudati; due spegnimenti a 1080p in una versione precedente, causa non dimostrata; nessun test indipendente.",
+    "repository": "https://github.com/GabrielDZN/Infam2-Ounce",
+    "releases": "https://github.com/GabrielDZN/Infam2-Ounce/releases/tag/v0.2.4",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Prime beta pubbliche 0.2.3 e 0.2.4, pacchetto preparatore Windows elencato; aggiunta modalità Qualità sperimentale e correzioni di memoria e compilazione."
+      }
+    ],
+    "cover": "images/covers/projects/infam2-ounce.svg",
+    "coverAlt": "Infam2-Ounce — Ricompilazione nativa PS3"
   }
 ]

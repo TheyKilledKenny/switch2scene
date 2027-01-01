@@ -4454,21 +4454,42 @@
       "date": "2026-12-06",
       "category": "porting",
       "projects": [
-        "infamous2-switch2"
+        "infamous2-switch2",
+        "infam2-ounce"
       ],
       "sources": [
         "https://github.com/Bryce4643/infamous2-port-NX",
         "https://github.com/4evry1/infamous2-port-NX",
-        "https://github.com/SamiEnazi/infamous2-port"
+        "https://github.com/SamiEnazi/infamous2-port",
+        "https://github.com/GabrielDZN/Infam2-Ounce",
+        "https://github.com/GabrielDZN/Infam2-Ounce/releases/tag/v0.2.3",
+        "https://github.com/GabrielDZN/Infam2-Ounce/releases/tag/v0.2.4"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/4evry1/infamous2-port-nx",
         "https://github.com/bryce4643/infamous2-port-nx",
+        "https://github.com/gabrieldzn/infam2-ounce",
         "https://github.com/samienazi/infamous2-port"
       ],
-      "events": [],
-      "versions": []
+      "events": [
+        {
+          "repository": "https://github.com/gabrieldzn/infam2-ounce",
+          "type": "release",
+          "identifier": "v0.2.3",
+          "url": "https://github.com/GabrielDZN/Infam2-Ounce/releases/tag/v0.2.3"
+        },
+        {
+          "repository": "https://github.com/gabrieldzn/infam2-ounce",
+          "type": "release",
+          "identifier": "v0.2.4",
+          "url": "https://github.com/GabrielDZN/Infam2-Ounce/releases/tag/v0.2.4"
+        }
+      ],
+      "versions": [
+        "v0.2.3",
+        "v0.2.4"
+      ]
     },
     {
       "file": "src/content/news/2026-12-10-infinitefusion-switch2.md",
@@ -17596,7 +17617,8 @@
         "https://github.com/Rodpad/SW2Transfer/commit/7d8621c3bdcff8ee25fdbdd4079fd46f44422c16",
         "https://github.com/Rodpad/SW2Transfer/commit/232c3ad32e1abc2eb79f09cc7c5ea0bb82870745",
         "https://github.com/Rodpad/SW2Transfer/commit/b1371a3d0cd5fdaf5b71772d216cc7d5733ba5d6",
-        "https://github.com/Rodpad/SW2Transfer/commit/a921a1fcf97e3d16ae1c4179058ecf6c7bec8249"
+        "https://github.com/Rodpad/SW2Transfer/commit/a921a1fcf97e3d16ae1c4179058ecf6c7bec8249",
+        "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.4.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -17656,12 +17678,19 @@
           "type": "commit",
           "identifier": "a921a1fcf97e3d16ae1c4179058ecf6c7bec8249",
           "url": "https://github.com/Rodpad/SW2Transfer/commit/a921a1fcf97e3d16ae1c4179058ecf6c7bec8249"
+        },
+        {
+          "repository": "https://github.com/rodpad/sw2transfer",
+          "type": "release",
+          "identifier": "v2.4.1",
+          "url": "https://github.com/Rodpad/SW2Transfer/releases/tag/v2.4.1"
         }
       ],
       "versions": [
         "v2.2.0",
         "v2.2.2",
-        "v2.3.0"
+        "v2.3.0",
+        "v2.4.1"
       ]
     },
     {
