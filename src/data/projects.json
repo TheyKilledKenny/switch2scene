@@ -13249,5 +13249,28 @@
     ],
     "cover": "images/covers/projects/plaza-nx2.svg",
     "coverAlt": "Plaza-NX2 — Launcher e libreria personalizzabili"
+  },
+  {
+    "slug": "ns2jb-modloader",
+    "name": "ns2jb-modloader",
+    "author": "SebaaMG",
+    "category": "modding",
+    "version": "0.3.5",
+    "status": "Release pubblica",
+    "description": "Modloader RomFS ed ExeFS per Switch 2, precedente all'integrazione di LayeredFS in kaiHEN.",
+    "requirements": "Accesso FS/RPC compatibile già disponibile; microSD e Node.js 22+ sul computer. Firmware preciso della release non documentato.",
+    "details": "Carica mod per più titoli direttamente dalla microSD; supporta sostituzioni RomFS, ExeFS e patch IPS/IPS32. La v0.3.5 del 15 novembre 2026 corregge la compatibilità FS anche senza aggiornamento exFAT, il rilevamento RPC su macOS e i percorsi Windows/WSL. ZIP elencato nella release ufficiale. Strumento storico distinto dal LayeredFS integrato in kaiHEN.",
+    "limits": "Non è un exploit autonomo; non supporta plugin, cheat runtime o overlay. Le modifiche restano attive fino al riavvio. microSD Express non collaudata secondo il README. Nessuna prova indipendente della release né compatibilità con kaiHEN 1.0.0 accertata.",
+    "repository": "https://github.com/SebaaMG/ns2jb-modloader",
+    "releases": "https://github.com/SebaaMG/ns2jb-modloader/releases/tag/v0.3.5",
+    "checkedAt": "2027-01-01",
+    "history": [
+      {
+        "date": "2026-11-15",
+        "text": "0.3.5: compatibilità FS, rilevamento RPC macOS e percorsi Windows/WSL; ZIP disponibile."
+      }
+    ],
+    "cover": "images/covers/projects/ns2jb-modloader.svg",
+    "coverAlt": "ns2jb-modloader — Mod RomFS ed ExeFS"
   }
 ]
