@@ -13581,7 +13581,7 @@
     "status": "In sviluppo",
     "description": "Punto di accesso Wi-Fi locale per isolare il traffico della console e consentire le destinazioni autorizzate.",
     "requirements": "Host Linux con Docker oppure Home Assistant OS; Ethernet e interfaccia Wi-Fi libera. Switch 1/2 dichiarate; firmware numerico non indicato.",
-    "details": "Filtro predefinito restrittivo con dnsmasq e nftables; isolamento LAN e IPv6, risposta locale al controllo di connettività. Il 2 gennaio il commit aggiorna i metadati del componente a 1.0.1; nessuna release GitHub elencata.",
+    "details": "Filtro predefinito restrittivo con dnsmasq e nftables; isolamento LAN e IPv6, risposta locale al controllo di connettività. Il 2 gennaio il commit aggiorna i metadati del componente a 1.0.1; nessuna release GitHub verificata. Nei sorgenti 1.0.2: TTL della cache DNS limitato a 300 secondi, timeout del set nftables di due ore e correzione del NAT per sottorete sorgente. Il README documenta il test DNS con 35 domini non risolti; non è una verifica indipendente.",
     "limits": "Sorgenti, nessun test indipendente del traffico o dei guasti. Nessuna garanzia contro aggiornamenti, ban o connessioni a reti differenti.",
     "repository": "https://github.com/not-spectre/ns2-whitelist-ap",
     "releases": "https://github.com/not-spectre/ns2-whitelist-ap",
@@ -13590,6 +13590,10 @@
       {
         "date": "2027-01-02",
         "text": "Repository pubblico; versione 1.0.1 nei metadati del componente, nessuna release GitHub elencata."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Versione 1.0.2 nei metadati; corretto disallineamento cache DNS/firewall e NAT; documentato test DNS dell'autore. Release separata non verificata."
       }
     ],
     "cover": "images/covers/projects/ns2-whitelist-ap.svg",
@@ -13863,5 +13867,28 @@
     "cover": "images/covers/projects/ounce-pack.svg",
     "coverAlt": "Ounce-Pack — Gestione di homebrew e plugin",
     "releases": "https://github.com/stevSTANY/Ounce-Pack/releases/tag/0.2.0"
+  },
+  {
+    "slug": "switch2-wake-ha",
+    "name": "Switch 2 Wake for Home Assistant",
+    "author": "ScDor",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Il progetto di ScDor integra il risveglio Bluetooth in Home Assistant Core senza hardware aggiuntivo sul Raspberry Pi 5. Nuova integrazione ancora da provare fisicamente.",
+    "requirements": "Raspberry Pi 5 con Home Assistant OS e Bluetooth integrato; Joy-Con 2 destro già associato; console in riposo. Firmware numerico non dichiarato.",
+    "details": "Integrazione Home Assistant Core con pulsanti di apprendimento e risveglio; BlueZ e D-Bus. Test dichiarato della precedente 0.1.0 su HAOS 18.5/Core 2026.12.3, 18 test automatici e risveglio della console e TV HDMI-CEC.",
+    "limits": "Nuova integrazione ancora da collaudare su hardware; release non verificata. Non accende da spenta; non è un exploit.",
+    "repository": "https://github.com/ScDor/switch2-wake-ha",
+    "releases": "https://github.com/ScDor/switch2-wake-ha",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Aggiunta integrazione nativa in Home Assistant Core nei sorgenti; prova fisica della precedente 0.1.0 documentata."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-wake-ha.svg",
+    "coverAlt": "Switch 2 Wake — Risveglio Bluetooth e domotica"
   }
 ]

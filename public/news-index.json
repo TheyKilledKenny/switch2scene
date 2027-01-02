@@ -10149,7 +10149,10 @@
       "sources": [
         "https://github.com/not-spectre/ns2-whitelist-ap",
         "https://github.com/not-spectre/ns2-whitelist-ap/blob/ef10663a1454a882c6c6c356e71989f37acc49f7/README.md",
-        "https://github.com/not-spectre/ns2-whitelist-ap/commit/ef10663a1454a882c6c6c356e71989f37acc49f7"
+        "https://github.com/not-spectre/ns2-whitelist-ap/commit/ef10663a1454a882c6c6c356e71989f37acc49f7",
+        "https://github.com/not-spectre/ns2-whitelist-ap/commit/e2d73dd3e366b7724279f03977568aa958b28378",
+        "https://github.com/not-spectre/ns2-whitelist-ap/commit/d44e2cb4f7e51fcb136d86cfb24d23ac63d2228b",
+        "https://github.com/not-spectre/ns2-whitelist-ap/commit/f5e535f2473e5e6e622c639f3c4dfc4255e49eb5"
       ],
       "eventIds": [],
       "repositories": [
@@ -10161,6 +10164,24 @@
           "type": "commit",
           "identifier": "ef10663a1454a882c6c6c356e71989f37acc49f7",
           "url": "https://github.com/not-spectre/ns2-whitelist-ap/commit/ef10663a1454a882c6c6c356e71989f37acc49f7"
+        },
+        {
+          "repository": "https://github.com/not-spectre/ns2-whitelist-ap",
+          "type": "commit",
+          "identifier": "e2d73dd3e366b7724279f03977568aa958b28378",
+          "url": "https://github.com/not-spectre/ns2-whitelist-ap/commit/e2d73dd3e366b7724279f03977568aa958b28378"
+        },
+        {
+          "repository": "https://github.com/not-spectre/ns2-whitelist-ap",
+          "type": "commit",
+          "identifier": "d44e2cb4f7e51fcb136d86cfb24d23ac63d2228b",
+          "url": "https://github.com/not-spectre/ns2-whitelist-ap/commit/d44e2cb4f7e51fcb136d86cfb24d23ac63d2228b"
+        },
+        {
+          "repository": "https://github.com/not-spectre/ns2-whitelist-ap",
+          "type": "commit",
+          "identifier": "f5e535f2473e5e6e622c639f3c4dfc4255e49eb5",
+          "url": "https://github.com/not-spectre/ns2-whitelist-ap/commit/f5e535f2473e5e6e622c639f3c4dfc4255e49eb5"
         }
       ],
       "versions": []
@@ -19933,6 +19954,42 @@
           "type": "commit",
           "identifier": "76a546748f17f4a136d1a2241e8dc630bca7868e",
           "url": "https://github.com/Recognition101/switch2-wake-from-pi/commit/76a546748f17f4a136d1a2241e8dc630bca7868e"
+        }
+      ],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2027-01-02-switch2-wake-ha.md",
+      "slug": "switch2-wake-ha",
+      "title": "Switch 2 Wake: il pulsante di risveglio entra in Home Assistant",
+      "description": "Il progetto di ScDor integra il risveglio Bluetooth in Home Assistant Core senza hardware aggiuntivo sul Raspberry Pi 5. Nuova integrazione ancora da provare fisicamente.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-wake-ha"
+      ],
+      "sources": [
+        "https://github.com/ScDor/switch2-wake-ha",
+        "https://github.com/ScDor/switch2-wake-ha/blob/main/TESTING.md",
+        "https://github.com/ScDor/switch2-wake-ha/commit/fc19cfe144c9dc446a1e0fd4c906d7f4edfc3013",
+        "https://github.com/ScDor/switch2-wake-ha/commit/453eb9107a1ec81dd0837e11fb9d4db994685259"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/scdor/switch2-wake-ha"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/scdor/switch2-wake-ha",
+          "type": "commit",
+          "identifier": "fc19cfe144c9dc446a1e0fd4c906d7f4edfc3013",
+          "url": "https://github.com/ScDor/switch2-wake-ha/commit/fc19cfe144c9dc446a1e0fd4c906d7f4edfc3013"
+        },
+        {
+          "repository": "https://github.com/scdor/switch2-wake-ha",
+          "type": "commit",
+          "identifier": "453eb9107a1ec81dd0837e11fb9d4db994685259",
+          "url": "https://github.com/ScDor/switch2-wake-ha/commit/453eb9107a1ec81dd0837e11fb9d4db994685259"
         }
       ],
       "versions": []
