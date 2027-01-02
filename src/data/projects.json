@@ -13660,16 +13660,20 @@
     "category": "emulatori",
     "version": "",
     "status": "Sperimentale",
-    "description": "Il port di Superdream combina un emulatore GBA e un pannello grafico sperimentale; l'ultima modifica aggiunge modelli animati alla scena.",
+    "description": "Port sperimentale di Superdream con emulatore GBA e grafica 3D per Pokémon Smeraldo; avvio, Classic e rendering all'aperto dichiarati su hardware.",
     "requirements": "Switch 2 già abilitata alle app homebrew; copie proprie dei giochi GBA. Per gli esperimenti grafici servono risorse locali autorizzate e la specifica edizione inglese di Pokémon Smeraldo. Firmware non indicato.",
     "details": "Port indipendente di Superdream, driver mGBA 0.10.5, pannello CPU/GPU EGL/GLES, scene locali e lettura in sola lettura di posizione e movimento. Commit del 2 gennaio: modelli locali con pose precalcolate e transizione fermo/cammino.",
-    "limits": "Nessuna release pubblica; due workflow sul commit riusciti, ma avvio, audio, input e salvataggi su console ancora da verificare. Non è un remake 3D completo; animazioni avanzate, battaglie e materiali ancora incompleti. Nessun asset di gioco incluso.",
+    "limits": "Circa 1–5 FPS all'aperto prima delle ottimizzazioni; nuove prestazioni, stabilità e persistenza dei salvataggi non verificate. Nessuna release GitHub confermata.",
     "repository": "https://github.com/amariscalc/DreamNX2",
     "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2027-01-02",
         "text": "2 gennaio 02:47 italiane: modelli locali con pose precalcolate nel pannello GPU; CI sul commit riuscita, nessuna prova console."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Prime prove fisiche dichiarate; ottimizzazione geometria nei sorgenti, prestazioni successive non ancora misurate."
       }
     ],
     "cover": "images/covers/projects/dreamnx2.svg",
@@ -13898,5 +13902,97 @@
     ],
     "cover": "images/covers/projects/switch2-wake-ha.svg",
     "coverAlt": "Switch 2 Wake — Risveglio Bluetooth e domotica"
+  },
+  {
+    "slug": "sys-botbase-usb",
+    "name": "sys-botbase USB",
+    "author": "masagrator",
+    "category": "homebrew",
+    "version": "2.6.11",
+    "status": "Disponibile",
+    "description": "La prima release del plugin consente comandi del controller, touch e screenshot via USB, con limiti di accesso alla memoria.",
+    "requirements": "kaiHEN 1.0.0 o successivo, cavo USB dati, client Python; firmware numerico non dichiarato.",
+    "details": "Servizio usb:ds, client Python e server locale compatibile con il protocollo di sys-botbase; screenshot tramite Capture.",
+    "limits": "Niente heap, pointer/freeze o controllo accensione schermo su Switch 2; servizi USB concorrenti incompatibili. Nessun test indipendente verificato; Switch 1 compilabile ma non provata.",
+    "repository": "https://github.com/masagrator/sys-botbase-usb",
+    "releases": "https://github.com/masagrator/sys-botbase-usb/releases/tag/2.6.11",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "La prima release del plugin consente comandi del controller, touch e screenshot via USB, con limiti di accesso alla memoria."
+      }
+    ],
+    "cover": "images/covers/projects/sys-botbase-usb.svg",
+    "coverAlt": "sys-botbase USB — Automazione e controllo via USB"
+  },
+  {
+    "slug": "vkd3d-proton-ounce",
+    "name": "vkd3d-proton-ounce / ouncevk-d3d12",
+    "author": "theroxman",
+    "category": "homebrew",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Una libreria e un driver sperimentali mirano a rendere utilizzabili le API grafiche Direct3D 12 nelle applicazioni homebrew; non sono un loader di giochi PC.",
+    "requirements": "Ambiente homebrew Switch 2, driver ouncevk-d3d12, compilazione e integrazione da parte dello sviluppatore. Firmware non dichiarato.",
+    "details": "Collegamento statico senza Wine, livelli 12_0 e 12_1; test dichiarati 570/594 e 582/604.",
+    "limits": "Nessuna release vkd3d verificata, mancano file di build console e DXGI; nessun test di compatibilità con giochi.",
+    "repository": "https://github.com/theroxman/vkd3d-proton-ounce",
+    "releases": "https://github.com/theroxman/vkd3d-proton-ounce",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Una libreria e un driver sperimentali mirano a rendere utilizzabili le API grafiche Direct3D 12 nelle applicazioni homebrew; non sono un loader di giochi PC."
+      }
+    ],
+    "cover": "images/covers/projects/vkd3d-proton-ounce.svg",
+    "coverAlt": "vkd3d-proton-ounce / ouncevk-d3d12 — Direct3D 12 tramite Vulkan"
+  },
+  {
+    "slug": "ns2-remote-play",
+    "name": "NS2 Remote Play",
+    "author": "BoDove",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Un progetto combina acquisizione HDMI, Sunshine, Moonlight e un controller ESP32-S3 per giocare da altri dispositivi senza modificare la console.",
+    "requirements": "Mac Apple Silicon, scheda acquisizione UVC 4K60, ESP32-S3 a due USB, isolatore USB e client Moonlight; console nel dock.",
+    "details": "AVFoundation, VideoToolbox HEVC/H.264, audio stereo, controller USB emulato e giroscopio dichiarato; client Android dedicato.",
+    "limits": "Sorgenti, nessuna release verificata. Prestazioni e compatibilità dichiarate, non validate indipendentemente.",
+    "repository": "https://github.com/BoDove/ns2-remote-play",
+    "releases": "https://github.com/BoDove/ns2-remote-play",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Un progetto combina acquisizione HDMI, Sunshine, Moonlight e un controller ESP32-S3 per giocare da altri dispositivi senza modificare la console."
+      }
+    ],
+    "cover": "images/covers/projects/ns2-remote-play.svg",
+    "coverAlt": "NS2 Remote Play — Streaming video e controller remoto"
+  },
+  {
+    "slug": "switch2-remote-esp32",
+    "name": "Switch 2 Remote ESP32",
+    "author": "cosmicflow2512",
+    "category": "pc-accessori",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Firmware ESP32-S3 per emulare un controller wireless e integrare comandi e macro in Home Assistant; non ancora provato sulla console.",
+    "requirements": "ESP32-S3 con almeno 4 MB flash; console in riposo per il risveglio; rete locale per il controllo web.",
+    "details": "Controller Bluetooth, interfaccia web, macro, API HTTP, MQTT discovery e monitoraggio opzionale dei servizi kaiHEN.",
+    "limits": "Associazione, risveglio, pulsanti e rete isolata non testati su console reale con questo firmware; niente accensione da spenta e niente feedback video.",
+    "repository": "https://github.com/cosmicflow2512/switch2-remote-esp32",
+    "releases": "https://github.com/cosmicflow2512/switch2-remote-esp32",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Firmware ESP32-S3 per emulare un controller wireless e integrare comandi e macro in Home Assistant; non ancora provato sulla console."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-remote-esp32.svg",
+    "coverAlt": "Switch 2 Remote ESP32 — Controller virtuale e domotica"
   }
 ]

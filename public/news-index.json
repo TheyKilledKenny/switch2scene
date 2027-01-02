@@ -1973,7 +1973,8 @@
         "https://github.com/amariscalc/DreamNX2",
         "https://github.com/amariscalc/DreamNX2/commit/81017a4851afa4b06d0c60bdd874d56d2c09cd5d",
         "https://github.com/amariscalc/DreamNX2/actions/runs/53231543765",
-        "https://github.com/amariscalc/DreamNX2/actions/runs/53231543795"
+        "https://github.com/amariscalc/DreamNX2/actions/runs/53231543795",
+        "https://github.com/amariscalc/DreamNX2/commit/447eb568b7399f6122dbae1e0570585a1c0b7fcc"
       ],
       "eventIds": [],
       "repositories": [
@@ -1985,6 +1986,12 @@
           "type": "commit",
           "identifier": "81017a4851afa4b06d0c60bdd874d56d2c09cd5d",
           "url": "https://github.com/amariscalc/DreamNX2/commit/81017a4851afa4b06d0c60bdd874d56d2c09cd5d"
+        },
+        {
+          "repository": "https://github.com/amariscalc/dreamnx2",
+          "type": "commit",
+          "identifier": "447eb568b7399f6122dbae1e0570585a1c0b7fcc",
+          "url": "https://github.com/amariscalc/DreamNX2/commit/447eb568b7399f6122dbae1e0570585a1c0b7fcc"
         }
       ],
       "versions": []
@@ -10117,6 +10124,26 @@
       "versions": [
         "v1.2.0-beta"
       ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-ns2-remote-play.md",
+      "slug": "ns2-remote-play",
+      "title": "NS2 Remote Play: streaming esterno della Switch 2 con Mac ed ESP32",
+      "description": "Un progetto combina acquisizione HDMI, Sunshine, Moonlight e un controller ESP32-S3 per giocare da altri dispositivi senza modificare la console.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "ns2-remote-play"
+      ],
+      "sources": [
+        "https://github.com/BoDove/ns2-remote-play"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/bodove/ns2-remote-play"
+      ],
+      "events": [],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-18-ns2-savekit.md",
@@ -19880,6 +19907,26 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2027-01-02-switch2-remote-esp32.md",
+      "slug": "switch2-remote-esp32",
+      "title": "Switch 2 Remote ESP32: macro e comandi dal browser, ancora da collaudare",
+      "description": "Firmware ESP32-S3 per emulare un controller wireless e integrare comandi e macro in Home Assistant; non ancora provato sulla console.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-remote-esp32"
+      ],
+      "sources": [
+        "https://github.com/cosmicflow2512/switch2-remote-esp32"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/cosmicflow2512/switch2-remote-esp32"
+      ],
+      "events": [],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-09-switch2-rete-locale-gatedwifi-switchnest.md",
       "slug": "switch2-rete-locale-gatedwifi-switchnest",
       "title": "Switch2GatedWifi e SwitchNest: gestire la console su una rete locale isolata",
@@ -20455,6 +20502,36 @@
       "versions": [
         "s2-alpha-2.4",
         "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-sys-botbase-usb.md",
+      "slug": "sys-botbase-usb",
+      "title": "sys-botbase USB 2.6.11: la Switch 2 si controlla dal PC via cavo",
+      "description": "La prima release del plugin consente comandi del controller, touch e screenshot via USB, con limiti di accesso alla memoria.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "sys-botbase-usb"
+      ],
+      "sources": [
+        "https://github.com/masagrator/sys-botbase-usb",
+        "https://github.com/masagrator/sys-botbase-usb/releases/tag/2.6.11"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/masagrator/sys-botbase-usb"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/masagrator/sys-botbase-usb",
+          "type": "release",
+          "identifier": "2.6.11",
+          "url": "https://github.com/masagrator/sys-botbase-usb/releases/tag/2.6.11"
+        }
+      ],
+      "versions": [
+        "2.6.11"
       ]
     },
     {
@@ -21296,6 +21373,43 @@
         "v2.4.0",
         "v2.7.1"
       ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-vkd3d-proton-ounce.md",
+      "slug": "vkd3d-proton-ounce",
+      "title": "Direct3D 12 su Switch 2: due fork sperimentali traducono le API in Vulkan",
+      "description": "Una libreria e un driver sperimentali mirano a rendere utilizzabili le API grafiche Direct3D 12 nelle applicazioni homebrew; non sono un loader di giochi PC.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "vkd3d-proton-ounce"
+      ],
+      "sources": [
+        "https://github.com/theroxman/vkd3d-proton-ounce",
+        "https://github.com/theroxman/ouncevk-d3d12",
+        "https://github.com/theroxman/vkd3d-proton-ounce/commit/cd963b48be7547c3516a7b0c7a4fb57b488b5f72",
+        "https://github.com/theroxman/ouncevk-d3d12/commit/3e553c6a6c0fc72781a0c88933b43f6306000275"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/theroxman/ouncevk-d3d12",
+        "https://github.com/theroxman/vkd3d-proton-ounce"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/theroxman/vkd3d-proton-ounce",
+          "type": "commit",
+          "identifier": "cd963b48be7547c3516a7b0c7a4fb57b488b5f72",
+          "url": "https://github.com/theroxman/vkd3d-proton-ounce/commit/cd963b48be7547c3516a7b0c7a4fb57b488b5f72"
+        },
+        {
+          "repository": "https://github.com/theroxman/ouncevk-d3d12",
+          "type": "commit",
+          "identifier": "3e553c6a6c0fc72781a0c88933b43f6306000275",
+          "url": "https://github.com/theroxman/ouncevk-d3d12/commit/3e553c6a6c0fc72781a0c88933b43f6306000275"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-29-warmswitch.md",
