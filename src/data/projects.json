@@ -12514,15 +12514,15 @@
     "name": "ns2jb — Solanum",
     "author": "Solanum",
     "category": "jailbreak",
-    "version": "1.0.0",
+    "version": "1.0.4 (tag e voce release confermati)",
     "checkedAt": "2027-01-02",
     "status": "Release pubblica (sperimentale)",
     "description": "La v1.0.0 del fork semi-untethered dichiara l’avvio di kaiHEN offline da SmileBASIC 4 Full e Demo su firmware 23.0.1.",
     "requirements": "Switch 2 firmware 23.0.1, SmileBASIC 4.4.9 completo o demo 4.4.6 in memoria interna; dispositivo esterno per preparazione e aggiornamenti, microSD.",
-    "details": "Edizione semi-untethered di ns2jb. Avvio offline di kaiHEN senza host dopo la preparazione, secondo le note di rilascio. Installer, archivi di salvataggio opzionali e checksum elencati. Il README della v1.0.0 precisa le versioni di SmileBASIC; la pagina indicizzata elenca installer, due salvataggi e checksum. Nessun download o collaudo effettuato.",
+    "details": "Edizione semi-untethered di ns2jb. Avvio offline di kaiHEN senza host dopo la preparazione, secondo le note di rilascio. Installer, archivi di salvataggio opzionali e checksum elencati. Il README della v1.0.0 precisa le versioni di SmileBASIC; la pagina indicizzata elenca installer, due salvataggi e checksum. Nessun download o collaudo effettuato. La lista ufficiale dei tag conferma 1.0.4 (31 dicembre 2026); Better Gaming riferisce correzioni con microSD lente. Note complete e asset della 1.0.4 non verificati.",
     "limits": "Non è un nuovo exploit kernel o un CFW persistente. Rischi per NAND e salvataggi; nessun bypass 23.5.0/23.6.0 dimostrato. Pacchetti e test indipendenti non verificati.",
     "repository": "https://gitlab.com/so1anum/ns2jb",
-    "releases": "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0",
+    "releases": "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.4",
     "history": [
       {
         "date": "2026-12-31",
@@ -12531,6 +12531,10 @@
       {
         "date": "2027-01-02",
         "text": "Confermati nel README della v1.0.0 SmileBASIC completo 4.4.9 e demo 4.4.6; asset elencati nella pagina indicizzata, non scaricati."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Tag e voce release 1.0.4 confermati; correzione per microSD lente riportata da Better Gaming, non collaudata."
       }
     ],
     "cover": "images/covers/projects/ns2jb-solanum.svg",

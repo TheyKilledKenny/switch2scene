@@ -10333,7 +10333,10 @@
       "sources": [
         "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0",
         "https://gitlab.com/so1anum/ns2jb",
-        "https://gitlab.com/so1anum/ns2jb/-/blob/v1.0.0/README.md"
+        "https://gitlab.com/so1anum/ns2jb/-/blob/v1.0.0/README.md",
+        "https://gitlab.com/so1anum/ns2jb/-/tags",
+        "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.4",
+        "https://bettergamingyt.com/news/2027-01-01-switch-2-jailbreak-without-pc"
       ],
       "eventIds": [],
       "repositories": [
@@ -10345,10 +10348,17 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0"
+        },
+        {
+          "repository": "https://gitlab.com/so1anum/ns2jb",
+          "type": "release",
+          "identifier": "v1.0.4",
+          "url": "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.4"
         }
       ],
       "versions": [
-        "v1.0.0"
+        "v1.0.0",
+        "v1.0.4"
       ]
     },
     {

@@ -5,7 +5,7 @@ description: "La v1.0.0 del fork semi-untethered dichiara l’avvio di kaiHEN of
 date: "2026-12-31"
 category: jailbreak
 projects: ["ns2jb-solanum"]
-sources: ["https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0","https://gitlab.com/so1anum/ns2jb","https://gitlab.com/so1anum/ns2jb/-/blob/v1.0.0/README.md"]
+sources: ["https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0","https://gitlab.com/so1anum/ns2jb","https://gitlab.com/so1anum/ns2jb/-/blob/v1.0.0/README.md","https://gitlab.com/so1anum/ns2jb/-/tags","https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.4","https://bettergamingyt.com/news/2027-01-01-switch-2-jailbreak-without-pc"]
 cover: "images/covers/news/ns2jb-solanum.svg"
 coverAlt: "ns2jb semi-untethered — Edizione Solanum per SmileBASIC 4"
 ---
@@ -31,3 +31,15 @@ La documentazione della versione 1.0.0 indica espressamente **SmileBASIC 4.4.9**
 La preparazione iniziale richiede un dispositivo esterno; la successiva riattivazione avviene localmente tramite il programma conservato nell'ambiente SmileBASIC. Gli archivi di salvataggio opzionali sostituiscono il salvataggio esistente della rispettiva edizione: la documentazione raccomanda di conservarne una copia. Il progetto resta sperimentale e non estende la compatibilità a firmware più recenti.
 
 [Requisiti documentati per la v1.0.0](https://gitlab.com/so1anum/ns2jb/-/blob/v1.0.0/README.md)
+
+## Aggiornamento del 2 gennaio 2027 — confermata la versione 1.0.4
+
+L'elenco ufficiale delle versioni del fork ns2jb di Solanum conferma i tag 1.0.1, 1.0.2, 1.0.3 e 1.0.4; l'ultimo è datato 31 dicembre 2026. Better Gaming riferisce che la 1.0.4 corregge alcuni avvii falliti con microSD più lente. La conferma è parziale: il tag e la voce della release sono verificabili, mentre non siamo riusciti a leggere le note complete o l'elenco dei pacchetti della 1.0.4. Non abbiamo effettuato prove sulla console.
+
+Il progetto continua a usare SmileBASIC 4, l'app di programmazione che permette di avviare kaiHEN senza computer dopo la preparazione. Il firmware di riferimento resta 23.0.1; nessuna nuova compatibilità con 23.5.0 o 23.6.0 è dimostrata.
+
+### Approfondimento tecnico
+
+Il tag v1.0.4 è associato al commit 0cf9f44f, il cui titolo indica un limite temporale per il ripristino della terza fase della catena. Il dettaglio del codice e la disponibilità degli asset non sono verificati. Non è un exploit kernel né una modifica permanente; restano i rischi per la console e i salvataggi.
+
+[Elenco ufficiale dei tag](https://gitlab.com/so1anum/ns2jb/-/tags) · [Pagina della release](https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.4) · [Riscontro di Better Gaming](https://bettergamingyt.com/news/2027-01-01-switch-2-jailbreak-without-pc)
