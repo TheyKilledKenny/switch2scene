@@ -13831,12 +13831,12 @@
     "name": "Ounce KVM",
     "author": "stevSTANY",
     "category": "homebrew",
-    "version": "0.2.0",
+    "version": "0.3.2",
     "status": "Release pubblica sperimentale",
-    "description": "Un plugin sperimentale per kaiHEN ospita un controller virtuale e una pagina di controllo sulla console. Solo avvio e servizio web verificati dall'autore su hardware.",
+    "description": "La pre-release 0.3.2 del plugin kaiHEN aggiunge l'audio del gioco e del menu HOME nel browser, immagini automatiche e aggiornamenti più pratici.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo; firmware 23.0.1 per la catena nota, nessuna compatibilità aggiuntiva verificata. Rete locale fidata.",
-    "details": "Plugin e server HTTP sulla console, app per gestione e aggiornamenti, controller e tastiera virtuali, immagini JPEG, macro e API. Revisione 0.2.0: verifica SHA-256 dei due file aggiornati e memoria immagini 4–8 MiB.",
-    "limits": "Solo avvio plugin e servizio web dichiarati funzionanti su console; input, immagini, sospensione e aggiornamento testati su PC simulato. HTTP non cifrato, codice di accesso disattivato di default. Nessun risveglio da sospensione; pacchetti elencati nella release, non scaricati né collaudati.",
+    "details": "Plugin e server HTTP sulla console, app per gestione e aggiornamenti, controller e tastiera virtuali, immagini JPEG, macro e API. Revisione 0.2.0: verifica SHA-256 dei due file aggiornati e memoria immagini 4–8 MiB. Pre-release 0.3.2: audio gioco/HOME via WebSocket, immagini automatiche all'apertura della pagina, ricerca aggiornamenti all'avvio e riapertura app dopo aggiornamento; overlay Ultrahand incluso nella procedura di aggiornamento.",
+    "limits": "README attuale dichiara funzionamento su console reale e fino a 30 immagini/s; audio, latenza e aggiornamento non verificati indipendentemente. HTTP non cifrato, codice di accesso disattivato di default. Nessun risveglio da sospensione; pacchetti 0.3.2 elencati, non scaricati o testati.",
     "repository": "https://github.com/stevSTANY/Ounce-KVM",
     "checkedAt": "2027-01-02",
     "history": [
@@ -13847,11 +13847,15 @@
       {
         "date": "2027-01-02",
         "text": "Confermata release 0.2.0 con tre asset elencati; nessun collaudo indipendente."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Pre-release 0.3.2 alle 16:57 italiane: audio nel browser, avvio automatico immagini e ricerca aggiornamenti all'avvio. README dichiara funzionamento su console reale; quattro asset elencati."
       }
     ],
     "cover": "images/covers/projects/ounce-kvm.svg",
     "coverAlt": "Ounce KVM — Controllo remoto sperimentale",
-    "releases": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.2.0"
+    "releases": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.3.2"
   },
   {
     "slug": "ounce-pack",

@@ -13979,7 +13979,7 @@
       "file": "src/content/news/2027-01-02-ounce-kvm.md",
       "slug": "ounce-kvm",
       "title": "Ounce KVM: controllare Switch 2 dal browser, senza hardware esterno",
-      "description": "Un plugin sperimentale per kaiHEN ospita un controller virtuale e una pagina di controllo sulla console. Solo avvio e servizio web verificati dall'autore su hardware.",
+      "description": "La pre-release 0.3.2 del plugin kaiHEN aggiunge l'audio del gioco e del menu HOME nel browser, immagini automatiche e aggiornamenti più pratici.",
       "date": "2027-01-02",
       "category": "homebrew",
       "projects": [
@@ -13989,7 +13989,11 @@
         "https://github.com/stevSTANY/Ounce-KVM",
         "https://github.com/stevSTANY/Ounce-KVM/commit/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d",
         "https://github.com/stevSTANY/Ounce-KVM/blob/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d/README.md",
-        "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.2.0"
+        "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.2.0",
+        "https://github.com/stevSTANY/Ounce-KVM/commit/f731b4e3763e93f3a1d57b6e830d1a5e94246bc8",
+        "https://github.com/stevSTANY/Ounce-KVM/commit/99de8720d7dc427be12eb8f39aa1e3ca7056b67a",
+        "https://github.com/stevSTANY/Ounce-KVM/commit/bd371d1bbb4bf8da70293e13181f93b253bae91f",
+        "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.3.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -14007,10 +14011,35 @@
           "type": "release",
           "identifier": "0.2.0",
           "url": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.2.0"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "commit",
+          "identifier": "f731b4e3763e93f3a1d57b6e830d1a5e94246bc8",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/commit/f731b4e3763e93f3a1d57b6e830d1a5e94246bc8"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "commit",
+          "identifier": "99de8720d7dc427be12eb8f39aa1e3ca7056b67a",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/commit/99de8720d7dc427be12eb8f39aa1e3ca7056b67a"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "commit",
+          "identifier": "bd371d1bbb4bf8da70293e13181f93b253bae91f",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/commit/bd371d1bbb4bf8da70293e13181f93b253bae91f"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "release",
+          "identifier": "0.3.2",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.3.2"
         }
       ],
       "versions": [
-        "0.2.0"
+        "0.2.0",
+        "0.3.2"
       ]
     },
     {
