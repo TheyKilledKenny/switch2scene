@@ -19132,6 +19132,48 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2027-01-02-switch2-cheats.md",
+      "slug": "switch2-cheats",
+      "title": "Switch2-cheats: codici adattati alle due edizioni Switch 2 di Zelda",
+      "description": "Una nuova raccolta di modifiche per Breath of the Wild 1.9.0 e Tears of the Kingdom 1.4.3, con verifiche dichiarate dall'autore.",
+      "date": "2027-01-02",
+      "category": "modding",
+      "projects": [
+        "switch2-cheats"
+      ],
+      "sources": [
+        "https://github.com/NicolasV15/Switch2-cheats",
+        "https://github.com/NicolasV15/Switch2-cheats/commit/6fa665d8d8e779f86a6a2ef72a1a30a9c8f8dd51",
+        "https://github.com/NicolasV15/Switch2-cheats/commit/e715b17368dd2136f8c2ef486b8dca4cb7158c03",
+        "https://github.com/NicolasV15/Switch2-cheats/commit/d01df8fbe9c6f04a309ad601f8fde951061193d6"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/nicolasv15/switch2-cheats"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/nicolasv15/switch2-cheats",
+          "type": "commit",
+          "identifier": "6fa665d8d8e779f86a6a2ef72a1a30a9c8f8dd51",
+          "url": "https://github.com/NicolasV15/Switch2-cheats/commit/6fa665d8d8e779f86a6a2ef72a1a30a9c8f8dd51"
+        },
+        {
+          "repository": "https://github.com/nicolasv15/switch2-cheats",
+          "type": "commit",
+          "identifier": "e715b17368dd2136f8c2ef486b8dca4cb7158c03",
+          "url": "https://github.com/NicolasV15/Switch2-cheats/commit/e715b17368dd2136f8c2ef486b8dca4cb7158c03"
+        },
+        {
+          "repository": "https://github.com/nicolasv15/switch2-cheats",
+          "type": "commit",
+          "identifier": "d01df8fbe9c6f04a309ad601f8fde951061193d6",
+          "url": "https://github.com/NicolasV15/Switch2-cheats/commit/d01df8fbe9c6f04a309ad601f8fde951061193d6"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-switch2-controller-api.md",
       "slug": "switch2-controller-api",
       "title": "Switch 2 Controller API: comandi via rete da Linux",

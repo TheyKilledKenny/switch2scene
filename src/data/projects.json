@@ -13744,5 +13744,28 @@
     ],
     "cover": "images/covers/projects/savesync.svg",
     "coverAlt": "SaveSync — Sincronizzazione dei salvataggi"
+  },
+  {
+    "slug": "switch2-cheats",
+    "name": "Switch2-cheats",
+    "author": "NicolasV15",
+    "category": "modding",
+    "version": "Sorgenti",
+    "status": "Raccolta pubblica sperimentale",
+    "description": "Codici in formato Atmosphère adattati a due giochi Zelda Nintendo Switch 2 Edition.",
+    "requirements": "Breath of the Wild 1.9.0 o Tears of the Kingdom 1.4.3 con Build ID corrispondente; motore cheat compatibile. Firmware e ambiente console esatti non dichiarati.",
+    "details": "Adattamenti dalle raccolte Switch 1 con verifiche preventive del codice e ripristino dichiarato. Il README documenta prove dell'autore su hardware e MacNativeGames.",
+    "limits": "Nessuna release binaria, nessun test indipendente; compatibilità non generalizzabile. Conservare backup, evitare uso online.",
+    "repository": "https://github.com/NicolasV15/Switch2-cheats",
+    "releases": "https://github.com/NicolasV15/Switch2-cheats",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-01",
+        "text": "Pubblicati i file per Breath of the Wild 1.9.0 e Tears of the Kingdom 1.4.3; controlli e prove dichiarati dall'autore."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-cheats.svg",
+    "coverAlt": "Switch2-cheats — Raccolta di codici per giochi"
   }
 ]
