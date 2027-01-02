@@ -10813,7 +10813,9 @@
         "https://github.com/CompSciOrBust/NX-MCP",
         "https://github.com/CompSciOrBust/NX-MCP/commit/c5e6c4b3994f7f1280f9a80f3f71f963d5be5c8f",
         "https://github.com/CompSciOrBust/NX-MCP/commit/faa705ebba4a7f46180ad237d2c006cc8727f324",
-        "https://github.com/CompSciOrBust/NX-MCP/releases/tag/1.0.0"
+        "https://github.com/CompSciOrBust/NX-MCP/releases/tag/1.0.0",
+        "https://github.com/CompSciOrBust/NX-MCP/commit/62743af1420de8926bb84bbedc6514bd80d91b27",
+        "https://github.com/CompSciOrBust/NX-MCP/commit/7908305d5218cbcec05b6e1c98cf38efd1c460ad"
       ],
       "eventIds": [],
       "repositories": [
@@ -10837,6 +10839,18 @@
           "type": "release",
           "identifier": "1.0.0",
           "url": "https://github.com/CompSciOrBust/NX-MCP/releases/tag/1.0.0"
+        },
+        {
+          "repository": "https://github.com/compsciorbust/nx-mcp",
+          "type": "commit",
+          "identifier": "62743af1420de8926bb84bbedc6514bd80d91b27",
+          "url": "https://github.com/CompSciOrBust/NX-MCP/commit/62743af1420de8926bb84bbedc6514bd80d91b27"
+        },
+        {
+          "repository": "https://github.com/compsciorbust/nx-mcp",
+          "type": "commit",
+          "identifier": "7908305d5218cbcec05b6e1c98cf38efd1c460ad",
+          "url": "https://github.com/CompSciOrBust/NX-MCP/commit/7908305d5218cbcec05b6e1c98cf38efd1c460ad"
         }
       ],
       "versions": [

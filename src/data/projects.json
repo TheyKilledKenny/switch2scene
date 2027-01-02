@@ -13611,7 +13611,7 @@
     "status": "Release precedente; nuove funzioni in sviluppo",
     "description": "Un servizio per testare e ispezionare applicazioni da un computer. Nuove funzioni per Switch 2 nei sorgenti, non ancora in una release verificata.",
     "requirements": "Console già abilitata all'homebrew, computer con client MCP e collegamento Wi-Fi o USB. Firmware numerico non verificato.",
-    "details": "Server Model Context Protocol; trasferimento build, screenshot, input virtuale, diagnostica. Nei sorgenti del 2 gennaio aggiunti avvio plugin nativi kaiHEN e lettura dei file eseguibili.",
+    "details": "Server Model Context Protocol; trasferimento build, screenshot, input virtuale, diagnostica. Nei sorgenti del 2 gennaio aggiunti avvio plugin nativi kaiHEN e lettura dei file eseguibili. Ulteriori sorgenti del 2 gennaio: versione protocollo kaiHEN nelle informazioni di sistema e gestione di errori UTF-8, binari ed eccezioni (PR #7).",
     "limits": "Ultima release 1.0.0 del 18 ottobre 2026; non confermata la presenza delle novità per Switch 2 nel pacchetto. Nessuna prova hardware indipendente. Non esporre a reti non fidate.",
     "repository": "https://github.com/CompSciOrBust/NX-MCP",
     "releases": "https://github.com/CompSciOrBust/NX-MCP/releases/tag/1.0.0",
@@ -13620,6 +13620,10 @@
       {
         "date": "2027-01-02",
         "text": "2 gennaio: nuove funzioni Switch 2 nei sorgenti, nessuna nuova release verificata."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Aggiunta versione del protocollo kaiHEN alle informazioni di sistema; integrata PR #7 per stabilità nella lettura dei file e gestione degli errori. Nessuna nuova release verificata."
       }
     ],
     "cover": "images/covers/projects/nx-mcp.svg",
