@@ -1931,6 +1931,36 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-02-dreamnx2.md",
+      "slug": "dreamnx2",
+      "title": "DreamNX2 sperimenta la grafica 3D per Pokémon Smeraldo su Switch 2",
+      "description": "Il port di Superdream combina un emulatore GBA e un pannello grafico sperimentale; l'ultima modifica aggiunge modelli animati alla scena.",
+      "date": "2027-01-02",
+      "category": "emulatori",
+      "projects": [
+        "dreamnx2"
+      ],
+      "sources": [
+        "https://github.com/amariscalc/DreamNX2",
+        "https://github.com/amariscalc/DreamNX2/commit/81017a4851afa4b06d0c60bdd874d56d2c09cd5d",
+        "https://github.com/amariscalc/DreamNX2/actions/runs/53231543765",
+        "https://github.com/amariscalc/DreamNX2/actions/runs/53231543795"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/amariscalc/dreamnx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/amariscalc/dreamnx2",
+          "type": "commit",
+          "identifier": "81017a4851afa4b06d0c60bdd874d56d2c09cd5d",
+          "url": "https://github.com/amariscalc/DreamNX2/commit/81017a4851afa4b06d0c60bdd874d56d2c09cd5d"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-24-driveclub-nx2.md",
       "slug": "driveclub-nx2",
       "title": "DriveClub su Switch 2, quanto cambia fra alimentatore e batteria",
@@ -9125,6 +9155,43 @@
       "versions": [
         "V1.3.2",
         "v1.0.0"
+      ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-moonglass.md",
+      "slug": "moonglass",
+      "title": "Moonglass porta Spotify su Switch 2: arriva la prima versione di prova",
+      "description": "Un lettore non ufficiale con Spotify Connect, controlli touch e fisici, coda e testi opzionali. Richiede Spotify Premium.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "moonglass"
+      ],
+      "sources": [
+        "https://github.com/appleforever11/moonglass/blob/main/README.md",
+        "https://github.com/appleforever11/moonglass/commit/6683c3ce07234b731902dac2c5df3a1aeb4e0bd2",
+        "https://github.com/appleforever11/moonglass/releases/tag/v0.1.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/appleforever11/moonglass"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/appleforever11/moonglass",
+          "type": "commit",
+          "identifier": "6683c3ce07234b731902dac2c5df3a1aeb4e0bd2",
+          "url": "https://github.com/appleforever11/moonglass/commit/6683c3ce07234b731902dac2c5df3a1aeb4e0bd2"
+        },
+        {
+          "repository": "https://github.com/appleforever11/moonglass",
+          "type": "release",
+          "identifier": "v0.1.0",
+          "url": "https://github.com/appleforever11/moonglass/releases/tag/v0.1.0"
+        }
+      ],
+      "versions": [
+        "v0.1.0"
       ]
     },
     {

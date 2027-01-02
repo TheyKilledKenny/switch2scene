@@ -13533,5 +13533,50 @@
     ],
     "cover": "images/covers/projects/switch2-capture-studio.svg",
     "coverAlt": "Switch 2 Capture Studio — Studio streaming per PC"
+  },
+  {
+    "slug": "moonglass",
+    "name": "Moonglass",
+    "author": "appleforever11",
+    "category": "homebrew",
+    "version": "0.1.0 (anteprima)",
+    "status": "Release pubblica (sperimentale)",
+    "description": "Un lettore non ufficiale con Spotify Connect, controlli touch e fisici, coda e testi opzionali. Richiede Spotify Premium.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0, Spotify Premium, telefono sulla stessa rete Wi-Fi e 400 MB liberi su microSD. Firmware numerico non indicato.",
+    "details": "Il player originale viene scaricato da Spotify e viene eseguito in un ambiente Linux basato su NX2PC 0.5.5 e pacchetti Debian; interfaccia dichiarata 1080p/60 fps, Spotify Connect, coda, controlli fisici e touch, testi opzionali.",
+    "limits": "Prima prova su una console secondo autore; sospensione, touch e sessioni lunghe poco testati. Non riproduce musica sopra i giochi. Account e log sono sensibili; accesso al servizio non garantito. Nessuna prova indipendente.",
+    "repository": "https://github.com/appleforever11/moonglass",
+    "releases": "https://github.com/appleforever11/moonglass/releases/tag/v0.1.0",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Prima pre-release 0.1.0 alle 02:48 italiane del 2 gennaio; archivio ZIP e sorgenti Debian elencati."
+      }
+    ],
+    "cover": "images/covers/projects/moonglass.svg",
+    "coverAlt": "Moonglass — Lettore musicale non ufficiale"
+  },
+  {
+    "slug": "dreamnx2",
+    "name": "DreamNX2",
+    "author": "amariscalc",
+    "category": "emulatori",
+    "version": "Sorgenti e build CI sperimentali",
+    "status": "Sperimentale",
+    "description": "Il port di Superdream combina un emulatore GBA e un pannello grafico sperimentale; l'ultima modifica aggiunge modelli animati alla scena.",
+    "requirements": "Switch 2 già abilitata alle app homebrew; copie proprie dei giochi GBA. Per gli esperimenti grafici servono risorse locali autorizzate e la specifica edizione inglese di Pokémon Smeraldo. Firmware non indicato.",
+    "details": "Port indipendente di Superdream, driver mGBA 0.10.5, pannello CPU/GPU EGL/GLES, scene locali e lettura in sola lettura di posizione e movimento. Commit del 2 gennaio: modelli locali con pose precalcolate e transizione fermo/cammino.",
+    "limits": "Nessuna release pubblica; due workflow sul commit riusciti, ma avvio, audio, input e salvataggi su console ancora da verificare. Non è un remake 3D completo; animazioni avanzate, battaglie e materiali ancora incompleti. Nessun asset di gioco incluso.",
+    "repository": "https://github.com/amariscalc/DreamNX2",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "2 gennaio 02:47 italiane: modelli locali con pose precalcolate nel pannello GPU; CI sul commit riuscita, nessuna prova console."
+      }
+    ],
+    "cover": "images/covers/projects/dreamnx2.svg",
+    "coverAlt": "DreamNX2 — Emulazione GBA e scene 3D"
   }
 ]
