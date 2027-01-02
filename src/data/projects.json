@@ -3468,7 +3468,7 @@
     "status": "Release pubblica",
     "description": "Emulatore sperimentale Switch e Switch 2 per sistemi esterni.",
     "requirements": "Dalla build 753 servono GPU e driver con Vulkan. Usare contenuti propri.",
-    "details": "Ottimizzazioni CPU/GPU, gestione mod, aggiornamenti e DLC. Nei sorgenti del 1° gennaio: import/export salvataggi JKSV/Checkpoint e gestione texture dopo saturazione VRAM. La nightly del 1° gennaio (05:10 UTC, commit 49e5f66) include entrambe le modifiche, ma è dichiarata non collaudata; la build stabile resta la 861.",
+    "details": "Ottimizzazioni CPU/GPU, gestione mod, aggiornamenti e DLC. Nei sorgenti del 1° gennaio: import/export salvataggi JKSV/Checkpoint e gestione texture dopo saturazione VRAM. La nightly del 1° gennaio (05:10 UTC, commit 49e5f66) include entrambe le modifiche, ma è dichiarata non collaudata; la build stabile resta la 861. Nightly del 2 gennaio (commit 7cd7b47, compilata 04:42 UTC): correzione Vulkan relativa alla sostituzione di uno shader durante la ricerca della pipeline, test di regressione aggiunto; pacchetti desktop disponibili, nightly non collaudata; nessun benchmark indipendente.",
     "limits": "Compatibilità dipendente da gioco, driver e hardware; dati prestazionali non indipendenti.",
     "repository": "https://github.com/zortos293/Lichii",
     "releases": "https://github.com/zortos293/Lichii/releases/tag/build-861",
@@ -3536,9 +3536,13 @@
       {
         "date": "2027-01-01",
         "text": "Nightly 05:10 UTC disponibile per Windows, Linux e macOS; confermata inclusione delle modifiche JKSV/Checkpoint e VRAM tramite confronto dei commit. Nessun test indipendente."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Nightly del 2 gennaio (commit 7cd7b47, compilata 04:42 UTC): correzione Vulkan relativa alla sostituzione di uno shader durante la ricerca della pipeline, test di regressione aggiunto; pacchetti desktop disponibili, nightly non collaudata; nessun benchmark indipendente."
       }
     ],
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "cover": "images/covers/projects/lichii.svg",
     "coverAlt": "Lichii — Emulazione su sistemi esterni"
   },
@@ -5262,7 +5266,7 @@
     "status": "Sorgenti / WIP",
     "description": "Civilization VII come titolo host",
     "requirements": "Switch 2 con firmware 23.0.1, Civilization VII, fork compatibili e dump propri.",
-    "details": "Il progetto combina fork di nx2-flow 0.7.3 e kaiHEN 20261202.1 per eseguire giochi Switch 2 nel processo di Civilization VII, con circa 6 GB anziché 9 GB di memoria. Il loader adatta le allocazioni e gestisce i servizi mancanti. L'autore dichiara test positivi con Tears of the Kingdom Switch 2 Edition, Welcome Tour, Silksong e Bananza. Il commit del 14 dicembre documenta prove HDR su Zelda e Welcome Tour. La combinazione HDR e 120 Hz non è confermata per Welcome Tour; il profilo di memoria per Bananza richiede ancora validazione su hardware. Si tratta di ricerca sul codice, non di una nuova release.",
+    "details": "Il progetto combina fork di nx2-flow 0.7.3 e kaiHEN 20261202.1 per eseguire giochi Switch 2 nel processo di Civilization VII, con circa 6 GB anziché 9 GB di memoria. Il loader adatta le allocazioni e gestisce i servizi mancanti. L'autore dichiara test positivi con Tears of the Kingdom Switch 2 Edition, Welcome Tour, Silksong e Bananza. Il commit del 14 dicembre documenta prove HDR su Zelda e Welcome Tour. La combinazione HDR e 120 Hz non è confermata per Welcome Tour; il profilo di memoria per Bananza richiede ancora validazione su hardware. Si tratta di ricerca sul codice, non di una nuova release. Il 2 gennaio: Breath of the Wild Switch 2 Edition 1.9.0, precedente profilo causa texture appiattite e crash su console; nuova ripartizione delle risorse provata soltanto in emulazione fino alla parte iniziale. Nessuna nuova release.",
     "limits": "Test su una sola console; GameShare non funziona, possibili blocchi. Non è un nuovo jailbreak.",
     "repository": "https://github.com/superzeldalink/nx2-over-civ7",
     "releases": "https://github.com/superzeldalink/nx2-over-civ7",
@@ -5306,9 +5310,13 @@
       {
         "date": "2026-12-29",
         "text": "La documentazione del 27 dicembre precisa che la correzione del blocco in Metroid Prime 4 è stata provata in emulazione. Rimane da verificare il risultato su hardware per questa modifica. La prova generale del progetto riguarda una sola console con firmware 23.0.1. L’attività del 29 dicembre nel repository non corrisponde a una nuova release."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Il 2 gennaio: Breath of the Wild Switch 2 Edition 1.9.0, precedente profilo causa texture appiattite e crash su console; nuova ripartizione delle risorse provata soltanto in emulazione fino alla parte iniziale. Nessuna nuova release."
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-02",
     "cover": "images/covers/projects/nx2-over-civ7.svg",
     "coverAlt": "nx2-over-civ7: Civilization VII come titolo host"
   },
@@ -8382,15 +8390,15 @@
     "name": "romM2NX",
     "category": "homebrew",
     "author": "porkchopkilla",
-    "version": "2.1.0",
-    "status": "In sviluppo",
+    "version": "2.2.0",
+    "status": "Release pubblica",
     "description": "Il client permette di sfogliare la raccolta personale su RomM, copiare un titolo sulla microSD e scegliere l’emulatore con cui aprirlo.",
     "requirements": "Server RomM personale raggiungibile in rete, contenuti propri, microSD e Switch 2 con kaiHEN.",
-    "details": "Chi tiene la propria raccolta su un server RomM può scorrere i giochi dal divano e copiare sulla console solo quelli che intende usare. Una volta associata una piattaforma a un emulatore, romM2NX sa a quale programma passare il titolo selezionato.",
-    "limits": "Il client non include giochi. La compatibilità di ogni titolo dipende dall’emulatore scelto.",
+    "details": "2.2.0 (2 gennaio, 01:16 CET): estrazione ZIP/7z/RAR direttamente sulla console, accesso HTTPS al server personale, diagnostica login e navigazione migliorate. NRO elencato nella release.",
+    "limits": "Nessun gioco incluso; firmware numerico e test indipendenti non verificati. Serve spazio per archivio e file estratto; archivi multi-file e arcade rimangono compressi.",
     "repository": "https://github.com/porkchopkilla/romM2NX-Switch2",
-    "releases": "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.1.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.2.0",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-22",
@@ -8399,6 +8407,10 @@
       {
         "date": "2026-12-27",
         "text": "L’autore di romM2NX raccomanda di aggiornare dalla 2.0.0 e dalle versioni precedenti. Con file superiori a 32 MB alcuni dati potevano finire nella posizione sbagliata anche se il client indicava il download come completato. Se un titolo scaricato con una vecchia versione non si apre, l’autore consiglia di scaricarlo di nuovo con la 2.1.0. La release del 27 dicembre gestisce anche brevi cadute del Wi-Fi e corregge le copertine mancanti dopo i primi 256 elementi."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "2.2.0 (2 gennaio, 01:16 CET): estrazione ZIP/7z/RAR direttamente sulla console, accesso HTTPS al server personale, diagnostica login e navigazione migliorate. NRO elencato nella release. Nessun gioco incluso; firmware numerico e test indipendenti non verificati. Serve spazio per archivio e file estratto; archivi multi-file e arcade rimangono compressi."
       }
     ],
     "cover": "images/covers/projects/romm2nx.svg",

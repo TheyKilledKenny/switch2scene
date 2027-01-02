@@ -7838,7 +7838,8 @@
         "https://github.com/zortos293/Lichii/commit/a0bd13e247800d969a588e89d9af37b20318f277",
         "https://github.com/zortos293/Lichii/commit/09c600628a569a4b503ea9d3f45c9d13bc178353",
         "https://github.com/zortos293/Lichii/releases/tag/nightly",
-        "https://github.com/zortos293/Lichii/compare/a0bd13e247800d969a588e89d9af37b20318f277...49e5f66ed77dbe4da8801033689a131426edb552"
+        "https://github.com/zortos293/Lichii/compare/a0bd13e247800d969a588e89d9af37b20318f277...49e5f66ed77dbe4da8801033689a131426edb552",
+        "https://github.com/zortos293/Lichii/commit/7cd7b47dae2f6d31799934b75f06f7f96ee497f2"
       ],
       "eventIds": [],
       "repositories": [
@@ -7988,6 +7989,12 @@
           "type": "release",
           "identifier": "nightly",
           "url": "https://github.com/zortos293/Lichii/releases/tag/nightly"
+        },
+        {
+          "repository": "https://github.com/zortos293/lichii",
+          "type": "commit",
+          "identifier": "7cd7b47dae2f6d31799934b75f06f7f96ee497f2",
+          "url": "https://github.com/zortos293/Lichii/commit/7cd7b47dae2f6d31799934b75f06f7f96ee497f2"
         }
       ],
       "versions": [
@@ -12194,7 +12201,8 @@
         "https://github.com/superzeldalink/nx2-over-civ7/commit/fae86ea63d941b1937f51592ab258e18b1586454",
         "https://github.com/superzeldalink/nx2-over-civ7/commit/508033c7742e7fb10faab75722c1afa223232a7a",
         "https://github.com/superzeldalink/nx2-flow/releases/tag/civ7-2026-12-26",
-        "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-27"
+        "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-27",
+        "https://github.com/superzeldalink/nx2-over-civ7/commit/5fb267467b36c7d1228f642380609930b2b4ccbf"
       ],
       "eventIds": [],
       "repositories": [
@@ -12280,6 +12288,12 @@
           "type": "release",
           "identifier": "2026-12-27",
           "url": "https://github.com/superzeldalink/nx2-over-civ7/releases/tag/2026-12-27"
+        },
+        {
+          "repository": "https://github.com/superzeldalink/nx2-over-civ7",
+          "type": "commit",
+          "identifier": "5fb267467b36c7d1228f642380609930b2b4ccbf",
+          "url": "https://github.com/superzeldalink/nx2-over-civ7/commit/5fb267467b36c7d1228f642380609930b2b4ccbf"
         }
       ],
       "versions": [
@@ -16589,7 +16603,9 @@
       "sources": [
         "https://github.com/porkchopkilla/romM2NX-Switch2",
         "https://github.com/porkchopkilla/romM2NX-Switch2/commit/1e6f40433593783a182a74c7d412c9c4469b6598",
-        "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.1.0"
+        "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.1.0",
+        "https://github.com/porkchopkilla/romM2NX-Switch2/commit/43c0391a4ca0db3f83e19c454f32bb491625e93a",
+        "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -16607,10 +16623,23 @@
           "type": "release",
           "identifier": "V2.1.0",
           "url": "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.1.0"
+        },
+        {
+          "repository": "https://github.com/porkchopkilla/romm2nx-switch2",
+          "type": "commit",
+          "identifier": "43c0391a4ca0db3f83e19c454f32bb491625e93a",
+          "url": "https://github.com/porkchopkilla/romM2NX-Switch2/commit/43c0391a4ca0db3f83e19c454f32bb491625e93a"
+        },
+        {
+          "repository": "https://github.com/porkchopkilla/romm2nx-switch2",
+          "type": "release",
+          "identifier": "V2.2.0",
+          "url": "https://github.com/porkchopkilla/romM2NX-Switch2/releases/tag/V2.2.0"
         }
       ],
       "versions": [
-        "V2.1.0"
+        "V2.1.0",
+        "V2.2.0"
       ]
     },
     {
