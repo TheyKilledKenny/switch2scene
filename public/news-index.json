@@ -10189,7 +10189,8 @@
       ],
       "sources": [
         "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0",
-        "https://gitlab.com/so1anum/ns2jb"
+        "https://gitlab.com/so1anum/ns2jb",
+        "https://gitlab.com/so1anum/ns2jb/-/blob/v1.0.0/README.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -18290,11 +18291,13 @@
       "sources": [
         "https://github.com/itsneeku/sv-chain",
         "https://github.com/itsneeku/sv-chain/commit/a11f0301a885d89c52736566852874f2f3da2913",
-        "https://gitlab.com/so1anum/ns2jb"
+        "https://gitlab.com/so1anum/ns2jb",
+        "https://github.com/mhzsajan/switch2-sv-chain-esp32/commit/d5597291d3e28783d25a133c8da6ebcf67f32855"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/itsneeku/sv-chain",
+        "https://github.com/mhzsajan/switch2-sv-chain-esp32",
         "https://gitlab.com/so1anum/ns2jb"
       ],
       "events": [
@@ -18303,6 +18306,12 @@
           "type": "commit",
           "identifier": "a11f0301a885d89c52736566852874f2f3da2913",
           "url": "https://github.com/itsneeku/sv-chain/commit/a11f0301a885d89c52736566852874f2f3da2913"
+        },
+        {
+          "repository": "https://github.com/mhzsajan/switch2-sv-chain-esp32",
+          "type": "commit",
+          "identifier": "d5597291d3e28783d25a133c8da6ebcf67f32855",
+          "url": "https://github.com/mhzsajan/switch2-sv-chain-esp32/commit/d5597291d3e28783d25a133c8da6ebcf67f32855"
         }
       ],
       "versions": []

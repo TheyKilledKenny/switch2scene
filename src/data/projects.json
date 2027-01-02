@@ -12481,11 +12481,11 @@
     "author": "Solanum",
     "category": "jailbreak",
     "version": "1.0.0",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "status": "Release pubblica (sperimentale)",
     "description": "La v1.0.0 del fork semi-untethered dichiara l’avvio di kaiHEN offline da SmileBASIC 4 Full e Demo su firmware 23.0.1.",
-    "requirements": "Switch 2 con firmware 23.0.1 e SmileBASIC 4 Full o Demo; computer o telefono per la preparazione iniziale e gli aggiornamenti.",
-    "details": "Edizione semi-untethered di ns2jb. Avvio offline di kaiHEN senza host dopo la preparazione, secondo le note di rilascio. Installer, archivi di salvataggio opzionali e checksum elencati.",
+    "requirements": "Switch 2 firmware 23.0.1, SmileBASIC 4.4.9 completo o demo 4.4.6 in memoria interna; dispositivo esterno per preparazione e aggiornamenti, microSD.",
+    "details": "Edizione semi-untethered di ns2jb. Avvio offline di kaiHEN senza host dopo la preparazione, secondo le note di rilascio. Installer, archivi di salvataggio opzionali e checksum elencati. Il README della v1.0.0 precisa le versioni di SmileBASIC; la pagina indicizzata elenca installer, due salvataggi e checksum. Nessun download o collaudo effettuato.",
     "limits": "Non è un nuovo exploit kernel o un CFW persistente. Rischi per NAND e salvataggi; nessun bypass 23.5.0/23.6.0 dimostrato. Pacchetti e test indipendenti non verificati.",
     "repository": "https://gitlab.com/so1anum/ns2jb",
     "releases": "https://gitlab.com/so1anum/ns2jb/-/releases/v1.0.0",
@@ -12493,6 +12493,10 @@
       {
         "date": "2026-12-31",
         "text": "Release v1.0.0 consultata il 31 dicembre: percorso SmileBASIC 4 Full e Demo su 23.0.1, avvio senza host dopo la preparazione. Orario assoluto di pubblicazione non accertato."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Confermati nel README della v1.0.0 SmileBASIC completo 4.4.9 e demo 4.4.6; asset elencati nella pagina indicizzata, non scaricati."
       }
     ],
     "cover": "images/covers/projects/ns2jb-solanum.svg",
@@ -12882,18 +12886,22 @@
     "author": "itsneeku",
     "category": "jailbreak",
     "version": "Sorgenti del 31 dicembre 2026",
-    "status": "Ricerca sperimentale",
+    "status": "Ricerca sperimentale; prova hardware dichiarata",
     "description": "Un nuovo progetto dichiara un punto di ingresso alternativo attraverso Pokémon Scarlatto e Violetto, riutilizzando ns2jb su firmware 23.0.1.",
-    "requirements": "Pokémon Scarlatto o Violetto 4.0.0 (versione Switch 1), Switch 2 firmware 23.0.1; host Linux e hardware Wi-Fi compatibile, secondo l'autore.",
-    "details": "Nuovo punto di ingresso dichiarato tramite vulnerabilità nella comunicazione locale del gioco; riutilizza la catena ns2jb di Solanum per le fasi successive.",
+    "requirements": "Pokémon Scarlatto o Violetto 4.0.0 (versione Switch 1), Switch 2 firmware 23.0.1; host Linux e hardware Wi-Fi compatibile, secondo l'autore. Adattamento ESP32-S2: prova dichiarata con Violetto 4.0.0, firmware 23.0.1, Linux e kaiHEN 1.0.0.",
+    "details": "Nuovo punto di ingresso dichiarato tramite vulnerabilità nella comunicazione locale del gioco; riutilizza la catena ns2jb di Solanum per le fasi successive. 2 gennaio: adattamento di mhzsajan per ESP32-S2, avvio di kaiHEN dichiarato riuscito al terzo tentativo; 294,9 s per la fase misurata e 186/186 test software, non indipendenti. Nessuna release binaria verificata.",
     "limits": "Nessuna release binaria o prova indipendente di avvio completo; non è un nuovo exploit kernel, nessuna compatibilità 23.5.0/23.6.0 dimostrata. Rischi per dati, NAND e account.",
     "repository": "https://github.com/itsneeku/sv-chain",
     "releases": "https://github.com/itsneeku/sv-chain",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2027-01-01",
         "text": "Primo commit del 31 dicembre alle 22:48 UTC; sorgenti disponibili, compatibilità e avvio completo dichiarati dall'autore, nessuna release verificata."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "2 gennaio: adattamento di mhzsajan per ESP32-S2, avvio di kaiHEN dichiarato riuscito al terzo tentativo; 294,9 s per la fase misurata e 186/186 test software, non indipendenti. Nessuna release binaria verificata."
       }
     ],
     "cover": "images/covers/projects/sv-chain.svg",
