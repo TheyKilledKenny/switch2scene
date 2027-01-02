@@ -24,7 +24,8 @@
         "https://github.com/3decker/3decker-NX/releases/tag/v2.0.4",
         "https://github.com/3decker/3decker-NX/releases/tag/v2.0.8",
         "https://github.com/3decker/3decker-NX/commit/e057dd42dd0be24bfb0ebfd07028cfc7c333f8c7",
-        "https://github.com/3decker/3decker-NX/releases/tag/v2.1.0"
+        "https://github.com/3decker/3decker-NX/releases/tag/v2.1.0",
+        "https://github.com/3decker/3decker-NX/releases/tag/v2.1.7"
       ],
       "eventIds": [],
       "repositories": [
@@ -102,6 +103,12 @@
           "type": "release",
           "identifier": "v2.1.0",
           "url": "https://github.com/3decker/3decker-NX/releases/tag/v2.1.0"
+        },
+        {
+          "repository": "https://github.com/3decker/3decker-nx",
+          "type": "release",
+          "identifier": "v2.1.7",
+          "url": "https://github.com/3decker/3decker-NX/releases/tag/v2.1.7"
         }
       ],
       "versions": [
@@ -114,7 +121,8 @@
         "v2.0.3",
         "v2.0.4",
         "v2.0.8",
-        "v2.1.0"
+        "v2.1.0",
+        "v2.1.7"
       ]
     },
     {
@@ -9911,6 +9919,35 @@
         "https://github.com/cualquiercosa327/ns2-savekit"
       ],
       "events": [],
+      "versions": []
+    },
+    {
+      "file": "src/content/news/2027-01-02-ns2-whitelist-ap.md",
+      "slug": "ns2-whitelist-ap",
+      "title": "NS2 Whitelist AP: un filtro Wi-Fi locale per Switch 2",
+      "description": "Un progetto per Linux e Home Assistant crea una rete separata che consente soltanto le destinazioni autorizzate. Nessuna garanzia contro aggiornamenti o ban.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "ns2-whitelist-ap"
+      ],
+      "sources": [
+        "https://github.com/not-spectre/ns2-whitelist-ap",
+        "https://github.com/not-spectre/ns2-whitelist-ap/blob/ef10663a1454a882c6c6c356e71989f37acc49f7/README.md",
+        "https://github.com/not-spectre/ns2-whitelist-ap/commit/ef10663a1454a882c6c6c356e71989f37acc49f7"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/not-spectre/ns2-whitelist-ap"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/not-spectre/ns2-whitelist-ap",
+          "type": "commit",
+          "identifier": "ef10663a1454a882c6c6c356e71989f37acc49f7",
+          "url": "https://github.com/not-spectre/ns2-whitelist-ap/commit/ef10663a1454a882c6c6c356e71989f37acc49f7"
+        }
+      ],
       "versions": []
     },
     {

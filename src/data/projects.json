@@ -6912,15 +6912,15 @@
     "name": "3decker-NX",
     "category": "pc-accessori",
     "author": "3decker",
-    "version": "2.1.0",
+    "version": "2.1.7",
     "status": "Release pubblica",
     "description": "Fra le tre varianti Android, lo sviluppatore indica il supporto Switch 2 solo per la versione standard su Snapdragon.",
     "requirements": "Per Switch 2 occorrono la variante standard, Snapdragon con GPU Adreno compatibile e Android 13 o successivo.",
-    "details": "La versione 2.1.0 introduce un motore sperimentale per Switch 2, aggiornamento del codice dei giochi preparati, opzioni termiche e supporto agli aggiornamenti/DLC separati per Switch 1. Tre APK pubblicati; test dichiarati limitati su Galaxy Z Fold 6.",
-    "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco; le varianti Legacy, Mali e Xclipse non sono state provate nella 2.1.0. Backup dei salvataggi prima di tornare alla versione 2.0.",
+    "details": "La versione 2.1.0 introduce un motore sperimentale per Switch 2, aggiornamento del codice dei giochi preparati, opzioni termiche e supporto agli aggiornamenti/DLC separati per Switch 1. Tre APK pubblicati; test dichiarati limitati su Galaxy Z Fold 6. 2.1.7 pubblicata il 1° gennaio alle 23:02 italiane, tre APK. Preparazione FIFA 19 1.0.6, localizzazione Wii U, correzioni grafiche e crash sperimentali. Test dichiarati limitati su telefono (Mario Kart World, Super Mario Odyssey, GameCube e Wii U); FIFA 19/23, Adreno 610, Android 10, Legacy e Mali non verificati. Aggiornamenti differenziali annunciati dalla prossima versione, non disponibili come download ridotto della 2.1.7.",
+    "limits": "Legacy e Mali escludono Switch 2. Compatibilità e prestazioni dipendono dal dispositivo e dal gioco; le varianti Legacy, Mali e Xclipse non sono state provate nella 2.1.0. Backup dei salvataggi prima di tornare alla versione 2.0. La 2.1.7 non dimostra compatibilità generalizzata; non disinstallare senza backup.",
     "repository": "https://github.com/3decker/3decker-NX",
-    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.1.0",
-    "checkedAt": "2026-12-31",
+    "releases": "https://github.com/3decker/3decker-NX/releases/tag/v2.1.7",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-18",
@@ -6957,6 +6957,10 @@
       {
         "date": "2026-12-31",
         "text": "La 2.1.0 è stata pubblicata il 30 dicembre alle 19:31 UTC con tre APK (standard, Legacy e Mali). Le note riportano prove limitate su Galaxy Z Fold 6: preparazione e brevi sessioni di Mario Kart World, Donkey Kong Bananza e Kirby and the Forgotten Land – Switch 2 Edition. Legacy, Mali e Xclipse non sono stati provati; il nuovo motore rimane sperimentale. Fare una copia separata dei salvataggi prima di aggiornare o tornare alla 2.0."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "2.1.7 pubblicata il 1° gennaio alle 23:02 italiane, tre APK. Preparazione FIFA 19 1.0.6, localizzazione Wii U, correzioni grafiche e crash sperimentali. Test dichiarati limitati su telefono (Mario Kart World, Super Mario Odyssey, GameCube e Wii U); FIFA 19/23, Adreno 610, Android 10, Legacy e Mali non verificati. Aggiornamenti differenziali annunciati dalla prossima versione, non disponibili come download ridotto della 2.1.7."
       }
     ],
     "cover": "images/covers/projects/3decker-nx.svg",
@@ -13467,5 +13471,28 @@
     ],
     "cover": "images/covers/projects/ounce-devkit.svg",
     "coverAlt": "ounce-devkit — Toolchain per Switch 2"
+  },
+  {
+    "slug": "ns2-whitelist-ap",
+    "name": "NS2 Whitelist AP",
+    "author": "not-spectre",
+    "category": "pc-accessori",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Punto di accesso Wi-Fi locale per isolare il traffico della console e consentire le destinazioni autorizzate.",
+    "requirements": "Host Linux con Docker oppure Home Assistant OS; Ethernet e interfaccia Wi-Fi libera. Switch 1/2 dichiarate; firmware numerico non indicato.",
+    "details": "Filtro predefinito restrittivo con dnsmasq e nftables; isolamento LAN e IPv6, risposta locale al controllo di connettività. Il 2 gennaio il commit aggiorna i metadati del componente a 1.0.1; nessuna release GitHub elencata.",
+    "limits": "Sorgenti, nessun test indipendente del traffico o dei guasti. Nessuna garanzia contro aggiornamenti, ban o connessioni a reti differenti.",
+    "repository": "https://github.com/not-spectre/ns2-whitelist-ap",
+    "releases": "https://github.com/not-spectre/ns2-whitelist-ap",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Repository pubblico; versione 1.0.1 nei metadati del componente, nessuna release GitHub elencata."
+      }
+    ],
+    "cover": "images/covers/projects/ns2-whitelist-ap.svg",
+    "coverAlt": "NS2 Whitelist AP — Filtro di rete locale"
   }
 ]
