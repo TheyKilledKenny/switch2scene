@@ -11752,23 +11752,27 @@
     "category": "emulatori",
     "name": "Retro Online",
     "author": "Badger-projects",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "status": "Release pubblica",
     "description": "Frontend libretro con libreria, salvataggi, Game Link e netplay per sistemi compatibili.",
     "requirements": "Switch 2 con kaiHEN o Switch 1 con Atmosphere e hbmenu; Dolphin NX separato per GameCube; giochi propri.",
-    "details": "N64 su Switch 2 tramite JIT; MTP USB e FTP, profili per sistema e salvataggi.",
-    "limits": "Funzionalità variabili per core. FTP anonimo; nessun test indipendente o firmware numerico verificato.",
+    "details": "N64 su Switch 2 tramite JIT; MTP USB e FTP, profili per sistema e salvataggi. 1.1.0, pubblicata il 2 gennaio alle 01:23 italiane: RetroAchievements offline con cache e sincronizzazione tramite ACH Sync 1.0.0 (Windows MTP o Linux con SD montata), obiettivi con immagini, fino a quattro giocatori locali nei sistemi compatibili e N64 anche su Switch 1. API GitHub conferma NRO/ZIP per entrambe le console e checksum; ACH Sync distribuito separatamente. Nessun test indipendente o nuovo firmware numerico verificato; credito hardcore subordinato all'approvazione del client.",
+    "limits": "Funzionalità variabili per core. FTP anonimo; nessun test indipendente o firmware numerico verificato. Obiettivi non supportati per tutti i sistemi; token Connect API in chiaro nella configurazione.",
     "repository": "https://github.com/Badger-projects/Retro-Online",
-    "releases": "https://github.com/Badger-projects/Retro-Online/releases/tag/v1.0.1",
+    "releases": "https://github.com/Badger-projects/Retro-Online/releases/tag/v1.1.0",
     "history": [
       {
         "date": "2026-12-30",
         "text": "1.0.1: accesso alle catture della microSD via MTP; NRO e ZIP per entrambe le console."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "1.1.0, pubblicata il 2 gennaio alle 01:23 italiane: RetroAchievements offline con cache e sincronizzazione tramite ACH Sync 1.0.0 (Windows MTP o Linux con SD montata), obiettivi con immagini, fino a quattro giocatori locali nei sistemi compatibili e N64 anche su Switch 1. API GitHub conferma NRO/ZIP per entrambe le console e checksum; ACH Sync distribuito separatamente. Nessun test indipendente o nuovo firmware numerico verificato; credito hardcore subordinato all'approvazione del client."
       }
     ],
     "cover": "images/covers/projects/retro-online.svg",
     "coverAlt": "Retro Online — Frontend multiconsole",
-    "checkedAt": "2026-12-30"
+    "checkedAt": "2027-01-02"
   },
   {
     "slug": "sons-of-sparta-nx2",
