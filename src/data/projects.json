@@ -6706,19 +6706,27 @@
     "name": "kaiHEN Tools",
     "category": "homebrew",
     "author": "Pyro1992",
-    "version": "0.2.2",
-    "status": "Release sperimentale",
-    "description": "La prima versione pubblica dell’overlay di Pyro1992 gestisce il trasferimento USB e il riavvio dei singoli plugin.",
-    "requirements": "Ultrahand per Switch 2 in sviluppo e build di kaiHEN con gestione dei plugin.",
-    "details": "Mostra lo stato dei plugin, controlla MTP e permette il riavvio dei componenti compatibili.",
-    "limits": "Interfaccia tedesca. Compatibilità legata alle build sperimentali, firmware numerico non indicato.",
+    "version": "0.2.3",
+    "status": "Release pubblica; fork inglese disponibile",
+    "description": "Pannello Ultrahand per gestire plugin kaiHEN e trasferimento USB; la 0.2.3 corregge blocchi e spegnimenti accidentali.",
+    "requirements": "kaiHEN con supporto alle azioni sui plugin e Ultrahand per Switch 2; sys-haze per MTP. Il fork inglese è dichiarato provato con kaiHEN 1.0.0.",
+    "details": "Stato, riavvio e avvio/arresto dei plugin; richieste in background e azioni serializzate nella 0.2.3. Variante inglese di DaanVanHorssen senza nuove funzioni.",
+    "limits": "Non riavvia l'intero kaiHEN. Firmware numerico della prova del fork non dichiarato; test indipendenti assenti. Compatibilità soggetta alle build.",
     "repository": "https://github.com/Pyro1992/kaihen-tools",
-    "releases": "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.2",
-    "checkedAt": "2026-12-19",
+    "releases": "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.3",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-18",
         "text": "Mostra lo stato dei plugin, controlla MTP e permette il riavvio dei componenti compatibili."
+      },
+      {
+        "date": "2026-12-23",
+        "text": "0.2.3: interrogazioni in background e protezione nx-ovlloader."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Fork inglese 0.2.3-english disponibile, modifiche solo all'interfaccia; prova hardware dichiarata."
       }
     ],
     "cover": "images/covers/projects/kaihen-tools.svg",

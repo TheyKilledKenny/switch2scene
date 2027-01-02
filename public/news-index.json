@@ -6590,8 +6590,8 @@
     {
       "file": "src/content/news/2026-12-19-kaihen-tools.md",
       "slug": "kaihen-tools",
-      "title": "kaiHEN Tools porta i comandi dei plugin nel pannello di gioco",
-      "description": "La prima versione pubblica dell’overlay di Pyro1992 gestisce il trasferimento USB e il riavvio dei singoli plugin.",
+      "title": "kaiHEN Tools 0.2.3: pannello più stabile e un fork in inglese",
+      "description": "L'overlay per gestire i plugin evita blocchi e spegnimenti accidentali del menu. Il fork inglese mantiene le funzioni dell'originale.",
       "date": "2026-12-19",
       "category": "homebrew",
       "projects": [
@@ -6599,10 +6599,14 @@
       ],
       "sources": [
         "https://github.com/Pyro1992/kaihen-tools",
-        "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.2"
+        "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.2",
+        "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.3",
+        "https://github.com/DaanVanHorssen/kaihen-tools-english/releases/tag/v0.2.3-english",
+        "https://github.com/DaanVanHorssen/kaihen-tools-english"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/daanvanhorssen/kaihen-tools-english",
         "https://github.com/pyro1992/kaihen-tools"
       ],
       "events": [
@@ -6611,10 +6615,24 @@
           "type": "release",
           "identifier": "v0.2.2",
           "url": "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.2"
+        },
+        {
+          "repository": "https://github.com/pyro1992/kaihen-tools",
+          "type": "release",
+          "identifier": "v0.2.3",
+          "url": "https://github.com/Pyro1992/kaihen-tools/releases/tag/v0.2.3"
+        },
+        {
+          "repository": "https://github.com/daanvanhorssen/kaihen-tools-english",
+          "type": "release",
+          "identifier": "v0.2.3-english",
+          "url": "https://github.com/DaanVanHorssen/kaihen-tools-english/releases/tag/v0.2.3-english"
         }
       ],
       "versions": [
-        "v0.2.2"
+        "v0.2.2",
+        "v0.2.3",
+        "v0.2.3-english"
       ]
     },
     {
