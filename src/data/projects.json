@@ -3900,14 +3900,14 @@
     "name": "SeedSwap",
     "author": "Hinoaaaaaf212",
     "category": "loaders",
-    "version": "2.0.0",
-    "status": "Disponibile",
+    "version": "2.1.0",
+    "status": "Release pubblica",
     "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
     "requirements": "Firmware 23.0.1 secondo README; kaiHEN 1.0.0 o successivo, oppure 20261201.1. Solo contenuti propri.",
-    "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC. 2.0.0: compatibilità kaiHEN 1.0.0, pacchetti NSD e raccolte di più giochi, correzioni per avvio e salvataggi; successivo merge per automatizzare la scelta della firma nel menu HOME, ancora nei sorgenti.",
-    "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente.",
+    "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC. 2.0.0: compatibilità kaiHEN 1.0.0, pacchetti NSD e raccolte di più giochi, correzioni per avvio e salvataggi; successivo merge per automatizzare la scelta della firma nel menu HOME, ancora nei sorgenti. 2.1.0: selezione automatica del titolo di appoggio, DLC NSD anche in libreria, controlli USB preliminari e correzione Jamboree Switch 2 Edition.",
+    "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente. 2.1.0: modi alternativi possono utilizzare nuovi salvataggi e disabilitare mod; nessun test indipendente.",
     "repository": "https://github.com/Hinoaaaaaf212/SeedSwap",
-    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v2.0.0",
+    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v2.1.0",
     "history": [
       {
         "date": "2026-12-18",
@@ -3940,6 +3940,10 @@
       {
         "date": "2027-01-02",
         "text": "2.0.0: compatibilità kaiHEN 1.0.0, pacchetti NSD e raccolte di più giochi, correzioni per avvio e salvataggi; successivo merge per automatizzare la scelta della firma nel menu HOME, ancora nei sorgenti."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "2.1.0: selezione automatica del titolo di appoggio, DLC NSD anche in libreria, controlli USB preliminari e correzione Jamboree Switch 2 Edition."
       }
     ],
     "checkedAt": "2027-01-02",
@@ -11853,19 +11857,23 @@
     "name": "Cemu-nx",
     "author": "NaGaa95",
     "category": "emulatori",
-    "version": "1.3.7",
-    "checkedAt": "2026-12-30",
+    "version": "1.3.8",
+    "checkedAt": "2027-01-02",
     "status": "Release pubblica",
     "description": "Fork per emulare Wii U su Nintendo Switch e Switch 2.",
     "requirements": "Ambiente homebrew compatibile su Switch 2; copie personali dei giochi e file richiesti dall'emulatore. Firmware minimo non dichiarato nelle note.",
-    "details": "Correzioni di memoria su Switch 2, blocchi e texture; ricostruzione delle cache shader. Mesa 26.3.3, LSFG 4 con Lossless Scaling 3.3 o successivo e supporto USB su Switch 2.",
+    "details": "Correzioni di memoria su Switch 2, blocchi e texture; ricostruzione delle cache shader. Mesa 26.3.3, LSFG 4 con Lossless Scaling 3.3 o successivo e supporto USB su Switch 2. 1.3.8: gestione Wii Remote, controlli locali separati, indicatore FPS/risoluzione e rimozione CPU Boost su Switch 2.",
     "limits": "Asset NRO Switch e Switch 2 elencati nella release ufficiale; compatibilità e prestazioni non testate indipendentemente.",
     "repository": "https://github.com/NaGaa95/Cemu-nx",
-    "releases": "https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7",
+    "releases": "https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.8",
     "history": [
       {
         "date": "2026-12-30",
         "text": "1.3.7: Correzioni di memoria su Switch 2, blocchi e texture; ricostruzione delle cache shader."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "1.3.8: gestione Wii Remote, controlli locali separati, indicatore FPS/risoluzione e rimozione CPU Boost su Switch 2."
       }
     ],
     "cover": "images/covers/projects/cemu-nagaa-nx.svg",
@@ -12465,15 +12473,15 @@
     "name": "NX2-Cheat",
     "category": "modding",
     "author": "yunwo-newbee",
-    "version": "1.0.0 (sorgenti)",
-    "status": "In sviluppo",
+    "version": "1.2.0",
+    "status": "Release pubblica",
     "description": "Il modulo cheat diventa un progetto autonomo con overlay Ultrahand, plugin kaiHEN e supporto ai giochi a 64 bit avviati con un host compatibile.",
-    "requirements": "kaiHEN 1.0.0 con interfaccia henAddGameModules, Ultrahand e host compatibile; il README indica un fork nx2-flow. Riferimento scena: firmware 23.0.1, non confermato un firmware superiore.",
-    "details": "Formati TXT Atmosphère/Lichii e SFCE. Il modulo helper opera nel processo del gioco e l’overlay consente di gestire le voci disponibili.",
-    "limits": "Scansione valori e puntatori non ancora migrata; vecchi riferimenti ai moduli possono fallire. Nessun pacchetto di release o test indipendente verificato. Modifiche alla memoria possono causare crash o perdita di progressi; evitare il gioco online.",
+    "requirements": "kaiHEN 1.0.0, Ultrahand Overlay per Switch 2 e plugin NX2-Cheat 1.1.1+; giochi 64 bit compatibili. Firmware numerico non verificato.",
+    "details": "Formati TXT Atmosphère/Lichii e SFCE. Il modulo helper opera nel processo del gioco e l’overlay consente di gestire le voci disponibili. 1.2.0: supporto trainer TalNX2, ricerca valori, diagnostica e interfaccia inglese/cinese; aggiornamento parziale con plugin precedente.",
+    "limits": "Richiede Ultrahand e plugin preesistente 1.1.1+, non inclusi nel pacchetto. Test hardware dichiarato, non indipendente; modifiche alla memoria possono causare crash o perdita di progressi. Uso offline.",
     "repository": "https://github.com/yunwo-newbee/NX2-Cheat",
-    "releases": "https://github.com/yunwo-newbee/NX2-Cheat",
-    "checkedAt": "2026-12-31",
+    "releases": "https://github.com/yunwo-newbee/NX2-Cheat/releases/tag/v1.2.0",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-31",
@@ -12482,6 +12490,10 @@
       {
         "date": "2026-12-31",
         "text": "Commit 31/12 06:44 UTC: numerazione overlay ripristinata a 1.0.0, 1.1.0 in attesa di test locali; nessuna nuova release."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "1.2.0: supporto trainer TalNX2, ricerca valori, diagnostica e interfaccia inglese/cinese; aggiornamento parziale con plugin precedente."
       }
     ],
     "cover": "images/covers/projects/nx2-cheat.svg",
@@ -12985,14 +12997,14 @@
     "name": "KaiHEN Game Installer",
     "author": "artjsalina5",
     "category": "loaders",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "status": "Release pubblica",
     "description": "Gestione di copie personali e collegamenti homebrew; riconoscimento NSD migliorato nella 1.1.5, NRO elencato.",
     "requirements": "Firmware 23.0.1 e kaiHEN 1.0.0 secondo l'autore; contenuti propri.",
-    "details": "La 1.1.5 riconosce identificativi e formati NSD, cerca le copie in più cartelle e riconosce configurazioni SeedSwap. Interfaccia aggiornata; lettore NSD integrato come submodule.",
+    "details": "La 1.1.5 riconosce identificativi e formati NSD, cerca le copie in più cartelle e riconosce configurazioni SeedSwap. Interfaccia aggiornata; lettore NSD integrato come submodule. 1.1.6: NRO elencato; sorgenti con rimozione installazioni in background, diagnostica avvio e DLC NSD.",
     "limits": "NRO elencato, non collaudato indipendentemente. Le cartelle già estratte non sono installabili nella HOME; limiti NSD via USB e DLC integrati della 1.1.0 non riconfermati. Rischi per console e account.",
     "repository": "https://github.com/artjsalina5/kaihen-game-installer",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2027-01-01",
@@ -13001,11 +13013,15 @@
       {
         "date": "2027-01-01",
         "text": "Release 1.1.5 pubblicata alle 15:57 CET con kgi.nro elencato, riconoscimento NSD e configurazioni SeedSwap; test indipendenti non confermati."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "1.1.6: NRO elencato; sorgenti con rimozione installazioni in background, diagnostica avvio e DLC NSD."
       }
     ],
     "cover": "images/covers/projects/kaihen-game-installer.svg",
     "coverAlt": "KaiHEN Game Installer — Gestione backup e homebrew",
-    "releases": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.5"
+    "releases": "https://github.com/artjsalina5/kaihen-game-installer/releases/tag/v1.1.6"
   },
   {
     "slug": "jksv-bacan",
@@ -13562,7 +13578,7 @@
     "name": "DreamNX2",
     "author": "amariscalc",
     "category": "emulatori",
-    "version": "Sorgenti e build CI sperimentali",
+    "version": "",
     "status": "Sperimentale",
     "description": "Il port di Superdream combina un emulatore GBA e un pannello grafico sperimentale; l'ultima modifica aggiunge modelli animati alla scena.",
     "requirements": "Switch 2 già abilitata alle app homebrew; copie proprie dei giochi GBA. Per gli esperimenti grafici servono risorse locali autorizzate e la specifica edizione inglese di Pokémon Smeraldo. Firmware non indicato.",
@@ -13577,6 +13593,7 @@
       }
     ],
     "cover": "images/covers/projects/dreamnx2.svg",
-    "coverAlt": "DreamNX2 — Emulazione GBA e scene 3D"
+    "coverAlt": "DreamNX2 — Emulazione GBA e scene 3D",
+    "releases": "https://github.com/amariscalc/DreamNX2"
   }
 ]

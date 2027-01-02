@@ -5,12 +5,12 @@ description: "Tre release di NaGaa95 aggiornano Mesa e introducono dischi USB e 
 date: "2026-12-30"
 category: emulatori
 projects: ["dolphin-nagaa-nx","cemu-nagaa-nx","vita3k-nagaa-nx","drasticds-nx"]
-sources: ["https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7","https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872","https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7"]
+sources: ["https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7","https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872","https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.8"]
 cover: "images/covers/news/nagaa95-emulatori-usb-lsfg4.svg"
 coverAlt: "Dolphin, Cemu e Vita3K — USB e LSFG 4"
 ---
 
-Il 30 dicembre NaGaa95 ha pubblicato tre aggiornamenti dei suoi fork per Switch e Switch 2. Sono progetti distinti dai port Dolphin-NX2 e Cemu-NX2 NAS di altri sviluppatori. Le note originali indicano Mesa 26.3.3 per Horizon SDK, il modello di generazione di fotogrammi LSFG 4 (richiede Lossless Scaling 3.3 o successivo) e dischi USB su Switch 2, nei formati FAT32, exFAT e NTFS.
+Dolphin, Cemu e Vita3K sono emulatori rispettivamente di GameCube/Wii, Wii U e PlayStation Vita, programmi per riprodurre giochi di altre console. Il 30 dicembre NaGaa95 ha pubblicato tre aggiornamenti dei suoi fork per Switch e Switch 2. Sono progetti distinti dai port Dolphin-NX2 e Cemu-NX2 NAS di altri sviluppatori. Le note originali indicano Mesa 26.3.3 per Horizon SDK, il modello di generazione di fotogrammi LSFG 4 (richiede Lossless Scaling 3.3 o successivo) e dischi USB su Switch 2, nei formati FAT32, exFAT e NTFS.
 
 ## Le tre release
 
@@ -31,3 +31,13 @@ Cemu e Vita3K documentano esplicitamente kaiHEN per Switch 2. Le note non indica
 Una modifica successiva alle note della 1.5.3 imposta Drako3D come scelta iniziale su Switch 2, al posto di Vulkan. Il codice conserva le impostazioni grafiche già selezionate dall'utente. Non è confermato che la modifica faccia parte del NRO della 1.5.3 né un vantaggio prestazionale misurato.
 
 [Fonte 1](https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7)
+
+## Aggiornamento del 2 gennaio 2027 — Cemu-nx 1.3.8
+
+Cemu-nx è l'emulatore che permette di eseguire giochi Wii U su Switch e Switch 2 tramite software non ufficiale. La versione 1.3.8, uscita alle 03:51 italiane, migliora la gestione dei controller Wii Remote e consente di usare i controlli integrati e il primo controller senza fili come due giocatori distinti. Si può associare il pulsante HOME e, su Switch 2, visualizzare risoluzione e fotogrammi al secondo.
+
+### Approfondimento tecnico
+
+I Wii Remote partono senza MotionPlus fino alla richiesta del gioco, come sulla Wii U: l'autore ritiene che ciò possa risolvere il multiplayer di Mario Party 10, ma non lo conferma con un test. L'opzione CPU Boost è stata rimossa su Switch 2; viene indicato Ounce-clk, uno strumento per regolare le frequenze, come alternativa. Entrambi i file NRO sono elencati. Il firmware minimo e le prestazioni su console non sono stati verificati indipendentemente. Necessari ambiente homebrew e copie personali dei giochi.
+
+[Release 1.3.8](https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.8)
