@@ -13891,6 +13891,35 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-02-ounce-kvm.md",
+      "slug": "ounce-kvm",
+      "title": "Ounce KVM: controllare Switch 2 dal browser, senza hardware esterno",
+      "description": "Un plugin sperimentale per kaiHEN ospita un controller virtuale e una pagina di controllo sulla console. Solo avvio e servizio web verificati dall'autore su hardware.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "ounce-kvm"
+      ],
+      "sources": [
+        "https://github.com/stevSTANY/Ounce-KVM",
+        "https://github.com/stevSTANY/Ounce-KVM/commit/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d",
+        "https://github.com/stevSTANY/Ounce-KVM/blob/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/stevstany/ounce-kvm"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "commit",
+          "identifier": "1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/commit/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-29-ounce-locale.md",
       "slug": "ounce-locale",
       "title": "Ounce Locale Switcher cambia la lingua di un singolo gioco su Switch 2",
@@ -13972,6 +14001,35 @@
         "0.0.4",
         "0.0.5"
       ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-ounce-pack.md",
+      "slug": "ounce-pack",
+      "title": "Ounce-Pack 0.2.0 riunisce gli strumenti per kaiHEN",
+      "description": "Una raccolta non ufficiale per organizzare e aggiornare homebrew e plugin sulla microSD. Non include il metodo di accesso iniziale a kaiHEN.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "ounce-pack"
+      ],
+      "sources": [
+        "https://github.com/stevSTANY/Ounce-Pack",
+        "https://github.com/stevSTANY/Ounce-Pack/commit/110c1e4ac619156164724ed773f56996aa33f2d9",
+        "https://github.com/stevSTANY/Ounce-Pack/blob/110c1e4ac619156164724ed773f56996aa33f2d9/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/stevstany/ounce-pack"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/stevstany/ounce-pack",
+          "type": "commit",
+          "identifier": "110c1e4ac619156164724ed773f56996aa33f2d9",
+          "url": "https://github.com/stevSTANY/Ounce-Pack/commit/110c1e4ac619156164724ed773f56996aa33f2d9"
+        }
+      ],
+      "versions": []
     },
     {
       "file": "src/content/news/2026-12-19-ounce-rust.md",
