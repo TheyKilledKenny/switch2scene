@@ -13686,5 +13686,32 @@
     ],
     "cover": "images/covers/projects/ounce2deck.svg",
     "coverAlt": "Ounce2Deck — Controller Nintendo su SteamOS"
+  },
+  {
+    "slug": "switch2-game-vault",
+    "name": "Game Vault",
+    "author": "flex36ty; fork xbcyl813",
+    "category": "homebrew",
+    "version": "0.4.5",
+    "status": "Release pubblica",
+    "description": "Backup e ripristino di contenuti propri e salvataggi, trasferimenti locali e su server personale.",
+    "requirements": "Switch 2 già predisposta per homebrew; ambiente kaiHEN specifico documentato dall'upstream. Firmware numerico e compatibilità kaiHEN 1.0.0 non verificati.",
+    "details": "Upstream 0.4.5 del 19 novembre: correzione metadati aggiornamento. Fork personale del 1° gennaio 2027: schema 3 sperimentale per backup dei componenti del titolo; compilazione e test host dichiarati, nessuna release del fork verificata.",
+    "limits": "Non ripristina licenze Nintendo; collaudo completo del backup e ripristino su console non confermato. Usare contenuti propri e mantenere copie separate.",
+    "repository": "https://github.com/flex36ty/switch2-gamevault",
+    "releases": "https://github.com/flex36ty/switch2-gamevault/releases/tag/v0.4.5",
+    "history": [
+      {
+        "date": "2026-11-19",
+        "text": "0.4.5: fix metadati aggiornamento, NRO e ZIP elencati; backup avviato, completamento e ripristino non confermati."
+      },
+      {
+        "date": "2027-01-01",
+        "text": "Fork xbcyl813: schema 3 sperimentale, test host dichiarati; verifica su console pendente, nessuna release."
+      }
+    ],
+    "checkedAt": "2027-01-02",
+    "cover": "images/covers/projects/switch2-game-vault.svg",
+    "coverAlt": "Game Vault — Backup e salvataggi su Switch 2"
   }
 ]

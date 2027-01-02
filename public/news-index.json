@@ -19275,6 +19275,45 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-02-switch2-game-vault.md",
+      "slug": "switch2-game-vault",
+      "title": "Game Vault: un ramo sperimentale estende i backup dei giochi propri",
+      "description": "Un fork personale studia backup più completi di giochi, aggiornamenti e contenuti aggiuntivi; il ripristino su console è ancora da verificare.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "switch2-game-vault"
+      ],
+      "sources": [
+        "https://github.com/flex36ty/switch2-gamevault",
+        "https://github.com/flex36ty/switch2-gamevault/releases/tag/v0.4.5",
+        "https://github.com/xbcyl813/switch2-gamevault",
+        "https://github.com/xbcyl813/switch2-gamevault/commit/a523f8eb741da07ababf4d978492741a74b6ce4e"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/flex36ty/switch2-gamevault",
+        "https://github.com/xbcyl813/switch2-gamevault"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/flex36ty/switch2-gamevault",
+          "type": "release",
+          "identifier": "v0.4.5",
+          "url": "https://github.com/flex36ty/switch2-gamevault/releases/tag/v0.4.5"
+        },
+        {
+          "repository": "https://github.com/xbcyl813/switch2-gamevault",
+          "type": "commit",
+          "identifier": "a523f8eb741da07ababf4d978492741a74b6ce4e",
+          "url": "https://github.com/xbcyl813/switch2-gamevault/commit/a523f8eb741da07ababf4d978492741a74b6ce4e"
+        }
+      ],
+      "versions": [
+        "v0.4.5"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-28-switch2-input-display.md",
       "slug": "switch2-input-display",
       "title": "Switch2 Input Display mostra in diretta sul PC i tasti premuti sul pad",
