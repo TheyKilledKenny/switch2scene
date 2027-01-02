@@ -10287,7 +10287,7 @@
       "file": "src/content/news/2026-12-27-ns2dock.md",
       "slug": "ns2dock",
       "title": "NS2Dock controlla i pacchetti NUP prima del trasferimento dal Mac",
-      "description": "NS2Dock riunisce in un’app per Mac il controllo degli archivi e il trasferimento verso Switch 2. La versione 1.1.1 avvisa se un pacchetto contiene solo un aggiornamento e manca il gioco base.",
+      "description": "NS2Dock è un'app per Mac che gestisce file, giochi e homebrew di Switch 2; il nuovo codice estende il collegamento USB a più funzioni.",
       "date": "2026-12-27",
       "category": "pc-accessori",
       "projects": [
@@ -10296,7 +10296,8 @@
       "sources": [
         "https://github.com/Tiomehsh/NS2Dock",
         "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1",
-        "https://github.com/Tiomehsh/NS2Dock/commit/7d7f6a1052667d0173a62fd59c3f347ae75d7b52"
+        "https://github.com/Tiomehsh/NS2Dock/commit/7d7f6a1052667d0173a62fd59c3f347ae75d7b52",
+        "https://github.com/Tiomehsh/NS2Dock/commit/a263ed8cadb171c5413b4f01d7231dd63a2cda82"
       ],
       "eventIds": [],
       "repositories": [
@@ -10314,6 +10315,12 @@
           "type": "commit",
           "identifier": "7d7f6a1052667d0173a62fd59c3f347ae75d7b52",
           "url": "https://github.com/Tiomehsh/NS2Dock/commit/7d7f6a1052667d0173a62fd59c3f347ae75d7b52"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/ns2dock",
+          "type": "commit",
+          "identifier": "a263ed8cadb171c5413b4f01d7231dd63a2cda82",
+          "url": "https://github.com/Tiomehsh/NS2Dock/commit/a263ed8cadb171c5413b4f01d7231dd63a2cda82"
         }
       ],
       "versions": [
@@ -13332,7 +13339,7 @@
       "file": "src/content/news/2026-12-31-nx2vision.md",
       "slug": "nx2vision",
       "title": "NX2Vision: un Vision Pro e un iPhone per giocare in due",
-      "description": "Un'estensione sperimentale di NX2Apple trasmette audio, video e comandi in rete locale. Il progetto è una preview dei sorgenti, senza app pronta.",
+      "description": "Il servizio complementare di NX2Vision sperimenta stanze persistenti, chat e passaggio tra giochi su host Apple compatibili.",
       "date": "2026-12-31",
       "category": "pc-accessori",
       "projects": [
@@ -13344,11 +13351,13 @@
         "https://github.com/gydisme/NX2Vision/blob/visionos/README.md",
         "https://github.com/LNPANDY/NX2Apple/commit/8d13f1071af87a2a6fd60fc5b91427953b451b43",
         "https://github.com/gydisme/NX2Vision/pull/1",
-        "https://github.com/gydisme/NX2Vision/commit/66b02d5b7d294f9e312e9954faf8cc6839b4cca3"
+        "https://github.com/gydisme/NX2Vision/commit/66b02d5b7d294f9e312e9954faf8cc6839b4cca3",
+        "https://github.com/gydisme/NX2Vision-remote-play/commit/4dae3b30cee88f03eda8c886b55a70817f5e180d"
       ],
       "eventIds": [],
       "repositories": [
         "https://github.com/gydisme/nx2vision",
+        "https://github.com/gydisme/nx2vision-remote-play",
         "https://github.com/lnpandy/nx2apple"
       ],
       "events": [
@@ -13375,6 +13384,12 @@
           "type": "commit",
           "identifier": "66b02d5b7d294f9e312e9954faf8cc6839b4cca3",
           "url": "https://github.com/gydisme/NX2Vision/commit/66b02d5b7d294f9e312e9954faf8cc6839b4cca3"
+        },
+        {
+          "repository": "https://github.com/gydisme/nx2vision-remote-play",
+          "type": "commit",
+          "identifier": "4dae3b30cee88f03eda8c886b55a70817f5e180d",
+          "url": "https://github.com/gydisme/NX2Vision-remote-play/commit/4dae3b30cee88f03eda8c886b55a70817f5e180d"
         }
       ],
       "versions": []
@@ -14077,7 +14092,7 @@
       "file": "src/content/news/2027-01-02-ounce-kvm.md",
       "slug": "ounce-kvm",
       "title": "Ounce KVM: controllare Switch 2 dal browser, senza hardware esterno",
-      "description": "La pre-release 0.3.2 del plugin kaiHEN aggiunge l'audio del gioco e del menu HOME nel browser, immagini automatiche e aggiornamenti più pratici.",
+      "description": "Ounce KVM 0.5.2 aggiunge un comando separato per usare il touchscreen della console dal browser, oltre ad audio e video remoti.",
       "date": "2027-01-02",
       "category": "homebrew",
       "projects": [
@@ -14091,7 +14106,9 @@
         "https://github.com/stevSTANY/Ounce-KVM/commit/f731b4e3763e93f3a1d57b6e830d1a5e94246bc8",
         "https://github.com/stevSTANY/Ounce-KVM/commit/99de8720d7dc427be12eb8f39aa1e3ca7056b67a",
         "https://github.com/stevSTANY/Ounce-KVM/commit/bd371d1bbb4bf8da70293e13181f93b253bae91f",
-        "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.3.2"
+        "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.3.2",
+        "https://github.com/stevSTANY/Ounce-KVM/commit/3253685f94b36543f3fe2149e1aba47864d389b5",
+        "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.5.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -14133,11 +14150,24 @@
           "type": "release",
           "identifier": "0.3.2",
           "url": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.3.2"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "commit",
+          "identifier": "3253685f94b36543f3fe2149e1aba47864d389b5",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/commit/3253685f94b36543f3fe2149e1aba47864d389b5"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "release",
+          "identifier": "0.5.2",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.5.2"
         }
       ],
       "versions": [
         "0.2.0",
-        "0.3.2"
+        "0.3.2",
+        "0.5.2"
       ]
     },
     {
@@ -14391,7 +14421,7 @@
       "file": "src/content/news/2026-12-07-ounce2nx-giochi-switch2-su-switch1.md",
       "slug": "ounce2nx-giochi-switch2-su-switch1",
       "title": "Ounce2NX: giochi Switch 2 sulla prima Switch? Il runtime sperimentale",
-      "description": "La release 0.1.1 adatta codice, servizi e shader per alcuni giochi, ma la compatibilità resta limitata.",
+      "description": "La release 0.1.8.1 migliora la grafica e la stabilità di alcuni giochi Switch 2 adattati alla prima Switch modificata.",
       "date": "2026-12-07",
       "category": "porting",
       "projects": [
@@ -14437,7 +14467,8 @@
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8",
         "https://github.com/traumzip/Ounce2NX/commit/78c3e2592fcfd89702694bae2733370a9336b427",
         "https://github.com/stylesp2/Ounce2NX-mouse/commit/6a8cf77c75c96ddbe258d0f63eae17371dc5775e",
-        "https://github.com/stylesp2/Ounce2NX-mouse/commit/b0da1c287cfc7a01da9320eda50285116984952c"
+        "https://github.com/stylesp2/Ounce2NX-mouse/commit/b0da1c287cfc7a01da9320eda50285116984952c",
+        "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -14640,6 +14671,12 @@
           "type": "commit",
           "identifier": "b0da1c287cfc7a01da9320eda50285116984952c",
           "url": "https://github.com/stylesp2/Ounce2NX-mouse/commit/b0da1c287cfc7a01da9320eda50285116984952c"
+        },
+        {
+          "repository": "https://github.com/traumzip/ounce2nx",
+          "type": "release",
+          "identifier": "v0.1.8.1",
+          "url": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8.1"
         }
       ],
       "versions": [
@@ -14653,6 +14690,7 @@
         "v0.1.6.3",
         "v0.1.8",
         "v0.1.8-r3",
+        "v0.1.8.1",
         "vPKP1.1",
         "vPKP1.3.2"
       ]
@@ -17018,7 +17056,7 @@
       "file": "src/content/news/2026-12-27-rpynx-switch2.md",
       "slug": "rpynx-switch2",
       "title": "Un nuovo port di Ren’Py per Switch 2 punta alle visual novel a 1080p",
-      "description": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione.",
+      "description": "Il port di Ren’Py per le visual novel su Switch 2 aggiunge sei temi e ottimizza la visualizzazione di immagini e video nei sorgenti.",
       "date": "2026-12-27",
       "category": "porting",
       "projects": [
@@ -17031,7 +17069,9 @@
         "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0",
         "https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b",
         "https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce",
-        "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1"
+        "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1",
+        "https://github.com/Tiomehsh/rpynx-switch2/commit/e9005f6695caa9672affbd2fdd2720c9d29e5aaa",
+        "https://github.com/Tiomehsh/rpynx-switch2/commit/79cdae4ce6f951abc83a34f722d8b995dc30cc9d"
       ],
       "eventIds": [],
       "repositories": [
@@ -17073,6 +17113,18 @@
           "type": "release",
           "identifier": "v1.1.1",
           "url": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/rpynx-switch2",
+          "type": "commit",
+          "identifier": "e9005f6695caa9672affbd2fdd2720c9d29e5aaa",
+          "url": "https://github.com/Tiomehsh/rpynx-switch2/commit/e9005f6695caa9672affbd2fdd2720c9d29e5aaa"
+        },
+        {
+          "repository": "https://github.com/tiomehsh/rpynx-switch2",
+          "type": "commit",
+          "identifier": "79cdae4ce6f951abc83a34f722d8b995dc30cc9d",
+          "url": "https://github.com/Tiomehsh/rpynx-switch2/commit/79cdae4ce6f951abc83a34f722d8b995dc30cc9d"
         }
       ],
       "versions": [

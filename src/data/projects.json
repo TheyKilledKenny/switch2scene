@@ -2860,15 +2860,15 @@
     "name": "Ounce2NX",
     "author": "traumzip",
     "category": "porting",
-    "version": "0.1.8",
+    "version": "0.1.8.1",
     "checkedAt": "2027-01-02",
     "status": "Release sperimentale",
-    "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
+    "description": "La release 0.1.8.1 migliora la grafica e la stabilità di alcuni giochi Switch 2 adattati alla prima Switch modificata.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
-    "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco. 0.1.4: Nuova regolazione del dettaglio delle texture per Pokopia, Fast Fusion e Mario Tennis Fever; estrazione shader RE Engine e Unreal Engine; ottimizzazioni di rendering e latenza per Mario Tennis Fever.",
+    "details": "Esecuzione diretta del codice ARM64, adattamento di istruzioni e servizi, traduzione degli shader e profili specifici per gioco. 0.1.4: Nuova regolazione del dettaglio delle texture per Pokopia, Fast Fusion e Mario Tennis Fever; estrazione shader RE Engine e Unreal Engine; ottimizzazioni di rendering e latenza per Mario Tennis Fever. SGSR 1 diventa il filtro di ridimensionamento predefinito salvo impostazioni personalizzate; la nitidezza è regolabile da 0 a 100%. Il quarto core CPU può eseguire attività di supporto del gioco quando libero. Le note indicano correzioni dei buffer grafici, della memoria GPU e degli shader, oltre a una compilazione dei pacchetti shader più rapida di circa un quarto secondo l'autore. La release elenca 11 asset, con strumenti desktop e app per console. Non è richiesta la ricostruzione dei titoli già preparati con 0.1.8 secondo le note. Firmware numerico non specificato, nessun benchmark indipendente. Solo copie personali.",
     "limits": "Pokopia e Mario Tennis Fever indicati nella FAQ; Fast Fusion in sviluppo. Calo di frame rate, difetti grafici, dock non testato, nessuna verifica indipendente.",
     "repository": "https://github.com/traumzip/Ounce2NX",
-    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8",
+    "releases": "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8.1",
     "history": [
       {
         "date": "2026-12-19",
@@ -2933,6 +2933,10 @@
       {
         "date": "2027-01-02",
         "text": "Il 2 gennaio stylesp2 ha corretto nel fork Ounce2NX-mouse un blocco grafico di MOUSE: P.I. For Hire legato all'uso della frusta. Ounce2NX adatta giochi per Switch 2 alla prima Switch modificata; il fork è distinto dal progetto originale di traumzip. La modifica è nei sorgenti, senza una nuova release verificata."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Ounce2NX adatta alcuni giochi Switch 2 alla prima Switch modificata. La versione ufficiale 0.1.8.1 di traumzip, pubblicata il 2 gennaio alle 16:09 italiane, introduce un filtro per rendere più nitida l'immagine e corregge blocchi durante caricamenti e filmati. Donkey Kong Bananza non è più classificato come sperimentale dall'autore: questo non garantisce compatibilità completa. La release riguarda Switch 1, non un nuovo jailbreak di Switch 2. SGSR 1 diventa il filtro di ridimensionamento predefinito salvo impostazioni personalizzate; la nitidezza è regolabile da 0 a 100%. Il quarto core CPU può eseguire attività di supporto del gioco quando libero. Le note indicano correzioni dei buffer grafici, della memoria GPU e degli shader, oltre a una compilazione dei pacchetti shader più rapida di circa un quarto secondo l'autore. La release elenca 11 asset, con strumenti desktop e app per console. Non è richiesta la ricostruzione dei titoli già preparati con 0.1.8 secondo le note. Firmware numerico non specificato, nessun benchmark indipendente. Solo copie personali."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",
@@ -10090,15 +10094,15 @@
     "name": "rpynx-switch2",
     "category": "porting",
     "author": "Tiomehsh",
-    "version": "1.1.1",
+    "version": "1.1.1 + sorgenti del 2 gennaio",
     "status": "Release pubblica",
-    "description": "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione.",
+    "description": "Il port di Ren’Py per le visual novel su Switch 2 aggiunge sei temi e ottimizza la visualizzazione di immagini e video nei sorgenti.",
     "requirements": "Il progetto deriva da rpynx di nixentric ed è distinto da rpynx2. Servono un ambiente homebrew e una copia legittima senza DRM della visual novel. Il firmware minimo non è indicato.",
-    "details": "La documentazione aggiornata il 27 dicembre indica Ren’Py 8.5.3 e Python 3.12.8. Il programma richiede una modalità a 120 Hz con frequenza variabile. Questo dato descrive il segnale richiesto al display e non garantisce 120 fotogrammi al secondo in ogni gioco.",
+    "details": "La documentazione aggiornata il 27 dicembre indica Ren’Py 8.5.3 e Python 3.12.8. Il programma richiede una modalità a 120 Hz con frequenza variabile. Questo dato descrive il segnale richiesto al display e non garantisce 120 fotogrammi al secondo in ogni gioco. Le modifiche riguardano il launcher C, l'overlay Python e il riutilizzo delle texture GL2 e video nel runtime Ren’Py 8.5.3. Restano necessari l'avvio homebrew con memoria piena e titoli compatibili. Non sono disponibili misure indipendenti né prove hardware di queste revisioni; la release precedente 1.1.1 non include automaticamente le novità del 2 gennaio. Nessun firmware numerico specifico verificato.",
     "limits": "Non risultano prove indipendenti sulla compatibilità dei singoli titoli. La modalità applet non dispone di memoria sufficiente.",
     "repository": "https://github.com/Tiomehsh/rpynx-switch2",
     "releases": "https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-27",
@@ -10119,6 +10123,10 @@
       {
         "date": "2026-12-31",
         "text": "La release pubblica delle 05:23 UTC del 31 dicembre elenca il launcher e il runtime NRO, il pacchetto ZIP per la microSD e SHA256SUMS.txt. Correzione del focus documentata; nessun nuovo test indipendente."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "rpynx-switch2 è un adattamento del motore Ren’Py per leggere visual novel senza DRM ottenute legalmente sulla Switch 2 già abilitata alle app non ufficiali. Il 2 gennaio alle 17:16 italiane il progetto ha aggiunto sei temi, caratteri nativi, una pagina di dettaglio e un nuovo menu rapido. Un secondo intervento mira a velocizzare l'apertura della cronologia dei dialoghi e la gestione delle immagini e dei video. Le modifiche riguardano il launcher C, l'overlay Python e il riutilizzo delle texture GL2 e video nel runtime Ren’Py 8.5.3. Restano necessari l'avvio homebrew con memoria piena e titoli compatibili. Non sono disponibili misure indipendenti né prove hardware di queste revisioni; la release precedente 1.1.1 non include automaticamente le novità del 2 gennaio. Nessun firmware numerico specifico verificato."
       }
     ],
     "cover": "images/covers/projects/rpynx-switch2.svg",
@@ -10191,15 +10199,15 @@
     "name": "NS2Dock",
     "category": "pc-accessori",
     "author": "Tiomehsh",
-    "version": "1.1.2 (sorgenti)",
+    "version": "Sorgenti del 2 gennaio",
     "status": "In sviluppo",
-    "description": "NS2Dock riunisce in un’app per Mac il controllo degli archivi e il trasferimento verso Switch 2. La versione 1.1.1 avvisa se un pacchetto contiene solo un aggiornamento e manca il gioco base.",
+    "description": "NS2Dock è un'app per Mac che gestisce file, giochi e homebrew di Switch 2; il nuovo codice estende il collegamento USB a più funzioni.",
     "requirements": "La release del 27 dicembre richiede un Mac con chip Apple e macOS 14 o successivo. Il progetto prevede sia il collegamento USB sia il trasferimento tramite FTP con un servizio compatibile sulla console.",
-    "details": "L’app distingue il titolo principale, gli aggiornamenti e i contenuti aggiuntivi. Può ordinare i file prima del trasferimento e mostrare nome e versione quando trova i dati nell’archivio. NS2Dock 1.1.2; Il commit del 30 dicembre adatta la gestione dei plugin alle sottocartelle introdotte da kaiHEN 1.0.0 e corregge il confronto delle versioni semantiche. Il README indica il pacchetto per Apple Silicon 1.1.2; non è stato possibile verificare direttamente la disponibilità dell'archivio della release. Resta necessario macOS 14 o successivo.",
+    "details": "L’app distingue il titolo principale, gli aggiornamenti e i contenuti aggiuntivi. Può ordinare i file prima del trasferimento e mostrare nome e versione quando trova i dati nell’archivio. NS2Dock 1.1.2; Il commit del 30 dicembre adatta la gestione dei plugin alle sottocartelle introdotte da kaiHEN 1.0.0 e corregge il confronto delle versioni semantiche. Il README indica il pacchetto per Apple Silicon 1.1.2; non è stato possibile verificare direttamente la disponibilità dell'archivio della release. Resta necessario macOS 14 o successivo. Il commit introduce MTP (Media Transfer Protocol, trasferimento file via USB) nei percorsi store, gestione file, backup e snapshot, oltre al precedente FTP. Sono modificati l'interfaccia Swift e i componenti Rust. Serve un servizio MTP compatibile sulla console; firmware numerico e collaudo hardware delle nuove funzioni non documentati. Il pacchetto 1.1.2 citato in precedenza non è verificato come comprensivo della modifica. Conservare backup separati.",
     "limits": "La lettura dei metadati aiuta a individuare un pacchetto incompleto. La compatibilità del contenuto con la configurazione della console va verificata separatamente.",
     "repository": "https://github.com/Tiomehsh/NS2Dock",
     "releases": "https://github.com/Tiomehsh/NS2Dock/releases/tag/v1.1.1",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-27",
@@ -10208,6 +10216,10 @@
       {
         "date": "2026-12-30",
         "text": "NS2Dock 1.1.2. Il commit del 30 dicembre adatta la gestione dei plugin alle sottocartelle introdotte da kaiHEN 1.0.0 e corregge il confronto delle versioni semantiche. Il README indica il pacchetto per Apple Silicon 1.1.2; non è stato possibile verificare direttamente la disponibilità dell'archivio della release. Resta necessario macOS 14 o successivo."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "NS2Dock è un programma per Mac Apple Silicon con macOS 14 o successivo che organizza i file della propria Switch 2 modificata. Il nuovo codice del 2 gennaio, pubblicato alle 17:16 italiane, estende il collegamento USB al catalogo delle app non ufficiali, al gestore file, alle copie personali di giochi e mod e ai backup. L'obiettivo è svolgere queste operazioni anche senza trasferimento via rete. Il commit introduce MTP (Media Transfer Protocol, trasferimento file via USB) nei percorsi store, gestione file, backup e snapshot, oltre al precedente FTP. Sono modificati l'interfaccia Swift e i componenti Rust. Serve un servizio MTP compatibile sulla console; firmware numerico e collaudo hardware delle nuove funzioni non documentati. Il pacchetto 1.1.2 citato in precedenza non è verificato come comprensivo della modifica. Conservare backup separati."
       }
     ],
     "cover": "images/covers/projects/ns2dock.svg",
@@ -12765,15 +12777,15 @@
     "name": "NX2Vision",
     "author": "gydisme",
     "category": "pc-accessori",
-    "version": "Snapshot sorgenti 31/12/2026",
+    "version": "Snapshot sorgenti 02/01/2027",
     "status": "In sviluppo",
-    "description": "Un'estensione sperimentale di NX2Apple trasmette audio, video e comandi in rete locale. Il progetto è una preview dei sorgenti, senza app pronta.",
+    "description": "Il servizio complementare di NX2Vision sperimenta stanze persistenti, chat e passaggio tra giochi su host Apple compatibili.",
     "requirements": "Vision Pro con target visionOS 26, Mac Apple Silicon con Xcode e SDK visionOS, NX2Apple, titolo proprio compatibile con multiplayer locale; iPhone e rete Wi-Fi privata.",
-    "details": "Host visionOS, guest Safari via WebRTC con video, audio e comandi. Profili obiettivo 540p/60 o 720p/30. La PR 1, integrata il 31 dicembre alle 13:57 italiane, estende l'idea all'iPhone come host: un secondo giocatore può collegarsi da Safari, con inviti AirDrop e menu localizzato. Il trasporto è condiviso con Vision Pro. L'autore riferisce una build iOS non firmata, controlli del menu in simulatore e test di loopback WebKit con input simulato. Non è stato provato il multiplayer fisico né l'installazione firmata di questa revisione. Restano sorgenti sperimentali, non un'app pronta da scaricare.",
+    "details": "Host visionOS, guest Safari via WebRTC con video, audio e comandi. Profili obiettivo 540p/60 o 720p/30. La PR 1, integrata il 31 dicembre alle 13:57 italiane, estende l'idea all'iPhone come host: un secondo giocatore può collegarsi da Safari, con inviti AirDrop e menu localizzato. Il trasporto è condiviso con Vision Pro. L'autore riferisce una build iOS non firmata, controlli del menu in simulatore e test di loopback WebKit con input simulato. Non è stato provato il multiplayer fisico né l'installazione firmata di questa revisione. Restano sorgenti sperimentali, non un'app pronta da scaricare. Il launcher HTTPS usa WebRTC per audio, video e comandi, PeerServer e STUN per la connessione; non dispone di fallback TURN. Le stanze persistenti dipendono dall'host v6.0.1 compatibile; durante il ritorno alla libreria non vengono trasmessi gioco, audio o input. La documentazione non dimostra una nuova app host installabile né una partita completa su dispositivi reali. Funzionalità descritte nei sorgenti del servizio complementare.",
     "limits": "Nessun pacchetto installabile. Build precedente provata su Vision Pro M2 secondo l'autore; snapshot finale verificato con build non firmata e test sintetici. Nessuna prova completa di gioco a due; manutenzione futura non prevista.",
     "repository": "https://github.com/gydisme/NX2Vision",
     "releases": "https://github.com/gydisme/NX2Vision",
-    "checkedAt": "2027-01-01",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-31",
@@ -12786,6 +12798,10 @@
       {
         "date": "2027-01-01",
         "text": "La documentazione aggiornata il 1° gennaio alle 09:07 italiane distingue il mirroring di iPhone e iPad dal flusso video fisso che Vision Pro invia a Safari. Descrive fino a otto posti condivisi, nei giochi che li supportano, e propone il passaggio del video attraverso un iPad verso una TV. Quest'ultimo percorso non è ancora verificato da un test end-to-end e potrebbe aggiungere latenza. Le immagini dell'interfaccia usano connessioni simulate: non dimostrano una partita a otto su hardware. La documentazione non costituisce conferma di una nuova build distribuita."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "NX2Vision è un progetto sperimentale collegato a NX2Apple per giocare da dispositivi Apple con ospiti collegati tramite browser. Il servizio complementare NX2Vision Remote Play ha aggiornato il codice il 2 gennaio alle 16:28 italiane: con host compatibili v6.0.1 la stanza può restare aperta mentre si torna alla libreria e gli ospiti attendono il prossimo gioco senza un nuovo invito. Arrivano impostazioni della chat e annunci fissati. Non è streaming nativo da Switch 2 fisica. Il launcher HTTPS usa WebRTC per audio, video e comandi, PeerServer e STUN per la connessione; non dispone di fallback TURN. Le stanze persistenti dipendono dall'host v6.0.1 compatibile; durante il ritorno alla libreria non vengono trasmessi gioco, audio o input. La documentazione non dimostra una nuova app host installabile né una partita completa su dispositivi reali. Funzionalità descritte nei sorgenti del servizio complementare."
       }
     ],
     "cover": "images/covers/projects/nx2vision.svg",
@@ -13835,11 +13851,11 @@
     "name": "Ounce KVM",
     "author": "stevSTANY",
     "category": "homebrew",
-    "version": "0.3.2",
+    "version": "0.5.2",
     "status": "Release pubblica sperimentale",
-    "description": "La pre-release 0.3.2 del plugin kaiHEN aggiunge l'audio del gioco e del menu HOME nel browser, immagini automatiche e aggiornamenti più pratici.",
+    "description": "Ounce KVM 0.5.2 aggiunge un comando separato per usare il touchscreen della console dal browser, oltre ad audio e video remoti.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo; firmware 23.0.1 per la catena nota, nessuna compatibilità aggiuntiva verificata. Rete locale fidata.",
-    "details": "Plugin e server HTTP sulla console, app per gestione e aggiornamenti, controller e tastiera virtuali, immagini JPEG, macro e API. Revisione 0.2.0: verifica SHA-256 dei due file aggiornati e memoria immagini 4–8 MiB. Pre-release 0.3.2: audio gioco/HOME via WebSocket, immagini automatiche all'apertura della pagina, ricerca aggiornamenti all'avvio e riapertura app dopo aggiornamento; overlay Ultrahand incluso nella procedura di aggiornamento.",
+    "details": "Plugin e server HTTP sulla console, app per gestione e aggiornamenti, controller e tastiera virtuali, immagini JPEG, macro e API. Revisione 0.2.0: verifica SHA-256 dei due file aggiornati e memoria immagini 4–8 MiB. Pre-release 0.3.2: audio gioco/HOME via WebSocket, immagini automatiche all'apertura della pagina, ricerca aggiornamenti all'avvio e riapertura app dopo aggiornamento; overlay Ultrahand incluso nella procedura di aggiornamento. Il commit separa la modalità touch dalla modalità tastiera e mantiene la scelta esclusiva tra touch e mouse USB virtuale. Quest'ultimo funziona solo nei giochi compatibili con mouse USB, non come puntatore HOME. Richiede kaiHEN 1.0.0 o successivo, l'ambiente per eseguire app non ufficiali. Il progetto dichiara test su console reale, ma la nuova release non è stata collaudata indipendentemente; firmware numerico non precisato. Nessun risveglio da standby. HTTP non cifrato: utilizzare una rete fidata e proteggere l'accesso.",
     "limits": "README attuale dichiara funzionamento su console reale e fino a 30 immagini/s; audio, latenza e aggiornamento non verificati indipendentemente. HTTP non cifrato, codice di accesso disattivato di default. Nessun risveglio da sospensione; pacchetti 0.3.2 elencati, non scaricati o testati.",
     "repository": "https://github.com/stevSTANY/Ounce-KVM",
     "checkedAt": "2027-01-02",
@@ -13855,11 +13871,15 @@
       {
         "date": "2027-01-02",
         "text": "Pre-release 0.3.2 alle 16:57 italiane: audio nel browser, avvio automatico immagini e ricerca aggiornamenti all'avvio. README dichiara funzionamento su console reale; quattro asset elencati."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Ounce KVM è un'app non ufficiale per controllare Switch 2 dal browser senza scheda di acquisizione. Con la 0.5.2 si può simulare un tocco sullo schermo facendo clic sull'immagine o trascinando il dito sul telefono, nelle applicazioni compatibili. Il nuovo pulsante funziona anche senza trasformare la tastiera del PC in controller. La release del 2 gennaio alle 18:31 italiane elenca quattro asset. Il commit separa la modalità touch dalla modalità tastiera e mantiene la scelta esclusiva tra touch e mouse USB virtuale. Quest'ultimo funziona solo nei giochi compatibili con mouse USB, non come puntatore HOME. Richiede kaiHEN 1.0.0 o successivo, l'ambiente per eseguire app non ufficiali. Il progetto dichiara test su console reale, ma la nuova release non è stata collaudata indipendentemente; firmware numerico non precisato. Nessun risveglio da standby. HTTP non cifrato: utilizzare una rete fidata e proteggere l'accesso."
       }
     ],
     "cover": "images/covers/projects/ounce-kvm.svg",
     "coverAlt": "Ounce KVM — Controllo remoto sperimentale",
-    "releases": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.3.2"
+    "releases": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.5.2"
   },
   {
     "slug": "ounce-pack",
@@ -14161,6 +14181,7 @@
       }
     ],
     "cover": "images/covers/projects/esp32-switch2pro-dongle.svg",
-    "coverAlt": "ESP32-S3 Switch 2 Pro Dongle — Ricevitore wireless per Pro 2"
+    "coverAlt": "ESP32-S3 Switch 2 Pro Dongle — Ricevitore wireless per Pro 2",
+    "releases": "https://github.com/wikiliu/esp32-switch2pro-dongle"
   }
 ]

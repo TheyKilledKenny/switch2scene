@@ -1,11 +1,11 @@
 ---
 slug: "rpynx-switch2"
 title: "Un nuovo port di Ren’Py per Switch 2 punta alle visual novel a 1080p"
-description: "Tiomehsh ha pubblicato i sorgenti di rpynx-switch2, un port di rpynx per leggere visual novel create con Ren’Py. Il menu in cinese semplificato consente di scegliere il gioco e tornare alla libreria al termine della sessione."
+description: "Il port di Ren’Py per le visual novel su Switch 2 aggiunge sei temi e ottimizza la visualizzazione di immagini e video nei sorgenti."
 date: "2026-12-27"
 category: porting
 projects: ["rpynx-switch2"]
-sources: ["https://github.com/Tiomehsh/rpynx-switch2","https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0","https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b","https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1"]
+sources: ["https://github.com/Tiomehsh/rpynx-switch2","https://github.com/Tiomehsh/rpynx-switch2/commit/2ef66febb00f4861c4e1a979bbd81b2953c9ca33","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.0.0","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.0","https://github.com/Tiomehsh/rpynx-switch2/commit/20502e707b07787eb56578395bc1bf59e67d1f1b","https://github.com/Tiomehsh/rpynx-switch2/commit/8d5df6db559ca337d0996898af62d905cc1551ce","https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1","https://github.com/Tiomehsh/rpynx-switch2/commit/e9005f6695caa9672affbd2fdd2720c9d29e5aaa","https://github.com/Tiomehsh/rpynx-switch2/commit/79cdae4ce6f951abc83a34f722d8b995dc30cc9d"]
 cover: "images/covers/news/rpynx-switch2.svg"
 coverAlt: "rpynx-switch2 — Visual novel a 1080p"
 ---
@@ -47,3 +47,13 @@ Il codice 1.1.1 del 31 dicembre esclude l'HUD persistente dalla selezione automa
 La release pubblica delle 05:23 UTC del 31 dicembre elenca il launcher e il runtime NRO, il pacchetto ZIP per la microSD e SHA256SUMS.txt. Correzione del focus documentata; nessun nuovo test indipendente.
 
 [Release 1](https://github.com/Tiomehsh/rpynx-switch2/releases/tag/v1.1.1)
+
+## Aggiornamento del 2 gennaio 2027 — Nuovi temi e menu più comodi per le visual novel
+
+rpynx-switch2 è un adattamento del motore Ren’Py per leggere visual novel senza DRM ottenute legalmente sulla Switch 2 già abilitata alle app non ufficiali. Il 2 gennaio alle 17:16 italiane il progetto ha aggiunto sei temi, caratteri nativi, una pagina di dettaglio e un nuovo menu rapido. Un secondo intervento mira a velocizzare l'apertura della cronologia dei dialoghi e la gestione delle immagini e dei video.
+
+### Approfondimento tecnico
+
+Le modifiche riguardano il launcher C, l'overlay Python e il riutilizzo delle texture GL2 e video nel runtime Ren’Py 8.5.3. Restano necessari l'avvio homebrew con memoria piena e titoli compatibili. Non sono disponibili misure indipendenti né prove hardware di queste revisioni; la release precedente 1.1.1 non include automaticamente le novità del 2 gennaio. Nessun firmware numerico specifico verificato.
+
+[Fonte originale 1](https://github.com/Tiomehsh/rpynx-switch2/commit/e9005f6695caa9672affbd2fdd2720c9d29e5aaa) · [Fonte originale 2](https://github.com/Tiomehsh/rpynx-switch2/commit/79cdae4ce6f951abc83a34f722d8b995dc30cc9d)
