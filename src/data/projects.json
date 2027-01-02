@@ -303,7 +303,7 @@
     "category": "homebrew",
     "author": "ouncebrew",
     "version": "1.0.1",
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2027-01-02",
     "status": "Release disponibile",
     "description": "Gestore pacchetti per Horizon OS con repository e dipendenze.",
     "requirements": "Ambiente homebrew compatibile e connessione Internet.",
@@ -323,6 +323,10 @@
       {
         "date": "2026-12-29",
         "text": "Release HPAK 1.0.1: correzioni a scorrimento, icone e prefissi delle versioni; autoaggiornamento ancora in sviluppo."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Il 2 gennaio il catalogo comunitario di BluBallZ, utilizzabile con hpak (il gestore che scarica e aggiorna le applicazioni homebrew), ha migliorato l'aggiornamento dell'elenco: secondo l'autore si evitano circa un minuto di attesa e il download ripetuto di 12,4 MB di icone quando non cambiano. Non è una nuova versione del client hpak."
       }
     ],
     "cover": "images/covers/projects/hpak.svg",
@@ -2857,7 +2861,7 @@
     "author": "traumzip",
     "category": "porting",
     "version": "0.1.8",
-    "checkedAt": "2026-12-31",
+    "checkedAt": "2027-01-02",
     "status": "Release sperimentale",
     "description": "Runtime e strumenti PC per adattare alcuni giochi Switch 2 alla prima Switch.",
     "requirements": "Switch 1 con Atmosphère e supporto ai titoli non firmati, PC Linux o WSL2, dump personale e chiavi della propria console. Firmware numerico non dichiarato.",
@@ -2925,6 +2929,10 @@
       {
         "date": "2026-12-31",
         "text": "La versione ufficiale 0.1.8 di traumzip, pubblicata il 28 dicembre alle 20:26 UTC, permette di aggiornare i titoli già convertiti direttamente dalla prima Switch. Per Pokopia introduce gli eventi legati al calendario e la generazione opzionale di fotogrammi, che richiede una licenza personale di Lossless Scaling. L'autore segnala prestazioni migliori in modalità portatile, ma nelle aree affollate rimane il limite della CPU. Per Donkey Kong Bananza dichiara circa il 10% di velocità in più nelle scene impegnative e correzioni dei crash; Mario Tennis Fever recupera il disegno dell'erba tridimensionale. La release raccomanda di ricostruire titoli e shader di questi tre giochi. Sono elencati toolkit, AppImage, pacchetti Windows e macOS beta e NRO con checksum; non sono stati collaudati indipendentemente. È la release upstream, distinta dal fork di P4rfa1t."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Il 2 gennaio stylesp2 ha corretto nel fork Ounce2NX-mouse un blocco grafico di MOUSE: P.I. For Hire legato all'uso della frusta. Ounce2NX adatta giochi per Switch 2 alla prima Switch modificata; il fork è distinto dal progetto originale di traumzip. La modifica è nei sorgenti, senza una nuova release verificata."
       }
     ],
     "cover": "images/covers/projects/ounce2nx.svg",

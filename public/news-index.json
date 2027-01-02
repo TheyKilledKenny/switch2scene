@@ -4102,7 +4102,8 @@
         "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-279b98550829cb7dc9fdb300499d47c667154722",
         "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-5479d73ca5596be0778b3ec998ce5aff51758b19",
         "https://github.com/HerXayah/ounce-hbmenu/commit/279b98550829cb7dc9fdb300499d47c667154722",
-        "https://github.com/HerXayah/ounce-hbmenu/commit/5479d73ca5596be0778b3ec998ce5aff51758b19"
+        "https://github.com/HerXayah/ounce-hbmenu/commit/5479d73ca5596be0778b3ec998ce5aff51758b19",
+        "https://github.com/BluBallZ/switch2homebrew-hpak/commit/32defe57c2faf83168477dd7b85935bce5d3d3da"
       ],
       "eventIds": [],
       "repositories": [
@@ -4240,6 +4241,12 @@
           "type": "commit",
           "identifier": "5479d73ca5596be0778b3ec998ce5aff51758b19",
           "url": "https://github.com/HerXayah/ounce-hbmenu/commit/5479d73ca5596be0778b3ec998ce5aff51758b19"
+        },
+        {
+          "repository": "https://github.com/bluballz/switch2homebrew-hpak",
+          "type": "commit",
+          "identifier": "32defe57c2faf83168477dd7b85935bce5d3d3da",
+          "url": "https://github.com/BluBallZ/switch2homebrew-hpak/commit/32defe57c2faf83168477dd7b85935bce5d3d3da"
         }
       ],
       "versions": [
@@ -14241,7 +14248,9 @@
         "https://github.com/P4rfa1t/Ounce2NX/releases/tag/v0.1.8-r3",
         "https://github.com/P4rfa1t/Ounce2NX/commit/14a9b632d5aff8955fb721c7bebfec6a330c343c",
         "https://github.com/traumzip/Ounce2NX/releases/tag/v0.1.8",
-        "https://github.com/traumzip/Ounce2NX/commit/78c3e2592fcfd89702694bae2733370a9336b427"
+        "https://github.com/traumzip/Ounce2NX/commit/78c3e2592fcfd89702694bae2733370a9336b427",
+        "https://github.com/stylesp2/Ounce2NX-mouse/commit/6a8cf77c75c96ddbe258d0f63eae17371dc5775e",
+        "https://github.com/stylesp2/Ounce2NX-mouse/commit/b0da1c287cfc7a01da9320eda50285116984952c"
       ],
       "eventIds": [],
       "repositories": [
@@ -14249,6 +14258,7 @@
         "https://github.com/jerbanpls/pkp2nx-rw",
         "https://github.com/p4rfa1t/ounce2nx",
         "https://github.com/ralphelmurr/ounce2nx-lsfg",
+        "https://github.com/stylesp2/ounce2nx-mouse",
         "https://github.com/traumzip/ounce2nx"
       ],
       "events": [
@@ -14431,6 +14441,18 @@
           "type": "commit",
           "identifier": "78c3e2592fcfd89702694bae2733370a9336b427",
           "url": "https://github.com/traumzip/Ounce2NX/commit/78c3e2592fcfd89702694bae2733370a9336b427"
+        },
+        {
+          "repository": "https://github.com/stylesp2/ounce2nx-mouse",
+          "type": "commit",
+          "identifier": "6a8cf77c75c96ddbe258d0f63eae17371dc5775e",
+          "url": "https://github.com/stylesp2/Ounce2NX-mouse/commit/6a8cf77c75c96ddbe258d0f63eae17371dc5775e"
+        },
+        {
+          "repository": "https://github.com/stylesp2/ounce2nx-mouse",
+          "type": "commit",
+          "identifier": "b0da1c287cfc7a01da9320eda50285116984952c",
+          "url": "https://github.com/stylesp2/Ounce2NX-mouse/commit/b0da1c287cfc7a01da9320eda50285116984952c"
         }
       ],
       "versions": [
