@@ -1729,20 +1729,26 @@
     "author": "Olmectron",
     "category": "loaders",
     "version": "0.1.16",
-    "checkedAt": "2026-12-04",
-    "status": "Release pubblica (sperimentale)",
-    "description": "Runtime per eseguire propri dump con relinking.",
-    "requirements": "Ambiente homebrew compatibile; requisiti dipendono dal gioco.",
-    "details": "PR #37 propone gestione alternativa di allocazioni virtuali; modifica ancora non integrata alla verifica.",
-    "limits": "Non è un loader universale. La PR non dimostra compatibilità generale.",
+    "checkedAt": "2027-01-02",
+    "status": "Pre-release sperimentale; stabile 0.1.12",
+    "description": "Strumento per preparare ed eseguire copie personali dei giochi; modalità LayeredFS sperimentale dalla 0.1.16.",
+    "requirements": "Ambiente homebrew; LayeredFS 0.1.16 richiede kaiHEN 20261128.1 o successivo e microSD exFAT secondo le note. Firmware 23.0.1 di riferimento per la prova dichiarata PR #37.",
+    "details": "0.1.12 stabile: correzioni codice oltre 128 MB, AudioOut, DLC e trasferimento file grandi. 0.1.16 pre-release: LayeredFS sperimentale. PR #37 su allocazioni virtuali ancora aperta, test dichiarato per una sola combinazione.",
+    "limits": "Permessi e memoria dipendono dal titolo host; salvataggi del titolo host coinvolti nella modalità LayeredFS. Issue #39 aperta per crash su 0.1.16 con firmware 20.0.0, non prova di supporto firmware. Nessun test indipendente o compatibilità universale.",
     "repository": "https://github.com/Olmectron/nx2-relink",
     "releases": "https://github.com/Olmectron/nx2-relink/releases/tag/v0.1.16",
     "history": [
       {
         "date": "2026-12-01",
         "text": "0.1.16: Runtime per eseguire propri dump con relinking."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Riconciliazione: 0.1.12 stabile (26 novembre), 0.1.16 pre-release (28 novembre); PR #37 e issue #39 ancora aperte."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/nx2-relink.svg",
+    "coverAlt": "nx2-relink — Runtime e LayeredFS sperimentale"
   },
   {
     "slug": "hbmenu-home",

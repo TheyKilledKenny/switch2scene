@@ -8174,7 +8174,11 @@
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.38",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.39",
         "https://github.com/davidkalil10/n-launcher/releases/tag/v0.0.43",
-        "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.0.1"
+        "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.0.1",
+        "https://github.com/Olmectron/nx2-relink/releases/tag/v0.1.12",
+        "https://github.com/Olmectron/nx2-relink/releases/tag/v0.1.16",
+        "https://github.com/Olmectron/nx2-relink/issues/39",
+        "https://github.com/Olmectron/nx2-relink/commit/cbfbe0811cc18caee722f5c9ee8672628a4d7b67"
       ],
       "eventIds": [],
       "repositories": [
@@ -8255,6 +8259,30 @@
           "type": "release",
           "identifier": "v1.0.1",
           "url": "https://github.com/byizmysh/nx2-brerun/releases/tag/v1.0.1"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-relink",
+          "type": "release",
+          "identifier": "v0.1.12",
+          "url": "https://github.com/Olmectron/nx2-relink/releases/tag/v0.1.12"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-relink",
+          "type": "release",
+          "identifier": "v0.1.16",
+          "url": "https://github.com/Olmectron/nx2-relink/releases/tag/v0.1.16"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-relink",
+          "type": "issue",
+          "identifier": "39",
+          "url": "https://github.com/Olmectron/nx2-relink/issues/39"
+        },
+        {
+          "repository": "https://github.com/olmectron/nx2-relink",
+          "type": "commit",
+          "identifier": "cbfbe0811cc18caee722f5c9ee8672628a4d7b67",
+          "url": "https://github.com/Olmectron/nx2-relink/commit/cbfbe0811cc18caee722f5c9ee8672628a4d7b67"
         }
       ],
       "versions": [
@@ -8263,6 +8291,8 @@
         "v0.0.38",
         "v0.0.39",
         "v0.0.43",
+        "v0.1.12",
+        "v0.1.16",
         "v0.6.5",
         "v0.6.6",
         "v0.9.0",
