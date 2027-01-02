@@ -20438,19 +20438,23 @@
     {
       "file": "src/content/news/2026-12-19-toronja-loader.md",
       "slug": "toronja-loader",
-      "title": "Toronja Loader prepara i giochi 3DS direttamente su Switch 2",
-      "description": "La prima versione usa il motore di 3ds-nx e condivide salvataggi, mod e shader con le conversioni create sul computer.",
+      "title": "Toronja chiude: lo sviluppo passa a Toronja Loader",
+      "description": "Olmectron chiude l’emulatore Toronja e concentra lo sviluppo sul successore: 3DS tramite ricompilazione, DS e Game Boy in sviluppo.",
       "date": "2026-12-19",
       "category": "emulatori",
       "projects": [
-        "toronja-loader"
+        "toronja-loader",
+        "toronja"
       ],
       "sources": [
         "https://github.com/Olmectron/toronja-loader",
-        "https://github.com/Olmectron/toronja-loader/releases/tag/v0.2.1"
+        "https://github.com/Olmectron/toronja-loader/releases/tag/v0.2.1",
+        "https://github.com/Olmectron/toronja/commit/d6709f98f2ea377453a1c16a1589d66ad61563f3",
+        "https://github.com/Olmectron/toronja-loader/blob/main/README.md"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/olmectron/toronja",
         "https://github.com/olmectron/toronja-loader"
       ],
       "events": [
@@ -20459,6 +20463,12 @@
           "type": "release",
           "identifier": "v0.2.1",
           "url": "https://github.com/Olmectron/toronja-loader/releases/tag/v0.2.1"
+        },
+        {
+          "repository": "https://github.com/olmectron/toronja",
+          "type": "commit",
+          "identifier": "d6709f98f2ea377453a1c16a1589d66ad61563f3",
+          "url": "https://github.com/Olmectron/toronja/commit/d6709f98f2ea377453a1c16a1589d66ad61563f3"
         }
       ],
       "versions": [

@@ -624,20 +624,26 @@
     "category": "emulatori",
     "author": "Olmectron",
     "version": "0.9.37",
-    "checkedAt": "2026-11-30",
-    "status": "Sperimentale",
+    "checkedAt": "2027-01-02",
+    "status": "Sviluppo cessato",
     "description": "Emulatore Nintendo 3DS derivato da Dekopon e Azahar.",
     "requirements": "Switch o Switch 2 compatibile con homebrew.",
     "details": "Toronja Link permette di utilizzare una seconda console come schermo e input.",
-    "limits": "Prestazioni dichiarate dall'autore su un insieme limitato; alcune configurazioni wireless non validate.",
+    "limits": "Nessun ulteriore aggiornamento, correzione o supporto; il successore indicato dall’autore è Toronja Loader.",
     "repository": "https://github.com/Olmectron/toronja",
     "releases": "https://github.com/Olmectron/toronja/releases",
     "history": [
       {
         "date": "2026-11-19",
         "text": "Miglioramento dei tempi di compilazione degli shader sulla prima Switch."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "L’autore annuncia la cessazione dello sviluppo e indica Toronja Loader come successore."
       }
-    ]
+    ],
+    "cover": "images/covers/projects/toronja.svg",
+    "coverAlt": "Toronja — Emulatore Nintendo 3DS"
   },
   {
     "slug": "switchboard",
@@ -6632,17 +6638,21 @@
     "author": "Olmectron",
     "version": "0.2.1",
     "status": "Prima release pubblica",
-    "description": "La prima versione usa il motore di 3ds-nx e condivide salvataggi, mod e shader con le conversioni create sul computer.",
+    "description": "Olmectron chiude l’emulatore Toronja e concentra lo sviluppo sul successore: 3DS tramite ricompilazione, DS e Game Boy in sviluppo.",
     "requirements": "Switch o Switch 2 con ambiente homebrew a memoria piena e copie personali dei giochi 3DS.",
-    "details": "La 0.2.1 sposta la traduzione sulla console e aggiunge l’integrazione con nx2-flow.",
-    "limits": "Possibili scatti durante la compilazione degli shader. Firmware e prestazioni per gioco da verificare.",
+    "details": "Ricompilazione preventiva 3DS sulla console; il README corrente descrive runtime DS e Game Boy in sviluppo. La release 0.2.1 documenta 3DS e integrazione nx2-flow.",
+    "limits": "Funzioni DS e Game Boy non confermate in una nuova release; firmware e prestazioni per gioco da verificare.",
     "repository": "https://github.com/Olmectron/toronja-loader",
     "releases": "https://github.com/Olmectron/toronja-loader/releases/tag/v0.2.1",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-18",
         "text": "La 0.2.1 sposta la traduzione sulla console e aggiunge l’integrazione con nx2-flow."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Indicato come successore ufficiale di Toronja; supporto DS e Game Boy descritto nei sorgenti, non confermato in una nuova release."
       }
     ],
     "cover": "images/covers/projects/toronja-loader.svg",
