@@ -13494,5 +13494,28 @@
     ],
     "cover": "images/covers/projects/ns2-whitelist-ap.svg",
     "coverAlt": "NS2 Whitelist AP — Filtro di rete locale"
+  },
+  {
+    "slug": "switch2-capture-studio",
+    "name": "Switch 2 Capture Studio",
+    "author": "barefacedstorm",
+    "category": "pc-accessori",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Applicazione desktop per acquisizione HDMI, registrazione, streaming e chat.",
+    "requirements": "PC Windows, macOS o Linux, scheda acquisizione HDMI compatibile; encoder e dipendenze in base alla piattaforma. Nessun jailbreak richiesto per normale acquisizione HDMI.",
+    "details": "Sorgenti Rust, acquisizione nativa o fallback FFmpeg, rendering wgpu, trasmissione RTMP e finestre separate. CI del 2 gennaio riuscita su tre sistemi, compilazione release e test unitari.",
+    "limits": "Nessuna release GitHub elencata. Prestazioni, compatibilità hardware e streaming non verificati indipendentemente; segnale demo separato da acquisizione fisica.",
+    "repository": "https://github.com/barefacedstorm/switch2-capture-studio",
+    "releases": "https://github.com/barefacedstorm/switch2-capture-studio",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Repository pubblico dal 1° gennaio; compilazione e test automatici riusciti sui tre sistemi desktop, nessun pacchetto release verificato."
+      }
+    ],
+    "cover": "images/covers/projects/switch2-capture-studio.svg",
+    "coverAlt": "Switch 2 Capture Studio — Studio streaming per PC"
   }
 ]

@@ -18674,6 +18674,38 @@
       "versions": []
     },
     {
+      "file": "src/content/news/2027-01-02-switch2-capture-studio.md",
+      "slug": "switch2-capture-studio",
+      "title": "Switch 2 Capture Studio: registrazione e streaming da PC",
+      "description": "Un progetto Rust per acquisire il video HDMI, gestire la diretta e la chat su Windows, macOS e Linux. Build CI riuscite, nessuna release verificata.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "switch2-capture-studio"
+      ],
+      "sources": [
+        "https://github.com/barefacedstorm/switch2-capture-studio",
+        "https://github.com/barefacedstorm/switch2-capture-studio/blob/7a10d9d39ac7530f98b06d0cdbbba26182f60ded/README.md",
+        "https://github.com/barefacedstorm/switch2-capture-studio/blob/7a10d9d39ac7530f98b06d0cdbbba26182f60ded/src/capture.rs",
+        "https://github.com/barefacedstorm/switch2-capture-studio/blob/7a10d9d39ac7530f98b06d0cdbbba26182f60ded/src/rtmp.rs",
+        "https://github.com/barefacedstorm/switch2-capture-studio/commit/7a10d9d39ac7530f98b06d0cdbbba26182f60ded",
+        "https://github.com/barefacedstorm/switch2-capture-studio/actions/runs/53223144309"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/barefacedstorm/switch2-capture-studio"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/barefacedstorm/switch2-capture-studio",
+          "type": "commit",
+          "identifier": "7a10d9d39ac7530f98b06d0cdbbba26182f60ded",
+          "url": "https://github.com/barefacedstorm/switch2-capture-studio/commit/7a10d9d39ac7530f98b06d0cdbbba26182f60ded"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-11-switch2-controller-api.md",
       "slug": "switch2-controller-api",
       "title": "Switch 2 Controller API: comandi via rete da Linux",
