@@ -6,7 +6,7 @@ date: "2026-12-06"
 category: homebrew
 featured: false
 projects: ["libounce"]
-sources: ["https://github.com/ouncebrew/libounce/pull/19","https://github.com/ouncebrew/libounce/pull/22","https://github.com/ouncebrew/libounce/pull/8","https://github.com/ouncebrew/libounce","https://github.com/ouncebrew/libounce/pull/25","https://github.com/ouncebrew/kaihen/pull/78","https://github.com/ouncebrew/libounce/pull/26"]
+sources: ["https://github.com/ouncebrew/libounce/pull/19","https://github.com/ouncebrew/libounce/pull/22","https://github.com/ouncebrew/libounce/pull/8","https://github.com/ouncebrew/libounce","https://github.com/ouncebrew/libounce/pull/25","https://github.com/ouncebrew/kaihen/pull/78","https://github.com/ouncebrew/libounce/pull/26","https://github.com/ouncebrew/libounce/releases/tag/20261127"]
 cover: "images/covers/news/libounce-gestione-file-lingua-giroscopio.svg"
 coverAlt: "libounce — File, lingue e giroscopio"
 ---
@@ -42,3 +42,13 @@ La proposta 26 per libounce permette agli sviluppatori di delegare al motore vid
 Nel test a 720p sul firmware 23.0.1 l’autore riporta circa 1,63 millisecondi contro i 30 della CPU. Il confronto riguarda una singola operazione grafica e non gli fps di un gioco. La proposta resta aperta.
 
 [Fonte 1](https://github.com/ouncebrew/libounce/pull/26)
+
+## Aggiornamento del 2 gennaio 2027 — Precisazione sui pacchetti per sviluppatori
+
+libounce è la libreria di base usata per creare applicazioni non ufficiali per Switch 2. Per comprendere i requisiti degli strumenti di sviluppo, va ricordato che il pacchetto ufficiale del 27 novembre 2026 ha introdotto la compatibilità con il compilatore GCC 16. Non è una nuova release del 2 gennaio e non aggiunge una funzione direttamente utilizzabile dai giocatori.
+
+### Approfondimento tecnico
+
+La release 20261127 è costruita con devkitA64 r30 (GCC 16.1), aggiornando libstdc++ per le primitive di sincronizzazione C++ e introducendo auduOpenAudioInManager. Le note indicano compatibilità con i programmi GCC 15 salvo la modalità debug della libreria standard. L'API audio passa attraverso aud:u. Sono elencati due asset; le modifiche successive nei sorgenti non sono automaticamente incluse in questo pacchetto. Nessun test indipendente effettuato.
+
+[Fonte originale 1](https://github.com/ouncebrew/libounce/releases/tag/20261127)

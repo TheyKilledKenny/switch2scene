@@ -4148,7 +4148,11 @@
         "https://github.com/HerXayah/ounce-hbmenu/releases/tag/build-5479d73ca5596be0778b3ec998ce5aff51758b19",
         "https://github.com/HerXayah/ounce-hbmenu/commit/279b98550829cb7dc9fdb300499d47c667154722",
         "https://github.com/HerXayah/ounce-hbmenu/commit/5479d73ca5596be0778b3ec998ce5aff51758b19",
-        "https://github.com/BluBallZ/switch2homebrew-hpak/commit/32defe57c2faf83168477dd7b85935bce5d3d3da"
+        "https://github.com/BluBallZ/switch2homebrew-hpak/commit/32defe57c2faf83168477dd7b85935bce5d3d3da",
+        "https://github.com/ouncebrew/hpak/releases/tag/1.0.2",
+        "https://github.com/ouncebrew/hpak/releases/tag/1.0.3",
+        "https://github.com/ouncebrew/hpak/compare/1.0.1...1.0.2",
+        "https://github.com/ouncebrew/hpak/compare/1.0.2...1.0.3"
       ],
       "eventIds": [],
       "repositories": [
@@ -4292,11 +4296,25 @@
           "type": "commit",
           "identifier": "32defe57c2faf83168477dd7b85935bce5d3d3da",
           "url": "https://github.com/BluBallZ/switch2homebrew-hpak/commit/32defe57c2faf83168477dd7b85935bce5d3d3da"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak",
+          "type": "release",
+          "identifier": "1.0.2",
+          "url": "https://github.com/ouncebrew/hpak/releases/tag/1.0.2"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/hpak",
+          "type": "release",
+          "identifier": "1.0.3",
+          "url": "https://github.com/ouncebrew/hpak/releases/tag/1.0.3"
         }
       ],
       "versions": [
         "0.0.1",
         "1.0.1",
+        "1.0.2",
+        "1.0.3",
         "1.1.2",
         "1.1.7",
         "1.1.8",
@@ -7826,7 +7844,8 @@
         "https://github.com/ouncebrew/libounce",
         "https://github.com/ouncebrew/libounce/pull/25",
         "https://github.com/ouncebrew/kaihen/pull/78",
-        "https://github.com/ouncebrew/libounce/pull/26"
+        "https://github.com/ouncebrew/libounce/pull/26",
+        "https://github.com/ouncebrew/libounce/releases/tag/20261127"
       ],
       "eventIds": [],
       "repositories": [
@@ -7869,9 +7888,17 @@
           "type": "pull",
           "identifier": "26",
           "url": "https://github.com/ouncebrew/libounce/pull/26"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/libounce",
+          "type": "release",
+          "identifier": "20261127",
+          "url": "https://github.com/ouncebrew/libounce/releases/tag/20261127"
         }
       ],
-      "versions": []
+      "versions": [
+        "20261127"
+      ]
     },
     {
       "file": "src/content/news/2026-12-09-lichii-build-596.md",

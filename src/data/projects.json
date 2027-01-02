@@ -302,15 +302,15 @@
     "name": "HPAK",
     "category": "homebrew",
     "author": "ouncebrew",
-    "version": "1.0.1",
+    "version": "1.0.3",
     "checkedAt": "2027-01-02",
     "status": "Release disponibile",
     "description": "Gestore pacchetti per Horizon OS con repository e dipendenze.",
     "requirements": "Ambiente homebrew compatibile e connessione Internet.",
-    "details": "Installazione, aggiornamento, rimozione dei pacchetti e repository Core/Community. La 1.0.1 corregge blocchi durante lo scorrimento, caricamento icone e prefissi delle versioni; autoaggiornamento in sviluppo.",
+    "details": "Installazione, aggiornamento, rimozione dei pacchetti e repository Core/Community. La 1.0.1 corregge blocchi durante lo scorrimento, caricamento icone e prefissi delle versioni; autoaggiornamento introdotto nella 1.0.2 e corretto nella 1.0.3. Il nuovo hpakldr prepara e avvia una copia separata del programma principale, in modo da sostituirla prima che sia in esecuzione. Il codice controlla l'intestazione NRO e conserva una copia del file sostituito in alcuni percorsi di aggiornamento. La 1.0.3 esclude il percorso del launcher dalle cancellazioni e rinuncia alla pulizia quando non può identificarlo. Questi controlli non garantiscono che ogni interruzione sia recuperabile. Firmware numerico dei test non dichiarato; serve un ambiente homebrew funzionante. Conservare una copia funzionante dei file.",
     "limits": "Le protezioni in fase di installazione non rendono automaticamente sicuri tutti i pacchetti.",
     "repository": "https://github.com/ouncebrew/hpak",
-    "releases": "https://github.com/ouncebrew/hpak/releases",
+    "releases": "https://github.com/ouncebrew/hpak/releases/tag/1.0.3",
     "history": [
       {
         "date": "2026-11-30",
@@ -327,6 +327,10 @@
       {
         "date": "2027-01-02",
         "text": "Il 2 gennaio il catalogo comunitario di BluBallZ, utilizzabile con hpak (il gestore che scarica e aggiorna le applicazioni homebrew), ha migliorato l'aggiornamento dell'elenco: secondo l'autore si evitano circa un minuto di attesa e il download ripetuto di 12,4 MB di icone quando non cambiano. Non è una nuova versione del client hpak."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "HPAK è il gestore di pacchetti che permette di scaricare e aggiornare le app non ufficiali su Switch 2. La versione 1.0.2, pubblicata il 30 dicembre alle 21:22 italiane, introduce una nuova struttura per aggiornare anche HPAK stesso. La 1.0.3, pubblicata il 31 dicembre alle 01:54 italiane, corregge un problema che poteva eliminare il programma di avvio durante la pulizia delle vecchie copie. Entrambe le release elencano quattro asset; non abbiamo effettuato prove sulla console. Il nuovo hpakldr prepara e avvia una copia separata del programma principale, in modo da sostituirla prima che sia in esecuzione. Il codice controlla l'intestazione NRO e conserva una copia del file sostituito in alcuni percorsi di aggiornamento. La 1.0.3 esclude il percorso del launcher dalle cancellazioni e rinuncia alla pulizia quando non può identificarlo. Questi controlli non garantiscono che ogni interruzione sia recuperabile. Firmware numerico dei test non dichiarato; serve un ambiente homebrew funzionante. Conservare una copia funzionante dei file."
       }
     ],
     "cover": "images/covers/projects/hpak.svg",
@@ -1602,15 +1606,15 @@
     "name": "libounce",
     "author": "ouncebrew",
     "category": "modding",
-    "version": "",
-    "checkedAt": "2026-12-29",
+    "version": "20261127 (pacchetto storico)",
+    "checkedAt": "2027-01-02",
     "status": "Sorgenti / WIP",
     "description": "SDK per homebrew Switch 2 e accesso ai servizi della console.",
     "requirements": "Toolchain ounce-devkit, ambiente compatibile.",
-    "details": "PR #21 propone encoder H.264 hardware, con test 720p dichiarati. Il 4 dicembre sono state integrate correzioni per percorsi lunghi e codici lingua, oltre a un helper PadPointer.",
+    "details": "PR #21 propone encoder H.264 hardware, con test 720p dichiarati. Il 4 dicembre sono state integrate correzioni per percorsi lunghi e codici lingua, oltre a un helper PadPointer. La release 20261127 è costruita con devkitA64 r30 (GCC 16.1), aggiornando libstdc++ per le primitive di sincronizzazione C++ e introducendo auduOpenAudioInManager. Le note indicano compatibilità con i programmi GCC 15 salvo la modalità debug della libreria standard. L'API audio passa attraverso aud:u. Sono elencati due asset; le modifiche successive nei sorgenti non sono automaticamente incluse in questo pacchetto. Nessun test indipendente effettuato.",
     "limits": "PR aperta alla verifica: non è una release ufficiale o un'applicazione pronta.",
     "repository": "https://github.com/ouncebrew/libounce",
-    "releases": "https://github.com/ouncebrew/libounce",
+    "releases": "https://github.com/ouncebrew/libounce/releases/tag/20261127",
     "history": [
       {
         "date": "2026-12-19",
@@ -1627,6 +1631,10 @@
       {
         "date": "2026-12-29",
         "text": "La proposta 26 per libounce permette agli sviluppatori di delegare al motore video della console operazioni come ritaglio, conversione e ridimensionamento delle immagini. Nel test a 720p sul firmware 23.0.1 l’autore riporta circa 1,63 millisecondi contro i 30 della CPU. Il confronto riguarda una singola operazione grafica e non gli fps di un gioco. La proposta resta aperta."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "libounce è la libreria di base usata per creare applicazioni non ufficiali per Switch 2. Per comprendere i requisiti degli strumenti di sviluppo, va ricordato che il pacchetto ufficiale del 27 novembre 2026 ha introdotto la compatibilità con il compilatore GCC 16. Non è una nuova release del 2 gennaio e non aggiunge una funzione direttamente utilizzabile dai giocatori. La release 20261127 è costruita con devkitA64 r30 (GCC 16.1), aggiornando libstdc++ per le primitive di sincronizzazione C++ e introducendo auduOpenAudioInManager. Le note indicano compatibilità con i programmi GCC 15 salvo la modalità debug della libreria standard. L'API audio passa attraverso aud:u. Sono elencati due asset; le modifiche successive nei sorgenti non sono automaticamente incluse in questo pacchetto. Nessun test indipendente effettuato."
       }
     ],
     "cover": "images/covers/projects/libounce.svg",
