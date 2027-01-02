@@ -430,7 +430,8 @@
       "date": "2026-12-10",
       "category": "jailbreak",
       "projects": [
-        "bedrop"
+        "bedrop",
+        "quickropldn"
       ],
       "sources": [
         "https://github.com/falsidge/bedROP",
@@ -454,7 +455,9 @@
         "https://github.com/Luminger/QuickROP",
         "https://github.com/Luminger/QuickROP/commit/6c0ad74ad75ace4526d16217a3db442fdd42246e",
         "https://github.com/Luminger/QuickROP/releases/tag/v1.0.0",
-        "https://github.com/Luminger/QuickROP/blob/v1.0.0/README.md"
+        "https://github.com/Luminger/QuickROP/blob/v1.0.0/README.md",
+        "https://github.com/javirub/quickropLDN",
+        "https://github.com/javirub/quickropLDN/commit/6c98fb9d98911cc14caaa88c388cb0fcc8a21037"
       ],
       "eventIds": [],
       "repositories": [
@@ -462,6 +465,7 @@
         "https://github.com/belopode/bedropldn",
         "https://github.com/canadabry/mcswitchfs-kaihen",
         "https://github.com/falsidge/bedrop",
+        "https://github.com/javirub/quickropldn",
         "https://github.com/kayvzxd/bedropfs-kaihen",
         "https://github.com/kazumogux/bedropldn-windows-esp32",
         "https://github.com/luminger/bedropfs-kaihen",
@@ -529,6 +533,12 @@
           "type": "release",
           "identifier": "v1.0.0",
           "url": "https://github.com/Luminger/QuickROP/releases/tag/v1.0.0"
+        },
+        {
+          "repository": "https://github.com/javirub/quickropldn",
+          "type": "commit",
+          "identifier": "6c98fb9d98911cc14caaa88c388cb0fcc8a21037",
+          "url": "https://github.com/javirub/quickropLDN/commit/6c98fb9d98911cc14caaa88c388cb0fcc8a21037"
         }
       ],
       "versions": [

@@ -13994,5 +13994,28 @@
     ],
     "cover": "images/covers/projects/switch2-remote-esp32.svg",
     "coverAlt": "Switch 2 Remote ESP32 — Controller virtuale e domotica"
+  },
+  {
+    "slug": "quickropldn",
+    "name": "quickropLDN",
+    "author": "javirub",
+    "category": "jailbreak",
+    "version": "Sorgenti",
+    "status": "In sviluppo",
+    "description": "Adattamento sperimentale di QuickROP per usare un computer Linux come mittente al posto della Switch 1 modificata; nessuna catena completa provata su console reale.",
+    "requirements": "PC Linux e scheda Wi-Fi compatibile con rete locale Nintendo, Minecraft edizione Switch 1 sulla Switch 2, materiali propri e kaiHEN predisposto; firmware di riferimento della catena 23.0.1, compatibilità del nuovo progetto non verificata.",
+    "details": "Orchestratore Python, bridge C++ che riutilizza il codice QuickROP, LDN e LocalVersionMatch; compilazione e GUI dichiarate funzionanti su PC.",
+    "limits": "Nessuna release, nessuna prova end-to-end su console. Non è un exploit autonomo né un bypass dei firmware superiori; rischio per dati e console.",
+    "repository": "https://github.com/javirub/quickropLDN",
+    "releases": "https://github.com/javirub/quickropLDN",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Sorgenti e test dei singoli componenti su PC; README avverte esplicitamente che manca la prova sulla console."
+      }
+    ],
+    "cover": "images/covers/projects/quickropldn.svg",
+    "coverAlt": "quickropLDN — Host Linux sperimentale"
   }
 ]
