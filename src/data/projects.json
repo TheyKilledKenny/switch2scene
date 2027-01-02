@@ -14021,5 +14021,51 @@
     ],
     "cover": "images/covers/projects/quickropldn.svg",
     "coverAlt": "quickropLDN — Host Linux sperimentale"
+  },
+  {
+    "category": "homebrew",
+    "status": "Release pubblica",
+    "checkedAt": "2027-01-02",
+    "requirements": "Switch 2 con kaiHEN attivo, spazio su microSD. Firmware 23.0.1 citato per precedenti prove di VersionForge+; nessuna compatibilità aggiuntiva verificata.",
+    "limits": "Modifica dati di sistema; conservare backup dei salvataggi, usare solo contenuti propri. Nessun test indipendente o collaudo dei pacchetti.",
+    "slug": "versionforge-plus",
+    "name": "VersionForge+",
+    "author": "hellmew",
+    "version": "2.7.1-nsp.7",
+    "description": "Variante di VersionForge con backup locali e gestione dei DLC installati.",
+    "details": "Riconoscimento licenze DLC mediante rights_id NCA, rimozione singola o multipla, backup su exFAT oltre 4 GiB; release elenca NRO e ZIP. Prove dichiarate di precedenti modifiche su 23.0.1.",
+    "repository": "https://github.com/hellmew/VersionForge",
+    "releases": "https://github.com/hellmew/VersionForge/releases/tag/v2.7.1-nsp.7",
+    "history": [
+      {
+        "date": "2026-12-28",
+        "text": "2.7.1-nsp.7: riconoscimento licenze DLC e rimozione DLC; NRO e ZIP elencati."
+      }
+    ],
+    "cover": "images/covers/projects/versionforge-plus.svg",
+    "coverAlt": "VersionForge+ — Backup e gestione DLC"
+  },
+  {
+    "category": "homebrew",
+    "status": "Release pubblica",
+    "checkedAt": "2027-01-02",
+    "requirements": "Switch 2 con kaiHEN attivo, spazio su microSD. Firmware 23.0.1 citato per precedenti prove di VersionForge+; nessuna compatibilità aggiuntiva verificata.",
+    "limits": "Modifica dati di sistema; conservare backup dei salvataggi, usare solo contenuti propri. Nessun test indipendente o collaudo dei pacchetti.",
+    "slug": "versionforge-not-spectre",
+    "name": "VersionForge (not-spectre)",
+    "author": "not-spectre",
+    "version": "2.8.1",
+    "description": "Fork di VersionForge con gestione degli avvisi di aggiornamento e funzioni ereditate di VersionForge+.",
+    "details": "2.8.1: riscrittura della voce lista versioni anche quando appare già aggiornata; include gestione DLC e backup di VersionForge+ 2.7.1-nsp.7. NRO elencato nella release.",
+    "repository": "https://github.com/not-spectre/VersionForge",
+    "releases": "https://github.com/not-spectre/VersionForge/releases/tag/v2.8.1",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "2.8.1 pubblicata alle 16:00 italiane: riapplicazione della soppressione avviso di aggiornamento; NRO elencato."
+      }
+    ],
+    "cover": "images/covers/projects/versionforge-not-spectre.svg",
+    "coverAlt": "VersionForge (not-spectre) — Gestione aggiornamenti"
   }
 ]

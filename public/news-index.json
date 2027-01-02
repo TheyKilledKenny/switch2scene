@@ -21353,7 +21353,9 @@
       "category": "homebrew",
       "projects": [
         "versionforge",
-        "versionforge-fork"
+        "versionforge-fork",
+        "versionforge-plus",
+        "versionforge-not-spectre"
       ],
       "sources": [
         "https://github.com/MaxLiebe/VersionForge/releases/tag/v2.1.0",
@@ -21362,12 +21364,17 @@
         "https://github.com/jasdhfafdsf-web/VersionForge/commit/5b5d239c013e9714937e037dd0eee4e2fe81b26e",
         "https://github.com/MaxLiebe/VersionForge/commit/f9654176e8a380ac93d0d275887c3e555841ccdd",
         "https://github.com/MaxLiebe/VersionForge/commit/d0e407156305a10dfafe691d51259b555395a20d",
-        "https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.7.1"
+        "https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.7.1",
+        "https://github.com/hellmew/VersionForge/releases/tag/v2.7.1-nsp.7",
+        "https://github.com/not-spectre/VersionForge/releases/tag/v2.8.1",
+        "https://github.com/not-spectre/VersionForge/commit/ef772c3b6799acdb277017a3a16ad8770dd35932"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/hellmew/versionforge",
         "https://github.com/jasdhfafdsf-web/versionforge",
-        "https://github.com/maxliebe/versionforge"
+        "https://github.com/maxliebe/versionforge",
+        "https://github.com/not-spectre/versionforge"
       ],
       "events": [
         {
@@ -21405,12 +21412,32 @@
           "type": "release",
           "identifier": "v2.7.1",
           "url": "https://github.com/jasdhfafdsf-web/VersionForge/releases/tag/v2.7.1"
+        },
+        {
+          "repository": "https://github.com/hellmew/versionforge",
+          "type": "release",
+          "identifier": "v2.7.1-nsp.7",
+          "url": "https://github.com/hellmew/VersionForge/releases/tag/v2.7.1-nsp.7"
+        },
+        {
+          "repository": "https://github.com/not-spectre/versionforge",
+          "type": "release",
+          "identifier": "v2.8.1",
+          "url": "https://github.com/not-spectre/VersionForge/releases/tag/v2.8.1"
+        },
+        {
+          "repository": "https://github.com/not-spectre/versionforge",
+          "type": "commit",
+          "identifier": "ef772c3b6799acdb277017a3a16ad8770dd35932",
+          "url": "https://github.com/not-spectre/VersionForge/commit/ef772c3b6799acdb277017a3a16ad8770dd35932"
         }
       ],
       "versions": [
         "v2.1.0",
         "v2.4.0",
-        "v2.7.1"
+        "v2.7.1",
+        "v2.7.1-nsp.7",
+        "v2.8.1"
       ]
     },
     {
