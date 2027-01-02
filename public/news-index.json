@@ -10575,7 +10575,9 @@
         "https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6",
         "https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87",
         "https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f",
-        "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0"
+        "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0",
+        "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.5",
+        "https://github.com/amariscalc/NUPlay/commit/31250cd14d389e10cfcc6940af6631212c5ef45f"
       ],
       "eventIds": [],
       "repositories": [
@@ -10605,11 +10607,24 @@
           "type": "release",
           "identifier": "v0.6.0",
           "url": "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0"
+        },
+        {
+          "repository": "https://github.com/amariscalc/nuplay",
+          "type": "release",
+          "identifier": "v0.6.5",
+          "url": "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.5"
+        },
+        {
+          "repository": "https://github.com/amariscalc/nuplay",
+          "type": "commit",
+          "identifier": "31250cd14d389e10cfcc6940af6631212c5ef45f",
+          "url": "https://github.com/amariscalc/NUPlay/commit/31250cd14d389e10cfcc6940af6631212c5ef45f"
         }
       ],
       "versions": [
         "v0.5.6",
-        "v0.6.0"
+        "v0.6.0",
+        "v0.6.5"
       ]
     },
     {
@@ -14349,10 +14364,14 @@
       "sources": [
         "https://github.com/DaanVanHorssen/ouncerpc-vencord",
         "https://github.com/DaanVanHorssen/ouncerpc-vencord/commit/8d41c83458aa1e8de0ccc16ae2006f029d9e1d78",
-        "https://github.com/DaanVanHorssen/ouncerpc-vencord/releases/tag/v0.1.0"
+        "https://github.com/DaanVanHorssen/ouncerpc-vencord/releases/tag/v0.1.0",
+        "https://github.com/DaanVanHorssen/ouncerpc-v2",
+        "https://github.com/DaanVanHorssen/ouncerpc-v2/releases/tag/v2.0.0",
+        "https://github.com/DaanVanHorssen/ouncerpc-v2/commit/fde3d8156814daf5ad7bfe686dc3b4e739497717"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/daanvanhorssen/ouncerpc-v2",
         "https://github.com/daanvanhorssen/ouncerpc-vencord"
       ],
       "events": [
@@ -14367,10 +14386,23 @@
           "type": "release",
           "identifier": "v0.1.0",
           "url": "https://github.com/DaanVanHorssen/ouncerpc-vencord/releases/tag/v0.1.0"
+        },
+        {
+          "repository": "https://github.com/daanvanhorssen/ouncerpc-v2",
+          "type": "release",
+          "identifier": "v2.0.0",
+          "url": "https://github.com/DaanVanHorssen/ouncerpc-v2/releases/tag/v2.0.0"
+        },
+        {
+          "repository": "https://github.com/daanvanhorssen/ouncerpc-v2",
+          "type": "commit",
+          "identifier": "fde3d8156814daf5ad7bfe686dc3b4e739497717",
+          "url": "https://github.com/DaanVanHorssen/ouncerpc-v2/commit/fde3d8156814daf5ad7bfe686dc3b4e739497717"
         }
       ],
       "versions": [
-        "v0.1.0"
+        "v0.1.0",
+        "v2.0.0"
       ]
     },
     {
@@ -16647,7 +16679,9 @@
         "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5",
         "https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69",
         "https://github.com/yunwo-newbee/NX2-Cheat",
-        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0"
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0",
+        "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.1",
+        "https://github.com/yunwo-newbee/SeedFusion/commit/3e0fe31fee6eefe948105717217da05aea3a4f88"
       ],
       "eventIds": [],
       "repositories": [
@@ -16715,6 +16749,18 @@
           "type": "release",
           "identifier": "v1.2.0",
           "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "release",
+          "identifier": "v1.2.1",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.1"
+        },
+        {
+          "repository": "https://github.com/yunwo-newbee/seedfusion",
+          "type": "commit",
+          "identifier": "3e0fe31fee6eefe948105717217da05aea3a4f88",
+          "url": "https://github.com/yunwo-newbee/SeedFusion/commit/3e0fe31fee6eefe948105717217da05aea3a4f88"
         }
       ],
       "versions": [
@@ -16722,7 +16768,8 @@
         "v1.1.1",
         "v1.1.2",
         "v1.1.5",
-        "v1.2.0"
+        "v1.2.0",
+        "v1.2.1"
       ]
     },
     {
@@ -16795,7 +16842,9 @@
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.11.0",
         "https://github.com/Hinoaaaaaf212/SeedSwap/commit/de918a39ca51ad90f008d9ffded7dc05691fe8b6",
         "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0",
-        "https://github.com/Hinoaaaaaf212/SeedSwap/pull/98"
+        "https://github.com/Hinoaaaaaf212/SeedSwap/pull/98",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v2.0.0",
+        "https://github.com/Hinoaaaaaf212/SeedSwap/commit/aed3cbd2aabc2f3e48bb710b7ea9ff2f1f40eda0"
       ],
       "eventIds": [],
       "repositories": [
@@ -16855,6 +16904,18 @@
           "type": "pull",
           "identifier": "98",
           "url": "https://github.com/Hinoaaaaaf212/SeedSwap/pull/98"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "release",
+          "identifier": "v2.0.0",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v2.0.0"
+        },
+        {
+          "repository": "https://github.com/hinoaaaaaf212/seedswap",
+          "type": "commit",
+          "identifier": "aed3cbd2aabc2f3e48bb710b7ea9ff2f1f40eda0",
+          "url": "https://github.com/Hinoaaaaaf212/SeedSwap/commit/aed3cbd2aabc2f3e48bb710b7ea9ff2f1f40eda0"
         }
       ],
       "versions": [
@@ -16864,7 +16925,8 @@
         "v1.6.2",
         "v1.7.0",
         "v1.8.0",
-        "v1.9.0"
+        "v1.9.0",
+        "v2.0.0"
       ]
     },
     {

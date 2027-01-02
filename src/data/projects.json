@@ -3900,14 +3900,14 @@
     "name": "SeedSwap",
     "author": "Hinoaaaaaf212",
     "category": "loaders",
-    "version": "1.13.0",
+    "version": "2.0.0",
     "status": "Disponibile",
     "description": "Il game manager amplia la compatibilità dei dump personali e corregge problemi di avvio e DLC.",
-    "requirements": "Firmware 23.0.1 e kaiHEN 20261201.1 secondo README; giochi propri.",
-    "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC.",
+    "requirements": "Firmware 23.0.1 secondo README; kaiHEN 1.0.0 o successivo, oppure 20261201.1. Solo contenuti propri.",
+    "details": "Gestione giochi e salvataggi, mod e menu HOME; versione 1.7.0 con supporto ampliato alle Switch 2 Edition. Le versioni 1.8–1.9 ampliano la gestione dei servizi e dei DLC. 2.0.0: compatibilità kaiHEN 1.0.0, pacchetti NSD e raccolte di più giochi, correzioni per avvio e salvataggi; successivo merge per automatizzare la scelta della firma nel menu HOME, ancora nei sorgenti.",
     "limits": "Progetto WIP; rischio brick, perdita dati e ban dichiarato dall’autore; nessun test indipendente.",
     "repository": "https://github.com/Hinoaaaaaf212/SeedSwap",
-    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v1.13.0",
+    "releases": "https://github.com/Hinoaaaaaf212/SeedSwap/releases/tag/v2.0.0",
     "history": [
       {
         "date": "2026-12-18",
@@ -3936,9 +3936,13 @@
       {
         "date": "2026-12-29",
         "text": "La proposta 98 del 28 dicembre modifica il modo in cui il plugin di SeedSwap si chiude prima della ricarica di kaiHEN e si collega di nuovo alla fine. L’obiettivo è evitare che rimangano tracce della sessione precedente. Il contributo è ancora in revisione. Non è confermata una release che includa questa modifica."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "2.0.0: compatibilità kaiHEN 1.0.0, pacchetti NSD e raccolte di più giochi, correzioni per avvio e salvataggi; successivo merge per automatizzare la scelta della firma nel menu HOME, ancora nei sorgenti."
       }
     ],
-    "checkedAt": "2026-12-29",
+    "checkedAt": "2027-01-02",
     "cover": "images/covers/projects/seedswap.svg",
     "coverAlt": "SeedSwap — Gestione dei giochi su Switch 2"
   },
@@ -6121,15 +6125,15 @@
     "name": "SeedFusion",
     "author": "yunwo-newbee",
     "category": "loaders",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "status": "Release pubblica",
     "description": "Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento.",
     "requirements": "Ambiente kaiHEN compatibile e copie personali già decifrate.",
-    "details": "Libreria giochi, gestione file e conversione durante il trasferimento. Nei sorgenti della 1.2.0 il Cheat Engine viene rimosso e sviluppato separatamente in NX2-Cheat. Correzioni per conservare le copie in libreria e le icone ed evitare conversioni duplicate. Il README cita una build dedicata kaiHEN 1.0.0 USB.",
+    "details": "Libreria giochi, gestione file e conversione durante il trasferimento. Nei sorgenti della 1.2.0 il Cheat Engine viene rimosso e sviluppato separatamente in NX2-Cheat. Correzioni per conservare le copie in libreria e le icone ed evitare conversioni duplicate. Il README cita una build dedicata kaiHEN 1.0.0 USB. 1.2.1: corregge crash al caricamento del salvataggio con mod di codice in kaiHEN 1.0.0; test dichiarato con Fire Emblem: Fortune's Weave, ZIP elencato. Nessun nuovo firmware verificato.",
     "limits": "Nessun test indipendente, rischio perdita dati e ban; non estende il supporto firmware. Due ZIP elencati nella release 1.2.0, contenuto e prove indipendenti non verificati.",
     "repository": "https://github.com/yunwo-newbee/SeedFusion",
-    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0",
-    "checkedAt": "2027-01-01",
+    "releases": "https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.1",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-18",
@@ -6170,6 +6174,10 @@
       {
         "date": "2027-01-01",
         "text": "Confermata la distribuzione della 1.2.0 del 31 dicembre: ZIP SeedFusion e variante USB kaiHEN separata; nessun nuovo test indipendente."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "1.2.1: corregge crash al caricamento del salvataggio con mod di codice in kaiHEN 1.0.0; test dichiarato con Fire Emblem: Fortune's Weave, ZIP elencato. Nessun nuovo firmware verificato."
       }
     ],
     "cover": "images/covers/projects/seedfusion.svg",
@@ -9487,15 +9495,15 @@
     "name": "OunceRPC for Vencord",
     "category": "pc-accessori",
     "author": "DaanVanHorssen",
-    "version": "0.1.0",
+    "version": "2.0.0",
     "status": "In sviluppo",
     "description": "Il plugin di DaanVanHorssen sostituisce il programma Python sul computer di chi usa OunceRPC. Una volta associata la console sulla rete locale, Vencord aggiorna lo stato di Discord con il titolo in esecuzione.",
-    "requirements": "Servono il modulo OunceRPC sulla console con kaiHEN e una compilazione di Vencord da sorgente sul PC. Il progetto non indica un firmware minimo specifico.",
-    "details": "L’autore dichiara di aver provato la comunicazione con una console e con un simulatore del protocollo. La ricerca delle immagini può comunicare gli identificativi dei giochi a servizi esterni.",
-    "limits": "Si tratta di un plugin non ufficiale. Le modifiche al client possono comportare rischi per l’account Discord. Non abbiamo provato il plugin.",
+    "requirements": "Switch 2 con kaiHEN 1.0.0, PC e console sulla stessa rete; client Discord con Vencord oppure metodo originale. Firmware numerico non indicato.",
+    "details": "L’autore dichiara di aver provato la comunicazione con una console e con un simulatore del protocollo. La ricerca delle immagini può comunicare gli identificativi dei giochi a servizi esterni. OunceRPC V2 2.0.0 ripristina la compatibilità con kaiHEN 1.0.0 e riunisce modulo console e client PC; ZIP e NSO elencati; test hardware dichiarato, non indipendente.",
+    "limits": "Si tratta di un plugin non ufficiale. Le modifiche al client possono comportare rischi per l’account Discord. Non abbiamo provato il plugin. Riparazione automatica facoltativa con privilegi amministrativi: verificare gli script; nessun test indipendente.",
     "repository": "https://github.com/DaanVanHorssen/ouncerpc-vencord",
-    "releases": "https://github.com/DaanVanHorssen/ouncerpc-vencord/releases/tag/v0.1.0",
-    "checkedAt": "2026-12-27",
+    "releases": "https://github.com/DaanVanHorssen/ouncerpc-v2/releases/tag/v2.0.0",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-26",
@@ -9504,6 +9512,10 @@
       {
         "date": "2026-12-27",
         "text": "Il 26 dicembre il progetto ha pubblicato la versione 0.1.0. La prima versione del plugin è disponibile per Vencord su computer. Sostituisce il programma di accompagnamento in Python."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "OunceRPC V2 2.0.0 ripristina la compatibilità con kaiHEN 1.0.0 e riunisce modulo console e client PC; ZIP e NSO elencati; test hardware dichiarato, non indipendente."
       }
     ],
     "cover": "images/covers/projects/ouncerpc-vencord.svg",
@@ -11528,15 +11540,15 @@
     "name": "NUPlay Aurora",
     "category": "homebrew",
     "author": "amariscalc / Riky_Xerez",
-    "version": "0.6.0",
+    "version": "0.6.5",
     "status": "Release pubblica (sperimentale)",
     "description": "Il launcher per Switch 2 organizza più sistemi retro, aggiunge il download delle copertine e migliora il gestore dei file.",
     "requirements": "Switch 2 con ambiente homebrew funzionante; kaiHEN 1.0.0 consigliato dagli autori. Copie originali dei giochi e connessione per le copertine online. Firmware minimo non dichiarato.",
-    "details": "Nuovo loader Switch 2, pacchetti Switch 2 Edition, modalità diretta Switch 1 a 64 bit sperimentale, lingue inglese/spagnola/giapponese, copertine personalizzate, icona HOME facoltativa, backup NAND riprendibile e diagnostica. ZIP SD e componenti pubblici.",
+    "details": "Nuovo loader Switch 2, pacchetti Switch 2 Edition, modalità diretta Switch 1 a 64 bit sperimentale, lingue inglese/spagnola/giapponese, copertine personalizzate, icona HOME facoltativa, backup NAND riprendibile e diagnostica. ZIP SD e componenti pubblici. 0.6.5: installazione e aggiornamento selettivo di cinque app multimediali e quattro client streaming; ZIP SD e aggiornamento elencati; riproduzione effettiva non verificata per tutti i servizi.",
     "limits": "Compatibilità dichiarata dagli autori, nessun test indipendente. L'installazione di titoli non firmati può comportare blocco della console e ban; non sono inclusi giochi, BIOS, firmware o chiavi.",
     "repository": "https://github.com/amariscalc/NUPlay",
-    "releases": "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0",
-    "checkedAt": "2026-12-31",
+    "releases": "https://github.com/amariscalc/NUPlay/releases/tag/v0.6.5",
+    "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2026-12-29",
@@ -11545,6 +11557,10 @@
       {
         "date": "2026-12-31",
         "text": "Release 0.6.0 con nuovo loader, supporto upgrade Switch 2 Edition, modalità diretta Switch 1 a 64 bit sperimentale, copertine personalizzabili e icona HOME. Disponibili due ZIP; nessun test indipendente."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "0.6.5: installazione e aggiornamento selettivo di cinque app multimediali e quattro client streaming; ZIP SD e aggiornamento elencati; riproduzione effettiva non verificata per tutti i servizi."
       }
     ],
     "cover": "images/covers/projects/nuplay-aurora.svg",

@@ -5,12 +5,12 @@ description: "Il launcher per Switch 2 organizza più sistemi retro, aggiunge il
 date: "2026-12-29"
 category: homebrew
 projects: ["nuplay-aurora"]
-sources: ["https://github.com/amariscalc/NUPlay","https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6","https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87","https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f","https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0"]
+sources: ["https://github.com/amariscalc/NUPlay","https://github.com/amariscalc/NUPlay/releases/tag/v0.5.6","https://github.com/amariscalc/NUPlay/commit/5cdf99a1efc2c51e5d332f5124df6bc08316dd87","https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f","https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0","https://github.com/amariscalc/NUPlay/releases/tag/v0.6.5","https://github.com/amariscalc/NUPlay/commit/31250cd14d389e10cfcc6940af6631212c5ef45f"]
 cover: "images/covers/news/nuplay-aurora.svg"
 coverAlt: "NUPlay Aurora — Libreria retro e copertine"
 ---
 
-NUPlay Aurora è un launcher homebrew pensato per organizzare le proprie librerie di giochi sulla Switch 2. La versione 0.5.6 del 29 dicembre, pubblicata alle 18:54 italiane, punta soprattutto alla gestione della microSD, senza cambiare gli emulatori inclusi rispetto alla 0.5.5.
+NUPlay Aurora è un menu non ufficiale pensato per organizzare e avviare le proprie librerie di giochi sulla Switch 2, inclusi programmi che riproducono vecchie console (emulatori). Serve una console già abilitata all'esecuzione di app homebrew, ad esempio tramite kaiHEN. La versione 0.5.6 del 29 dicembre, pubblicata alle 18:54 italiane, punta soprattutto alla gestione della microSD, senza cambiare gli emulatori inclusi rispetto alla 0.5.5.
 
 ## Una libreria più flessibile
 
@@ -33,3 +33,13 @@ Arrivano anche le lingue inglese, spagnola e giapponese, le copertine Switch 2 d
 Sono elencati due ZIP pubblici (pacchetto SD e soli componenti) e un file SHA256SUMS. Non abbiamo effettuato test indipendenti né scaricato i pacchetti.
 
 [Fonte originale 1](https://github.com/amariscalc/NUPlay/commit/e3470d4c0353b7dfef1213c0239c74ee40adf09f) · [Fonte originale 2](https://github.com/amariscalc/NUPlay/releases/tag/v0.6.0)
+
+## Aggiornamento del 2 gennaio 2027 — Aurora 0.6.5 aggiunge multimedia e streaming
+
+La release, pubblicata il 1° gennaio alle 22:14 italiane, aggiunge due raccolte di programmi installabili direttamente dalla console: lettori di video e radio, e applicazioni per lo streaming di giochi. Si può scegliere quale applicazione scaricare o aggiornare anziché sostituire l'intero pacchetto. I client sono progetti indipendenti, non servizi integrati o abbonamenti inclusi in Aurora. Per il gioco a distanza servono, secondo il servizio, una console PlayStation propria, un PC compatibile o un account e un piano cloud adeguati.
+
+### Approfondimento tecnico
+
+Le cinque app multimediali sono OunceTube, KaiTube, KaiVideo, KaiPlayer e KaiRadio. Green-NX accede a Xbox Cloud Gaming, Switch2NOW a GeForce NOW, Akira a PlayStation Remote Play e Super Moonlight NX2 a un PC con Sunshine. Aurora scarica dalle release originali, controlla SHA-256 quando disponibile e prepara sostituzioni recuperabili. Sono elencati ZIP SD, ZIP di aggiornamento e checksum. La documentazione riporta prove di download e installazione in cartelle di test, non una verifica completa della riproduzione su console; Green-NX resta sperimentale. Nessun firmware numerico nuovo dimostrato. Il servizio FTP va usato soltanto su rete fidata.
+
+[Release 0.6.5](https://github.com/amariscalc/NUPlay/releases/tag/v0.6.5) · [Sorgenti](https://github.com/amariscalc/NUPlay/commit/31250cd14d389e10cfcc6940af6631212c5ef45f)

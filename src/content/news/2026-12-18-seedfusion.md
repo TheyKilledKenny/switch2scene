@@ -6,12 +6,12 @@ date: "2026-12-18"
 category: loaders
 featured: false
 projects: ["seedfusion"]
-sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5","https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69","https://github.com/yunwo-newbee/NX2-Cheat","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0"]
+sources: ["https://github.com/yunwo-newbee/SeedFusion","https://github.com/yunwo-newbee/SeedFusion/commit/9e6623b98d8a1efbbd8289ba279924694fb50af9","https://github.com/oopuuu/SeedFusion/commit/a43be853b0c5bc97ca73e76ed6d6e47778367a49","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.0.10","https://github.com/yunwo-newbee/SeedFusion/commit/c9f7f19ccdca2969569668b65947979b46ae17c1","https://github.com/yunwo-newbee/SeedFusion/commit/b7932d1f5103d7ce9395e85fc15c6340a4ecd146","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.1","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.2","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.1.5","https://github.com/yunwo-newbee/SeedFusion/commit/3375253bf77f4daf801bc676fd0581bce3c68c69","https://github.com/yunwo-newbee/NX2-Cheat","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0","https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.1","https://github.com/yunwo-newbee/SeedFusion/commit/3e0fe31fee6eefe948105717217da05aea3a4f88"]
 cover: "images/covers/news/seedfusion.svg"
 coverAlt: "SeedFusion — Gestione libreria e USB"
 ---
 
-Evoluzione di SeedSwap-MTP con interfaccia touch, gestione file e conversione durante il trasferimento. Il README indica backend allineato a SeedSwap 1.11.0 e una correzione separata per letture exFAT frammentate: da circa 3 a 59 MiB/s nel test dichiarato dall'autore. La modifica dipende da fork specifici di kaiHEN e nx2-flow.
+SeedFusion è un'app non ufficiale che gestisce le copie personali dei giochi, i file e i salvataggi su Switch 2, anche tramite memorie USB. Deriva da SeedSwap-MTP, un gestore che converte i dati durante il trasferimento. Richiede kaiHEN, l'ambiente per eseguire software non ufficiale. Il README originale indica un motore di conversione allineato a SeedSwap 1.11.0 e una correzione separata per le letture da unità exFAT frammentate: da circa 3 a 59 MiB/s nel test dell'autore. La modifica dipende da varianti specifiche di kaiHEN e nx2-flow, un altro gestore di giochi.
 
 ## Requisiti e limiti
 
@@ -76,3 +76,13 @@ Il commit della 1.2.0, pubblicato il 31 dicembre alle 07:21 CET, conferma la rim
 La release del 31 dicembre alle 07:21 italiane elenca SeedFusion-v1.2.0.zip e un archivio separato per la variante USB di kaiHEN 1.0.0. È quindi confermata la distribuzione della versione descritta sopra; non sono stati verificati direttamente il contenuto dei file o il funzionamento su console. Il pacchetto USB non è la build ufficiale di kaiHEN e non dimostra supporto a firmware aggiuntivi.
 
 [Release 1.2.0](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.0)
+
+## Aggiornamento del 2 gennaio 2027 — SeedFusion 1.2.1 corregge un crash nei salvataggi
+
+La versione **1.2.1**, pubblicata alle 03:07 italiane, affronta un arresto durante il caricamento dei salvataggi quando sono attive alcune modifiche al codice del gioco. L'autore riferisce che il salvataggio di Fire Emblem: Fortune's Weave con una specifica mod torna a caricarsi. Non significa che recuperi dati già danneggiati o risolva tutti i crash: è prudente conservare un backup separato. La release elenca un archivio ZIP.
+
+### Approfondimento tecnico
+
+Il difetto 2168-0001 derivava dal calcolo dell'allineamento dei moduli: SeedFusion usava 64 KiB invece delle pagine da 4 KiB effettive di kaiHEN 1.0.0. La correzione ricalcola dinamicamente la disposizione dei moduli e i riferimenti tra essi. Allinea inoltre la versione visualizzata dall'app alla 1.2.1. NX2-Cheat, il modulo separato per i trucchi, non torna a essere integrato. Nessun test indipendente, né nuovo firmware numerico verificato per questa release.
+
+[Release 1.2.1](https://github.com/yunwo-newbee/SeedFusion/releases/tag/v1.2.1) · [Modifica ai sorgenti](https://github.com/yunwo-newbee/SeedFusion/commit/3e0fe31fee6eefe948105717217da05aea3a4f88)
