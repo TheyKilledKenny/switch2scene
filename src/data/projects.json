@@ -14067,5 +14067,96 @@
     ],
     "cover": "images/covers/projects/versionforge-not-spectre.svg",
     "coverAlt": "VersionForge (not-spectre) — Gestione aggiornamenti"
+  },
+  {
+    "slug": "mako-fg-overlay",
+    "name": "Mako FG Overlay",
+    "author": "ocheanlab",
+    "category": "modding",
+    "version": "1.0.0-pre1",
+    "checkedAt": "2027-01-02",
+    "status": "Prerelease pubblica",
+    "description": "La prima anteprima aggiunge fotogrammi generati a Final Fantasy VII e FC 27, con monitoraggio delle prestazioni. Non sono FPS nativi.",
+    "requirements": "Firmware 23.0.1 (unico testato), kaiHEN 1.0.0 o successivo, Ultrahand 2.7.0 per il pannello.",
+    "details": "FFVII Remake Intergrade 1.0.1 e Rebirth 1.0.3: modalità 30/40/60 FPS e generazione fino a 60; FC 27 offline: fino a 120 immagini/s con 60 FPS reali in modalità boost/dock secondo l’autore. Monitoraggio temperature, frequenze, frame time e batteria.",
+    "limits": "Anteprima; latenza, artefatti, possibili crash e perdita dei progressi; boost aumenta calore e consumi. Nessun test indipendente.",
+    "repository": "https://github.com/ocheanlab/mako-fg-overlay",
+    "releases": "https://github.com/ocheanlab/mako-fg-overlay/releases/tag/1.0.0-pre1",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "FFVII Remake Intergrade 1.0.1 e Rebirth 1.0.3: modalità 30/40/60 FPS e generazione fino a 60; FC 27 offline: fino a 120 immagini/s con 60 FPS reali in modalità boost/dock secondo l’autore. Monitoraggio temperature, frequenze, frame time e batteria."
+      }
+    ],
+    "cover": "images/covers/projects/mako-fg-overlay.svg",
+    "coverAlt": "Mako FG Overlay — Frame generation e monitoraggio"
+  },
+  {
+    "slug": "ounce-control-mac",
+    "name": "OunceControl USB per Mac",
+    "author": "CATLANTERN (345688646789-ui)",
+    "category": "pc-accessori",
+    "version": "1.0.0",
+    "checkedAt": "2027-01-02",
+    "status": "Release pubblica",
+    "description": "Due controller virtuali, comandi da Mac e automazioni via cavo USB-C. È un progetto distinto da quello di rushinzz.",
+    "requirements": "Switch 2 firmware 23.0.1 con kaiHEN 1.0.0; Mac Apple Silicon, macOS 12+, dipendenze Python e USB.",
+    "details": "Due controller virtuali indipendenti, pulsanti e stick, API HTTP locale. Cattura immagini tramite album fino a circa 1 FPS dichiarato.",
+    "limits": "App non notarizzata; nessun test indipendente. Trasferimenti MTP simultanei richiedono una build separata di OunceVault non inclusa. Non è streaming video.",
+    "repository": "https://github.com/345688646789-ui/ounce-control",
+    "releases": "https://github.com/345688646789-ui/ounce-control/releases/tag/v1.0.0",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Due controller virtuali indipendenti, pulsanti e stick, API HTTP locale. Cattura immagini tramite album fino a circa 1 FPS dichiarato."
+      }
+    ],
+    "cover": "images/covers/projects/ounce-control-mac.svg",
+    "coverAlt": "OunceControl USB per Mac — Due controller virtuali via USB"
+  },
+  {
+    "slug": "punktfunk-switch2",
+    "name": "Punktfunk Switch 2",
+    "author": "d0vere",
+    "category": "homebrew",
+    "version": "1.6.0",
+    "checkedAt": "2027-01-02",
+    "status": "Release sperimentale",
+    "description": "Il client sperimentale si adegua al server 1.0 e aggiunge il controllo del puntatore e nuove opzioni audio. Test sulla console ancora necessari.",
+    "requirements": "Switch 2 con kaiHEN e computer con server Punktfunk 1.0 sulla rete; firmware numerico non precisato.",
+    "details": "Trackpad, audio anche sul PC, scorciatoie da tastiera; H.264 e AV1 SDR 8 bit. Nuovo abbinamento dopo migrazione da 0.47.",
+    "limits": "Verifiche fisiche della nuova build pendenti; niente HDR; precedenti problemi di schermo nero. Nessun benchmark hardware nuovo.",
+    "repository": "https://github.com/d0vere/punktfunk-client-switch2",
+    "releases": "https://github.com/d0vere/punktfunk-client-switch2/releases/tag/v1.6.0",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Trackpad, audio anche sul PC, scorciatoie da tastiera; H.264 e AV1 SDR 8 bit. Nuovo abbinamento dopo migrazione da 0.47."
+      }
+    ],
+    "cover": "images/covers/projects/punktfunk-switch2.svg",
+    "coverAlt": "Punktfunk Switch 2 — Streaming PC e controllo touch"
+  },
+  {
+    "slug": "esp32-switch2pro-dongle",
+    "name": "ESP32-S3 Switch 2 Pro Dongle",
+    "author": "wikiliu",
+    "category": "pc-accessori",
+    "version": "Sorgenti e firmware nel repository",
+    "checkedAt": "2027-01-02",
+    "status": "Progetto sperimentale",
+    "description": "Una piccola scheda può fare da ponte wireless verso PC, Switch 1 e altri host. Firmware presente nel repository; compatibilità non collaudata indipendentemente.",
+    "requirements": "Pro Controller Switch 2, scheda ESP32-S3 N16R8 o SuperMini secondo documentazione, host USB compatibile.",
+    "details": "Quattro modalità USB: Switch 1 Pro, Xbox 360 XInput, DualSense e HID generico. Profili per rimappatura, vibrazione e stick.",
+    "limits": "Niente autenticazione nativa PS5/Xbox, audio jack, Amiibo NFC o risveglio wireless Switch 1. Nessuna release taggata o prova indipendente.",
+    "repository": "https://github.com/wikiliu/esp32-switch2pro-dongle",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "Quattro modalità USB: Switch 1 Pro, Xbox 360 XInput, DualSense e HID generico. Profili per rimappatura, vibrazione e stick."
+      }
+    ],
+    "cover": "images/covers/projects/esp32-switch2pro-dongle.svg",
+    "coverAlt": "ESP32-S3 Switch 2 Pro Dongle — Ricevitore wireless per Pro 2"
   }
 ]

@@ -2665,6 +2665,34 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-02-esp32-switch2pro-dongle.md",
+      "slug": "esp32-switch2pro-dongle",
+      "title": "ESP32-S3: un ricevitore per usare il Pro Controller 2 su altri dispositivi",
+      "description": "Una piccola scheda può fare da ponte wireless verso PC, Switch 1 e altri host. Firmware presente nel repository; compatibilità non collaudata indipendentemente.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "esp32-switch2pro-dongle"
+      ],
+      "sources": [
+        "https://github.com/wikiliu/esp32-switch2pro-dongle/commit/1500f10f4443409ba63932c0109f105712dc4ee7",
+        "https://github.com/wikiliu/esp32-switch2pro-dongle/blob/1500f10f4443409ba63932c0109f105712dc4ee7/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/wikiliu/esp32-switch2pro-dongle"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/wikiliu/esp32-switch2pro-dongle",
+          "type": "commit",
+          "identifier": "1500f10f4443409ba63932c0109f105712dc4ee7",
+          "url": "https://github.com/wikiliu/esp32-switch2pro-dongle/commit/1500f10f4443409ba63932c0109f105712dc4ee7"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-02-exfatte2-exfat-offline.md",
       "slug": "exfatte2-exfat-offline",
       "title": "exFATTE2: un nuovo strumento per installare il driver exFAT offline",
@@ -8802,6 +8830,36 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-02-mako-fg-overlay.md",
+      "slug": "mako-fg-overlay",
+      "title": "Mako FG Overlay: Final Fantasy VII più fluido su Switch 2",
+      "description": "La prima anteprima aggiunge fotogrammi generati a Final Fantasy VII e FC 27, con monitoraggio delle prestazioni. Non sono FPS nativi.",
+      "date": "2027-01-02",
+      "category": "modding",
+      "projects": [
+        "mako-fg-overlay"
+      ],
+      "sources": [
+        "https://github.com/ocheanlab/mako-fg-overlay/releases/tag/1.0.0-pre1",
+        "https://github.com/ocheanlab/mako-fg-overlay/blob/e3ac736ff253b49b98898bdc2333ca171ebf06c2/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/ocheanlab/mako-fg-overlay"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/ocheanlab/mako-fg-overlay",
+          "type": "release",
+          "identifier": "1.0.0-pre1",
+          "url": "https://github.com/ocheanlab/mako-fg-overlay/releases/tag/1.0.0-pre1"
+        }
+      ],
+      "versions": [
+        "1.0.0-pre1"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-21-mango.md",
       "slug": "mango",
       "title": "Mango riunisce in una libreria le ricompilazioni per PC di più console",
@@ -13939,6 +13997,36 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-02-ounce-control-mac.md",
+      "slug": "ounce-control-mac",
+      "title": "OunceControl USB: controllare Switch 2 da un Mac senza Wi-Fi",
+      "description": "Due controller virtuali, comandi da Mac e automazioni via cavo USB-C. È un progetto distinto da quello di rushinzz.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "ounce-control-mac"
+      ],
+      "sources": [
+        "https://github.com/345688646789-ui/ounce-control/releases/tag/v1.0.0",
+        "https://github.com/345688646789-ui/ounce-control/blob/02709dfa89fa42cbb05b5e42839f5cebb1a6a935/README.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/345688646789-ui/ounce-control"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/345688646789-ui/ounce-control",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/345688646789-ui/ounce-control/releases/tag/v1.0.0"
+        }
+      ],
+      "versions": [
+        "v1.0.0"
+      ]
+    },
+    {
       "file": "src/content/news/2026-12-31-ounce-controllers.md",
       "slug": "ounce-controllers",
       "title": "Ounce Controllers 1.3.0: backup via USB e colori personalizzati",
@@ -16361,6 +16449,36 @@
       ],
       "versions": [
         "t110-rc2a"
+      ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-punktfunk-switch2.md",
+      "slug": "punktfunk-switch2",
+      "title": "Punktfunk 1.6.0: streaming dal PC su Switch 2 con trackpad",
+      "description": "Il client sperimentale si adegua al server 1.0 e aggiunge il controllo del puntatore e nuove opzioni audio. Test sulla console ancora necessari.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "punktfunk-switch2"
+      ],
+      "sources": [
+        "https://github.com/d0vere/punktfunk-client-switch2/releases/tag/v1.6.0",
+        "https://github.com/d0vere/punktfunk-client-switch2/blob/b2736cd8c5ccb46bd9aba635598800cb7aaa7f90/switch2/UPSTREAM_20270102.md"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/d0vere/punktfunk-client-switch2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/d0vere/punktfunk-client-switch2",
+          "type": "release",
+          "identifier": "v1.6.0",
+          "url": "https://github.com/d0vere/punktfunk-client-switch2/releases/tag/v1.6.0"
+        }
+      ],
+      "versions": [
+        "v1.6.0"
       ]
     },
     {
