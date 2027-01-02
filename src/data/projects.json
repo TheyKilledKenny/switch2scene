@@ -13800,21 +13800,26 @@
     "author": "stevSTANY",
     "category": "homebrew",
     "version": "0.2.0",
-    "status": "Sperimentale, sorgenti verificati",
+    "status": "Release pubblica sperimentale",
     "description": "Un plugin sperimentale per kaiHEN ospita un controller virtuale e una pagina di controllo sulla console. Solo avvio e servizio web verificati dall'autore su hardware.",
     "requirements": "Switch 2 con kaiHEN 1.0.0 o successivo; firmware 23.0.1 per la catena nota, nessuna compatibilità aggiuntiva verificata. Rete locale fidata.",
     "details": "Plugin e server HTTP sulla console, app per gestione e aggiornamenti, controller e tastiera virtuali, immagini JPEG, macro e API. Revisione 0.2.0: verifica SHA-256 dei due file aggiornati e memoria immagini 4–8 MiB.",
-    "limits": "Solo avvio plugin e servizio web dichiarati funzionanti su console; input, immagini, sospensione e aggiornamento testati su PC simulato. HTTP non cifrato, codice di accesso disattivato di default. Nessun risveglio da sospensione; binario pubblico non verificato.",
+    "limits": "Solo avvio plugin e servizio web dichiarati funzionanti su console; input, immagini, sospensione e aggiornamento testati su PC simulato. HTTP non cifrato, codice di accesso disattivato di default. Nessun risveglio da sospensione; pacchetti elencati nella release, non scaricati né collaudati.",
     "repository": "https://github.com/stevSTANY/Ounce-KVM",
     "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2027-01-02",
         "text": "Revisione 0.2.0 nei sorgenti; release binaria non verificata."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Confermata release 0.2.0 con tre asset elencati; nessun collaudo indipendente."
       }
     ],
     "cover": "images/covers/projects/ounce-kvm.svg",
-    "coverAlt": "Ounce KVM — Controllo remoto sperimentale"
+    "coverAlt": "Ounce KVM — Controllo remoto sperimentale",
+    "releases": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.2.0"
   },
   {
     "slug": "ounce-pack",
@@ -13822,20 +13827,25 @@
     "author": "stevSTANY",
     "category": "homebrew",
     "version": "0.2.0",
-    "status": "Sperimentale, sorgenti verificati",
+    "status": "Release pubblica sperimentale",
     "description": "Una raccolta non ufficiale per organizzare e aggiornare homebrew e plugin sulla microSD. Non include il metodo di accesso iniziale a kaiHEN.",
     "requirements": "Switch 2 con firmware 23.0.1 esatto e kaiHEN 1.0.0 già avviabile; backup microSD. Non include un exploit.",
     "details": "Manifest dei componenti con versioni e SHA-256, script di preparazione SD, app per aggiornamenti e rilevamento versioni. Conservazione delle impostazioni e ripristino dei file in caso di errore dichiarati nei sorgenti.",
-    "limits": "Pacchetto non ufficiale; ZIP di release e prova completa su hardware non verificati. Include variante modificata di kaiHEN e WebFile Manager senza password; rischi sovrascrittura, NAND e ban.",
+    "limits": "Pacchetto non ufficiale; ZIP elencato nella release; prova completa su hardware non verificata. Include variante modificata di kaiHEN e WebFile Manager senza password; rischi sovrascrittura, NAND e ban.",
     "repository": "https://github.com/stevSTANY/Ounce-Pack",
     "checkedAt": "2027-01-02",
     "history": [
       {
         "date": "2027-01-02",
         "text": "Revisione 0.2.0 nei sorgenti; release binaria non verificata."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Confermata release 0.2.0 con tre asset elencati; nessun collaudo indipendente."
       }
     ],
     "cover": "images/covers/projects/ounce-pack.svg",
-    "coverAlt": "Ounce-Pack — Gestione di homebrew e plugin"
+    "coverAlt": "Ounce-Pack — Gestione di homebrew e plugin",
+    "releases": "https://github.com/stevSTANY/Ounce-Pack/releases/tag/0.2.0"
   }
 ]

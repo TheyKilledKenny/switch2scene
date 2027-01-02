@@ -13903,7 +13903,8 @@
       "sources": [
         "https://github.com/stevSTANY/Ounce-KVM",
         "https://github.com/stevSTANY/Ounce-KVM/commit/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d",
-        "https://github.com/stevSTANY/Ounce-KVM/blob/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d/README.md"
+        "https://github.com/stevSTANY/Ounce-KVM/blob/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d/README.md",
+        "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -13915,9 +13916,17 @@
           "type": "commit",
           "identifier": "1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d",
           "url": "https://github.com/stevSTANY/Ounce-KVM/commit/1b6d051c5bc8dec2b6d68c83f826d2a17c85e67d"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-kvm",
+          "type": "release",
+          "identifier": "0.2.0",
+          "url": "https://github.com/stevSTANY/Ounce-KVM/releases/tag/0.2.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "0.2.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-29-ounce-locale.md",
@@ -14015,7 +14024,8 @@
       "sources": [
         "https://github.com/stevSTANY/Ounce-Pack",
         "https://github.com/stevSTANY/Ounce-Pack/commit/110c1e4ac619156164724ed773f56996aa33f2d9",
-        "https://github.com/stevSTANY/Ounce-Pack/blob/110c1e4ac619156164724ed773f56996aa33f2d9/README.md"
+        "https://github.com/stevSTANY/Ounce-Pack/blob/110c1e4ac619156164724ed773f56996aa33f2d9/README.md",
+        "https://github.com/stevSTANY/Ounce-Pack/releases/tag/0.2.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -14027,9 +14037,17 @@
           "type": "commit",
           "identifier": "110c1e4ac619156164724ed773f56996aa33f2d9",
           "url": "https://github.com/stevSTANY/Ounce-Pack/commit/110c1e4ac619156164724ed773f56996aa33f2d9"
+        },
+        {
+          "repository": "https://github.com/stevstany/ounce-pack",
+          "type": "release",
+          "identifier": "0.2.0",
+          "url": "https://github.com/stevSTANY/Ounce-Pack/releases/tag/0.2.0"
         }
       ],
-      "versions": []
+      "versions": [
+        "0.2.0"
+      ]
     },
     {
       "file": "src/content/news/2026-12-19-ounce-rust.md",
