@@ -5,7 +5,7 @@ description: "Tre release di NaGaa95 aggiornano Mesa e introducono dischi USB e 
 date: "2026-12-30"
 category: emulatori
 projects: ["dolphin-nagaa-nx","cemu-nagaa-nx","vita3k-nagaa-nx","drasticds-nx"]
-sources: ["https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7","https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872","https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.8"]
+sources: ["https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.7","https://github.com/NaGaa95/Vita3K-nx/releases/tag/1.5.3","https://github.com/NaGaa95/DrasticDS_nx/commit/784f3c4ab7ca408275c8dc93122ad52dcd3ec872","https://github.com/NaGaa95/Vita3K-nx/commit/9a24aeab62e570e78d03bf817b7828953134fed7","https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.8","https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.7"]
 cover: "images/covers/news/nagaa95-emulatori-usb-lsfg4.svg"
 coverAlt: "Dolphin, Cemu e Vita3K — USB e LSFG 4"
 ---
@@ -41,3 +41,15 @@ Cemu-nx è l'emulatore che permette di eseguire giochi Wii U su Switch e Switch 
 I Wii Remote partono senza MotionPlus fino alla richiesta del gioco, come sulla Wii U: l'autore ritiene che ciò possa risolvere il multiplayer di Mario Party 10, ma non lo conferma con un test. L'opzione CPU Boost è stata rimossa su Switch 2; viene indicato Ounce-clk, uno strumento per regolare le frequenze, come alternativa. Entrambi i file NRO sono elencati. Il firmware minimo e le prestazioni su console non sono stati verificati indipendentemente. Necessari ambiente homebrew e copie personali dei giochi.
 
 [Release 1.3.8](https://github.com/NaGaa95/Cemu-nx/releases/tag/1.3.8)
+
+## Aggiornamento del 2 gennaio 2027 — Dolphin-nx 1.2.7
+
+Dolphin-nx, emulatore di GameCube e Wii, aggiunge su Switch 2 una modalità GameShare sperimentale: fino a tre altre console possono partecipare e ciascuna mostra sul proprio schermo il Game Boy Advance (GBA) associato alla partita. È pensata per i giochi che sfruttano il collegamento tra GameCube e GBA; non significa che tutti i giochi diventino compatibili con GameShare.
+
+Sono disponibili anche indicatori di risoluzione e FPS, cioè i fotogrammi al secondo, nuove opzioni di associazione dei pulsanti e una correzione per il login al servizio di obiettivi RetroAchievements.
+
+### Approfondimento tecnico
+
+La release allinea il fork al progetto Dolphin originale, rimuove CPU Boost su Switch 2 (l'autore indica il plugin Ounce-clk come alternativa), segnala lo spazio disponibile nella memoria Wii prima di installare un WAD e permette di aggiungere una mod Riivolution come voce separata nella libreria. La modalità GameShare è esplicitamente sperimentale. La release è stata pubblicata alle 05:09 italiane; l'API GitHub elenca due NRO separati per Switch 2 e Switch 1. Firmware numerico, compatibilità per gioco e prestazioni non verificati indipendentemente.
+
+[Release Dolphin-nx 1.2.7](https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.7)

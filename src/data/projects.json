@@ -11856,19 +11856,23 @@
     "name": "dolphin-nx",
     "author": "NaGaa95",
     "category": "emulatori",
-    "version": "1.2.6",
-    "checkedAt": "2026-12-30",
+    "version": "1.2.7",
+    "checkedAt": "2027-01-02",
     "status": "Release pubblica",
     "description": "Fork per emulare GameCube e Wii su Nintendo Switch e Switch 2.",
     "requirements": "Ambiente homebrew compatibile su Switch 2; copie personali dei giochi e file richiesti dall'emulatore. Firmware minimo non dichiarato nelle note.",
-    "details": "Correzioni shader, memoria texture, audio e JIT; CPU Boost per gioco disabilitato di default. Mesa 26.3.3, LSFG 4 con Lossless Scaling 3.3 o successivo e supporto USB su Switch 2.",
+    "details": "Correzioni shader, memoria texture, audio e JIT; CPU Boost per gioco disabilitato di default. Mesa 26.3.3, LSFG 4 con Lossless Scaling 3.3 o successivo e supporto USB su Switch 2. 1.2.7 del 2 gennaio alle 05:09 italiane: GameShare sperimentale con GBA sui display di massimo tre ospiti, overlay FPS/risoluzione, rimozione CPU Boost su Switch 2, fix login RetroAchievements, controllo spazio memoria Wii, mapping multiplo e mod Riivolution in libreria. Due NRO elencati; nessun test indipendente.",
     "limits": "Asset NRO Switch e Switch 2 elencati nella release ufficiale; compatibilità e prestazioni non testate indipendentemente.",
     "repository": "https://github.com/NaGaa95/dolphin-nx",
-    "releases": "https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.6",
+    "releases": "https://github.com/NaGaa95/dolphin-nx/releases/tag/1.2.7",
     "history": [
       {
         "date": "2026-12-30",
         "text": "1.2.6: Correzioni shader, memoria texture, audio e JIT; CPU Boost per gioco disabilitato di default."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "1.2.7 del 2 gennaio alle 05:09 italiane: GameShare sperimentale con GBA sui display di massimo tre ospiti, overlay FPS/risoluzione, rimozione CPU Boost su Switch 2, fix login RetroAchievements, controllo spazio memoria Wii, mapping multiplo e mod Riivolution in libreria. Due NRO elencati; nessun test indipendente."
       }
     ],
     "cover": "images/covers/projects/dolphin-nagaa-nx.svg",
@@ -13717,5 +13721,28 @@
     "checkedAt": "2027-01-02",
     "cover": "images/covers/projects/switch2-game-vault.svg",
     "coverAlt": "Game Vault — Backup e salvataggi su Switch 2"
+  },
+  {
+    "slug": "savesync",
+    "name": "SaveSync",
+    "author": "TheNoxsicarius",
+    "category": "homebrew",
+    "version": "0.2.0",
+    "status": "Release pubblica",
+    "description": "Sincronizzazione dei propri salvataggi tra Switch 2, Switch 1, Linux e Android tramite hub locale.",
+    "requirements": "kaiHEN 1.0.0+ su Switch 2; Atmosphère su Switch 1; hub Python o Docker su PC/NAS. Firmware numerico non dichiarato.",
+    "details": "Client e plugin in background, pacchetto Ultrahand, versionamento, verifica hash, backup prima della sostituzione e risoluzione manuale dei conflitti. Linux: Eden e alcuni giochi Steam; Android: Eden e Peanuts Native.",
+    "limits": "HTTP senza TLS: rete fidata o VPN. Nessuna conversione dei salvataggi. Compatibilità per titolo e profilo, prove dell'autore non indipendenti; conservare backup.",
+    "repository": "https://github.com/TheNoxsicarius/savesync",
+    "releases": "https://github.com/TheNoxsicarius/savesync/releases/tag/v0.2.0",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "2 gennaio 2027, 07:07 italiane: release 0.2.0 con cinque pacchetti, plugin Switch 2 e client Android/Linux; backup e conflitti gestiti esplicitamente. Prove dell'autore, nessun test indipendente."
+      }
+    ],
+    "cover": "images/covers/projects/savesync.svg",
+    "coverAlt": "SaveSync — Sincronizzazione dei salvataggi"
   }
 ]
