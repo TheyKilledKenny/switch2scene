@@ -8407,7 +8407,9 @@
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2184-af532286",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2190-ee97f033",
         "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2197-101e312c",
-        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2201-c2ca270e"
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2201-c2ca270e",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2204-a67b69ac",
+        "https://git.magicbean.dev/MagicBeanDev/Longshot/releases/tag/nightly-2212-de26145a"
       ],
       "eventIds": [],
       "repositories": [
@@ -21722,7 +21724,10 @@
         "https://github.com/MorpheusCode117/xc3-ns2-recomp/releases/tag/0.0.4",
         "https://github.com/Franmarr/xc3-ns2-recomp",
         "https://github.com/Franmarr/xc3-ns2-recomp/commit/a4dea318b2de1b66939f495f63690c5c2bcf88ee",
-        "https://github.com/Franmarr/xc3-ns2-recomp/commit/4aeb267f654605178339b7f8117f8d9d4f2e6e7a"
+        "https://github.com/Franmarr/xc3-ns2-recomp/commit/4aeb267f654605178339b7f8117f8d9d4f2e6e7a",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/25b5aa370f0e526e139a8f266f6e1acdc473742b",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/10e7b3b49418c6dd9d9a057fb7639faca498c1d8",
+        "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/78f401da6982f0a03fef79230b3831ee17d125a9"
       ],
       "eventIds": [],
       "repositories": [
@@ -21765,6 +21770,24 @@
           "type": "commit",
           "identifier": "4aeb267f654605178339b7f8117f8d9d4f2e6e7a",
           "url": "https://github.com/Franmarr/xc3-ns2-recomp/commit/4aeb267f654605178339b7f8117f8d9d4f2e6e7a"
+        },
+        {
+          "repository": "https://github.com/morpheuscode117/xc3-ns2-recomp",
+          "type": "commit",
+          "identifier": "25b5aa370f0e526e139a8f266f6e1acdc473742b",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/25b5aa370f0e526e139a8f266f6e1acdc473742b"
+        },
+        {
+          "repository": "https://github.com/morpheuscode117/xc3-ns2-recomp",
+          "type": "commit",
+          "identifier": "10e7b3b49418c6dd9d9a057fb7639faca498c1d8",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/10e7b3b49418c6dd9d9a057fb7639faca498c1d8"
+        },
+        {
+          "repository": "https://github.com/morpheuscode117/xc3-ns2-recomp",
+          "type": "commit",
+          "identifier": "78f401da6982f0a03fef79230b3831ee17d125a9",
+          "url": "https://github.com/MorpheusCode117/xc3-ns2-recomp/commit/78f401da6982f0a03fef79230b3831ee17d125a9"
         }
       ],
       "versions": [
