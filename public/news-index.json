@@ -1418,6 +1418,35 @@
       ]
     },
     {
+      "file": "src/content/news/2027-01-02-con-nx2.md",
+      "slug": "con-nx2",
+      "title": "Con-NX2: un client sperimentale per PlayStation Plus Cloud su Switch 2",
+      "description": "Il progetto punta a giocare in streaming direttamente dalla console, ma autenticazione e sessioni reali non sono ancora verificate.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "con-nx2"
+      ],
+      "sources": [
+        "https://github.com/amariscalc/Con-NX2",
+        "https://github.com/amariscalc/Con-NX2/commit/423fa86ff529b53e08f239d0bd789b0c20266412",
+        "https://github.com/amariscalc/Con-NX2/actions/runs/53171778535"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/amariscalc/con-nx2"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/amariscalc/con-nx2",
+          "type": "commit",
+          "identifier": "423fa86ff529b53e08f239d0bd789b0c20266412",
+          "url": "https://github.com/amariscalc/Con-NX2/commit/423fa86ff529b53e08f239d0bd789b0c20266412"
+        }
+      ],
+      "versions": []
+    },
+    {
       "file": "src/content/news/2026-12-10-cyberpunk-switch2-android.md",
       "slug": "cyberpunk-switch2-android",
       "title": "Cyberpunk 2077 Switch 2 su Android: esperimento nativo",
@@ -9040,7 +9069,10 @@
         "https://github.com/adriadam10/mkw-recomp/commit/d0d9ae2d6b79438ffb90cae7ba983941dd890622",
         "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.26",
         "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.27",
-        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.28"
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.28",
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.29",
+        "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.30",
+        "https://github.com/adriadam10/mkw-recomp/commit/4a954617862859970a68261ddf22583b6b00db5c"
       ],
       "eventIds": [],
       "repositories": [
@@ -9076,13 +9108,33 @@
           "type": "release",
           "identifier": "v0.1.28",
           "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.28"
+        },
+        {
+          "repository": "https://github.com/adriadam10/mkw-recomp",
+          "type": "release",
+          "identifier": "v0.1.29",
+          "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.29"
+        },
+        {
+          "repository": "https://github.com/adriadam10/mkw-recomp",
+          "type": "release",
+          "identifier": "v0.1.30",
+          "url": "https://github.com/adriadam10/mkw-recomp/releases/tag/v0.1.30"
+        },
+        {
+          "repository": "https://github.com/adriadam10/mkw-recomp",
+          "type": "commit",
+          "identifier": "4a954617862859970a68261ddf22583b6b00db5c",
+          "url": "https://github.com/adriadam10/mkw-recomp/commit/4a954617862859970a68261ddf22583b6b00db5c"
         }
       ],
       "versions": [
         "v0.1.25",
         "v0.1.26",
         "v0.1.27",
-        "v0.1.28"
+        "v0.1.28",
+        "v0.1.29",
+        "v0.1.30"
       ]
     },
     {
@@ -10715,6 +10767,50 @@
         "v0.5.6",
         "v0.6.0",
         "v0.6.5"
+      ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-nx-mcp.md",
+      "slug": "nx-mcp",
+      "title": "NX-MCP: gli assistenti AI possono interagire con Switch 2",
+      "description": "Un servizio per testare e ispezionare applicazioni da un computer. Nuove funzioni per Switch 2 nei sorgenti, non ancora in una release verificata.",
+      "date": "2027-01-02",
+      "category": "homebrew",
+      "projects": [
+        "nx-mcp"
+      ],
+      "sources": [
+        "https://github.com/CompSciOrBust/NX-MCP",
+        "https://github.com/CompSciOrBust/NX-MCP/commit/c5e6c4b3994f7f1280f9a80f3f71f963d5be5c8f",
+        "https://github.com/CompSciOrBust/NX-MCP/commit/faa705ebba4a7f46180ad237d2c006cc8727f324",
+        "https://github.com/CompSciOrBust/NX-MCP/releases/tag/1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/compsciorbust/nx-mcp"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/compsciorbust/nx-mcp",
+          "type": "commit",
+          "identifier": "c5e6c4b3994f7f1280f9a80f3f71f963d5be5c8f",
+          "url": "https://github.com/CompSciOrBust/NX-MCP/commit/c5e6c4b3994f7f1280f9a80f3f71f963d5be5c8f"
+        },
+        {
+          "repository": "https://github.com/compsciorbust/nx-mcp",
+          "type": "commit",
+          "identifier": "faa705ebba4a7f46180ad237d2c006cc8727f324",
+          "url": "https://github.com/CompSciOrBust/NX-MCP/commit/faa705ebba4a7f46180ad237d2c006cc8727f324"
+        },
+        {
+          "repository": "https://github.com/compsciorbust/nx-mcp",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/CompSciOrBust/NX-MCP/releases/tag/1.0.0"
+        }
+      ],
+      "versions": [
+        "1.0.0"
       ]
     },
     {
@@ -13901,6 +13997,36 @@
         "v2.0.0-b3",
         "v2.0.0-b5",
         "v2.0.0-b6"
+      ]
+    },
+    {
+      "file": "src/content/news/2027-01-02-ounce2deck.md",
+      "slug": "ounce2deck",
+      "title": "Ounce2Deck 1.0.0: i controller Switch 2 su Steam Deck",
+      "description": "Plugin Decky per collegare il Pro Controller di Switch 2 e il controller GameCube NSO. Prima release disponibile.",
+      "date": "2027-01-02",
+      "category": "pc-accessori",
+      "projects": [
+        "ounce2deck"
+      ],
+      "sources": [
+        "https://github.com/Pearlh2hoe/Ounce2Deck",
+        "https://github.com/Pearlh2hoe/Ounce2Deck/releases/tag/1.0.0"
+      ],
+      "eventIds": [],
+      "repositories": [
+        "https://github.com/pearlh2hoe/ounce2deck"
+      ],
+      "events": [
+        {
+          "repository": "https://github.com/pearlh2hoe/ounce2deck",
+          "type": "release",
+          "identifier": "1.0.0",
+          "url": "https://github.com/Pearlh2hoe/Ounce2Deck/releases/tag/1.0.0"
+        }
+      ],
+      "versions": [
+        "1.0.0"
       ]
     },
     {

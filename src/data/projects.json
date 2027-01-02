@@ -13595,5 +13595,74 @@
     "cover": "images/covers/projects/dreamnx2.svg",
     "coverAlt": "DreamNX2 — Emulazione GBA e scene 3D",
     "releases": "https://github.com/amariscalc/DreamNX2"
+  },
+  {
+    "slug": "nx-mcp",
+    "name": "NX-MCP",
+    "author": "CompSciOrBust",
+    "category": "homebrew",
+    "version": "1.0.0",
+    "status": "Release precedente; nuove funzioni in sviluppo",
+    "description": "Un servizio per testare e ispezionare applicazioni da un computer. Nuove funzioni per Switch 2 nei sorgenti, non ancora in una release verificata.",
+    "requirements": "Console già abilitata all'homebrew, computer con client MCP e collegamento Wi-Fi o USB. Firmware numerico non verificato.",
+    "details": "Server Model Context Protocol; trasferimento build, screenshot, input virtuale, diagnostica. Nei sorgenti del 2 gennaio aggiunti avvio plugin nativi kaiHEN e lettura dei file eseguibili.",
+    "limits": "Ultima release 1.0.0 del 18 ottobre 2026; non confermata la presenza delle novità per Switch 2 nel pacchetto. Nessuna prova hardware indipendente. Non esporre a reti non fidate.",
+    "repository": "https://github.com/CompSciOrBust/NX-MCP",
+    "releases": "https://github.com/CompSciOrBust/NX-MCP/releases/tag/1.0.0",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "2 gennaio: nuove funzioni Switch 2 nei sorgenti, nessuna nuova release verificata."
+      }
+    ],
+    "cover": "images/covers/projects/nx-mcp.svg",
+    "coverAlt": "NX-MCP — Strumenti di sviluppo remoto"
+  },
+  {
+    "slug": "con-nx2",
+    "name": "Con-NX2",
+    "author": "amariscalc",
+    "category": "homebrew",
+    "version": "",
+    "status": "In sviluppo",
+    "description": "Il progetto punta a giocare in streaming direttamente dalla console, ma autenticazione e sessioni reali non sono ancora verificate.",
+    "requirements": "Switch 2 con ambiente homebrew; account e abbonamento PlayStation Plus idonei, disponibilità del servizio. Firmware non precisato.",
+    "details": "Port indipendente di Con, motore Rust ARM64, FFmpeg H.264/HEVC e test OAuth e sessioni simulate. 0.0.9: test QR di rete locale senza credenziali.",
+    "limits": "Nessuna release pubblica, autenticazione e streaming cloud reali non verificati. La prova QR conferma solo la connettività locale; non condividere token o dati di sessione.",
+    "repository": "https://github.com/amariscalc/Con-NX2",
+    "releases": "https://github.com/amariscalc/Con-NX2",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "1 gennaio: sorgenti sperimentali 0.0.9 con test QR di rete locale; streaming live non verificato."
+      }
+    ],
+    "cover": "images/covers/projects/con-nx2.svg",
+    "coverAlt": "Con-NX2 — Streaming cloud in sviluppo"
+  },
+  {
+    "slug": "ounce2deck",
+    "name": "Ounce2Deck",
+    "author": "Pearlh2hoe",
+    "category": "pc-accessori",
+    "version": "1.0.0",
+    "status": "Release pubblica",
+    "description": "Plugin Decky per collegare il Pro Controller di Switch 2 e il controller GameCube NSO. Prima release disponibile.",
+    "requirements": "Steam Deck con Decky Loader e Internet per la configurazione iniziale. Pro Controller Switch 2 o controller GameCube NSO.",
+    "details": "Ponte Bluetooth con controller virtuale, riconnessione e rimozione; mappatura dei pulsanti aggiuntivi su tasti da tastiera.",
+    "limits": "Provato dall'autore su un solo Steam Deck con SteamOS 3.9. Due controller simultanei non supportati; niente giroscopio GameCube in Steam Input. Configurazione con privilegi root.",
+    "repository": "https://github.com/Pearlh2hoe/Ounce2Deck",
+    "releases": "https://github.com/Pearlh2hoe/Ounce2Deck/releases/tag/1.0.0",
+    "checkedAt": "2027-01-02",
+    "history": [
+      {
+        "date": "2027-01-02",
+        "text": "2 gennaio 01:57 CET: prima release 1.0.0, ZIP elencato; prova dichiarata su SteamOS 3.9."
+      }
+    ],
+    "cover": "images/covers/projects/ounce2deck.svg",
+    "coverAlt": "Ounce2Deck — Controller Nintendo su SteamOS"
   }
 ]
