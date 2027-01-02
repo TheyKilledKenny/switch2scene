@@ -444,7 +444,9 @@
         "https://github.com/Luminger/bedropFS-kaihen/releases/tag/v0.2.0",
         "https://github.com/Luminger/bedropFS-kaihen/pull/1",
         "https://github.com/Luminger/QuickROP",
-        "https://github.com/Luminger/QuickROP/commit/6c0ad74ad75ace4526d16217a3db442fdd42246e"
+        "https://github.com/Luminger/QuickROP/commit/6c0ad74ad75ace4526d16217a3db442fdd42246e",
+        "https://github.com/Luminger/QuickROP/releases/tag/v1.0.0",
+        "https://github.com/Luminger/QuickROP/blob/v1.0.0/README.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -513,6 +515,12 @@
           "type": "commit",
           "identifier": "6c0ad74ad75ace4526d16217a3db442fdd42246e",
           "url": "https://github.com/Luminger/QuickROP/commit/6c0ad74ad75ace4526d16217a3db442fdd42246e"
+        },
+        {
+          "repository": "https://github.com/luminger/quickrop",
+          "type": "release",
+          "identifier": "v1.0.0",
+          "url": "https://github.com/Luminger/QuickROP/releases/tag/v1.0.0"
         }
       ],
       "versions": [
@@ -520,6 +528,7 @@
         "v0.1.0_1.0.0",
         "v0.2.0",
         "v0.2.1-pre",
+        "v1.0.0",
         "v1.1.0"
       ]
     },
@@ -5202,7 +5211,9 @@
         "https://github.com/ouncebrew/kaihen/pull/108",
         "https://github.com/ouncebrew/kaihen/pull/109",
         "https://github.com/stevSTANY/kaihen-reload-overlay/releases/tag/0.2.0",
-        "https://github.com/stevSTANY/kaihen-reload-overlay/commit/37c5ed1be63f63f1a5841c6f134b8f07a673fe7e"
+        "https://github.com/stevSTANY/kaihen-reload-overlay/commit/37c5ed1be63f63f1a5841c6f134b8f07a673fe7e",
+        "https://github.com/stevSTANY/kaihen-reload-overlay/releases/tag/0.3.0",
+        "https://github.com/stevSTANY/kaihen-reload-overlay/releases/tag/0.3.1"
       ],
       "eventIds": [],
       "repositories": [
@@ -5264,10 +5275,24 @@
           "type": "commit",
           "identifier": "37c5ed1be63f63f1a5841c6f134b8f07a673fe7e",
           "url": "https://github.com/stevSTANY/kaihen-reload-overlay/commit/37c5ed1be63f63f1a5841c6f134b8f07a673fe7e"
+        },
+        {
+          "repository": "https://github.com/stevstany/kaihen-reload-overlay",
+          "type": "release",
+          "identifier": "0.3.0",
+          "url": "https://github.com/stevSTANY/kaihen-reload-overlay/releases/tag/0.3.0"
+        },
+        {
+          "repository": "https://github.com/stevstany/kaihen-reload-overlay",
+          "type": "release",
+          "identifier": "0.3.1",
+          "url": "https://github.com/stevSTANY/kaihen-reload-overlay/releases/tag/0.3.1"
         }
       ],
       "versions": [
         "0.2.0",
+        "0.3.0",
+        "0.3.1",
         "1.0.0"
       ]
     },
@@ -5934,7 +5959,8 @@
         "https://github.com/ouncebrew/kaihen/commit/f1474e26db8faa0ac71b4f42f2f80d455bcb7b0e",
         "https://github.com/ouncebrew/kaihen/commit/010e59042bc9a537a485d1068060a87de83b6e64",
         "https://github.com/ouncebrew/kaihen/pull/116",
-        "https://github.com/ouncebrew/kaihen/commit/aef2ff4f37c0820db26a12b0d613ec50459e3491"
+        "https://github.com/ouncebrew/kaihen/commit/aef2ff4f37c0820db26a12b0d613ec50459e3491",
+        "https://github.com/ouncebrew/kaihen/pull/75#issuecomment-8293290127"
       ],
       "eventIds": [],
       "repositories": [
@@ -6378,6 +6404,12 @@
           "type": "commit",
           "identifier": "aef2ff4f37c0820db26a12b0d613ec50459e3491",
           "url": "https://github.com/ouncebrew/kaihen/commit/aef2ff4f37c0820db26a12b0d613ec50459e3491"
+        },
+        {
+          "repository": "https://github.com/ouncebrew/kaihen",
+          "type": "pull",
+          "identifier": "75",
+          "url": "https://github.com/ouncebrew/kaihen/pull/75#issuecomment-8293290127"
         }
       ],
       "versions": [
@@ -6406,7 +6438,8 @@
         "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0",
         "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a",
         "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1",
-        "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a"
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a",
+        "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.5.0"
       ],
       "eventIds": [],
       "repositories": [
@@ -6455,6 +6488,12 @@
           "type": "commit",
           "identifier": "590b5014fc071582ad549fe3bd74a83c95b37c9a",
           "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/kaihen-remote-devtools",
+          "type": "release",
+          "identifier": "v0.5.0",
+          "url": "https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.5.0"
         }
       ],
       "versions": [
@@ -6462,7 +6501,8 @@
         "v0.2.0",
         "v0.3.0",
         "v0.4.0",
-        "v0.4.1"
+        "v0.4.1",
+        "v0.5.0"
       ]
     },
     {
@@ -14945,7 +14985,10 @@
         "https://github.com/JULEKYO/PlazaNX2/blob/b6fb396df41f52574d35a58c114d62c3d3b670b8/docs/STATUS.md",
         "https://github.com/JULEKYO/PlazaNX2/commit/62dc52ccc6c02fa767d5fd36acab137bf99434b5",
         "https://github.com/JULEKYO/PlazaNX2/commit/429667dbb88f83e8f4e14ef8751910b7ccec4bad",
-        "https://github.com/JULEKYO/PlazaNX2/blob/429667dbb88f83e8f4e14ef8751910b7ccec4bad/docs/STATUS.md"
+        "https://github.com/JULEKYO/PlazaNX2/blob/429667dbb88f83e8f4e14ef8751910b7ccec4bad/docs/STATUS.md",
+        "https://github.com/JULEKYO/PlazaNX2/commit/2d9cc78e2ced5277268103cb2edce65fe579c5ca",
+        "https://github.com/JULEKYO/PlazaNX2/commit/225ce4be66e93af3198ff707cdd54a9f6ddf236e",
+        "https://github.com/JULEKYO/PlazaNX2/blob/2d9cc78e2ced5277268103cb2edce65fe579c5ca/docs/STATUS.md"
       ],
       "eventIds": [],
       "repositories": [
@@ -15041,6 +15084,18 @@
           "type": "commit",
           "identifier": "429667dbb88f83e8f4e14ef8751910b7ccec4bad",
           "url": "https://github.com/JULEKYO/PlazaNX2/commit/429667dbb88f83e8f4e14ef8751910b7ccec4bad"
+        },
+        {
+          "repository": "https://github.com/julekyo/plazanx2",
+          "type": "commit",
+          "identifier": "2d9cc78e2ced5277268103cb2edce65fe579c5ca",
+          "url": "https://github.com/JULEKYO/PlazaNX2/commit/2d9cc78e2ced5277268103cb2edce65fe579c5ca"
+        },
+        {
+          "repository": "https://github.com/julekyo/plazanx2",
+          "type": "commit",
+          "identifier": "225ce4be66e93af3198ff707cdd54a9f6ddf236e",
+          "url": "https://github.com/JULEKYO/PlazaNX2/commit/225ce4be66e93af3198ff707cdd54a9f6ddf236e"
         }
       ],
       "versions": []
@@ -17749,7 +17804,8 @@
         "https://github.com/ItsNerisma/sw2-home-tiles/commit/63e4035e42af9b906bd4f052e047b1ec9223d1b1",
         "https://github.com/ItsNerisma/sw2-home-tiles/commit/380102941b618dc95755bf10bee8ae8b9fe6d6c9",
         "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.1",
-        "https://github.com/ItsNerisma/sw2-home-tiles/commit/ad4ad566f68f2e6d477d833f9805b4ec90410bbf"
+        "https://github.com/ItsNerisma/sw2-home-tiles/commit/ad4ad566f68f2e6d477d833f9805b4ec90410bbf",
+        "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.2"
       ],
       "eventIds": [],
       "repositories": [
@@ -17797,13 +17853,20 @@
           "type": "commit",
           "identifier": "ad4ad566f68f2e6d477d833f9805b4ec90410bbf",
           "url": "https://github.com/ItsNerisma/sw2-home-tiles/commit/ad4ad566f68f2e6d477d833f9805b4ec90410bbf"
+        },
+        {
+          "repository": "https://github.com/itsnerisma/sw2-home-tiles",
+          "type": "release",
+          "identifier": "v0.5.2",
+          "url": "https://github.com/ItsNerisma/sw2-home-tiles/releases/tag/v0.5.2"
         }
       ],
       "versions": [
         "v0.1.0",
         "v0.3.0",
         "v0.4.0",
-        "v0.5.1"
+        "v0.5.1",
+        "v0.5.2"
       ]
     },
     {

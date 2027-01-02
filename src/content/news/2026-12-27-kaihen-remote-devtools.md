@@ -5,7 +5,7 @@ description: "Con la prima versione di kaiHEN Remote DevTools chi sviluppa un pl
 date: "2026-12-27"
 category: homebrew
 projects: ["kaihen-remote-devtools"]
-sources: ["https://github.com/ItsNerisma/kaihen-remote-devtools","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-notify-lib","https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a"]
+sources: ["https://github.com/ItsNerisma/kaihen-remote-devtools","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.1.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.3.0","https://github.com/ItsNerisma/sw2-notify-lib","https://github.com/ItsNerisma/sw2-notify-lib/releases/tag/v0.2.0","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.0","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/47adf122a313dcbdf87021e06cfaaede0cc1579a","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1","https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a","https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.5.0"]
 cover: "images/covers/news/kaihen-remote-devtools.svg"
 coverAlt: "kaiHEN Remote DevTools — Plugin e schermate dal PC"
 ---
@@ -43,3 +43,9 @@ La release pubblicata il 30 dicembre alle 09:22 UTC aggiunge sequenze di input c
 La release del 1° gennaio alle 17:23 italiane corregge il rifiuto del controller virtuale nelle applicazioni che accettano un solo giocatore. Se necessario, il plugin spegne il controller fisico del giocatore 1 e segnala l'operazione; se lo slot resta indisponibile, non invia input. L'autore dichiara una prova con un controller wireless, ma non con controller USB, una coppia di Joy-Con o un gioco commerciale. Sono disponibili il plugin NSO e il client TGZ, entrambi da aggiornare; la build usa kaiHEN 1.0.0. Il firmware numerico non è indicato per questa prova. Il servizio resta senza autenticazione: usarlo solo su reti fidate.
 
 [Release 0.4.1](https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.4.1) · [Modifiche ai sorgenti](https://github.com/ItsNerisma/kaihen-remote-devtools/commit/590b5014fc071582ad549fe3bd74a83c95b37c9a)
+
+## Aggiornamento del 2 gennaio 2027 — Remote DevTools 0.5.0 usa i Joy-Con 2 in portatile
+
+La release del 1° gennaio alle 19:47 italiane invia i comandi ai Joy-Con 2 collegati alla console in modalità portatile, evitando che l'applicazione debba selezionare un nuovo controller virtuale. In dock o con un Joy-Con mancante resta il Pro Controller virtuale. L'autore dichiara prove su firmware 23.0.1 con kaiHEN 1.0.0, sul menu HOME e un gioco, con D-pad, stick sinistro, A e HOME; stick destro, altri tasti e risveglio non verificati. Sono elencati NSO e TGZ. Il servizio non è autenticato: solo su reti fidate.
+
+[Fonte originale 1](https://github.com/ItsNerisma/kaihen-remote-devtools/releases/tag/v0.5.0)
