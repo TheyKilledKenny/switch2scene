@@ -1207,20 +1207,24 @@
     "slug": "reset-launch-version",
     "name": "Reset Launch Version",
     "category": "homebrew",
-    "author": "Pyro1992",
+    "author": "cainan-c; fork Pyro1992",
     "version": "",
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2027-01-02",
     "status": "Sorgenti / WIP",
     "description": "Utility per azzerare il requisito della versione minima di avvio di un titolo.",
     "requirements": "Switch 2 con kaiHEN; titolo presente nel menu HOME.",
     "details": "Visualizza le versioni minime registrate e permette di reimpostare il valore per consentire l'avvio di una versione precedente disponibile sulla cartuccia.",
     "limits": "Non modifica il firmware, non installa o rimuove aggiornamenti e non permette di scegliere versioni arbitrarie. Verifiche hardware e binari non confermati; prudenza con i salvataggi di versioni più recenti.",
-    "repository": "https://github.com/Pyro1992/reset-launch-version",
-    "releases": "https://github.com/Pyro1992/reset-launch-version",
+    "repository": "https://github.com/cainan-c/reset-launch-version",
+    "releases": "https://github.com/cainan-c/reset-launch-version",
     "history": [
       {
         "date": "2026-12-02",
         "text": "Porting homebrew Switch 2 documentato; istruzioni di compilazione NRO disponibili."
+      },
+      {
+        "date": "2027-01-02",
+        "text": "Rettifica attribuzione: cainan-c è il progetto originale; il ramo kaihen del fork Pyro1992 è identico al ramo upstream. Nessuna nuova funzionalità."
       }
     ]
   },

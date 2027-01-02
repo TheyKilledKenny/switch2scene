@@ -16370,10 +16370,13 @@
         "reset-launch-version"
       ],
       "sources": [
-        "https://github.com/Pyro1992/reset-launch-version"
+        "https://github.com/cainan-c/reset-launch-version",
+        "https://github.com/Pyro1992/reset-launch-version",
+        "https://github.com/Pyro1992/reset-launch-version/compare/cainan-c:kaihen...Pyro1992:kaihen"
       ],
       "eventIds": [],
       "repositories": [
+        "https://github.com/cainan-c/reset-launch-version",
         "https://github.com/pyro1992/reset-launch-version"
       ],
       "events": [],
